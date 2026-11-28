@@ -1,9 +1,117 @@
 {
-  "generatedAt": "2026-11-28 20:53",
+  "generatedAt": "2026-11-29 05:40",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 2,
-  "autoCount": 2,
+  "sourceCount": 3,
+  "autoCount": 6,
   "events": [
+    {
+      "id": "apf4c9wf",
+      "title": "11月28日隔夜要闻：道指创下2022年以来最佳单周表现 铜和金均随科技股升 OpenAI反诉苹果",
+      "tag": "人物/奥尔特曼",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-11-28 06:02",
+      "datetime": "2026-11-28 06:02",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkafprp0817526.shtml",
+      "summary": "市场 11月28日美股收盘：道指大涨近600点，创下2022年以来最佳单周表现 11月28日美股成交额前20：Anthropic收涨10.98% 创下11月19日开始交易以来的最高收盘价...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 60,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "ap1vormy7",
+      "title": "11月28日外盘头条： 特朗普希望普京参加G20 OpenAI反诉苹果窃取商业机密 欧洲央行管委Dolenc暗示仍需加息",
+      "tag": "人物/特朗普",
+      "region": "中国",
+      "concept": "llm",
+      "time": "2026-11-28 04:45",
+      "datetime": "2026-11-28 04:45",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkafprq7554426.shtml",
+      "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、特朗普称普京想来G20就可以来：“我希望他到场” 2、伊拉克石油部长称正与OPEC磋商 争取提高石油产量上限 3...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 51,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "ap1j58n79",
+      "title": "马斯克：谷歌已表示有兴趣从SpaceX租用更多算力",
+      "tag": "人物/马斯克",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-11-28 15:11",
+      "datetime": "2026-11-28 15:11",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkahkvc0621566.shtml",
+      "summary": "马斯克在社交媒体透露，谷歌已表示有兴趣从SpaceX租用更多算力。 马斯克称，用于高带宽训练、大规模连续算力集群的租赁价格正在上涨...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 56,
+      "momentum": 18,
+      "_auto": true
+    },
     {
       "id": "apz9wj0q",
       "title": "马斯克抛出“百万倍市值”设想 SpaceX与特斯拉合并提速",
@@ -34,43 +142,67 @@
         "航空",
         "旅游"
       ],
-      "heat": 29,
+      "heat": 38,
       "momentum": 18,
       "_auto": true
     },
     {
-      "id": "apfryaaz",
-      "title": "马斯克表示，谷歌已表示有兴趣从SpaceX租用更多算力。",
-      "tag": "人物/马斯克",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-11-28 15:08",
-      "datetime": "2026-11-28 15:08",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2547230",
-      "summary": "马斯克表示，谷歌已表示有兴趣从SpaceX租用更多算力。",
+      "id": "ap13jbg0g",
+      "title": "特朗普官员计划在新一届国会就职前召开特别会议 加快推进总统项目",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-11-28 10:42",
+      "datetime": "2026-11-28 10:42",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/world/2026-11-28/doc-inkafyfq5122941.shtml",
+      "summary": "据报道，美国一个关键联邦审查委员会的主席将在12月31日召集特别会议，加急审批特朗普的多项建设规划。几天后，民主党就将掌控国会，并在该委员会获得席位。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "防御板块"
       ],
       "bearConcepts": [
-        "传统软件"
+        "周期股"
       ],
       "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "公用事业"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "顺周期"
       ],
-      "heat": 29,
+      "heat": 24,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "ap11o9yew",
+      "title": "内塔尼亚胡称其愿与埃森科特轮流执政",
+      "tag": "人物/内塔尼亚胡",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-11-29 01:57",
+      "datetime": "2026-11-29 01:57",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2547305",
+      "summary": "财联社11月29日电，当地时间28日，以色列看守政府总理内塔尼亚胡发表声明说，为应对所谓“国家面临的紧迫安全威胁”，他决定放下“第一大党优先”原则，同意与受命组建新政府的以色列正直党领导人埃森科特组建跨阵营大联合政府，并实行总理轮流执政。由埃森科特在任期前半段出任总理，内塔尼亚胡本人担任候补总理。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
       "momentum": 18,
       "_auto": true
     },
