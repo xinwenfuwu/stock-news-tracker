@@ -1611,6 +1611,46 @@ const StockAPI = {
     return [];
   },
 
+  /**
+   * 20261129a：周K线（不复权）——由本对象已有的日K线按自然周聚合而来，
+   * 不新增任何外部接口，沿用腾讯/东财日K的容灾与缓存。
+   * 周线口径：周内首个交易日开盘、末个交易日收盘，最高/最低取极值，成交量求和。
+   * @param {string} code 股票代码
+   * @param {number} weeks 返回周数（10~60，默认 26）
+   * @returns {Array<{date,open,close,high,low,volume}>} 时间升序
+   */
+  async getWeeklyKline(code, weeks) {
+    const n = Math.max(10, Math.min(60, Number(weeks) || 26));
+    const ck = 'wk:' + code + ':' + n;
+    return this._withCache(ck, API_TTL.KLINE, async () => {
+      const daily = await this.getKline(code, '', '', n * 5 + 10);
+      if (!daily || !daily.length) return [];
+      const buckets = [];
+      let cur = null, curKey = '';
+      daily.forEach(b => {
+        const d = String(b && b.date || '').slice(0, 10);
+        if (!d) return;
+        const dt = new Date(d + 'T12:00:00');
+        if (isNaN(dt.getTime())) return;
+        const wd = (dt.getDay() + 6) % 7;              // 周一=0
+        const mon = new Date(dt); mon.setDate(dt.getDate() - wd);
+        const key = this.fmtDate(mon);                 // 以该周周一作为分组键
+        if (key !== curKey) {
+          curKey = key;
+          cur = { date: d, open: Number(b.open), close: Number(b.close), high: Number(b.high), low: Number(b.low), volume: Number(b.volume) || 0 };
+          buckets.push(cur);
+        } else {
+          cur.date = d;
+          cur.close = Number(b.close);
+          if (Number(b.high) > cur.high) cur.high = Number(b.high);
+          if (Number(b.low) < cur.low) cur.low = Number(b.low);
+          cur.volume += Number(b.volume) || 0;
+        }
+      });
+      return buckets.slice(-n);
+    }, v => !!(v && v.length));
+  },
+
   // 东财日K线（带成交额 amount，用于「缩量金额」列）。优先于腾讯使用以确保成交额可得；失败由调用方回退。
   async _eastKline(code, startDate, endDate, count) {
     const secid = this.toEastSecid(code);

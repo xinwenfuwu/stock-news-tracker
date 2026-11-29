@@ -18010,10 +18010,11 @@ const app = createApp({
       showToast('已恢复内置样例（' + indSeed().length + ' 条）', 'success');
     }
     function indExportCsv() {
-      const head = ['节点日期', '股票代码', '上市公司', '项目', '投资主体', '投资性质', '投资额(亿元)', '产品/产能', '省份/地区', '产业', '当前阶段', '下一节点', '确定性', '开工日期', '备注'];
+      // 20261129a：与页面表格列顺序一致——「项目 / 投资主体」放在最右侧
+      const head = ['节点日期', '股票代码', '上市公司', '投资性质', '投资额(亿元)', '产品/产能', '省份/地区', '产业', '当前阶段', '下一节点', '确定性', '开工日期', '备注', '项目', '投资主体'];
       const rows = [head];
       indFiltered.value.forEach(p => {
-        rows.push([p.next, p.code, p.name, p.proj, p.subject, p.nature, p.amt == null ? '' : p.amt, p.product, p.prov, p.ind, p.stage, p.nextStage, p.conf, p.start, p.note || '']);
+        rows.push([p.next, p.code, p.name, p.nature, p.amt == null ? '' : p.amt, p.product, p.prov, p.ind, p.stage, p.nextStage, p.conf, p.start, p.note || '', p.proj, p.subject]);
       });
       const csv = '\ufeff' + rows.map(r => r.map(v => '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"').join(',')).join('\r\n');
       const blob = new Blob([csv], { type: 'text/csv;charset=utf-8' });
@@ -18887,6 +18888,75 @@ const app = createApp({
     const quantDate = ref(Store.today());
     // 切到产业投资 tab 后重算底部固定滚动条宽度（DOM 需等渲染完成）
     watch(quantTab, v => { if (v === 'invest') indRecalcDock(); }, { flush: 'post' });
+
+    // ---- 20261129a：产业投资表「周K线图」列（迷你周K，红涨绿跌）----
+    // 周K由 StockAPI.getWeeklyKline 从已有日K按自然周聚合（零新增外部接口）；
+    // 按 code 缓存 + 去重 + 3 并发，避免几十行同时打请求。仅作用于产业投资表。
+    const indWkCache = new Map();      // code -> bars[]
+    const indWkBusy = new Set();       // 正在加载的 code
+    const indWkTick = ref(0);          // 缓存就绪后触发模板重渲染
+    const IND_WK_WEEKS = 26;
+
+    function indWkCode(p) {
+      return String((p && p.code) || '').replace(/\D/g, '').slice(0, 6);
+    }
+    /** 返回可直接 v-html 的迷你周K SVG（红涨绿跌，中国习惯） */
+    function indWkHtml(p) {
+      void indWkTick.value;            // 依赖：缓存更新后重渲染
+      const code = indWkCode(p);
+      if (!/^\d{6}$/.test(code)) return '<span class="ind-wk-na">—</span>';
+      if (!indWkCache.has(code)) return '<span class="ind-wk-load">···</span>';
+      const bars = indWkCache.get(code) || [];
+      if (!bars.length) return '<span class="ind-wk-na">无数据</span>';
+      const W = 96, H = 32, PAD = 2, n = bars.length;
+      let lo = Infinity, hi = -Infinity;
+      bars.forEach(b => {
+        const l = Number(b.low), h = Number(b.high);
+        if (isFinite(l) && l < lo) lo = l;
+        if (isFinite(h) && h > hi) hi = h;
+      });
+      if (!isFinite(lo) || !isFinite(hi)) return '<span class="ind-wk-na">—</span>';
+      if (hi === lo) hi = lo + 1;
+      const y = v => PAD + (hi - Number(v)) / (hi - lo) * (H - PAD * 2);
+      const step = (W - PAD * 2) / n;
+      const bw = Math.max(1.4, Math.min(3, step - 0.8));
+      let s = '<svg viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H + '" preserveAspectRatio="none">';
+      bars.forEach((b, i) => {
+        const x = PAD + i * step + step / 2;
+        const col = Number(b.close) >= Number(b.open) ? '#ef4444' : '#16a34a';
+        s += '<line x1="' + x.toFixed(1) + '" y1="' + y(b.high).toFixed(1) + '" x2="' + x.toFixed(1) + '" y2="' + y(b.low).toFixed(1) + '" stroke="' + col + '" stroke-width="0.9"/>';
+        const yo = y(b.open), yc = y(b.close);
+        s += '<rect x="' + (x - bw / 2).toFixed(1) + '" y="' + Math.min(yo, yc).toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + Math.max(1, Math.abs(yc - yo)).toFixed(1) + '" fill="' + col + '"/>';
+      });
+      s += '</svg>';
+      const last = bars[bars.length - 1];
+      const pct = last && Number(last.open) ? (Number(last.close) - Number(last.open)) / Number(last.open) * 100 : 0;
+      return '<span class="ind-wk-chart" title="周K线（近' + n + '周）· 最新周 ' + (pct >= 0 ? '+' : '') + pct.toFixed(2) + '%">' + s + '</span>';
+    }
+    async function indWkLoad(code) {
+      if (!/^\d{6}$/.test(code) || indWkCache.has(code) || indWkBusy.has(code)) return;
+      indWkBusy.add(code);
+      try {
+        const bars = await StockAPI.getWeeklyKline(code, IND_WK_WEEKS);
+        indWkCache.set(code, bars || []);
+      } catch (e) {
+        indWkCache.set(code, []);
+      } finally {
+        indWkBusy.delete(code);
+        indWkTick.value++;
+      }
+    }
+    function indWkSchedule() {
+      const codes = [];
+      (indGroups.value || []).forEach(g => (g.items || []).forEach(p => {
+        const c = indWkCode(p);
+        if (/^\d{6}$/.test(c) && codes.indexOf(c) < 0) codes.push(c);
+      }));
+      let i = 0;
+      const worker = async () => { while (i < codes.length) { await indWkLoad(codes[i++]); } };
+      for (let k = 0; k < Math.min(3, codes.length); k++) worker();
+    }
+    watch([indGroups, quantTab], () => { if (quantTab.value === 'invest') nextTick(indWkSchedule); }, { immediate: true, flush: 'post' });
     const quantForm = reactive({ post: blankQuantForm(), intraday: blankQuantForm() });
     const quantOrderOpen = ref(false);
     const quantSignalOpen = ref(true);
@@ -19753,6 +19823,8 @@ const app = createApp({
       indPrOpen, indPrBusy, indPrErr, indPrRows, indPrStats, indPrInds, indPrDoneAt, indPrOnlyHit,
       indPrRun, indPrToggle, indPrForecast, indPrWindow, indPrStatus, indPrAnalyze,
       indDockBar, indDockInnerW, onIndDockScroll, onIndTableScroll, indRecalcDock,
+      // 20261129a：产业投资表周K线图列（模板 v-html 使用）
+      indWkHtml, indWkCode, indWkSchedule,
       indForm, openIndForm, closeIndForm, saveIndRow, delIndRow, resetIndSeed, indExportCsv,
       indSearching, indSearchErr, indSearchResults, indSearchPicked, indSearchQuery,
       indNetSearch, indAddSearchResults, indAddOne, indVerifyCandidate,
