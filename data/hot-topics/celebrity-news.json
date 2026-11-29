@@ -1,80 +1,20 @@
 {
-  "generatedAt": "2026-11-29 21:12",
+  "generatedAt": "2026-11-30 05:40",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 4,
-  "autoCount": 9,
+  "sourceCount": 2,
+  "autoCount": 4,
   "events": [
     {
-      "id": "ap164o8ai",
-      "title": "埃森科特向内塔尼亚胡表态：欢迎在新政府组建后加入。",
-      "tag": "人物/内塔尼亚胡",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-11-29 20:53",
-      "datetime": "2026-11-29 20:53",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkamkxy8394771.d.html",
-      "summary": "埃森科特向内塔尼亚胡表态：欢迎在新政府组建后加入。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 33,
-      "momentum": 46,
-      "_auto": true
-    },
-    {
-      "id": "appi6frz",
-      "title": "内塔尼亚胡与艾森科特寻求弥合“重大分歧”。",
-      "tag": "人物/内塔尼亚胡",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-11-29 20:13",
-      "datetime": "2026-11-29 20:13",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkamesi0468687.d.html",
-      "summary": "内塔尼亚胡与艾森科特寻求弥合“重大分歧”。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 33,
-      "momentum": 26,
-      "_auto": true
-    },
-    {
-      "id": "apf4c9wf",
-      "title": "11月28日隔夜要闻：道指创下2022年以来最佳单周表现 铜和金均随科技股升 OpenAI反诉苹果",
-      "tag": "人物/奥尔特曼",
+      "id": "ap1aoh3wg",
+      "title": "特朗普：英伟达CEO黄仁勋将推出新芯片",
+      "tag": "人物/黄仁勋",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-11-28 06:02",
-      "datetime": "2026-11-28 06:02",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkafprp0817526.shtml",
-      "summary": "市场 11月28日美股收盘：道指大涨近600点，创下2022年以来最佳单周表现 11月28日美股成交额前20：Anthropic收涨10.98% 创下11月19日开始交易以来的最高收盘价...",
+      "time": "2026-11-30 05:35",
+      "datetime": "2026-11-30 05:35",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2547561",
+      "summary": "美国总统特朗普称，英伟达CEO黄仁勋将推出新芯片。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -96,214 +36,98 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 65,
-      "momentum": 18,
+      "heat": 24,
+      "momentum": 36,
       "_auto": true
     },
     {
-      "id": "ap1vormy7",
-      "title": "11月28日外盘头条： 特朗普希望普京参加G20 OpenAI反诉苹果窃取商业机密 欧洲央行管委Dolenc暗示仍需加息",
-      "tag": "人物/特朗普",
-      "region": "中国",
-      "concept": "llm",
-      "time": "2026-11-28 04:45",
-      "datetime": "2026-11-28 04:45",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkafprq7554426.shtml",
-      "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、特朗普称普京想来G20就可以来：“我希望他到场” 2、伊拉克石油部长称正与OPEC磋商 争取提高石油产量上限 3...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 56,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "apf9g31o",
-      "title": "前OpenAI研究员看好Anthropic成最赚钱公司 预测大量“天外黄金”将冲击金价",
-      "tag": "人物/奥尔特曼",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-11-29 10:59",
-      "datetime": "2026-11-29 10:59",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakinf0023987.shtml",
-      "summary": "一位投资人认为，文艺复兴画作的价值将会暴涨。 这位投资人就是利奥波德·阿申布伦纳，前OpenAI研究员。今年7月AI股大跌期间，他旗下对冲基金濒临崩盘...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 51,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ap1j58n79",
-      "title": "马斯克：谷歌已表示有兴趣从SpaceX租用更多算力",
-      "tag": "人物/马斯克",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-11-28 15:11",
-      "datetime": "2026-11-28 15:11",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkahkvc0621566.shtml",
-      "summary": "马斯克在社交媒体透露，谷歌已表示有兴趣从SpaceX租用更多算力。 马斯克称，用于高带宽训练、大规模连续算力集群的租赁价格正在上涨...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ap1cqjd3s",
-      "title": "特朗普家族旗下加密货币WLFI一日腰斩 甩锅币安自动平仓",
-      "tag": "人物/特朗普",
+      "id": "ap1r5v9tt",
+      "title": "下周资本市场大事提醒：两融新规落地在即；黄仁勋将出席参议院听证会；迈威尔科技、赛富时等将发布财报",
+      "tag": "人物/黄仁勋",
       "region": "美国",
-      "concept": "stable",
-      "time": "2026-11-29 08:37",
-      "datetime": "2026-11-29 08:37",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakceq8813866.shtml",
-      "summary": "由特朗普及其家族支持的加密货币企业世界自由金融（World Liberty Financial）在其代币价值腰斩之后，于周六将矛头指向加密货币交易所币安。",
+      "concept": "usFinance",
+      "time": "2026-11-29 21:36",
+      "datetime": "2026-11-29 21:36",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2547513",
+      "summary": "【下周资本市场大事提醒：两融新规落地在即；黄仁勋将出席参议院听证会；迈威尔科技、赛富时等将发布财报】 1、融资保证金比例调整自11月30日起正式实施，沪深北交易所将投资者融资买入证券的最低保证金比例由100%下调至80%，同时将存量合约纳入调整范围。 2、黄仁勋将于12月3日出席美国国会参议院听证会。 3、经济数据方面，中国11月官方制造业PMI，德国、意大利11月CPI将于…",
       "relatedStocks": [
-        "Coinbase",
-        "MicroStrategy"
+        "美股科技",
+        "黄金"
       ],
       "bullConcepts": [
-        "区块链",
-        "稳定币"
+        "黄金",
+        "防御板块"
       ],
       "bearConcepts": [
-        "高杠杆投机"
+        "高估值成长股"
       ],
       "bullIndustries": [
-        "金融科技",
-        "区块链"
+        "银行",
+        "黄金"
       ],
       "bearIndustries": [
-        "传统支付"
+        "高杠杆地产"
       ],
       "heat": 24,
       "momentum": 18,
       "_auto": true
     },
     {
-      "id": "ap14l3tb3",
-      "title": "泽连斯基：乌克兰愿沿当前战线停火并启动谈判",
-      "tag": "人物/泽连斯基",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-11-29 15:51",
-      "datetime": "2026-11-29 15:51",
+      "id": "ap6p1a5r",
+      "title": "SpaceX回应《华盛顿邮报》关于“伊朗部队使用星链”的报道：极其失实。",
+      "tag": "人物/马斯克",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-11-30 01:00",
+      "datetime": "2026-11-30 01:00",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2547444",
-      "summary": "【泽连斯基：乌克兰愿沿当前战线停火并启动谈判】财联社11月29日电，乌克兰总统泽连斯基当地时间29日表示，乌克兰愿意沿当前战线停火、启动外交谈判，并称这一提议是乌方作出的“非常大的妥协”。泽连斯基称，由于俄方拒绝从乌克兰领土撤军，基辅提议双方在现有阵地停止军事行动，通过外交途径解决冲突。他强调，沿当前战线停火并开启谈判，是乌克兰作出的重大让步。",
+      "url": "https://www.cls.cn/detail/2547543",
+      "summary": "SpaceX回应《华盛顿邮报》关于“伊朗部队使用星链”的报道：极其失实。",
       "relatedStocks": [
-        "军工",
-        "黄金"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "军工",
-        "避险资产"
+        "防御板块"
       ],
       "bearConcepts": [
-        "风险资产"
+        "周期股"
       ],
       "bullIndustries": [
-        "军工",
-        "黄金"
+        "公用事业"
       ],
       "bearIndustries": [
-        "航空",
-        "旅游"
+        "顺周期"
       ],
-      "heat": 29,
+      "heat": 24,
       "momentum": 18,
       "_auto": true
     },
     {
-      "id": "ap10g47ls",
-      "title": "美国媒体：伊朗利用星链协助对美国发动袭",
-      "tag": "人物/马斯克",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-11-29 05:06",
-      "datetime": "2026-11-29 05:06",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaiwws8860846.shtml",
-      "summary": "美国媒体表示，伊朗利用马斯克旗下的星链，协助发起针对美国的袭击。该媒体称，伊朗战争爆发初期，马斯克得知德黑兰与五角大楼两方均存在违反其卫星互联网服务规则的行为后...",
+      "id": "apqvsh9f",
+      "title": "内塔尼亚胡与埃森科特面谈后 利库德集团与正直党发表联合声明",
+      "tag": "人物/内塔尼亚胡",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-11-29 20:49",
+      "datetime": "2026-11-29 20:49",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2547506",
+      "summary": "【内塔尼亚胡与埃森科特面谈后 利库德集团与正直党发表联合声明】财联社11月29日电，以色列看守政府总理内塔尼亚胡与获以总统授权组阁的正直党领导人埃森科特在特拉维夫举行会面。会后，内塔尼亚胡领导的利库德集团和正直党发表联合声明称，此次会谈以安全简报开场，随后转入关于组建跨阵营大联合政府的讨论。会谈在务实氛围中进行，双方均努力弥合彼此间存在的巨大分歧。声明未再披露其他内容。有消息…",
       "relatedStocks": [
-        "军工",
-        "黄金"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "军工",
-        "避险资产"
+        "防御板块"
       ],
       "bearConcepts": [
-        "风险资产"
+        "周期股"
       ],
       "bullIndustries": [
-        "军工",
-        "黄金"
+        "公用事业"
       ],
       "bearIndustries": [
-        "航空",
-        "旅游"
+        "顺周期"
       ],
       "heat": 24,
       "momentum": 18,

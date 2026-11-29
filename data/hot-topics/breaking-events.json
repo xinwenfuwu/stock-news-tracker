@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-11-29 21:12",
+  "generatedAt": "2026-11-30 05:40",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 4,
-  "autoCount": 18,
+  "sourceCount": 2,
+  "autoCount": 11,
   "events": [
     {
-      "id": "abf9g31o",
-      "title": "前OpenAI研究员看好Anthropic成最赚钱公司 预测大量“天外黄金”将冲击金价",
+      "id": "ab1aoh3wg",
+      "title": "特朗普：英伟达CEO黄仁勋将推出新芯片",
       "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-11-29 10:59",
-      "datetime": "2026-11-29 10:59",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakinf0023987.shtml",
-      "summary": "一位投资人认为，文艺复兴画作的价值将会暴涨。 这位投资人就是利奥波德·阿申布伦纳，前OpenAI研究员。今年7月AI股大跌期间，他旗下对冲基金濒临崩盘...",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-11-30 05:35",
+      "datetime": "2026-11-30 05:35",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2547561",
+      "summary": "美国总统特朗普称，英伟达CEO黄仁勋将推出新芯片。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -36,55 +36,55 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 51,
-      "momentum": 18,
+      "heat": 24,
+      "momentum": 36,
       "_auto": true
     },
     {
-      "id": "abjuqui7",
-      "title": "也门胡塞武装表示，为回应沙特对也门拉斯伊萨港（Ras Isa Port）的袭击，将把吉达港及沙特所有红海沿岸港口列为打击目标。",
-      "tag": "贸易/供应链",
+      "id": "abjo16hz",
+      "title": "伊朗称又有一艘油轮在霍尔木兹海峡触雷起火",
+      "tag": "地缘/政治",
       "region": "全球",
-      "concept": "trade",
-      "time": "2026-11-29 17:17",
-      "datetime": "2026-11-29 17:17",
+      "concept": "macro",
+      "time": "2026-11-30 04:46",
+      "datetime": "2026-11-30 04:46",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2547458",
-      "summary": "也门胡塞武装表示，为回应沙特对也门拉斯伊萨港（Ras Isa Port）的袭击，将把吉达港及沙特所有红海沿岸港口列为打击目标。",
+      "url": "https://www.cls.cn/detail/2547556",
+      "summary": "财联社11月30日电，伊朗伊斯兰革命卫队海军当地时间29日表示，当晚，一艘油轮在距离霍尔木兹海峡盖奈姆岛海岸2公里的海域触雷爆炸并起火。这也是伊朗宣布的当天第三艘在该海峡触雷的油轮。",
       "relatedStocks": [
-        "跨境电商",
-        "航运"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "内需",
-        "国产替代"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "出口链"
+        "风险资产"
       ],
       "bullIndustries": [
-        "跨境电商",
-        "内需消费"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "出口制造",
-        "航运"
+        "航空",
+        "旅游"
       ],
-      "heat": 42,
-      "momentum": 18,
+      "heat": 24,
+      "momentum": 26,
       "_auto": true
     },
     {
-      "id": "ab1bft0e3",
-      "title": "国际油价暗盘大跌，比特币跌破6万美元，伊朗：两艘油轮在霍尔木兹海峡发生爆炸",
+      "id": "ab1r5v9tt",
+      "title": "下周资本市场大事提醒：两融新规落地在即；黄仁勋将出席参议院听证会；迈威尔科技、赛富时等将发布财报",
       "tag": "金融/宏观",
       "region": "美国",
       "concept": "usFinance",
-      "time": "2026-11-28 13:27",
-      "datetime": "2026-11-28 13:27",
-      "source": "21世纪经济报道",
-      "url": "https://finance.sina.com.cn/wm/2026-11-28/doc-inkahkvc0573825.shtml",
-      "summary": "据21财经雷达，北京时间11月28日午间，国际油价、金价暗盘跌幅扩大。截至发稿，布油暗盘跌超1.8%，美油暗盘跌近3%。 比特币跌幅扩大至3%，再度跌破6万美元...",
+      "time": "2026-11-29 21:36",
+      "datetime": "2026-11-29 21:36",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2547513",
+      "summary": "【下周资本市场大事提醒：两融新规落地在即；黄仁勋将出席参议院听证会；迈威尔科技、赛富时等将发布财报】 1、融资保证金比例调整自11月30日起正式实施，沪深北交易所将投资者融资买入证券的最低保证金比例由100%下调至80%，同时将存量合约纳入调整范围。 2、黄仁勋将于12月3日出席美国国会参议院听证会。 3、经济数据方面，中国11月官方制造业PMI，德国、意大利11月CPI将于…",
       "relatedStocks": [
         "美股科技",
         "黄金"
@@ -103,7 +103,7 @@
       "bearIndustries": [
         "高杠杆地产"
       ],
-      "heat": 38,
+      "heat": 24,
       "momentum": 18,
       "_auto": true
     },
@@ -137,87 +137,55 @@
         "航空",
         "旅游"
       ],
-      "heat": 29,
-      "momentum": 26,
-      "_auto": true
-    },
-    {
-      "id": "abpr92im",
-      "title": "11月28日美股成交额前20：Anthropic收涨10.98% 创下11月19日开始交易以来的最高收盘价",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-11-28 03:52",
-      "datetime": "2026-11-28 03:52",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkafiis7655547.shtml",
-      "summary": "周二美股成交额第2名英伟达收涨0.80%，成交269.76亿美元。 美国总统特朗普谈及推动黄仁勋复职一事时称：“我认为我为美国、甚至全世界做了一件大好事。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 38,
+      "heat": 24,
       "momentum": 18,
       "_auto": true
     },
     {
-      "id": "ab1qjjfjf",
-      "title": "香港警方29日向新华社记者证实，位于新界的一家物流公司铁皮仓库当天下午发生火灾，多人报案。目前暂未接获人员受伤及疏散报告。据了解，火警于下午5时53分升为三级。消防人员正进行灌救…",
-      "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-11-29 18:46",
-      "datetime": "2026-11-29 18:46",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkamesf3654282.d.html",
-      "summary": "香港警方29日向新华社记者证实，位于新界的一家物流公司铁皮仓库当天下午发生火灾，多人报案。目前暂未接获人员受伤及疏散报告。据了解，火警于下午5时53分升为三级。消防人员正进行灌救。警方表示，起火仓库内堆放物品情况尚不明确，起火原因有待进一步调查。（新华社）",
+      "id": "ab1t1ov4k",
+      "title": "俄罗斯方面表示，俄军袭击了位于乌克兰哈尔科夫州的菲利普莫里斯（Philip Morris）烟草工厂。",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-11-29 22:13",
+      "datetime": "2026-11-29 22:13",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2547520",
+      "summary": "俄罗斯方面表示，俄军袭击了位于乌克兰哈尔科夫州的菲利普莫里斯（Philip Morris）烟草工厂。",
       "relatedStocks": [
-        "宽基指数"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "周期股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "公用事业"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
+        "航空",
+        "旅游"
       ],
       "heat": 24,
       "momentum": 18,
       "_auto": true
     },
     {
-      "id": "ab42jypm",
-      "title": "大宗商品综述：油价震荡 中东袭击事件增多 铜和金均随科技股升",
+      "id": "ab1dv6zqq",
+      "title": "“欧佩克+”主要产油国呼吁确保能源供应安全",
       "tag": "能源/资源",
       "region": "全球",
       "concept": "energy",
-      "time": "2026-11-28 06:26",
-      "datetime": "2026-11-28 06:26",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkaftxr2790176.shtml",
-      "summary": "原油走势震荡，交投清淡，中东能源基础设施和油轮遇袭事件增多，加剧市场对供应的担忧。伦铜创4月份以来最大涨幅，延续了本周早些时候自11个月低点反弹的走势...",
+      "time": "2026-11-30 03:15",
+      "datetime": "2026-11-30 03:15",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2547550",
+      "summary": "【“欧佩克+”主要产油国呼吁确保能源供应安全】财联社11月30日电，石油输出国组织（欧佩克）29日发表声明说，7个“欧佩克+”主要产油国对袭击能源基础设施事件表示关切，认为保护国际海上航线对于确保能源供应至关重要，表示将共同致力于改善全球航运环境。声明说，沙特阿拉伯、俄罗斯、伊拉克、科威特、哈萨克斯坦、阿尔及利亚和阿曼的代表当天举行线上会议，研判全球石油市场现状与前景。",
       "relatedStocks": [
         "中国石油",
         "紫金矿业"
@@ -237,21 +205,21 @@
         "航空运输",
         "化工"
       ],
-      "heat": 33,
+      "heat": 38,
       "momentum": 18,
       "_auto": true
     },
     {
-      "id": "ab2ntyw3",
-      "title": "美国空军核心云平台Cloud One遭黑客入侵，内部人士警告“事态极其严重”",
+      "id": "ab149anl9",
+      "title": "独家|奕境汽车将与宇树科技达成战略合作 涉终端场景融合、产品研发共创、智慧工厂改造等",
       "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-11-28 02:17",
-      "datetime": "2026-11-28 02:17",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/roll/2026-11-28/doc-inkafiiw5276198.shtml",
-      "summary": "美国军方最大云平台之一首次被公开披露遭突破，事件发生在平台升级期间，目前尚不清楚攻击者的身份，也无法确认其是否实际获取了数据。",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-11-29 22:14",
+      "datetime": "2026-11-29 22:14",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2547517",
+      "summary": "【独家|奕境汽车将与宇树科技达成战略合作 涉终端场景融合、产品研发共创、智慧工厂改造等】财联社记者今日从知情人士处获悉，奕境汽车将与宇树科技展开战略合作，双方最快下周一完成签约。据悉，合作内容覆盖“研产供销服”全生态链条，将分阶段落地终端场景融合、产品研发共创、智慧工厂改造三个板块。首先，宇树机器人将进驻奕境门店展厅，在门店场景下承担迎宾、导购、互动陪伴等职能，并同步定制开发…",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -272,16 +240,50 @@
       "_auto": true
     },
     {
-      "id": "ab878jnv",
-      "title": "俄罗斯任命的卢甘斯克地区负责人称，乌克兰袭击该地区造成两人死亡。",
+      "id": "ablf488c",
+      "title": "苏丹西部遭无人机袭击 致14人死亡",
       "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-11-29 18:58",
-      "datetime": "2026-11-29 18:58",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkamesi0436837.d.html",
-      "summary": "俄罗斯任命的卢甘斯克地区负责人称，乌克兰袭击该地区造成两人死亡。",
+      "time": "2026-11-30 03:04",
+      "datetime": "2026-11-30 03:04",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2547549",
+      "summary": "财联社11月30日电，苏丹民间机构“科尔多凡观察站”当地时间11月29日发表声明称，苏丹西部西科尔多凡州两个地区当天遭遇无人机袭击，共造成14名平民死亡，另有多人受伤。声明称，该州埃尔伊迪亚地区当天遭无人机袭击，一家餐馆被击中，造成6名平民死亡，另有多人受伤。此外，一辆民用车辆在从法库基前往加比什的公路上遭无人机袭击，车辆被炸毁，车内8名平民全部死亡。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "ab14r49a7",
+      "title": "也门胡塞武装称袭击了沙特阿拉伯吉达港，沙特方面未予证实。",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-11-30 03:03",
+      "datetime": "2026-11-30 03:03",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2547548",
+      "summary": "也门胡塞武装称袭击了沙特阿拉伯吉达港，沙特方面未予证实。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -306,16 +308,16 @@
       "_auto": true
     },
     {
-      "id": "ab11sfz1p",
-      "title": "下周摘牌，科创板首例市值退市！四种财务造假手法曝光",
+      "id": "abzc46vq",
+      "title": "巴基斯坦西南部矿工车辆遇袭 致11人死亡",
       "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-11-27 22:01",
-      "datetime": "2026-11-27 22:01",
-      "source": "上海证券报",
-      "url": "https://finance.sina.com.cn/stock/s/2026-11-27/doc-inkaewtw7754131.shtml",
-      "summary": "11月27日晚间，*ST卓然（688121）公告称，公司收到上交所终止上市决定，因股票连续20个交易日每日收盘市值均低于3亿元，触发科创板股票上市规则规定的终止上市情形。",
+      "time": "2026-11-29 22:42",
+      "datetime": "2026-11-29 22:42",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2547524",
+      "summary": "财联社11月29日电，巴基斯坦警方当地时间11月29日称，两辆载有煤矿工人的车辆当天在该国西南部俾路支省遭不明身份枪手伏击，造成11人死亡。警方表示，安全人员已封锁事发区域，并展开搜捕行动。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -331,37 +333,7 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 29,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ab1ozvyww",
-      "title": "科创板首个市值退市股，下周摘牌，股价从48元跌到4毛",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-11-27 21:18",
-      "datetime": "2026-11-27 21:18",
-      "source": "21世纪经济报道",
-      "url": "https://finance.sina.com.cn/stock/s/2026-11-27/doc-inkaewtw7729696.shtml",
-      "summary": "21财经雷达数据显示，11月27日，*ST卓然（688121.SH）公告称，公司收到上交所终止上市决定，因股票连续20个交易日每日收盘市值均低于3亿元...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
+      "heat": 33,
       "momentum": 18,
       "_auto": true
     },
@@ -376,205 +348,6 @@
       "source": "财联社",
       "url": "https://www.cls.cn/detail/2547494",
       "summary": "乌克兰军事情报部门表示，乌克兰军方袭击了俄罗斯萨马拉州的一家化工厂。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "_auto": true
-    },
-    {
-      "id": "ab14l3tb3",
-      "title": "泽连斯基：乌克兰愿沿当前战线停火并启动谈判",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-11-29 15:51",
-      "datetime": "2026-11-29 15:51",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2547444",
-      "summary": "【泽连斯基：乌克兰愿沿当前战线停火并启动谈判】财联社11月29日电，乌克兰总统泽连斯基当地时间29日表示，乌克兰愿意沿当前战线停火、启动外交谈判，并称这一提议是乌方作出的“非常大的妥协”。泽连斯基称，由于俄方拒绝从乌克兰领土撤军，基辅提议双方在现有阵地停止军事行动，通过外交途径解决冲突。他强调，沿当前战线停火并开启谈判，是乌克兰作出的重大让步。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ab1gad0um",
-      "title": "原油：布伦特震荡 市场聚焦中东能源设施和油轮遇袭事件增多",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-11-28 06:01",
-      "datetime": "2026-11-28 06:01",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkafprp0817109.shtml",
-      "summary": "原油走势震荡，交投清淡，中东能源基础设施和油轮遇袭事件增多，加剧市场对供应的担忧。 全球基准布伦特下跌约1%，结算价接近每桶95美元，但本周仍录得上涨。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "abzdbuai",
-      "title": "美政府称美军引爆数吨含铅炸药未致污染 遭环保人士质疑",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-11-29 19:21",
-      "datetime": "2026-11-29 19:21",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2547489",
-      "summary": "【美政府称美军引爆数吨含铅炸药未致污染 遭环保人士质疑】财联社11月29日电，美国陆军近日在美国艾奥瓦州引爆并销毁近5吨含铅炸药，引发公众对相关环境污染与健康影响的担忧。美国环境保护署28日在官网上公布，称已检测的水样中未发现铅污染迹象。但一些环保人士对这一结论表示质疑。美国环保署28日接连发布两份声明。声明说，初步检测结果显示，在爆炸后采自当地饮用水源地以及池塘、湖泊的多份…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "_auto": true
-    },
-    {
-      "id": "aboym798",
-      "title": "年内涨幅曾达116% 韩国综指暴涨暴跌令基金经理选择观望",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-11-29 08:17",
-      "datetime": "2026-11-29 08:17",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakcek6828263.shtml",
-      "summary": "即便是在波动常年剧烈的股市之中，也很少有基准股指能像2026年的韩国综合指数（Kospi）这样，在一年内上演如此大幅度的暴涨与暴跌。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ab10g47ls",
-      "title": "美国媒体：伊朗利用星链协助对美国发动袭",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-11-29 05:06",
-      "datetime": "2026-11-29 05:06",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaiwws8860846.shtml",
-      "summary": "美国媒体表示，伊朗利用马斯克旗下的星链，协助发起针对美国的袭击。该媒体称，伊朗战争爆发初期，马斯克得知德黑兰与五角大楼两方均存在违反其卫星互联网服务规则的行为后...",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ab1xw0sii",
-      "title": "美伊冲突，大消息！伊朗最高领袖下达指示",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-11-28 19:56",
-      "datetime": "2026-11-28 19:56",
-      "source": "滚动播报",
-      "url": "https://finance.sina.com.cn/wm/2026-11-28/doc-inkahzta4733784.shtml",
-      "summary": "央视财经 据伊朗方面28日消息，伊朗海军司令伊拉尼日前表示，伊朗“不久后”将开展多项军事行动，“最终目标”是将美国逐出整个西亚地区。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -870,6 +643,35 @@
       ],
       "heat": 82,
       "momentum": 80
+    },
+    {
+      "id": "b10",
+      "title": "Anthropic 拟11月16日当周登陆纳斯达克IPO",
+      "tag": "企业活动/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-11-16（预计）",
+      "datetime": "2026-11-08 09:00",
+      "source": "路透/SEC S-1",
+      "summary": "Anthropic已公开递交S-1，潜在买家讨论1.2万亿至1.3万亿美元估值区间；三季度营收约169.6亿美元、环比增45%，但算力支出承诺已近8954亿美元。IPO为美股AI链重要风向标。",
+      "relatedStocks": [
+        "AI",
+        "美股"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "云计算",
+        "AI应用"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "AI",
+        "云计算",
+        "算力"
+      ],
+      "bearIndustries": [],
+      "heat": 75,
+      "momentum": 58
     },
     {
       "id": "b11",
