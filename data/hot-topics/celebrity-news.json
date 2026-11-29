@@ -1,79 +1,67 @@
 {
-  "generatedAt": "2026-11-29 10:58",
+  "generatedAt": "2026-11-29 21:12",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 4,
-  "autoCount": 6,
+  "autoCount": 9,
   "events": [
     {
-      "id": "app17oby",
-      "title": "马斯克：Leopold说得对，所有人类活动都将被超级智能和机器人远远超越，但在面对极度正弦波式的指数增长时，投资决策的确切时机至关重要。（注：Leopold Aschenbren…",
-      "tag": "人物/马斯克",
+      "id": "ap164o8ai",
+      "title": "埃森科特向内塔尼亚胡表态：欢迎在新政府组建后加入。",
+      "tag": "人物/内塔尼亚胡",
       "region": "全球",
-      "concept": "ai",
-      "time": "2026-11-29 10:23",
-      "datetime": "2026-11-29 10:23",
+      "concept": "macro",
+      "time": "2026-11-29 20:53",
+      "datetime": "2026-11-29 20:53",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakinh6780562.d.html",
-      "summary": "马斯克：Leopold说得对，所有人类活动都将被超级智能和机器人远远超越，但在面对极度正弦波式的指数增长时，投资决策的确切时机至关重要。（注：Leopold Aschenbrenner是对冲基金Situational Awareness LP的创始人，曾为OpenAI研究员。）",
+      "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkamkxy8394771.d.html",
+      "summary": "埃森科特向内塔尼亚胡表态：欢迎在新政府组建后加入。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "防御板块"
       ],
       "bearConcepts": [
-        "传统软件"
+        "周期股"
       ],
       "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "公用事业"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "顺周期"
       ],
-      "heat": 60,
-      "momentum": 36,
+      "heat": 33,
+      "momentum": 46,
       "_auto": true
     },
     {
-      "id": "ap5rxfdl",
-      "title": "前OpenAI研究员激进预言AI机器人2030年代可开采小行星 马斯克回应",
-      "tag": "人物/马斯克",
+      "id": "appi6frz",
+      "title": "内塔尼亚胡与艾森科特寻求弥合“重大分歧”。",
+      "tag": "人物/内塔尼亚胡",
       "region": "全球",
-      "concept": "ai",
-      "time": "2026-11-29 10:31",
-      "datetime": "2026-11-29 10:31",
+      "concept": "macro",
+      "time": "2026-11-29 20:13",
+      "datetime": "2026-11-29 20:13",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakinn4297522.d.html",
-      "summary": "【前OpenAI研究员激进预言AI机器人2030年代可开采小行星 马斯克回应】利奥波德·阿申布伦纳的三季度投资人信在X平台泄露，在科技圈引发巨大震动。阿申布伦纳曾是OpenAI研究员，如今创立对冲基金Situational Awareness。他在信中对AI、AI机器人以及“超级智能”到来之后各大行业的变化做出一系列预判。其中最惊世骇俗的观点包括：房地产价格将崩盘、黄金会变得…",
+      "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkamesi0468687.d.html",
+      "summary": "内塔尼亚胡与艾森科特寻求弥合“重大分歧”。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "防御板块"
       ],
       "bearConcepts": [
-        "传统软件"
+        "周期股"
       ],
       "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "公用事业"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "顺周期"
       ],
-      "heat": 73,
-      "momentum": 46,
+      "heat": 33,
+      "momentum": 26,
       "_auto": true
     },
     {
@@ -108,7 +96,7 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 69,
+      "heat": 65,
       "momentum": 18,
       "_auto": true
     },
@@ -144,7 +132,79 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 60,
+      "heat": 56,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "apf9g31o",
+      "title": "前OpenAI研究员看好Anthropic成最赚钱公司 预测大量“天外黄金”将冲击金价",
+      "tag": "人物/奥尔特曼",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-11-29 10:59",
+      "datetime": "2026-11-29 10:59",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakinf0023987.shtml",
+      "summary": "一位投资人认为，文艺复兴画作的价值将会暴涨。 这位投资人就是利奥波德·阿申布伦纳，前OpenAI研究员。今年7月AI股大跌期间，他旗下对冲基金濒临崩盘...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 51,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "ap1j58n79",
+      "title": "马斯克：谷歌已表示有兴趣从SpaceX租用更多算力",
+      "tag": "人物/马斯克",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-11-28 15:11",
+      "datetime": "2026-11-28 15:11",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkahkvc0621566.shtml",
+      "summary": "马斯克在社交媒体透露，谷歌已表示有兴趣从SpaceX租用更多算力。 马斯克称，用于高带宽训练、大规模连续算力集群的租赁价格正在上涨...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
       "momentum": 18,
       "_auto": true
     },
@@ -177,21 +237,55 @@
       "bearIndustries": [
         "传统支付"
       ],
-      "heat": 33,
+      "heat": 24,
       "momentum": 18,
       "_auto": true
     },
     {
-      "id": "ap2ulve6",
-      "title": "埃森科特回应“轮值总理”提议 邀内塔尼亚胡面谈",
-      "tag": "人物/内塔尼亚胡",
+      "id": "ap14l3tb3",
+      "title": "泽连斯基：乌克兰愿沿当前战线停火并启动谈判",
+      "tag": "人物/泽连斯基",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-11-29 06:05",
-      "datetime": "2026-11-29 06:05",
+      "time": "2026-11-29 15:51",
+      "datetime": "2026-11-29 15:51",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2547313",
-      "summary": "【埃森科特回应“轮值总理”提议 邀内塔尼亚胡面谈】财联社11月29日电，当地时间11月28日晚，获以色列总统授权组阁的正直党领导人埃森科特回应看守政府总理内塔尼亚胡的轮值提议，邀请内塔尼亚胡及其团队于当晚会面，就内塔尼亚胡此前未回应的问题进行谈判。埃森科特表示，近三周来利库德集团多次拒绝和回避谈判，如果其真愿意团结，他将在接下来的24小时内评估其诚意。",
+      "url": "https://www.cls.cn/detail/2547444",
+      "summary": "【泽连斯基：乌克兰愿沿当前战线停火并启动谈判】财联社11月29日电，乌克兰总统泽连斯基当地时间29日表示，乌克兰愿意沿当前战线停火、启动外交谈判，并称这一提议是乌方作出的“非常大的妥协”。泽连斯基称，由于俄方拒绝从乌克兰领土撤军，基辅提议双方在现有阵地停止军事行动，通过外交途径解决冲突。他强调，沿当前战线停火并开启谈判，是乌克兰作出的重大让步。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "ap10g47ls",
+      "title": "美国媒体：伊朗利用星链协助对美国发动袭",
+      "tag": "人物/马斯克",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-11-29 05:06",
+      "datetime": "2026-11-29 05:06",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaiwws8860846.shtml",
+      "summary": "美国媒体表示，伊朗利用马斯克旗下的星链，协助发起针对美国的袭击。该媒体称，伊朗战争爆发初期，马斯克得知德黑兰与五角大楼两方均存在违反其卫星互联网服务规则的行为后...",
       "relatedStocks": [
         "军工",
         "黄金"

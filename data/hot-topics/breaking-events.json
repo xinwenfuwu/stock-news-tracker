@@ -1,56 +1,20 @@
 {
-  "generatedAt": "2026-11-29 10:58",
+  "generatedAt": "2026-11-29 21:12",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 4,
   "autoCount": 18,
   "events": [
     {
-      "id": "ab1nih782",
-      "title": "Anthropic投资人被曝资助《纽约时报》专栏作者 关联媒体曾要求黄仁勋辞职",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-11-29 10:37",
-      "datetime": "2026-11-29 10:37",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakinf0012627.d.html",
-      "summary": "【Anthropic投资人被曝资助《纽约时报》专栏作者 关联媒体曾要求黄仁勋辞职】据报道，《纽约时报》新聘任的AI专栏作者贾斯敏·孙（Jasmine Sun）被曝曾接受Anthropic投资方及相关慈善机构的资金资助，但《纽约时报》在Anthropic首次公开募股（IPO）定价当天刊登其评论文章时，并未披露上述资金关系，引发外界对AI新闻报道独立性的质疑。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 42,
-      "momentum": 46,
-      "_auto": true
-    },
-    {
-      "id": "ab5rxfdl",
-      "title": "前OpenAI研究员激进预言AI机器人2030年代可开采小行星 马斯克回应",
+      "id": "abf9g31o",
+      "title": "前OpenAI研究员看好Anthropic成最赚钱公司 预测大量“天外黄金”将冲击金价",
       "tag": "科技/AI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-11-29 10:31",
-      "datetime": "2026-11-29 10:31",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakinn4297522.d.html",
-      "summary": "【前OpenAI研究员激进预言AI机器人2030年代可开采小行星 马斯克回应】利奥波德·阿申布伦纳的三季度投资人信在X平台泄露，在科技圈引发巨大震动。阿申布伦纳曾是OpenAI研究员，如今创立对冲基金Situational Awareness。他在信中对AI、AI机器人以及“超级智能”到来之后各大行业的变化做出一系列预判。其中最惊世骇俗的观点包括：房地产价格将崩盘、黄金会变得…",
+      "time": "2026-11-29 10:59",
+      "datetime": "2026-11-29 10:59",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakinf0023987.shtml",
+      "summary": "一位投资人认为，文艺复兴画作的价值将会暴涨。 这位投资人就是利奥波德·阿申布伦纳，前OpenAI研究员。今年7月AI股大跌期间，他旗下对冲基金濒临崩盘...",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -72,102 +36,42 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 73,
-      "momentum": 46,
+      "heat": 51,
+      "momentum": 18,
       "_auto": true
     },
     {
-      "id": "ab2fbwfs",
-      "title": "美国南加州外海发生5级地震，一架客机紧急中止降落",
-      "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-11-29 10:18",
-      "datetime": "2026-11-29 10:18",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakinf0001006.d.html",
-      "summary": "【美国南加州外海发生5级地震，一架客机紧急中止降落】美国加利福尼亚州南部外海当地时间28日发生5级地震，洛杉矶地区震感明显，机场部分玻璃窗被震碎，一架即将着陆的客机紧急中止降落。据法新社报道，美国地质调查局说，地震发生于星期六（11月28日），震中位于洛杉矶附近的曼哈顿海滩市外海，随后发生多次余震。地震导致汽车警报器响起，洛杉矶国际机场部分玻璃窗破裂，一座炼油厂也因启动自动安…",
+      "id": "abjuqui7",
+      "title": "也门胡塞武装表示，为回应沙特对也门拉斯伊萨港（Ras Isa Port）的袭击，将把吉达港及沙特所有红海沿岸港口列为打击目标。",
+      "tag": "贸易/供应链",
+      "region": "全球",
+      "concept": "trade",
+      "time": "2026-11-29 17:17",
+      "datetime": "2026-11-29 17:17",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2547458",
+      "summary": "也门胡塞武装表示，为回应沙特对也门拉斯伊萨港（Ras Isa Port）的袭击，将把吉达港及沙特所有红海沿岸港口列为打击目标。",
       "relatedStocks": [
-        "宽基指数"
+        "跨境电商",
+        "航运"
       ],
       "bullConcepts": [
-        "防御板块"
+        "内需",
+        "国产替代"
       ],
       "bearConcepts": [
-        "周期股"
+        "出口链"
       ],
       "bullIndustries": [
-        "公用事业"
+        "跨境电商",
+        "内需消费"
       ],
       "bearIndustries": [
-        "顺周期"
+        "出口制造",
+        "航运"
       ],
       "heat": 42,
-      "momentum": 31,
-      "_auto": true
-    },
-    {
-      "id": "ab1jfoz16",
-      "title": "美国加利福尼亚州大洛杉矶地区28日发生5级地震及数十次余震，目前尚无重大建筑物损失及人员伤亡报告。据美国地质调查局消息，当地时间9时30分左右，洛杉矶海岸附近发生5级地震，震中位…",
-      "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-11-29 10:30",
-      "datetime": "2026-11-29 10:30",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakinf0007661.d.html",
-      "summary": "美国加利福尼亚州大洛杉矶地区28日发生5级地震及数十次余震，目前尚无重大建筑物损失及人员伤亡报告。据美国地质调查局消息，当地时间9时30分左右，洛杉矶海岸附近发生5级地震，震中位于洛杉矶县海滨城市曼哈顿比奇西南约5公里处。据当地媒体报道，这是过去12年来大洛杉矶地区发生的最强地震，当地许多居民报告称感受到强烈震动。新华社记者所在房间出现明显晃动，门窗以及悬挂的灯具都剧烈摇摆。…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "_auto": true
-    },
-    {
-      "id": "ab1gcl2wd",
-      "title": "伊朗曾使用“星链”为打击美军提供支持",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-11-29 10:00",
-      "datetime": "2026-11-29 10:00",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2547337",
-      "summary": "财联社11月29日电，美国《华盛顿邮报》28日援引多名美国太空探索技术公司内部人士的话报道称，伊朗曾于3月初使用“星链”卫星通信系统辅助其对美军的军事打击。报道称，太空探索技术公司首席执行官埃隆·马斯克于3月初得知其卫星互联网服务遭到“两起未经授权的使用”。他的团队认为，伊朗当时“正在利用‘星链’，为其针对美军的军事行动提供支持”。报道还说，今年3月1日伊朗无人机打击位于科威…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 38,
-      "momentum": 26,
+      "momentum": 18,
       "_auto": true
     },
     {
@@ -204,6 +108,40 @@
       "_auto": true
     },
     {
+      "id": "ab1l68apn",
+      "title": "伊朗原子能组织主席伊斯拉米表示，国际原子能机构（IAEA）在未谴责军事袭击的情况下，无权要求对遭袭核设施进行检查。",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-11-29 20:12",
+      "datetime": "2026-11-29 20:12",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2547501",
+      "summary": "伊朗原子能组织主席伊斯拉米表示，国际原子能机构（IAEA）在未谴责军事袭击的情况下，无权要求对遭袭核设施进行检查。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 29,
+      "momentum": 26,
+      "_auto": true
+    },
+    {
       "id": "abpr92im",
       "title": "11月28日美股成交额前20：Anthropic收涨10.98% 创下11月19日开始交易以来的最高收盘价",
       "tag": "科技/AI",
@@ -235,38 +173,35 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 47,
+      "heat": 38,
       "momentum": 18,
       "_auto": true
     },
     {
-      "id": "ab169tfto",
-      "title": "泰国央行行长维泰·拉塔纳贡表示，泰铢兑美元跌至34泰铢的水平并不算过度贬值，并非泰国央行的主要担忧。维泰上周六晚间在琅勃拉邦举行的央行年度媒体走访活动中向记者称，和印尼盾、菲律宾…",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-11-29 08:22",
-      "datetime": "2026-11-29 08:22",
+      "id": "ab1qjjfjf",
+      "title": "香港警方29日向新华社记者证实，位于新界的一家物流公司铁皮仓库当天下午发生火灾，多人报案。目前暂未接获人员受伤及疏散报告。据了解，火警于下午5时53分升为三级。消防人员正进行灌救…",
+      "tag": "宏观/综合",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-11-29 18:46",
+      "datetime": "2026-11-29 18:46",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakceq4354828.d.html",
-      "summary": "泰国央行行长维泰·拉塔纳贡表示，泰铢兑美元跌至34泰铢的水平并不算过度贬值，并非泰国央行的主要担忧。维泰上周六晚间在琅勃拉邦举行的央行年度媒体走访活动中向记者称，和印尼盾、菲律宾比索等其他部分亚洲货币不同，泰铢当前汇率仍接近五年均值。维泰表示，如果通胀意外上行、有必要收紧政策，泰国央行可以加息；泰铢若出现剧烈波动，央行同样可能加息。",
+      "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkamesf3654282.d.html",
+      "summary": "香港警方29日向新华社记者证实，位于新界的一家物流公司铁皮仓库当天下午发生火灾，多人报案。目前暂未接获人员受伤及疏散报告。据了解，火警于下午5时53分升为三级。消防人员正进行灌救。警方表示，起火仓库内堆放物品情况尚不明确，起火原因有待进一步调查。（新华社）",
       "relatedStocks": [
-        "美股科技",
-        "黄金"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "黄金",
         "防御板块"
       ],
       "bearConcepts": [
-        "高估值成长股"
+        "周期股"
       ],
       "bullIndustries": [
-        "银行",
-        "黄金"
+        "公用事业"
       ],
       "bearIndustries": [
-        "高杠杆地产"
+        "顺周期"
       ],
       "heat": 24,
       "momentum": 18,
@@ -307,74 +242,6 @@
       "_auto": true
     },
     {
-      "id": "abqhip68",
-      "title": "美媒：美军引爆近5吨含铅爆炸物引发多方担忧，美环保署公布初步检测结果",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-11-29 09:42",
-      "datetime": "2026-11-29 09:42",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakinh6755279.d.html",
-      "summary": "【美媒：美军引爆近5吨含铅爆炸物引发多方担忧，美环保署公布初步检测结果】据美国有线电视新闻网（CNN）报道，美国陆军25日上午在艾奥瓦州东南部米德尔敦一家弹药厂内引爆近5吨用于制造起爆药的叠氮化铅，引发多方担忧。美国环境保护署28日凌晨宣布，对现场周边区域开展的首批初步检测结果显示，公共供水系统中未发现铅含量升高。(环球网)",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 29,
-      "momentum": 26,
-      "_auto": true
-    },
-    {
-      "id": "ab1wx0rkq",
-      "title": "当地时间11月29日凌晨，沙特首都利雅得市区内传出爆炸声。当地民众此前收到防空警报",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-11-29 07:57",
-      "datetime": "2026-11-29 07:57",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2547323",
-      "summary": "当地时间11月29日凌晨，沙特首都利雅得市区内传出爆炸声。当地民众此前收到防空警报",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
       "id": "ab2ntyw3",
       "title": "美国空军核心云平台Cloud One遭黑客入侵，内部人士警告“事态极其严重”",
       "tag": "宏观/综合",
@@ -399,6 +266,40 @@
       ],
       "bearIndustries": [
         "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "ab878jnv",
+      "title": "俄罗斯任命的卢甘斯克地区负责人称，乌克兰袭击该地区造成两人死亡。",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-11-29 18:58",
+      "datetime": "2026-11-29 18:58",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkamesi0436837.d.html",
+      "summary": "俄罗斯任命的卢甘斯克地区负责人称，乌克兰袭击该地区造成两人死亡。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
       ],
       "heat": 24,
       "momentum": 18,
@@ -465,94 +366,68 @@
       "_auto": true
     },
     {
-      "id": "ab1qt892l",
-      "title": "美国地质调查局消息：印度尼西亚托贝洛西北170公里处发生5.4级地震。",
-      "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-11-29 09:45",
-      "datetime": "2026-11-29 09:45",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakine9981658.d.html",
-      "summary": "美国地质调查局消息：印度尼西亚托贝洛西北170公里处发生5.4级地震。",
+      "id": "abuyh01t",
+      "title": "乌克兰军事情报部门表示，乌克兰军方袭击了俄罗斯萨马拉州的一家化工厂。",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-11-29 19:38",
+      "datetime": "2026-11-29 19:38",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2547494",
+      "summary": "乌克兰军事情报部门表示，乌克兰军方袭击了俄罗斯萨马拉州的一家化工厂。",
       "relatedStocks": [
-        "宽基指数"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "周期股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "公用事业"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
+        "航空",
+        "旅游"
       ],
       "heat": 24,
       "momentum": 26,
       "_auto": true
     },
     {
-      "id": "ab1e2hcat",
-      "title": "美国大学理事会系统遭网络攻击 部分用户信息泄露",
-      "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-11-29 08:22",
-      "datetime": "2026-11-29 08:22",
+      "id": "ab14l3tb3",
+      "title": "泽连斯基：乌克兰愿沿当前战线停火并启动谈判",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-11-29 15:51",
+      "datetime": "2026-11-29 15:51",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2547326",
-      "summary": "【美国大学理事会系统遭网络攻击 部分用户信息泄露】财联社11月29日电，记者当地时间11月28日获悉，负责组织美国学术能力评估测试（SAT）的美国大学理事会表示，有黑客入侵了其用于创建新账户和提交助学金申请的系统，导致部分用户的基本账户信息泄露，并在某些情况下能够发起密码重置。该机构表示，已暂停新账户注册，称目前暂无证据显示考试成绩及试题内容数据库遭非法访问。该机构发言人称，…",
+      "url": "https://www.cls.cn/detail/2547444",
+      "summary": "【泽连斯基：乌克兰愿沿当前战线停火并启动谈判】财联社11月29日电，乌克兰总统泽连斯基当地时间29日表示，乌克兰愿意沿当前战线停火、启动外交谈判，并称这一提议是乌方作出的“非常大的妥协”。泽连斯基称，由于俄方拒绝从乌克兰领土撤军，基辅提议双方在现有阵地停止军事行动，通过外交途径解决冲突。他强调，沿当前战线停火并开启谈判，是乌克兰作出的重大让步。",
       "relatedStocks": [
-        "宽基指数"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "周期股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "公用事业"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ab1j8pnae",
-      "title": "香港：将于明年首季正式启用“香港黄金中央清算系统”",
-      "tag": "能源/资源",
-      "region": "中国",
-      "concept": "elec",
-      "time": "2026-11-28 21:14",
-      "datetime": "2026-11-28 21:14",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2547289",
-      "summary": "【香港：将于明年首季正式启用“香港黄金中央清算系统”】财联社11月28日电，香港财经事务及库务局副局长陈浩濂11月28日在第八届粤港澳大湾区金融发展论坛上致辞时表示，在黄金与大宗商品领域，香港正进行全链条战略布局。香港正全速推进2028年内将黄金仓储容量拓展至超越2000吨的目标，并将于明年首季正式启用“香港黄金中央清算系统”。香港将于今年内公布以人民币计价、实物交收的黄金期…",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
+        "航空",
+        "旅游"
       ],
       "heat": 29,
       "momentum": 18,
@@ -586,6 +461,138 @@
       ],
       "bearIndustries": [
         "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "abzdbuai",
+      "title": "美政府称美军引爆数吨含铅炸药未致污染 遭环保人士质疑",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-11-29 19:21",
+      "datetime": "2026-11-29 19:21",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2547489",
+      "summary": "【美政府称美军引爆数吨含铅炸药未致污染 遭环保人士质疑】财联社11月29日电，美国陆军近日在美国艾奥瓦州引爆并销毁近5吨含铅炸药，引发公众对相关环境污染与健康影响的担忧。美国环境保护署28日在官网上公布，称已检测的水样中未发现铅污染迹象。但一些环保人士对这一结论表示质疑。美国环保署28日接连发布两份声明。声明说，初步检测结果显示，在爆炸后采自当地饮用水源地以及池塘、湖泊的多份…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "_auto": true
+    },
+    {
+      "id": "aboym798",
+      "title": "年内涨幅曾达116% 韩国综指暴涨暴跌令基金经理选择观望",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-11-29 08:17",
+      "datetime": "2026-11-29 08:17",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakcek6828263.shtml",
+      "summary": "即便是在波动常年剧烈的股市之中，也很少有基准股指能像2026年的韩国综合指数（Kospi）这样，在一年内上演如此大幅度的暴涨与暴跌。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "ab10g47ls",
+      "title": "美国媒体：伊朗利用星链协助对美国发动袭",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-11-29 05:06",
+      "datetime": "2026-11-29 05:06",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaiwws8860846.shtml",
+      "summary": "美国媒体表示，伊朗利用马斯克旗下的星链，协助发起针对美国的袭击。该媒体称，伊朗战争爆发初期，马斯克得知德黑兰与五角大楼两方均存在违反其卫星互联网服务规则的行为后...",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "ab1xw0sii",
+      "title": "美伊冲突，大消息！伊朗最高领袖下达指示",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-11-28 19:56",
+      "datetime": "2026-11-28 19:56",
+      "source": "滚动播报",
+      "url": "https://finance.sina.com.cn/wm/2026-11-28/doc-inkahzta4733784.shtml",
+      "summary": "央视财经 据伊朗方面28日消息，伊朗海军司令伊拉尼日前表示，伊朗“不久后”将开展多项军事行动，“最终目标”是将美国逐出整个西亚地区。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
       ],
       "heat": 24,
       "momentum": 18,

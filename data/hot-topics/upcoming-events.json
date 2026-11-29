@@ -1,24 +1,88 @@
 {
-  "generatedAt": "2026-11-29 10:58",
+  "generatedAt": "2026-11-29 21:12",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
   "sourceCount": 4,
-  "calendarCount": 34,
+  "calendarCount": 102,
   "seedCount": 21,
-  "autoCount": 10,
+  "autoCount": 32,
   "events": [
     {
-      "id": "au13dh6vu",
-      "title": "西班牙活动",
-      "tag": "地缘/政治/日程",
+      "id": "auqihqyr",
+      "title": "丽水常务副市长于会游：全力保障企业投资放心、经营安心、创业舒心",
+      "tag": "宏观/综合/日程",
       "date": "2026-11-29",
-      "region": "欧洲",
+      "region": "中国",
+      "scope": "cn",
+      "concept": "broker",
+      "source": "新浪财经",
+      "summary": "“上海市浙江商会成立四十周年发展大会暨第十届浙商上海论坛”于2026年11月29日在上海举行。浙江省丽水市委常委、常务副市长于会游出席并致辞。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 72,
+      "_auto": true
+    },
+    {
+      "id": "auquabr5",
+      "title": "内塔尼亚胡与埃森科特结束组阁会谈 持续约两小时",
+      "tag": "宏观/综合/日程",
+      "date": "2026-11-29",
+      "region": "全球",
       "scope": "world",
       "concept": "macro",
-      "source": "新浪7×24",
-      "summary": "西班牙定于11月29日提前举行议会选举。根据惯例，在众议院获得多数席位的政党或政党联盟的领袖将被提名为新首相，并获得组阁授权。西班牙极右翼政党势力是否会通过这次选举进入中央政府，成为外界的关注焦点之一。据西班牙方面消息，在本次选举中，住房负担能力、移民问题、经济问题等成为选民关注的焦点。选前民调显示，西班牙中右翼人民党以约31%的支持率微弱领跑，执政的中左…",
+      "source": "财联社",
+      "summary": "【内塔尼亚胡与埃森科特结束组阁会谈 持续约两小时】财联社11月29日电，以色列看守政府总理内塔尼亚胡与受命组建新政府的正直党领导人埃森科特，在特拉维夫的以色列国防军总部举行组阁会谈，会谈时长约两小时，目前会谈已经结束。截至目前，双方尚未公布会谈具体成果。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 69,
+      "_auto": true
+    },
+    {
+      "id": "au1dreacl",
+      "title": "广汽丰田485起智能泊车赔付公开",
+      "tag": "宏观/综合/日程",
+      "date": "2026-11-29",
+      "region": "中国",
+      "scope": "cn",
+      "concept": "broker",
+      "source": "新浪科技",
+      "summary": "新浪科技讯 11月29日下午消息，近日，第二十四届广州国际汽车展览会启幕。广汽丰田以“时间给你的新答案”为主题举行发布会。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 62,
+      "_auto": true
+    },
+    {
+      "id": "au17y5ivc",
+      "title": "巴勒斯坦：若条件允许愿将大选提前至2027年上半年",
+      "tag": "地缘/政治/日程",
+      "date": "2026-11-29",
+      "region": "全球",
+      "scope": "world",
+      "concept": "macro",
+      "source": "财联社",
+      "summary": "【巴勒斯坦：若条件允许愿将大选提前至2027年上半年】财联社11月29日电，巴勒斯坦外交和侨民事务部发表声明说，巴方坚定致力于在2027年9月同步举行立法委员会选举和总统选举，重塑巴勒斯坦民主合法性并巩固国家机构与政治体制统一。声明同时表示，若必要条件得以创造、阻碍选举的现实障碍得以清除，巴方愿将大选提前至2027年上半年举行。",
       "relatedStocks": [
         "军工",
         "黄金"
+      ],
+      "importance": 59,
+      "_auto": true
+    },
+    {
+      "id": "aur284va",
+      "title": "东风着陆场将首次迎回外籍航天员 目前各项准备工作已就绪",
+      "tag": "宏观/综合/日程",
+      "date": "2026-11-29",
+      "region": "全球",
+      "scope": "world",
+      "concept": "macro",
+      "source": "新浪7×24",
+      "summary": "【东风着陆场将首次迎回外籍航天员 目前各项准备工作已就绪】11月29日，记者从酒泉卫星发射中心了解到，目前东风着陆场各项准备工作已经就绪，将于近日迎接张志远、黎家盈、穆罕默德·齐尚·阿里3名航天员乘神舟二十三号载人飞船返回。（新华社）",
+      "relatedStocks": [
+        "宽基指数"
       ],
       "importance": 59,
       "_auto": true
@@ -91,6 +155,24 @@
       "_auto": true
     },
     {
+      "id": "au16zj9b6",
+      "title": "2026（第二届）“人工智能+”产业生态大会",
+      "tag": "科技/AI/日程",
+      "date": "2026-12-01",
+      "region": "中国",
+      "scope": "cn",
+      "concept": "llm",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-01 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "importance": 72,
+      "_auto": true
+    },
+    {
       "id": "uc30",
       "title": "Blockchain Life 2026",
       "tag": "会议/加密",
@@ -141,6 +223,23 @@
       "_auto": true
     },
     {
+      "id": "au1vpgljb",
+      "title": "比亚迪旗下方程豹“鲨鱼”皮卡上市发布会",
+      "tag": "新能源车/日程",
+      "date": "2026-12-02",
+      "region": "全球",
+      "scope": "world",
+      "concept": "green",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-02 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "特斯拉",
+        "比亚迪"
+      ],
+      "importance": 59,
+      "_auto": true
+    },
+    {
       "id": "au4fnvjs",
       "title": "挪威主权财富基金将再次投票反对马斯克万亿美元薪酬方案",
       "tag": "金融/宏观/日程",
@@ -155,6 +254,22 @@
         "黄金"
       ],
       "importance": 87,
+      "_auto": true
+    },
+    {
+      "id": "au1tyicte",
+      "title": "黄仁勋听证会",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-03",
+      "region": "美国",
+      "scope": "us",
+      "concept": "usMacro",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-03 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 72,
       "_auto": true
     },
     {
@@ -176,6 +291,22 @@
       ]
     },
     {
+      "id": "au17ktamu",
+      "title": "浦江创新论坛2026脑机接口会议",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-04",
+      "region": "中国",
+      "scope": "cn",
+      "concept": "broker",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-04 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 72,
+      "_auto": true
+    },
+    {
       "id": "auv2uj9l",
       "title": "688121，终止上市！",
       "tag": "宏观/综合/日程",
@@ -184,22 +315,6 @@
       "scope": "cn",
       "concept": "broker",
       "source": "证券时报",
-      "summary": "*ST卓然将正式退市。 *ST卓然（688121）11月27日公告，上海证券交易所决定终止公司股票上市，公司股票将于2026年12月4日终止上市暨摘牌。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 62,
-      "_auto": true
-    },
-    {
-      "id": "au1aac70d",
-      "title": "688121，退市！12月4日摘牌",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-04",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "broker",
-      "source": "新浪财经",
       "summary": "*ST卓然将正式退市。 *ST卓然（688121）11月27日公告，上海证券交易所决定终止公司股票上市，公司股票将于2026年12月4日终止上市暨摘牌。",
       "relatedStocks": [
         "宽基指数"
@@ -296,6 +411,22 @@
       ]
     },
     {
+      "id": "au17lzqbt",
+      "title": "恒生指数系列季度检讨结果",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-07",
+      "region": "全球",
+      "scope": "world",
+      "concept": "macro",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-07 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 55,
+      "_auto": true
+    },
+    {
       "id": "uc36",
       "title": "美联储FOMC 12月议息会议（含SEP与点阵图）",
       "tag": "会议/利率",
@@ -314,6 +445,23 @@
         "黄金",
         "美元"
       ]
+    },
+    {
+      "id": "auh0fk38",
+      "title": "2026光伏行业年度大会",
+      "tag": "能源/资源/日程",
+      "date": "2026-12-09",
+      "region": "全球",
+      "scope": "world",
+      "concept": "energy",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-09 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "importance": 65,
+      "_auto": true
     },
     {
       "id": "uc37",
@@ -388,6 +536,22 @@
       ]
     },
     {
+      "id": "au1p9auiy",
+      "title": "2026大湾区农产品交易会暨土特产精品博览会",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-11",
+      "region": "全球",
+      "scope": "world",
+      "concept": "macro",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-11 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 65,
+      "_auto": true
+    },
+    {
       "id": "uc41",
       "title": "G20 领导人峰会 2026",
       "tag": "峰会/政治",
@@ -407,6 +571,39 @@
       ]
     },
     {
+      "id": "au1b5k6pz",
+      "title": "第三届德中品牌峰会",
+      "tag": "地缘/政治/日程",
+      "date": "2026-12-14",
+      "region": "全球",
+      "scope": "world",
+      "concept": "macro",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-14 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "importance": 65,
+      "_auto": true
+    },
+    {
+      "id": "au4c8v2y",
+      "title": "中证指数修订中证沪港深500指数等51条指数编制方案",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-14",
+      "region": "全球",
+      "scope": "world",
+      "concept": "macro",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-14 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 45,
+      "_auto": true
+    },
+    {
       "id": "uc42",
       "title": "美国11月PPI数据发布",
       "tag": "数据/通胀",
@@ -422,6 +619,174 @@
         "美股",
         "美债"
       ]
+    },
+    {
+      "id": "au1u8yl8g",
+      "title": "CMIS 2026第九届中国医药数智峰会",
+      "tag": "地缘/政治/日程",
+      "date": "2026-12-16",
+      "region": "中国",
+      "scope": "cn",
+      "concept": "core",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-16 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "importance": 68,
+      "_auto": true
+    },
+    {
+      "id": "au4lme5h",
+      "title": "2027深圳市新能源行业协会年会暨算电协同融合发展大会",
+      "tag": "能源/资源/日程",
+      "date": "2026-12-16",
+      "region": "中国",
+      "scope": "cn",
+      "concept": "elec",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-16 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "importance": 68,
+      "_auto": true
+    },
+    {
+      "id": "ausk987e",
+      "title": "2026兆易创新GD32 MCU生态开发者大会",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-17",
+      "region": "中国",
+      "scope": "cn",
+      "concept": "broker",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-17 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 68,
+      "_auto": true
+    },
+    {
+      "id": "au1o48r83",
+      "title": "2026智能感知·智启未来产业峰会暨北京国际传感器与应用技术展览会",
+      "tag": "地缘/政治/日程",
+      "date": "2026-12-17",
+      "region": "中国",
+      "scope": "cn",
+      "concept": "core",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-17 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "importance": 68,
+      "_auto": true
+    },
+    {
+      "id": "au1imstc4",
+      "title": "2026第五届热塑性复合材料产业大会",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-21",
+      "region": "中国",
+      "scope": "cn",
+      "concept": "broker",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-21 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 68,
+      "_auto": true
+    },
+    {
+      "id": "aub94sjh",
+      "title": "2026中华老字号中医药发展大会",
+      "tag": "医药/医疗/日程",
+      "date": "2026-12-21",
+      "region": "全球",
+      "scope": "world",
+      "concept": "pharma",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-21 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "创新药",
+        "医药"
+      ],
+      "importance": 65,
+      "_auto": true
+    },
+    {
+      "id": "au10jpztz",
+      "title": "中国12月一年、五年期贷款市场报价利率(LPR)公布",
+      "tag": "金融/宏观/日程",
+      "date": "2026-12-21",
+      "region": "中国",
+      "scope": "cn",
+      "concept": "bank",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-21 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "importance": 58,
+      "_auto": true
+    },
+    {
+      "id": "aulf722x",
+      "title": "第三届中国具身智能与人形机器人创新峰会",
+      "tag": "地缘/政治/日程",
+      "date": "2026-12-22",
+      "region": "中国",
+      "scope": "cn",
+      "concept": "core",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-22 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "importance": 68,
+      "_auto": true
+    },
+    {
+      "id": "au14iwu1p",
+      "title": "GAIC全球人工智能大会·深圳",
+      "tag": "科技/AI/日程",
+      "date": "2026-12-22",
+      "region": "中国",
+      "scope": "cn",
+      "concept": "llm",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-22 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "importance": 68,
+      "_auto": true
+    },
+    {
+      "id": "auk8rx46",
+      "title": "第八届全球医美前沿产业大会暨星尚大赏",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-22",
+      "region": "中国",
+      "scope": "cn",
+      "concept": "broker",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-22 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 68,
+      "_auto": true
     },
     {
       "id": "uc43",
