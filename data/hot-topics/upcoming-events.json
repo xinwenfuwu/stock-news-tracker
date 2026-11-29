@@ -1,11 +1,28 @@
 {
-  "generatedAt": "2026-11-29 05:40",
+  "generatedAt": "2026-11-29 10:58",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
-  "sourceCount": 3,
+  "sourceCount": 4,
   "calendarCount": 34,
   "seedCount": 21,
-  "autoCount": 9,
+  "autoCount": 10,
   "events": [
+    {
+      "id": "au13dh6vu",
+      "title": "西班牙活动",
+      "tag": "地缘/政治/日程",
+      "date": "2026-11-29",
+      "region": "欧洲",
+      "scope": "world",
+      "concept": "macro",
+      "source": "新浪7×24",
+      "summary": "西班牙定于11月29日提前举行议会选举。根据惯例，在众议院获得多数席位的政党或政党联盟的领袖将被提名为新首相，并获得组阁授权。西班牙极右翼政党势力是否会通过这次选举进入中央政府，成为外界的关注焦点之一。据西班牙方面消息，在本次选举中，住房负担能力、移民问题、经济问题等成为选民关注的焦点。选前民调显示，西班牙中右翼人民党以约31%的支持率微弱领跑，执政的中左…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "importance": 59,
+      "_auto": true
+    },
     {
       "id": "uc29",
       "title": "AWS re:Invent 2026",

@@ -1,9 +1,81 @@
 {
-  "generatedAt": "2026-11-29 05:40",
+  "generatedAt": "2026-11-29 10:58",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 3,
+  "sourceCount": 4,
   "autoCount": 6,
   "events": [
+    {
+      "id": "app17oby",
+      "title": "马斯克：Leopold说得对，所有人类活动都将被超级智能和机器人远远超越，但在面对极度正弦波式的指数增长时，投资决策的确切时机至关重要。（注：Leopold Aschenbren…",
+      "tag": "人物/马斯克",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-11-29 10:23",
+      "datetime": "2026-11-29 10:23",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakinh6780562.d.html",
+      "summary": "马斯克：Leopold说得对，所有人类活动都将被超级智能和机器人远远超越，但在面对极度正弦波式的指数增长时，投资决策的确切时机至关重要。（注：Leopold Aschenbrenner是对冲基金Situational Awareness LP的创始人，曾为OpenAI研究员。）",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 60,
+      "momentum": 36,
+      "_auto": true
+    },
+    {
+      "id": "ap5rxfdl",
+      "title": "前OpenAI研究员激进预言AI机器人2030年代可开采小行星 马斯克回应",
+      "tag": "人物/马斯克",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-11-29 10:31",
+      "datetime": "2026-11-29 10:31",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakinn4297522.d.html",
+      "summary": "【前OpenAI研究员激进预言AI机器人2030年代可开采小行星 马斯克回应】利奥波德·阿申布伦纳的三季度投资人信在X平台泄露，在科技圈引发巨大震动。阿申布伦纳曾是OpenAI研究员，如今创立对冲基金Situational Awareness。他在信中对AI、AI机器人以及“超级智能”到来之后各大行业的变化做出一系列预判。其中最惊世骇俗的观点包括：房地产价格将崩盘、黄金会变得…",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 73,
+      "momentum": 46,
+      "_auto": true
+    },
     {
       "id": "apf4c9wf",
       "title": "11月28日隔夜要闻：道指创下2022年以来最佳单周表现 铜和金均随科技股升 OpenAI反诉苹果",
@@ -36,7 +108,7 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 60,
+      "heat": 69,
       "momentum": 18,
       "_auto": true
     },
@@ -72,57 +144,54 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 51,
+      "heat": 60,
       "momentum": 18,
       "_auto": true
     },
     {
-      "id": "ap1j58n79",
-      "title": "马斯克：谷歌已表示有兴趣从SpaceX租用更多算力",
-      "tag": "人物/马斯克",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-11-28 15:11",
-      "datetime": "2026-11-28 15:11",
+      "id": "ap1cqjd3s",
+      "title": "特朗普家族旗下加密货币WLFI一日腰斩 甩锅币安自动平仓",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "stable",
+      "time": "2026-11-29 08:37",
+      "datetime": "2026-11-29 08:37",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkahkvc0621566.shtml",
-      "summary": "马斯克在社交媒体透露，谷歌已表示有兴趣从SpaceX租用更多算力。 马斯克称，用于高带宽训练、大规模连续算力集群的租赁价格正在上涨...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakceq8813866.shtml",
+      "summary": "由特朗普及其家族支持的加密货币企业世界自由金融（World Liberty Financial）在其代币价值腰斩之后，于周六将矛头指向加密货币交易所币安。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "Coinbase",
+        "MicroStrategy"
       ],
       "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "区块链",
+        "稳定币"
       ],
       "bearConcepts": [
-        "传统软件"
+        "高杠杆投机"
       ],
       "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "金融科技",
+        "区块链"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "传统支付"
       ],
-      "heat": 56,
+      "heat": 33,
       "momentum": 18,
       "_auto": true
     },
     {
-      "id": "apz9wj0q",
-      "title": "马斯克抛出“百万倍市值”设想 SpaceX与特斯拉合并提速",
-      "tag": "人物/马斯克",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-11-28 17:25",
-      "datetime": "2026-11-28 17:25",
+      "id": "ap2ulve6",
+      "title": "埃森科特回应“轮值总理”提议 邀内塔尼亚胡面谈",
+      "tag": "人物/内塔尼亚胡",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-11-29 06:05",
+      "datetime": "2026-11-29 06:05",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2547248",
-      "summary": "【马斯克抛出“百万倍市值”设想 SpaceX与特斯拉合并提速】财联社11月28日电，美国太空探索技术公司SpaceX负责人马斯克11月26日在社交媒体发文：在满足一定条件的前提下，SpaceX未来市值可能达到当前全球经济规模的约100万倍。他同时呼吁投资者持有SpaceX股票。与此同时，SpaceX与马斯克旗下另一家公司特斯拉的合并谈判已进入实操阶段。目前两家公司合计市值接近…",
+      "url": "https://www.cls.cn/detail/2547313",
+      "summary": "【埃森科特回应“轮值总理”提议 邀内塔尼亚胡面谈】财联社11月29日电，当地时间11月28日晚，获以色列总统授权组阁的正直党领导人埃森科特回应看守政府总理内塔尼亚胡的轮值提议，邀请内塔尼亚胡及其团队于当晚会面，就内塔尼亚胡此前未回应的问题进行谈判。埃森科特表示，近三周来利库德集团多次拒绝和回避谈判，如果其真愿意团结，他将在接下来的24小时内评估其诚意。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -141,66 +210,6 @@
       "bearIndustries": [
         "航空",
         "旅游"
-      ],
-      "heat": 38,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ap13jbg0g",
-      "title": "特朗普官员计划在新一届国会就职前召开特别会议 加快推进总统项目",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-11-28 10:42",
-      "datetime": "2026-11-28 10:42",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/world/2026-11-28/doc-inkafyfq5122941.shtml",
-      "summary": "据报道，美国一个关键联邦审查委员会的主席将在12月31日召集特别会议，加急审批特朗普的多项建设规划。几天后，民主党就将掌控国会，并在该委员会获得席位。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ap11o9yew",
-      "title": "内塔尼亚胡称其愿与埃森科特轮流执政",
-      "tag": "人物/内塔尼亚胡",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-11-29 01:57",
-      "datetime": "2026-11-29 01:57",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2547305",
-      "summary": "财联社11月29日电，当地时间28日，以色列看守政府总理内塔尼亚胡发表声明说，为应对所谓“国家面临的紧迫安全威胁”，他决定放下“第一大党优先”原则，同意与受命组建新政府的以色列正直党领导人埃森科特组建跨阵营大联合政府，并实行总理轮流执政。由埃森科特在任期前半段出任总理，内塔尼亚胡本人担任候补总理。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
       ],
       "heat": 24,
       "momentum": 18,
