@@ -4688,6 +4688,14 @@ body.guest-mode #app { display: none; }
 .ind-wk svg { display: block; max-width: 100%; }
 .ind-wk-chart { display: inline-flex; cursor: help; }
 .ind-wk-load, .ind-wk-na { font-size: 11px; color: var(--muted); }
+/* 20261130b：产业投资表「最新消息」列——应用内真实新闻池按公司名匹配，最多 2 条 */
+.ind-news-cell { font-size: 11px; line-height: 1.5; color: var(--text-secondary); }
+.ind-news-item { display: block; margin-bottom: 4px; }
+.ind-news-item:last-child { margin-bottom: 0; }
+.ind-news-time { display: inline-block; margin-right: 5px; font-size: 10.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.ind-news-text { color: var(--text); }
+.ind-news-src { display: inline-block; margin-left: 5px; padding: 0 4px; font-size: 10px; color: var(--primary); border: 1px solid var(--border); border-radius: 3px; }
+.ind-news-na { font-size: 11px; color: var(--muted); }
 .ind-ind {
   display: inline-block; padding: 1px 6px; border-radius: 4px;
   font-size: 11px; line-height: 16px; white-space: nowrap;
@@ -4997,14 +5005,16 @@ body.guest-mode #app { display: none; }
 .fgw-form-grid .q-input { width: 100%; height: 28px; font-size: 11.5px; }
 .fgw-form-actions { display: flex; gap: 6px; margin-top: 8px; }
 
-/* 桌面端：13 列宽表（20261129a 新增周K线图列），容器内横向滚动；关键列给最小宽度，避免文字挤成竖排 */
+/* 桌面端：14 列宽表（20261130b 新增最新消息列），容器内横向滚动；关键列给最小宽度，避免文字挤成竖排 */
 @media (min-width: 769px) {
-  .ind-table { min-width: 1540px; table-layout: auto; }
+  .ind-table { min-width: 1780px; table-layout: auto; }
   .ind-table th, .ind-table td { white-space: nowrap; }
   .ind-table td[data-label="项目"],
   .ind-table td[data-label="投资主体"],
-  .ind-table td[data-label="产品/产能"] { white-space: normal; }
+  .ind-table td[data-label="产品/产能"],
+  .ind-table td[data-label="最新消息"] { white-space: normal; }
   .ind-table td[data-label="周K线图"] { min-width: 104px; }
+  .ind-table td[data-label="最新消息"] { min-width: 260px; max-width: 320px; }
   .ind-table td[data-label="项目"] { min-width: 180px; }
   .ind-table td[data-label="投资主体"] { min-width: 200px; }
   .ind-table td[data-label="产品/产能"] { min-width: 140px; }

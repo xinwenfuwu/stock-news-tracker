@@ -18026,7 +18026,7 @@ const app = createApp({
       showToast('已恢复内置样例（' + indSeed().length + ' 条）', 'success');
     }
     function indExportCsv() {
-      // 20261129a：与页面表格列顺序一致——「项目 / 投资主体」放在最右侧
+      // CSV 导出字段顺序保持既有口径（20261130b 页面列重排不涉及导出，避免改变用户既有表格习惯）
       const head = ['节点日期', '股票代码', '上市公司', '投资性质', '投资额(亿元)', '产品/产能', '省份/地区', '产业', '当前阶段', '下一节点', '确定性', '开工日期', '备注', '项目', '投资主体'];
       const rows = [head];
       indFiltered.value.forEach(p => {
@@ -18973,6 +18973,88 @@ const app = createApp({
       for (let k = 0; k < Math.min(3, codes.length); k++) worker();
     }
     watch([indGroups, quantTab], () => { if (quantTab.value === 'invest') nextTick(indWkSchedule); }, { immediate: true, flush: 'post' });
+
+    // ---- 20261130b：产业投资表「最新消息」列 ----
+    // 口径：只用应用里已有的真实新闻，按上市公司名称匹配，绝不编造。
+    // 数据源：全网新闻池（11 平台快照 + 今日头条 + 同花顺快讯，由影响力事件模块加载）、
+    //         每日快讯（briefItems / briefWindowItems）、用户新闻（D.news 的关联股票）。
+    // 每个公司取时间最新的 2 条；无匹配显示「暂无最新消息」。
+    const indNewsVersion = ref(0);
+    watch(inflEvents, () => { indNewsVersion.value++; });   // 新闻池重建后 inflEvents 整体替换，据此刷新本列
+    const indNewsByCode = computed(() => {
+      // 依赖响应式源：新闻加载/刷新后重算（_inflNewsFlat 本身是非响应式变量）
+      void indNewsVersion.value;
+      void briefItems.value; void briefWindowItems.value;
+      void D.news;
+      const map = new Map();
+      const byName = new Map();
+      // 产业投资样例是懒加载的：D.indProjects 初始可能为空，必须从已渲染的分组里取公司名
+      (indGroups.value || []).forEach(g => (g.items || []).forEach(p => {
+        const c = pureCode(p && p.code);
+        if (c && p && p.name && !byName.has(p.name)) byName.set(p.name, c);
+      }));
+      if (!byName.size) return map;
+      const escRe = s => String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const nameRe = new RegExp(Array.from(byName.keys()).filter(Boolean).map(escRe).join('|'), 'g');
+      const seen = new Set();
+      const push = (code, text, time, src) => {
+        const t = String(text || '').replace(/\s+/g, ' ').trim();
+        if (!t || !code) return;
+        const key = code + '|' + t.slice(0, 100);
+        if (seen.has(key)) return;
+        seen.add(key);
+        const arr = map.get(code) || [];
+        arr.push({ text: t, time: String(time || ''), src: String(src || '') });
+        map.set(code, arr);
+      };
+      const scanText = (text, time, src) => {
+        const txt = String(text || '');
+        if (!txt || !nameRe) return;
+        nameRe.lastIndex = 0;
+        const hit = new Set();
+        let m;
+        while ((m = nameRe.exec(txt)) !== null) {
+          const c = byName.get(m[0]);
+          if (c) hit.add(c);
+        }
+        hit.forEach(c => push(c, txt, time, src));
+      };
+      (_inflNewsFlat || []).forEach(it => scanText(it && it.text, it && it.time, it && it.src));
+      [briefItems.value, briefWindowItems.value].forEach(list => {
+        (list || []).forEach(it => scanText((it && (it.text || it.title)), it && it.time, it && (it.src || it.source)));
+      });
+      (D.news || []).forEach(n => {
+        const codes = new Set();
+        (parseStocks(n.relatedStocks) || []).forEach(s => {
+          const c = pureCode(s && s.code);
+          const byNm = byName.get(String((s && s.name) || '').trim());
+          if (c) codes.add(c);
+          if (byNm) codes.add(byNm);
+        });
+        codes.forEach(c => push(c, String(n.content || n.title || ''), n.date, n.source || '用户新闻'));
+      });
+      map.forEach(arr => arr.sort((a, b) => String(b.time).localeCompare(String(a.time))));
+      return map;
+    });
+    function indNewsHtml(p) {
+      const code = pureCode(p && p.code);
+      const list = (indNewsByCode.value.get(code) || []).slice(0, 2);
+      if (!list.length) return '<span class="ind-news-na">暂无最新消息</span>';
+      const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+      return list.map(it => {
+        const t = esc(String(it.time || '').slice(5, 16));
+        const src = esc(String(it.src || '').slice(0, 8));
+        const full = esc(it.text);
+        const short = esc(it.text.slice(0, 42));
+        return '<div class="ind-news-item" title="' + full + '">'
+          + (t ? '<span class="ind-news-time">' + t + '</span>' : '')
+          + '<span class="ind-news-text">' + short + (it.text.length > 42 ? '…' : '') + '</span>'
+          + (src ? '<span class="ind-news-src">' + src + '</span>' : '')
+          + '</div>';
+      }).join('');
+    }
+    function indNewsRefresh() { indNewsVersion.value++; showToast('已重新读取最新消息', 'info'); }
+
     const quantForm = reactive({ post: blankQuantForm(), intraday: blankQuantForm() });
     const quantOrderOpen = ref(false);
     const quantSignalOpen = ref(true);
@@ -19842,6 +19924,7 @@ const app = createApp({
       // 20261129a：产业投资表周K线图列（模板 v-html 使用）
       indWkHtml, indWkCode, indWkSchedule,
       openIndStock,  // 20261130a：点击产业投资表的股票 → 「板块成分」页展示该股详尽信息
+      indNewsHtml, indNewsRefresh,  // 20261130b：产业投资表「最新消息」列
       indForm, openIndForm, closeIndForm, saveIndRow, delIndRow, resetIndSeed, indExportCsv,
       indSearching, indSearchErr, indSearchResults, indSearchPicked, indSearchQuery,
       indNetSearch, indAddSearchResults, indAddOne, indVerifyCandidate,
