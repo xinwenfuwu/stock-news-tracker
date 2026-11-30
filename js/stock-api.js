@@ -6623,6 +6623,57 @@ const StockAPI = {
   },
 
   /**
+   * 20261130c：同花顺 F10 个股资讯（产业投资表「最新消息」列的真实数据源）。
+   * 端点（实测 2026-11-30）：https://basic.10jqka.com.cn/basicapi/notice/news?type=stock&code=600519&current=1&limit=3
+   *   · 响应头 Access-Control-Allow-Origin 回显请求 Origin，浏览器可直连，无需代理；
+   *   · 返回 UTF-8 JSON：{ status_code, data:{ data:[{ seq,title,time(unix秒),date,source,pc_url }] } }。
+   * 只做原样映射 + 时间倒序，不做任何打分/筛选/预测；不参与任何已冻结规则。
+   * @param {string} code 6 位股票代码
+   * @param {number} limit 最多返回条数（1~10）
+   * @returns {Promise<Array<{text:string,time:string,src:string,url:string}>>}
+   */
+  async fetchThsStockNews(code, limit = 3) {
+    const c = String(code || '').replace(/[^0-9]/g, '');
+    if (!/^\d{6}$/.test(c)) return [];
+    const n = Math.max(1, Math.min(10, Number(limit) || 3));
+    const url = 'https://basic.10jqka.com.cn/basicapi/notice/news?type=stock&code=' + c + '&current=1&limit=' + n;
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 12000);
+    try {
+      const resp = await fetch(url, {
+        signal: ctrl.signal, cache: 'no-store',
+        headers: {
+          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)',
+          'Referer': 'https://basic.10jqka.com.cn/'
+        }
+      });
+      if (!resp.ok) return [];
+      const j = await resp.json();
+      const rows = (j && j.data && Array.isArray(j.data.data)) ? j.data.data : [];
+      const out = [];
+      for (const it of rows) {
+        const title = String(it.title || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+        if (!title) continue;
+        const ts = Number(it.time || 0) * 1000;
+        const time = ts > 0
+          ? new Date(ts + 8 * 3600 * 1000).toISOString().slice(0, 16).replace('T', ' ')
+          : String(it.date || '');
+        out.push({
+          text: title, time,
+          src: String(it.source || '同花顺'),
+          url: String(it.pc_url || it.mobile_url || '')
+        });
+      }
+      out.sort((a, b) => String(b.time).localeCompare(String(a.time)));
+      return out.slice(0, n);
+    } catch (e) {
+      return [];
+    } finally {
+      clearTimeout(timer);
+    }
+  },
+
+  /**
    * 东方财富 7×24 实时快讯（每日快讯来源切到「东方财富」时走这里）。
    * 关键事实（实测 2026-10-12）：
    *  - newsapi.eastmoney.com **不回 CORS 头**（浏览器直连 fetch 会被拦截），

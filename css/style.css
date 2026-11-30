@@ -4688,12 +4688,17 @@ body.guest-mode #app { display: none; }
 .ind-wk svg { display: block; max-width: 100%; }
 .ind-wk-chart { display: inline-flex; cursor: help; }
 .ind-wk-load, .ind-wk-na { font-size: 11px; color: var(--muted); }
-/* 20261130b：产业投资表「最新消息」列——应用内真实新闻池按公司名匹配，最多 2 条 */
-.ind-news-cell { font-size: 11px; line-height: 1.5; color: var(--text-secondary); }
-.ind-news-item { display: block; margin-bottom: 4px; }
+/* 20261130c：产业投资表「最新消息」列——同花顺 F10 个股资讯，按代码直取真实消息，最多 2 条 */
+.ind-news-cell { font-size: 11px; line-height: 1.5; color: var(--text-secondary); max-width: 320px; }
+.ind-news-item { display: block; margin-bottom: 4px; white-space: nowrap; }
 .ind-news-item:last-child { margin-bottom: 0; }
 .ind-news-time { display: inline-block; margin-right: 5px; font-size: 10.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
-.ind-news-text { color: var(--text); }
+.ind-news-text, .ind-news-link {
+  display: inline-block; max-width: 205px; overflow: hidden; text-overflow: ellipsis;
+  white-space: nowrap; vertical-align: bottom; color: var(--text);
+}
+.ind-news-link { color: var(--primary); text-decoration: none; }
+.ind-news-link:hover { text-decoration: underline; }
 .ind-news-src { display: inline-block; margin-left: 5px; padding: 0 4px; font-size: 10px; color: var(--primary); border: 1px solid var(--border); border-radius: 3px; }
 .ind-news-na { font-size: 11px; color: var(--muted); }
 .ind-ind {

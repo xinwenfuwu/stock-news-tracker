@@ -18974,13 +18974,48 @@ const app = createApp({
     }
     watch([indGroups, quantTab], () => { if (quantTab.value === 'invest') nextTick(indWkSchedule); }, { immediate: true, flush: 'post' });
 
-    // ---- 20261130b：产业投资表「最新消息」列 ----
-    // 口径：只用应用里已有的真实新闻，按上市公司名称匹配，绝不编造。
-    // 数据源：全网新闻池（11 平台快照 + 今日头条 + 同花顺快讯，由影响力事件模块加载）、
-    //         每日快讯（briefItems / briefWindowItems）、用户新闻（D.news 的关联股票）。
-    // 每个公司取时间最新的 2 条；无匹配显示「暂无最新消息」。
+    // ---- 20261130c：产业投资表「最新消息」列 ----
+    // 主数据源：同花顺 F10 个股资讯 basicapi/notice/news——按股票代码直取该上市公司的真实资讯，
+    //           含标题、精确时间、来源与原文链接；页面进入产业投资页时按代码懒加载 + 5 分钟缓存。
+    // 回退源：20261130b 的应用内新闻池匹配（接口不可用 / 个股暂无资讯时），绝不编造。
+    // 只做展示，不参与任何筛选/打分/预测，不触碰任何已冻结规则。
     const indNewsVersion = ref(0);
-    watch(inflEvents, () => { indNewsVersion.value++; });   // 新闻池重建后 inflEvents 整体替换，据此刷新本列
+    watch(inflEvents, () => { indNewsVersion.value++; });   // 新闻池重建后刷新回退源
+    const indNewsThs = new Map();        // code -> { items, ts, failed }
+    const indNewsThsBusy = new Set();
+    const IND_NEWS_TTL = 5 * 60 * 1000;
+    const IND_NEWS_LIMIT = 2;
+
+    async function indNewsLoad(code, force) {
+      const c = pureCode(code);
+      if (!/^\d{6}$/.test(c) || indNewsThsBusy.has(c)) return;
+      const cached = indNewsThs.get(c);
+      if (!force && cached && (Date.now() - cached.ts) < IND_NEWS_TTL) return;
+      indNewsThsBusy.add(c);
+      try {
+        const items = await StockAPI.fetchThsStockNews(c, IND_NEWS_LIMIT + 2);
+        indNewsThs.set(c, { items: items || [], ts: Date.now(), failed: !(items && items.length) });
+      } catch (e) {
+        indNewsThs.set(c, { items: cached ? cached.items : [], ts: Date.now(), failed: true });
+      } finally {
+        indNewsThsBusy.delete(c);
+        indNewsVersion.value++;
+      }
+    }
+    function indNewsSchedule(force) {
+      const codes = [];
+      (indGroups.value || []).forEach(g => (g.items || []).forEach(p => {
+        const c = pureCode(p && p.code);
+        if (/^\d{6}$/.test(c) && codes.indexOf(c) < 0) codes.push(c);
+      }));
+      let i = 0;
+      const worker = async () => { while (i < codes.length) { await indNewsLoad(codes[i++], !!force); } };
+      for (let k = 0; k < Math.min(3, codes.length); k++) worker();
+    }
+    watch([indGroups, quantTab], () => {
+      if (quantTab.value === 'invest') nextTick(() => indNewsSchedule(false));
+    }, { immediate: true, flush: 'post' });
+
     const indNewsByCode = computed(() => {
       // 依赖响应式源：新闻加载/刷新后重算（_inflNewsFlat 本身是非响应式变量）
       void indNewsVersion.value;
@@ -19037,23 +19072,36 @@ const app = createApp({
       return map;
     });
     function indNewsHtml(p) {
+      void indNewsVersion.value;   // 同花顺异步加载完成后触发本列重渲染
       const code = pureCode(p && p.code);
-      const list = (indNewsByCode.value.get(code) || []).slice(0, 2);
-      if (!list.length) return '<span class="ind-news-na">暂无最新消息</span>';
       const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-      return list.map(it => {
+      const render = (it, linked) => {
         const t = esc(String(it.time || '').slice(5, 16));
-        const src = esc(String(it.src || '').slice(0, 8));
-        const full = esc(it.text);
-        const short = esc(it.text.slice(0, 42));
-        return '<div class="ind-news-item" title="' + full + '">'
-          + (t ? '<span class="ind-news-time">' + t + '</span>' : '')
-          + '<span class="ind-news-text">' + short + (it.text.length > 42 ? '…' : '') + '</span>'
-          + (src ? '<span class="ind-news-src">' + src + '</span>' : '')
-          + '</div>';
-      }).join('');
+        const src = esc(String(it.src || '同花顺').slice(0, 8));
+        const title = esc(String(it.text || ''));
+        const tip = [String(it.time || '').slice(0, 16), String(it.src || ''), String(it.text || '')].filter(Boolean).join(' · ');
+        const body = (t ? '<span class="ind-news-time">' + t + '</span>' : '')
+          + (linked && it.url
+              ? '<a class="ind-news-link" href="' + esc(it.url) + '" target="_blank" rel="noopener">' + title + '</a>'
+              : '<span class="ind-news-text">' + title + '</span>')
+          + (src ? '<span class="ind-news-src">' + src + '</span>' : '');
+        return '<div class="ind-news-item" title="' + esc(tip) + '">' + body + '</div>';
+      };
+      const ths = ((indNewsThs.get(code) || {}).items || []).slice(0, IND_NEWS_LIMIT);
+      if (ths.length) return ths.map(it => render(it, true)).join('');
+      if (/^\d{6}$/.test(code) && !indNewsThs.has(code)) {
+        return '<span class="ind-news-na">正在获取同花顺最新消息…</span>';
+      }
+      const local = (indNewsByCode.value.get(code) || []).slice(0, IND_NEWS_LIMIT);
+      if (local.length) return local.map(it => render(it, false)).join('');
+      return '<span class="ind-news-na">同花顺暂无该公司资讯</span>';
     }
-    function indNewsRefresh() { indNewsVersion.value++; showToast('已重新读取最新消息', 'info'); }
+    function indNewsRefresh() {
+      indNewsThs.clear();
+      indNewsVersion.value++;
+      indNewsSchedule(true);
+      showToast('正在从同花顺重新获取最新产业消息…', 'info');
+    }
 
     const quantForm = reactive({ post: blankQuantForm(), intraday: blankQuantForm() });
     const quantOrderOpen = ref(false);
