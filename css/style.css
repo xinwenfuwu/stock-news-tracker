@@ -4672,6 +4672,9 @@ body.guest-mode #app { display: none; }
 .ind-table .ind-dday { display: block; font-size: 11px; color: var(--muted); margin-top: 2px; white-space: nowrap; }
 .ind-table .ind-dday.soon { color: var(--up); font-weight: 600; }
 .ind-table .ind-code { display: block; font-size: 11px; color: var(--muted); margin-top: 2px; }
+/* 20261130a：产业投资表「上市公司」名称/代码可点击 → 导航栏「板块成分」页个股明细 */
+.ind-stock-link { cursor: pointer; }
+.ind-table .ind-stock-link:hover { color: var(--primary); text-decoration: underline; }
 .ind-proj { display: block; font-size: 12px; }
 .ind-prov {
   display: inline-block; margin-top: 3px; padding: 0 5px; font-size: 11px;

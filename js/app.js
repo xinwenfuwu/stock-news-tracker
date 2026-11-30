@@ -15610,6 +15610,22 @@ const app = createApp({
       }
     }
 
+    /**
+     * 20261130a：产业投资表点击「上市公司」（名称 / 代码）→ 导航栏「板块成分」页展示该股详尽信息。
+     * 复用已有的 openHotStock 单股明细链路：同一套指标列 + 同一轮行情/财务字段补全，
+     * 不改变任何已冻结的打分、筛选、预测规则；仅做页面跳转与个股载入。
+     */
+    async function openIndStock(p) {
+      if (!p) return;
+      const code = pureCode(p.code);
+      if (!code) {
+        showToast('该产业投资项目未填写有效股票代码，无法查看个股明细', 'error');
+        return;
+      }
+      goPage('filter');
+      await openHotStock({ code: code, name: p.name || '' });
+    }
+
     // 初始化时若有缓存的热门数据则恢复
     if (D.hotBoards && D.hotBoards.length) hotBoards.value = D.hotBoards;
     if (D.hotStocks && D.hotStocks.length) hotStocks.value = D.hotStocks;
@@ -19825,6 +19841,7 @@ const app = createApp({
       indDockBar, indDockInnerW, onIndDockScroll, onIndTableScroll, indRecalcDock,
       // 20261129a：产业投资表周K线图列（模板 v-html 使用）
       indWkHtml, indWkCode, indWkSchedule,
+      openIndStock,  // 20261130a：点击产业投资表的股票 → 「板块成分」页展示该股详尽信息
       indForm, openIndForm, closeIndForm, saveIndRow, delIndRow, resetIndSeed, indExportCsv,
       indSearching, indSearchErr, indSearchResults, indSearchPicked, indSearchQuery,
       indNetSearch, indAddSearchResults, indAddOne, indVerifyCandidate,
