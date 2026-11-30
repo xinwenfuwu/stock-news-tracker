@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-11-30 05:40",
+  "generatedAt": "2026-11-30 23:11",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 2,
-  "autoCount": 4,
+  "sourceCount": 4,
+  "autoCount": 7,
   "events": [
     {
-      "id": "ap1aoh3wg",
-      "title": "特朗普：英伟达CEO黄仁勋将推出新芯片",
-      "tag": "人物/黄仁勋",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-11-30 05:35",
-      "datetime": "2026-11-30 05:35",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2547561",
-      "summary": "美国总统特朗普称，英伟达CEO黄仁勋将推出新芯片。",
+      "id": "apcyhr2l",
+      "title": "英国政府称，英国首相伯纳姆将在未来几天与OpenAI首席执行官奥特曼交谈。伯纳姆周六与Anthropic首席执行官及DeepMind董事长进行了交谈。",
+      "tag": "人物/奥尔特曼",
+      "region": "欧洲",
+      "concept": "ai",
+      "time": "2026-11-30 23:10",
+      "datetime": "2026-11-30 23:10",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapuez3192681.d.html",
+      "summary": "英国政府称，英国首相伯纳姆将在未来几天与OpenAI首席执行官奥特曼交谈。伯纳姆周六与Anthropic首席执行官及DeepMind董事长进行了交谈。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -36,21 +36,21 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
-      "momentum": 36,
+      "heat": 87,
+      "momentum": 96,
       "_auto": true
     },
     {
-      "id": "ap1r5v9tt",
-      "title": "下周资本市场大事提醒：两融新规落地在即；黄仁勋将出席参议院听证会；迈威尔科技、赛富时等将发布财报",
-      "tag": "人物/黄仁勋",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-11-29 21:36",
-      "datetime": "2026-11-29 21:36",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2547513",
-      "summary": "【下周资本市场大事提醒：两融新规落地在即；黄仁勋将出席参议院听证会；迈威尔科技、赛富时等将发布财报】 1、融资保证金比例调整自11月30日起正式实施，沪深北交易所将投资者融资买入证券的最低保证金比例由100%下调至80%，同时将存量合约纳入调整范围。 2、黄仁勋将于12月3日出席美国国会参议院听证会。 3、经济数据方面，中国11月官方制造业PMI，德国、意大利11月CPI将于…",
+      "id": "apdjph0m",
+      "title": "欧洲央行行长拉加德：传导保护工具并非旨在处理任何单一成员国的根本性问题。",
+      "tag": "人物/拉加德",
+      "region": "中国",
+      "concept": "bank",
+      "time": "2026-11-30 23:06",
+      "datetime": "2026-11-30 23:06",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapufa9967386.d.html",
+      "summary": "欧洲央行行长拉加德：传导保护工具并非旨在处理任何单一成员国的根本性问题。",
       "relatedStocks": [
         "美股科技",
         "黄金"
@@ -69,21 +69,90 @@
       "bearIndustries": [
         "高杠杆地产"
       ],
-      "heat": 24,
-      "momentum": 18,
+      "heat": 51,
+      "momentum": 66,
       "_auto": true
     },
     {
-      "id": "ap6p1a5r",
-      "title": "SpaceX回应《华盛顿邮报》关于“伊朗部队使用星链”的报道：极其失实。",
+      "id": "ap1f69u7j",
+      "title": "欧洲央行行长拉加德表示，通胀风险上行，经济增长风险下行。采取审慎的政策方针仍然是恰当的。",
+      "tag": "人物/拉加德",
+      "region": "中国",
+      "concept": "bank",
+      "time": "2026-11-30 22:35",
+      "datetime": "2026-11-30 22:35",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2548773",
+      "summary": "欧洲央行行长拉加德表示，通胀风险上行，经济增长风险下行。采取审慎的政策方针仍然是恰当的。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 38,
+      "momentum": 41,
+      "_auto": true
+    },
+    {
+      "id": "apduj1bz",
+      "title": "开盘：特斯拉和Anthropic领涨纳指，美股延续上周科技股反弹势头",
       "tag": "人物/马斯克",
       "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-11-30 22:33",
+      "datetime": "2026-11-30 22:33",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapufa9943003.shtml",
+      "summary": "继上周美股强劲上涨后，随着科技股继续收复部分失地，美国股市周一走高。 纳斯达克综合指数上涨0.7%，标普500指数上涨0.5%，道琼斯工业平均指数上涨237点，涨幅0.5%。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 69,
+      "momentum": 51,
+      "_auto": true
+    },
+    {
+      "id": "apa5xc8v",
+      "title": "美国众议院外交事务委员会主席马斯特：黄仁勋可能在商务部内部获得了支持。",
+      "tag": "人物/黄仁勋",
+      "region": "美国",
       "concept": "usMacro",
-      "time": "2026-11-30 01:00",
-      "datetime": "2026-11-30 01:00",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2547543",
-      "summary": "SpaceX回应《华盛顿邮报》关于“伊朗部队使用星链”的报道：极其失实。",
+      "time": "2026-11-30 22:43",
+      "datetime": "2026-11-30 22:43",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapufa9951909.d.html",
+      "summary": "美国众议院外交事务委员会主席马斯特：黄仁勋可能在商务部内部获得了支持。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -99,35 +168,75 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 24,
+      "heat": 33,
+      "momentum": 46,
+      "_auto": true
+    },
+    {
+      "id": "apklcdmz",
+      "title": "前OpenAI研究员阿申布伦纳：海力士将是强化学习时代的英伟达",
+      "tag": "人物/奥尔特曼",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-11-30 14:37",
+      "datetime": "2026-11-30 14:37",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkanwzp0090888.shtml",
+      "summary": "因预判人工智能高速发展而被誉为“AI先知”的利奥波德・阿申布伦纳，将SK海力士称作“强化学习时代的英伟达”。这一说法暗含一层判断：随着AI快速演进...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
       "momentum": 18,
       "_auto": true
     },
     {
-      "id": "apqvsh9f",
-      "title": "内塔尼亚胡与埃森科特面谈后 利库德集团与正直党发表联合声明",
-      "tag": "人物/内塔尼亚胡",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-11-29 20:49",
-      "datetime": "2026-11-29 20:49",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2547506",
-      "summary": "【内塔尼亚胡与埃森科特面谈后 利库德集团与正直党发表联合声明】财联社11月29日电，以色列看守政府总理内塔尼亚胡与获以总统授权组阁的正直党领导人埃森科特在特拉维夫举行会面。会后，内塔尼亚胡领导的利库德集团和正直党发表联合声明称，此次会谈以安全简报开场，随后转入关于组建跨阵营大联合政府的讨论。会谈在务实氛围中进行，双方均努力弥合彼此间存在的巨大分歧。声明未再披露其他内容。有消息…",
+      "id": "ap189zund",
+      "title": "白宫内部分歧加剧：以色列或单方面打击伊朗，特朗普政府对此深感担忧",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-11-30 18:10",
+      "datetime": "2026-11-30 18:10",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapirf3221995.shtml",
+      "summary": "11月30日，据知情人士透露，特朗普政府部分高级官员越来越担忧以色列可能在未来数周内单方面对伊朗发动军事打击，尤其是在以色列总理内塔尼亚胡面临选后执政危机之际。",
       "relatedStocks": [
-        "宽基指数"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "周期股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "公用事业"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
+        "航空",
+        "旅游"
       ],
       "heat": 24,
       "momentum": 18,
