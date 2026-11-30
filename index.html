@@ -10,12 +10,12 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <title>股市信息分析系统</title>
-  <link rel="stylesheet" href="css/style.css?v=20261130c">
+  <link rel="stylesheet" href="css/style.css?v=20261130d">
   <!-- Vue 3 全局构建版（v3.4.21 · 自托管）
        原先走 unpkg.com CDN：国内网络对 unpkg 的连通性不稳定，一旦该请求长时间挂起，
        <head> 里的阻塞脚本会让整页停在白屏、后续 auth-boot.js 根本不会执行。
        改为同源托管后，启动链路不再依赖任何第三方 CDN。 -->
-  <script src="js/vue.global.prod.js?v=20261130c"></script>
+  <script src="js/vue.global.prod.js?v=20261130d"></script>
 </head>
 <body class="auth-locked">
   <!-- ===== 登录关卡：登录通过前业务脚本不会被加载 ===== -->
@@ -101,7 +101,7 @@
         <input class="auth-input" type="text" id="auth-renew-user" placeholder="用户名（你注册时用的）" maxlength="20" autocomplete="off">
         <div class="auth-renew-plans" id="auth-renew-plans"></div>
         <div class="auth-renew-qr" id="auth-renew-qr">
-          <div class="auth-renew-qrbox"><img id="auth-renew-wx" src="assets/wechat-pay-qr.jpg?v=20261130c" alt="微信支付收款码"><span>微信支付（扫码支付）</span></div>
+          <div class="auth-renew-qrbox"><img id="auth-renew-wx" src="assets/wechat-pay-qr.jpg?v=20261130d" alt="微信支付收款码"><span>微信支付（扫码支付）</span></div>
           <div class="muted small" style="margin-top:6px;color:#c2410c;font-weight:600">支付时请添加会员备注，付款成功截图保存</div>
         </div>
         <input class="auth-input" type="text" id="auth-renew-amount" inputmode="decimal" placeholder="支付金额（必填，如 1000）" autocomplete="off">
@@ -1629,7 +1629,7 @@
                   <div class="qr-row">
                     <div class="qr-box">
                       <div class="qr-cap">推荐使用微信支付</div>
-                      <img src="assets/wechat-pay-qr.jpg?v=20261130c" alt="微信支付收款码" class="qr-pay-img">
+                      <img src="assets/wechat-pay-qr.jpg?v=20261130d" alt="微信支付收款码" class="qr-pay-img">
                       <div class="qr-cap" style="margin-top:6px;color:#c2410c;font-weight:600">支付时请添加会员备注，付款成功截图保存</div>
                       <div class="qr-cap muted small">火柴盒网络服务</div>
                     </div>
@@ -3353,7 +3353,7 @@
               <div class="ind-two-col">
               <div class="ind-left">
               <!-- 按月分组的进度表 -->
-              <p class="ind-scroll-hint muted small">表格列较多，窗口较窄时可在表格区域内左右滑动，查看右侧「最新消息 / 进度 / 确定性 / 操作 / 上市公司 / 项目 / 投资主体」列 ↔</p>
+              <p class="ind-scroll-hint muted small">表格列较多，窗口较窄时可在表格区域内左右滑动，查看右侧「周K线图 / 最新消息 / 进度 / 确定性 / 操作 / 项目 / 投资主体」列 ↔</p>
               <div v-for="g in indGroups" :key="g.key" class="ind-month-group">
                 <div class="ind-month-head">
                   <span class="ind-month-name">{{ g.label }}</span>
@@ -3364,6 +3364,8 @@
                     <thead>
                       <tr>
                         <th>节点日期</th>
+                        <!-- 20261130d：上市公司列移到「节点日期」右侧 -->
+                        <th>上市公司</th>
                         <th>周K线图</th>
                         <!-- 20261130c：周K线图右侧「最新消息」= 同花顺 F10 个股资讯，按股票代码直取最新 2 条 -->
                         <th title="同花顺 F10 个股资讯：按股票代码直取该上市公司最新 2 条真实消息（时间 + 标题 + 来源），点击标题打开原文；接口不可用时回退应用内新闻池">最新消息</th>
@@ -3375,8 +3377,6 @@
                         <th>进度</th>
                         <th>确定性</th>
                         <th>操作</th>
-                        <!-- 20261130b：上市公司列移到「项目」左侧 -->
-                        <th>上市公司</th>
                         <th>项目</th>
                         <th>投资主体</th>
                       </tr>
@@ -3387,6 +3387,11 @@
                           <b class="ind-date">{{ p.next }}</b>
                           <span class="ind-dday" :class="{ soon: indDays(p.next) >= 0 && indDays(p.next) <= 30 }">{{ indDayText(p.next) }}</span>
                           <span class="ind-warn-tag" v-if="indWarnLevel(p)" :class="'w-' + indWarnLevel(p)">{{ indWarnText(p) }}</span>
+                        </td>
+                        <!-- 20261130d：上市公司列移到「节点日期」右侧；名称/代码点击跳转板块成分明细的链路不变 -->
+                        <td data-label="上市公司" class="ind-stock-cell">
+                          <b class="ind-stock-link" :title="'点击在「板块成分」查看 ' + p.name + ' 的详尽信息'" @click.stop="openIndStock(p)">{{ p.name }}</b>
+                          <span class="ind-code ind-stock-link" :title="'点击查看 ' + (p.name || p.code) + ' 的详尽信息'" @click.stop="openIndStock(p)">{{ p.code }}</span>
                         </td>
                         <!-- 20261129a：迷你周K线图（红涨绿跌，近26周） -->
                         <td data-label="周K线图" class="ind-wk-cell"><span class="ind-wk" v-html="indWkHtml(p)"></span></td>
@@ -3405,11 +3410,6 @@
                         <td data-label="操作" class="q-ops">
                           <button type="button" class="btn btn-xs" @click="openIndForm(p)">编辑</button>
                           <button type="button" class="btn btn-xs btn-danger" @click="delIndRow(p)">删</button>
-                        </td>
-                        <!-- 20261130a：点击上市公司名称/代码 → 导航栏「板块成分」页下方展示该股详尽信息（复用单股明细链路） -->
-                        <td data-label="上市公司" class="ind-stock-cell">
-                          <b class="ind-stock-link" :title="'点击在「板块成分」查看 ' + p.name + ' 的详尽信息'" @click.stop="openIndStock(p)">{{ p.name }}</b>
-                          <span class="ind-code ind-stock-link" :title="'点击查看 ' + (p.name || p.code) + ' 的详尽信息'" @click.stop="openIndStock(p)">{{ p.code }}</span>
                         </td>
                         <!-- 20261129a：「项目 / 投资主体」移到最右侧 -->
                         <td data-label="项目">
@@ -6649,14 +6649,14 @@
     </transition>
   </div>
 
-  <script src="js/auth.js?v=20261130c"></script>
-  <script src="js/auth-sync.js?v=20261130c"></script>
+  <script src="js/auth.js?v=20261130d"></script>
+  <script src="js/auth-sync.js?v=20261130d"></script>
   <!-- 边缘加速默认站点（batch37 治本：Cloudflare Worker 代理东财/腾讯，缓解 JSONP 限流误报）。
        若你所在地区 workers.dev 访问慢，可在「设置 → 行情加速地址」清空即恢复纯直连。 -->
   <script>window.__SNT_ACCEL__ = 'https://sichina.dpdns.org';</script>
   <!-- 扫码支付二维码渲染库（第三方 qrcodejs，本地托管避免外链失效）。renderQr 会先检测全局 QRCode 是否存在。 -->
-  <script src="assets/qrcode.min.js?v=20261130c"></script>
-  <script src="js/auth-boot.js?v=20261130c"></script>
+  <script src="assets/qrcode.min.js?v=20261130d"></script>
+  <script src="js/auth-boot.js?v=20261130d"></script>
   <!-- store / stock-api / hot-topics / app 由 auth-boot.js 在登录通过后动态装载，
        未登录时它们不会被下载，业务数据也不会进入内存 -->
 </body>
