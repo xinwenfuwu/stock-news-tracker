@@ -1418,6 +1418,27 @@ const app = createApp({
       return { pbRatio: pRatio, pkRatio: kRatio, pyRatio: py, pk2Ratio: pk2, phRatio: ph, prRatio, prrRatio, ph2Ratio: ph2, pkHbRatio: pkHb };
     }
 
+    /**
+     * 20261130e：实时行情兜底——腾讯行情失败时用东财 ulist 补齐 现价 / 涨跌幅 / 总市值(亿)。
+     * 只补缺失字段，不覆盖已有值；「板块成分股」与「选股」刷新共用同一函数，保证字段口径一致。
+     * 这里只补原始字段，派生列仍统一走 sRatio / poolVal，计算逻辑完全不变。
+     */
+    async function fillQuoteFallback(list, quotes) {
+      const miss = (list || []).filter(s => s && s.code && (
+        s.todayPrice == null || s.totalMarketCap == null || s.dailyChange == null
+      ));
+      if (!miss.length) return;
+      let fb = {};
+      try { fb = await StockAPI.getFallbackQuotes(miss.map(s => s.code)); } catch (e) { return; }
+      for (const s of miss) {
+        const q = fb[String(s.code).replace(/[^0-9]/g, '')];
+        if (!q) continue;
+        if (s.todayPrice == null && q.price != null) s.todayPrice = q.price;
+        if (s.dailyChange == null && q.changePercent != null) s.dailyChange = q.changePercent;
+        if (s.totalMarketCap == null && q.totalMarketCap != null) s.totalMarketCap = q.totalMarketCap;
+      }
+    }
+
     function parseStocks(val) {
       if (Array.isArray(val)) return val;
       if (typeof val === 'string') return StockAPI.parseStockInput(val);
@@ -4763,6 +4784,8 @@ const app = createApp({
           if (q.totalMarketCap) s.totalMarketCap = q.totalMarketCap;   // 总市值(亿)
         }
       }
+      // 20261130e：腾讯行情失败时用东财 ulist 补齐现价/涨跌幅/总市值（与板块成分股刷新共用同一兜底）
+      await fillQuoteFallback(pool.stocks, quotes);
       // 重新计算平均
       recomputePoolAvg(pool);
       showToast('行情已刷新，正在获取财务/股东数据...', 'info');
@@ -16635,6 +16658,8 @@ const app = createApp({
             if (q.totalMarketCap) s.totalMarketCap = q.totalMarketCap;
           }
         }
+        // 20261130e：腾讯行情失败时用东财 ulist 补齐现价/涨跌幅/总市值（与选股板块刷新共用同一兜底）
+        await fillQuoteFallback(list, quotes);
         // 2) 补充财务/股东数据（东方财富，best-effort）
         const works = list.filter(s => s.code);
         // 并发补全：成分股数量多时串行会显著拖慢并触发限流

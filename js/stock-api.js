@@ -1405,6 +1405,58 @@ const StockAPI = {
     return r[code] || null;
   },
 
+  /**
+   * 20261130e：实时行情备用源。腾讯 qt.gtimg.cn 失败时（浏览器侧常见），
+   * 用东财 push2 ulist.np/get（_eastFetch 自带 JSONP 兜底）补齐现价/涨跌幅/总市值。
+   * 归一成 getQuotes 同款结构：key=6 位代码，price=元，changePercent=%，totalMarketCap=亿元。
+   * 只补数据，不改变任何计算口径。
+   * @param {string[]} codes 6 位股票代码
+   * @returns {Promise<Object>} { '300122': { price, changePercent, totalMarketCap } }
+   */
+  async getFallbackQuotes(codes) {
+    const list = (codes || []).map(c => String(c || '').replace(/[^0-9]/g, '')).filter(c => /^\d{6}$/.test(c));
+    if (!list.length) return {};
+    // 东财 push2 会间歇性限流：最多 3 次，任一次拿到数据即止，避免一次抖动导致整列字段为空
+    let raw = {};
+    for (let attempt = 0; attempt < 3; attempt++) {
+      try { raw = await this._batchQuote(list); } catch (e) { raw = {}; }
+      if (raw && Object.keys(raw).length) break;
+      if (attempt < 2) await new Promise(r => setTimeout(r, 900 * (attempt + 1)));
+    }
+    const out = {};
+    for (const c of list) {
+      const v = raw['0.' + c] || raw['1.' + c] || raw[c];
+      if (!v) continue;
+      const rec = {};
+      if (v.price != null && !isNaN(v.price)) rec.price = +v.price;
+      if (v.changePercent != null && !isNaN(v.changePercent)) rec.changePercent = +v.changePercent;
+      if (v.marketCap != null && !isNaN(v.marketCap)) rec.totalMarketCap = +(v.marketCap / 1e8).toFixed(2);
+      if (Object.keys(rec).length) out[c] = rec;
+    }
+    // ② 批量节点没覆盖到的：走 push2his 单只行情节点（实测该节点比 push2 主节点稳定），
+    //    fltt=2 下 f43=现价、f170=涨跌幅(%)、f116=总市值(元)。并发 4，避免请求风暴。
+    const miss = list.filter(c => !out[c]);
+    for (let i = 0; i < miss.length; i += 4) {
+      await Promise.all(miss.slice(i, i + 4).map(async (c) => {
+        try {
+          const secid = (/^[69]/.test(c) ? '1.' : '0.') + c;
+          const url = 'https://push2his.eastmoney.com/api/qt/stock/get?fltt=2&invt=2&secid=' + secid
+            + '&fields=f43,f57,f58,f116,f170';
+          // 多节点轮询（push2 / push2delay / push2his）+ JSONP 兜底，避免单节点限流
+          const j = await this._eastFetch(url);
+          const d = j && j.data;
+          if (!d) return;
+          const rec = {};
+          if (d.f43 != null && !isNaN(+d.f43)) rec.price = +d.f43;
+          if (d.f170 != null && !isNaN(+d.f170)) rec.changePercent = +d.f170;
+          if (d.f116 != null && !isNaN(+d.f116)) rec.totalMarketCap = +(+d.f116 / 1e8).toFixed(2);
+          if (Object.keys(rec).length) out[c] = rec;
+        } catch (e) { /* 单只失败不影响其它股票 */ }
+      }));
+    }
+    return out;
+  },
+
   _parseQuotes(text) {
     const result = {};
     // 匹配 v_sh600519="..."; 多组
