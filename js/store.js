@@ -54,6 +54,9 @@ const Store = {
       hfeiIterReports: {},
       hfeiIterSettings: { auto: true, lastRunDate: '' },
       favorites: [],          // 收藏股票：[{code, name, favDate, note}]
+      // 20261201a：新闻收藏（「新闻追踪 → 每日快讯 → 收藏」板块）
+      //   [{id, key, newsDate, concept, dim, text, url, time, note, favDate}]
+      newsFavorites: [],
       catMeta: {},             // 子类标注：{ "概念归类::人工智能": { color:'#ff0000', note:'重点' }, ... }（概念/行业归类行右侧颜色与备注）
       holdings: {},            // 用户持仓：{ [username]: [{id, code, name, entryDate, entryPrice, currentPrice, shares, direction, fee, note, createdAt, updatedAt}] }
       tradeLogic: {},          // 交易逻辑记录表：{ [username]: [{id, date(锁定), marketEnv:[], goodSectors:[], goodStocks:[], turnEnv:[], turnSectors:[], turnStocks:[], createdAt, updatedAt}] }
@@ -244,6 +247,7 @@ const Store = {
     if (!this.data.stockPools) this.data.stockPools = [];
     if (!this.data.sectorPools) this.data.sectorPools = [];
     if (!this.data.favorites) this.data.favorites = [];
+    if (!Array.isArray(this.data.newsFavorites)) this.data.newsFavorites = [];
     if (!this.data.news) this.data.news = [];
     if (!this.data.financePush || typeof this.data.financePush !== 'object') {
       this.data.financePush = { url: '', locked: false };
@@ -491,6 +495,31 @@ const Store = {
     const f = this.data.favorites.find(f => f.id === id);
     if (f) { f.note = note; return true; }
     return false;
+  },
+
+  // ===== 新闻收藏（20261201a：每日快讯 → 收藏板块） =====
+  /** 按新闻唯一键判断是否已收藏 */
+  isNewsFavorite(key) {
+    return this.data.newsFavorites.some(f => f.key === key);
+  },
+  addNewsFavorite(fav) {
+    if (!fav || !fav.key) return false;
+    if (this.data.newsFavorites.some(f => f.key === fav.key)) return false;
+    fav.id = this.uid('nfav');
+    if (!fav.favDate) fav.favDate = this.today();
+    this.data.newsFavorites.push(fav);
+    return true;
+  },
+  removeNewsFavorite(id) {
+    const i = this.data.newsFavorites.findIndex(f => f.id === id);
+    if (i >= 0) { this.data.newsFavorites.splice(i, 1); return true; }
+    return false;
+  },
+  updateNewsFavorite(id, patch) {
+    const f = this.data.newsFavorites.find(x => x.id === id);
+    if (!f) return false;
+    Object.assign(f, patch || {});
+    return true;
   },
 
   // ===== 用户持仓（按用户名隔离，各自只看各自） =====

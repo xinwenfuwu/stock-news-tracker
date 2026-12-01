@@ -9482,6 +9482,199 @@ const app = createApp({
       return dir * n;
     }
 
+    /* ===================== 20261201a：新闻收藏（每日快讯 ⇄ 收藏 Tab） =====================
+     * 每条新闻右侧 ☆ 收藏，收藏记录进 D.newsFavorites（Store 自动落盘 + Gist 同步）。
+     * 收藏板块按新闻日期分组，列：新闻日期 / 概念板块（该新闻涉及到的利好概念）/
+     * 概念日K图（东财板块日K自动匹配，红涨绿跌）/ 新闻后续（该概念真实最近新闻）/ 编辑删除。
+     * 仅展示与管理，不参与任何筛选/打分/预测，不触碰任何已冻结规则。 */
+    const briefMainTab = ref('brief');
+    function setBriefMainTab(t) {
+      briefMainTab.value = (t === 'fav') ? 'fav' : 'brief';
+      if (briefMainTab.value === 'fav') nextTick(() => nfSchedule(false));
+    }
+    const newsFavs = computed(() => D.newsFavorites || []);
+    const newsFavGroups = computed(() => {
+      const groups = new Map();
+      (newsFavs.value || []).forEach(f => {
+        const d = String(f.newsDate || '').slice(0, 10) || '未注明日期';
+        if (!groups.has(d)) groups.set(d, []);
+        groups.get(d).push(f);
+      });
+      return Array.from(groups, ([key, items]) => ({
+        key, label: key,
+        items: items.slice().sort((a, b) => String(b.newsDate || '').localeCompare(String(a.newsDate || '')))
+      })).sort((a, b) => String(b.key).localeCompare(String(a.key)));
+    });
+    const nfVersion = ref(0);
+    const nfLoading = ref(false);
+    function _nfNewsKey(n) {
+      const t = String((n && (n.text || n.content)) || '').trim();
+      const tm = String((n && n.time) || '');
+      return (tm + '|' + t).slice(0, 300);
+    }
+    function isNewsFav(n) {
+      if (!n) return false;
+      const k = _nfNewsKey(n);
+      return (D.newsFavorites || []).some(f => f.key === k);
+    }
+    function toggleNewsFav(n, cat) {
+      if (!n) return;
+      const k = _nfNewsKey(n);
+      const exist = (D.newsFavorites || []).find(f => f.key === k);
+      if (exist) {
+        Store.removeNewsFavorite(exist.id);
+        nfVersion.value++;
+        showToast('已取消收藏该新闻', 'info');
+        return;
+      }
+      const ck = String((cat && cat.key) || '');
+      const dim = ck.indexOf('theme') === 0 ? '题材' : (ck.indexOf('industry') === 0 ? '行业' : '概念');
+      const fav = {
+        key: k,
+        newsDate: String(n.time || ''),
+        concept: (cat && cat.name) || '',
+        dim: dim,
+        text: String(n.text || '').trim(),
+        url: n.url || '',
+        note: ''
+      };
+      const ok = Store.addNewsFavorite(fav);
+      nfVersion.value++;
+      showToast(ok ? ('已收藏到「收藏」板块：' + (fav.concept || '未填概念')) : '该新闻已收藏', ok ? 'success' : 'info');
+    }
+
+    // 概念日K图：按概念名自动匹配东财板块 → 近 30 日日K，红涨绿跌；3 并发 + 缓存
+    const nfKCache = new Map();
+    const nfKBusy = new Set();
+    async function nfKLoad(concept, force) {
+      const name = String(concept || '').trim();
+      if (!name || nfKBusy.has(name)) return;
+      if (!force && nfKCache.has(name)) return;
+      nfKBusy.add(name);
+      try {
+        const bk = await resolveCatBoardCode({ name: name });
+        const bars = bk ? await fetchBoardKline(bk, 30).catch(() => []) : [];
+        nfKCache.set(name, bars || []);
+      } catch (e) { nfKCache.set(name, []); }
+      finally { nfKBusy.delete(name); nfVersion.value++; }
+    }
+    function nfSchedule(force) {
+      const names = [];
+      (newsFavs.value || []).forEach(f => {
+        const n = String(f.concept || '').trim();
+        if (n && names.indexOf(n) < 0) names.push(n);
+      });
+      let i = 0;
+      const worker = async () => { while (i < names.length) { await nfKLoad(names[i++], !!force); } };
+      for (let k = 0; k < Math.min(3, names.length); k++) worker();
+    }
+    function nfDayKHtml(f) {
+      void nfVersion.value;
+      const bars = nfKCache.get(String((f && f.concept) || '').trim()) || [];
+      if (!bars.length) return '<span class="ind-wk-na">' + (nfLoading.value ? '⏳' : '暂无日K') + '</span>';
+      const W = 92, H = 26, PAD = 2;
+      let lo = Infinity, hi = -Infinity;
+      bars.forEach(b => {
+        const l = Number(b.low), h = Number(b.high);
+        if (isFinite(l) && l < lo) lo = l;
+        if (isFinite(h) && h > hi) hi = h;
+      });
+      if (!isFinite(lo) || !isFinite(hi)) return '<span class="ind-wk-na">暂无日K</span>';
+      if (hi === lo) hi = lo + 1;
+      const y = v => PAD + (hi - Number(v)) / (hi - lo) * (H - PAD * 2);
+      const step = (W - PAD * 2) / bars.length;
+      const bw = Math.max(1.2, Math.min(2.6, step - 0.6));
+      let s = '<svg viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H + '" preserveAspectRatio="none">';
+      bars.forEach((b, i) => {
+        const x = PAD + i * step + step / 2;
+        const col = Number(b.close) >= Number(b.open) ? '#ef4444' : '#16a34a';
+        s += '<line x1="' + x.toFixed(1) + '" y1="' + y(b.high).toFixed(1) + '" x2="' + x.toFixed(1) + '" y2="' + y(b.low).toFixed(1) + '" stroke="' + col + '" stroke-width="0.8"/>';
+        const yo = y(b.open), yc = y(b.close);
+        s += '<rect x="' + (x - bw / 2).toFixed(1) + '" y="' + Math.min(yo, yc).toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + Math.max(1, Math.abs(yc - yo)).toFixed(1) + '" fill="' + col + '"/>';
+      });
+      s += '</svg>';
+      const first = bars[0], last = bars[bars.length - 1];
+      const pct = (first && Number(first.close)) ? (Number(last.close) - Number(first.close)) / Number(first.close) * 100 : 0;
+      return '<span class="ind-wk-chart" title="概念日K（近' + bars.length + '日）· 区间 ' + (pct >= 0 ? '+' : '') + pct.toFixed(2) + '%">' + s + '</span>';
+    }
+
+    // 新闻后续：该概念在本应用真实新闻池中的最近 2 条（归类明细优先，用户新闻池兜底）
+    function nfFollowHtml(f) {
+      void nfVersion.value;
+      const name = String((f && f.concept) || '').trim();
+      if (!name) return '<span class="bfav-none">暂无后续新闻</span>';
+      let news = [];
+      const lists = [briefConceptStats.value, briefIndustryStats.value, briefThemeStats.value];
+      for (let i = 0; i < lists.length; i++) {
+        const hit = (lists[i] || []).find(c => String(c.name || '') === name);
+        if (hit && (hit.news || []).length) { news = hit.news.slice(); break; }
+      }
+      if (!news.length) {
+        news = (D.news || []).filter(x => String(x.content || x.text || '').indexOf(name) >= 0)
+          .map(x => ({ time: x.time || x.date || '', text: x.content || x.text || '', url: x.url || '' }));
+      }
+      news = news.slice().sort((a, b) => String(b.time || '').localeCompare(String(a.time || ''))).slice(0, 2);
+      if (!news.length) return '<span class="bfav-none">暂无后续新闻</span>';
+      const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+      return news.map(it => {
+        const t = esc(String(it.time || '').slice(5, 16));
+        const full = String(it.text || '').trim();
+        const short = esc(full.slice(0, 46));
+        const url = /^https?:\/\//.test(String(it.url || '')) ? esc(it.url) : '';
+        const body = url ? '<a href="' + url + '" target="_blank" rel="noopener" title="' + esc(full) + '">' + short + (full.length > 46 ? '…' : '') + '</a>' : '<span title="' + esc(full) + '">' + short + (full.length > 46 ? '…' : '') + '</span>';
+        return '<div class="bfav-follow-item">' + (t ? '<span class="ind-news-time">' + t + '</span>' : '') + body + '</div>';
+      }).join('');
+    }
+    async function newsFavRefresh() {
+      nfLoading.value = true;
+      try { await Promise.all((newsFavs.value || []).map(f => nfKLoad(f.concept, true))); }
+      finally { nfLoading.value = false; nfVersion.value++; showToast('已刷新概念日K与新闻后续', 'info'); }
+    }
+
+    // 编辑 / 删除 / 手动添加
+    const nfFormOpen = ref(false);
+    const nfFormId = ref('');
+    const nfForm = reactive({ newsDate: '', concept: '', dim: '', text: '', url: '', note: '' });
+    function openNewsFavForm(f) {
+      nfFormId.value = f ? f.id : '';
+      nfForm.newsDate = f ? (f.newsDate || '') : '';
+      nfForm.concept = f ? (f.concept || '') : '';
+      nfForm.dim = f ? (f.dim || '') : '';
+      nfForm.text = f ? (f.text || '') : '';
+      nfForm.url = f ? (f.url || '') : '';
+      nfForm.note = f ? (f.note || '') : '';
+      nfFormOpen.value = true;
+    }
+    function saveNewsFavForm() {
+      const concept = String(nfForm.concept || '').trim();
+      if (!concept) { showToast('请填写概念板块', 'info'); return; }
+      const patch = {
+        newsDate: String(nfForm.newsDate || '').trim(),
+        concept: concept, dim: nfForm.dim || '',
+        text: String(nfForm.text || '').trim(), url: String(nfForm.url || '').trim(),
+        note: String(nfForm.note || '').trim()
+      };
+      if (nfFormId.value) {
+        Store.updateNewsFavorite(nfFormId.value, patch);
+        showToast('已保存修改', 'success');
+      } else {
+        const key = 'manual|' + Date.now() + '|' + concept + '|' + patch.newsDate;
+        Store.addNewsFavorite(Object.assign({ key: key, favDate: Store.today() }, patch));
+        showToast('已添加概念收藏', 'success');
+      }
+      nfFormOpen.value = false;
+      nfVersion.value++;
+      nfSchedule(true);
+    }
+    function delNewsFav(f) {
+      if (!f) return;
+      if (!confirm('确认删除这条新闻收藏？')) return;
+      Store.removeNewsFavorite(f.id);
+      nfVersion.value++;
+      showToast('已删除收藏', 'info');
+    }
+    watch(briefMainTab, t => { if (t === 'fav') nextTick(() => nfSchedule(false)); });
+
     // 天：板块连涨/连跌（按 mode 维度批量，concurrency 受控）
     async function computeBoardStreaksFor(mode, cats) {
       await runWithConcurrency(cats, 3, async (c) => {
@@ -19934,6 +20127,10 @@ const app = createApp({
       // batch73：「上次」对比周期（「昨」排名窗口）状态
       briefPrevWinStart, briefPrevWinEnd, lastBriefLoading, loadLastBriefStats,
       onBriefDateChange, toggleBriefCat, moreBriefNews, hlBrief, autoLoadBriefs, loadBriefsNow,
+      // 20261201a：新闻收藏（每日快讯 ⇄ 收藏 Tab）
+      briefMainTab, setBriefMainTab, newsFavs, newsFavGroups, isNewsFav, toggleNewsFav,
+      nfDayKHtml, nfFollowHtml, newsFavRefresh, nfLoading,
+      nfFormOpen, nfFormId, nfForm, openNewsFavForm, saveNewsFavForm, delNewsFav,
       htTab, htMode, htLiveNote, hotTopicDate, hotTopicDateHasData, htCatFilter, htCategories, htRangeOptions, localSnapshotDates,
       htDailyLimit, htDailyMax,
       analysisRange, analysisLoading, analysisResult, filteredHotSources,

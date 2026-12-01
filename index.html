@@ -10,12 +10,12 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <title>股市信息分析系统</title>
-  <link rel="stylesheet" href="css/style.css?v=20261130e">
+  <link rel="stylesheet" href="css/style.css?v=20261201a">
   <!-- Vue 3 全局构建版（v3.4.21 · 自托管）
        原先走 unpkg.com CDN：国内网络对 unpkg 的连通性不稳定，一旦该请求长时间挂起，
        <head> 里的阻塞脚本会让整页停在白屏、后续 auth-boot.js 根本不会执行。
        改为同源托管后，启动链路不再依赖任何第三方 CDN。 -->
-  <script src="js/vue.global.prod.js?v=20261130e"></script>
+  <script src="js/vue.global.prod.js?v=20261201a"></script>
 </head>
 <body class="auth-locked">
   <!-- ===== 登录关卡：登录通过前业务脚本不会被加载 ===== -->
@@ -101,7 +101,7 @@
         <input class="auth-input" type="text" id="auth-renew-user" placeholder="用户名（你注册时用的）" maxlength="20" autocomplete="off">
         <div class="auth-renew-plans" id="auth-renew-plans"></div>
         <div class="auth-renew-qr" id="auth-renew-qr">
-          <div class="auth-renew-qrbox"><img id="auth-renew-wx" src="assets/wechat-pay-qr.jpg?v=20261130e" alt="微信支付收款码"><span>微信支付（扫码支付）</span></div>
+          <div class="auth-renew-qrbox"><img id="auth-renew-wx" src="assets/wechat-pay-qr.jpg?v=20261201a" alt="微信支付收款码"><span>微信支付（扫码支付）</span></div>
           <div class="muted small" style="margin-top:6px;color:#c2410c;font-weight:600">支付时请添加会员备注，付款成功截图保存</div>
         </div>
         <input class="auth-input" type="text" id="auth-renew-amount" inputmode="decimal" placeholder="支付金额（必填，如 1000）" autocomplete="off">
@@ -320,10 +320,86 @@
                      placeholder="来源名称，如：今日头条" maxlength="12">
               每日快讯
             </h3>
-            <span class="muted small" v-if="briefBase.length">
+            <!-- 20261201a：收藏 Tab（与每日快讯切换）；紧跟在标题右侧红框位置 -->
+            <div class="brief-main-tabs" role="tablist" aria-label="每日快讯 / 收藏切换">
+              <button type="button" class="bmt-btn" :class="{active: briefMainTab==='brief'}" @click="setBriefMainTab('brief')"
+                      title="查看每日快讯">📰 每日快讯</button>
+              <button type="button" class="bmt-btn" :class="{active: briefMainTab==='fav'}" @click="setBriefMainTab('fav')"
+                      title="查看已收藏的新闻（每条新闻右侧 ☆ 收藏）">⭐ 收藏 <span class="bmt-count" v-if="newsFavs.length">{{ newsFavs.length }}</span></button>
+            </div>
+            <span class="muted small" v-if="briefMainTab==='brief' && briefBase.length">
               共 {{ briefBase.length }} 条<span v-if="briefSearching"> · 匹配 {{ briefFiltered.length }} 条</span>
             </span>
           </div>
+
+          <!-- 20261201a：收藏板块（与每日快讯同一面板切换） -->
+          <div class="brief-fav-panel" v-show="briefMainTab==='fav'">
+            <div class="bfav-toolbar">
+              <span class="muted small">收藏的新闻按「新闻日期」分组；概念板块 = 该新闻涉及到的利好概念；概念日K图与新闻后续均为真实数据。</span>
+              <button type="button" class="btn btn-sm" @click="newsFavRefresh" :disabled="nfLoading">
+                <span v-if="nfLoading">⏳ 刷新中…</span><span v-else>🔄 刷新日K/后续</span>
+              </button>
+            </div>
+            <div v-for="g in newsFavGroups" :key="g.key" class="bfav-group">
+              <div class="bfav-group-head">{{ g.label }} <span class="muted small">{{ g.items.length }} 条</span></div>
+              <div class="q-table-wrap table-scroll-x">
+                <table class="q-table bfav-table">
+                  <thead>
+                    <tr>
+                      <th>新闻日期</th>
+                      <th title="该新闻涉及到的利好概念（来源：每日快讯的题材/概念/行业归类）">概念板块</th>
+                      <th title="东财板块日K线（近30日，红涨绿跌），按概念名自动匹配板块">概念日K图</th>
+                      <th title="该概念在本应用真实新闻池中的最近 2 条消息">新闻后续</th>
+                      <th>操作</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr v-for="f in g.items" :key="f.id">
+                      <td data-label="新闻日期" class="bfav-date">{{ f.newsDate || '—' }}</td>
+                      <td data-label="概念板块" class="bfav-concept">
+                        <b>{{ f.concept || '未填概念' }}</b>
+                        <span class="bfav-dim" v-if="f.dim">{{ f.dim }}</span>
+                      </td>
+                      <td data-label="概念日K图" class="bfav-kcell"><span class="ind-wk" v-html="nfDayKHtml(f)"></span></td>
+                      <td data-label="新闻后续" class="bfav-follow" v-html="nfFollowHtml(f)"></td>
+                      <td data-label="操作" class="q-ops">
+                        <button type="button" class="btn btn-xs" @click="openNewsFavForm(f)">编辑</button>
+                        <button type="button" class="btn btn-xs btn-danger" @click="delNewsFav(f)">删</button>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div class="muted small" v-if="!newsFavs.length">暂无收藏。切回「每日快讯」，在任意新闻右侧点 ☆ 即可收藏。</div>
+            <!-- 编辑表单 -->
+            <div class="bfav-form" v-if="nfFormOpen">
+              <div class="bfav-form-title">{{ nfFormId ? '编辑收藏' : '添加收藏' }}</div>
+              <div class="bfav-form-row">
+                <label>新闻日期<input type="text" class="cell-input" v-model="nfForm.newsDate" placeholder="如 2026-12-01 09:18"></label>
+                <label>概念板块<input type="text" class="cell-input" v-model="nfForm.concept" placeholder="如 人工智能"></label>
+                <label>归类维度
+                  <select class="cell-input" v-model="nfForm.dim">
+                    <option value="">自动</option><option value="题材">题材</option><option value="概念">概念</option><option value="行业">行业</option>
+                  </select>
+                </label>
+              </div>
+              <div class="bfav-form-row">
+                <label class="span2">新闻内容<input type="text" class="cell-input" v-model="nfForm.text" placeholder="新闻标题/正文（可留空）"></label>
+                <label>原文链接<input type="text" class="cell-input" v-model="nfForm.url" placeholder="http(s)://…"></label>
+              </div>
+              <div class="bfav-form-row">
+                <label class="span2">备注<input type="text" class="cell-input" v-model="nfForm.note" placeholder="自定义备注"></label>
+              </div>
+              <div class="bfav-form-actions">
+                <button type="button" class="btn btn-primary btn-sm" @click="saveNewsFavForm">保存</button>
+                <button type="button" class="btn btn-sm" @click="nfFormOpen=false">取消</button>
+              </div>
+            </div>
+            <button type="button" class="btn btn-sm bfav-add" @click="openNewsFavForm(null)">＋ 手动添加概念收藏</button>
+          </div>
+
+          <div v-show="briefMainTab==='brief'">
 
           <!-- 统计时间窗口（batch16：以每天 15:00 为换日节点，起止可改，本板块独立刷新） -->
           <div class="stat-win">
@@ -444,16 +520,18 @@
                       <span class="brief-news-title" :style="{ color: c.color }">{{ c.icon }} {{ c.name }} · {{ c.count }} 条</span>
                       <span class="muted small">点标题跳{{ briefSourceName }}原文</span>
                     </div>
-                    <div class="brief-item" v-for="(n, k) in c.news.slice(0, briefUi.limit['concept::' + c.key] || 30)" :key="n.id || k">
-                      <div class="brief-item-meta">
-                        <span class="brief-time">{{ (n.time || '').slice(5) }}</span>
-                        <span class="brief-tag stock" v-for="s in (n.stocks || []).slice(0, 3)" :key="s">{{ s }}</span>
-                        <span class="brief-tag subject" v-for="s in (n.subjects || []).slice(0, 3)" :key="s">{{ s }}</span>
+                      <div class="brief-item" v-for="(n, k) in c.news.slice(0, briefUi.limit['concept::' + c.key] || 30)" :key="n.id || k">
+                        <div class="brief-item-meta">
+                          <button type="button" class="news-fav-btn" :class="{on: isNewsFav(n)}" @click.stop="toggleNewsFav(n, c)"
+                                  :title="isNewsFav(n) ? '取消收藏这条新闻' : '收藏这条新闻到「收藏」板块'">{{ isNewsFav(n) ? '★' : '☆' }}</button>
+                          <span class="brief-time">{{ (n.time || '').slice(5) }}</span>
+                          <span class="brief-tag stock" v-for="s in (n.stocks || []).slice(0, 3)" :key="s">{{ s }}</span>
+                          <span class="brief-tag subject" v-for="s in (n.subjects || []).slice(0, 3)" :key="s">{{ s }}</span>
+                        </div>
+                        <a v-if="n.url" :href="n.url" target="_blank" rel="noopener" class="brief-text" v-html="hlBrief(n.text)"></a>
+                        <span v-else class="brief-text" v-html="hlBrief(n.text)"></span>
                       </div>
-                      <a v-if="n.url" :href="n.url" target="_blank" rel="noopener" class="brief-text" v-html="hlBrief(n.text)"></a>
-                      <span v-else class="brief-text" v-html="hlBrief(n.text)"></span>
-                    </div>
-                    <button class="theme-more" v-if="c.news.length > (briefUi.limit['concept::' + c.key] || 30)" @click.stop="moreBriefNews(c.key, 'concept')">
+                      <button class="theme-more" v-if="c.news.length > (briefUi.limit['concept::' + c.key] || 30)" @click.stop="moreBriefNews(c.key, 'concept')">
                       还有 {{ c.news.length - (briefUi.limit['concept::' + c.key] || 30) }} 条，点击展开更多
                     </button>
                     <div class="muted small" v-if="!c.news.length">该类暂无匹配快讯</div>
@@ -502,16 +580,18 @@
                       <span class="brief-news-title" :style="{ color: c.color }">{{ c.icon }} {{ c.name }} · {{ c.count }} 条</span>
                       <span class="muted small">点标题跳{{ briefSourceName }}原文</span>
                     </div>
-                    <div class="brief-item" v-for="(n, k) in c.news.slice(0, briefUi.limit['industry::' + c.key] || 30)" :key="n.id || k">
-                      <div class="brief-item-meta">
-                        <span class="brief-time">{{ (n.time || '').slice(5) }}</span>
-                        <span class="brief-tag stock" v-for="s in (n.stocks || []).slice(0, 3)" :key="s">{{ s }}</span>
-                        <span class="brief-tag subject" v-for="s in (n.subjects || []).slice(0, 3)" :key="s">{{ s }}</span>
+                      <div class="brief-item" v-for="(n, k) in c.news.slice(0, briefUi.limit['industry::' + c.key] || 30)" :key="n.id || k">
+                        <div class="brief-item-meta">
+                          <button type="button" class="news-fav-btn" :class="{on: isNewsFav(n)}" @click.stop="toggleNewsFav(n, c)"
+                                  :title="isNewsFav(n) ? '取消收藏这条新闻' : '收藏这条新闻到「收藏」板块'">{{ isNewsFav(n) ? '★' : '☆' }}</button>
+                          <span class="brief-time">{{ (n.time || '').slice(5) }}</span>
+                          <span class="brief-tag stock" v-for="s in (n.stocks || []).slice(0, 3)" :key="s">{{ s }}</span>
+                          <span class="brief-tag subject" v-for="s in (n.subjects || []).slice(0, 3)" :key="s">{{ s }}</span>
+                        </div>
+                        <a v-if="n.url" :href="n.url" target="_blank" rel="noopener" class="brief-text" v-html="hlBrief(n.text)"></a>
+                        <span v-else class="brief-text" v-html="hlBrief(n.text)"></span>
                       </div>
-                      <a v-if="n.url" :href="n.url" target="_blank" rel="noopener" class="brief-text" v-html="hlBrief(n.text)"></a>
-                      <span v-else class="brief-text" v-html="hlBrief(n.text)"></span>
-                    </div>
-                    <button class="theme-more" v-if="c.news.length > (briefUi.limit['industry::' + c.key] || 30)" @click.stop="moreBriefNews(c.key, 'industry')">
+                      <button class="theme-more" v-if="c.news.length > (briefUi.limit['industry::' + c.key] || 30)" @click.stop="moreBriefNews(c.key, 'industry')">
                       还有 {{ c.news.length - (briefUi.limit['industry::' + c.key] || 30) }} 条，点击展开更多
                     </button>
                     <div class="muted small" v-if="!c.news.length">该类暂无匹配快讯</div>
@@ -522,6 +602,7 @@
             </div>
           </div>
           <div class="muted small" v-else-if="!briefLoading && !briefError && !briefPaused">暂无快讯数据，等待服务端定时抓取（每 2 小时一次）。</div>
+          </div><!-- /brief 主视图 -->
         </aside>
         <!-- BATCH52_BRIEF_TOP_END -->
         <!-- 股票明细（点击热门板块页子板块载入的成分股，在此同步展示）——已移至选股搜索上方 -->
@@ -1629,7 +1710,7 @@
                   <div class="qr-row">
                     <div class="qr-box">
                       <div class="qr-cap">推荐使用微信支付</div>
-                      <img src="assets/wechat-pay-qr.jpg?v=20261130e" alt="微信支付收款码" class="qr-pay-img">
+                      <img src="assets/wechat-pay-qr.jpg?v=20261201a" alt="微信支付收款码" class="qr-pay-img">
                       <div class="qr-cap" style="margin-top:6px;color:#c2410c;font-weight:600">支付时请添加会员备注，付款成功截图保存</div>
                       <div class="qr-cap muted small">火柴盒网络服务</div>
                     </div>
@@ -2342,6 +2423,8 @@
                       </div>
                       <div class="brief-item" v-for="(n, k) in c.news.slice(0, briefUi.limit['theme::' + c.key] || 30)" :key="n.id || k">
                         <div class="brief-item-meta">
+                          <button type="button" class="news-fav-btn" :class="{on: isNewsFav(n)}" @click.stop="toggleNewsFav(n, c)"
+                                  :title="isNewsFav(n) ? '取消收藏这条新闻' : '收藏这条新闻到「收藏」板块'">{{ isNewsFav(n) ? '★' : '☆' }}</button>
                           <span class="brief-time">{{ (n.time || '').slice(5) }}</span>
                           <span class="brief-tag stock" v-for="s in (n.stocks || []).slice(0, 3)" :key="s">{{ s }}</span>
                           <span class="brief-tag subject" v-for="s in (n.subjects || []).slice(0, 3)" :key="s">{{ s }}</span>
@@ -2384,6 +2467,8 @@
                       </div>
                       <div class="brief-item" v-for="(n, k) in c.news.slice(0, briefUi.limit['concept::' + c.key] || 30)" :key="n.id || k">
                         <div class="brief-item-meta">
+                          <button type="button" class="news-fav-btn" :class="{on: isNewsFav(n)}" @click.stop="toggleNewsFav(n, c)"
+                                  :title="isNewsFav(n) ? '取消收藏这条新闻' : '收藏这条新闻到「收藏」板块'">{{ isNewsFav(n) ? '★' : '☆' }}</button>
                           <span class="brief-time">{{ (n.time || '').slice(5) }}</span>
                           <span class="brief-tag stock" v-for="s in (n.stocks || []).slice(0, 3)" :key="s">{{ s }}</span>
                           <span class="brief-tag subject" v-for="s in (n.subjects || []).slice(0, 3)" :key="s">{{ s }}</span>
@@ -2426,6 +2511,8 @@
                       </div>
                       <div class="brief-item" v-for="(n, k) in c.news.slice(0, briefUi.limit['industry::' + c.key] || 30)" :key="n.id || k">
                         <div class="brief-item-meta">
+                          <button type="button" class="news-fav-btn" :class="{on: isNewsFav(n)}" @click.stop="toggleNewsFav(n, c)"
+                                  :title="isNewsFav(n) ? '取消收藏这条新闻' : '收藏这条新闻到「收藏」板块'">{{ isNewsFav(n) ? '★' : '☆' }}</button>
                           <span class="brief-time">{{ (n.time || '').slice(5) }}</span>
                           <span class="brief-tag stock" v-for="s in (n.stocks || []).slice(0, 3)" :key="s">{{ s }}</span>
                           <span class="brief-tag subject" v-for="s in (n.subjects || []).slice(0, 3)" :key="s">{{ s }}</span>
@@ -6649,14 +6736,14 @@
     </transition>
   </div>
 
-  <script src="js/auth.js?v=20261130e"></script>
-  <script src="js/auth-sync.js?v=20261130e"></script>
+  <script src="js/auth.js?v=20261201a"></script>
+  <script src="js/auth-sync.js?v=20261201a"></script>
   <!-- 边缘加速默认站点（batch37 治本：Cloudflare Worker 代理东财/腾讯，缓解 JSONP 限流误报）。
        若你所在地区 workers.dev 访问慢，可在「设置 → 行情加速地址」清空即恢复纯直连。 -->
   <script>window.__SNT_ACCEL__ = 'https://sichina.dpdns.org';</script>
   <!-- 扫码支付二维码渲染库（第三方 qrcodejs，本地托管避免外链失效）。renderQr 会先检测全局 QRCode 是否存在。 -->
-  <script src="assets/qrcode.min.js?v=20261130e"></script>
-  <script src="js/auth-boot.js?v=20261130e"></script>
+  <script src="assets/qrcode.min.js?v=20261201a"></script>
+  <script src="js/auth-boot.js?v=20261201a"></script>
   <!-- store / stock-api / hot-topics / app 由 auth-boot.js 在登录通过后动态装载，
        未登录时它们不会被下载，业务数据也不会进入内存 -->
 </body>

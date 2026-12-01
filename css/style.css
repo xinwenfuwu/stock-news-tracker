@@ -2510,6 +2510,46 @@ body {
 .bc-note:focus { outline: none; border-color: var(--primary); background: var(--surface); }
 
 .brief-item-meta { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 3px; }
+/* 20261201a：每条新闻右侧收藏按钮 */
+.news-fav-btn { border: none; background: transparent; color: #f59e0b; font-size: 16px; line-height: 1;
+  cursor: pointer; padding: 0 3px; flex: none; }
+.news-fav-btn:hover { color: #d97706; transform: scale(1.12); }
+.news-fav-btn.on { color: #f59e0b; text-shadow: 0 0 4px rgba(245,158,11,.5); }
+/* 20261201a：每日快讯 / 收藏 Tab（标题右侧红框处） */
+.brief-main-tabs { display: inline-flex; align-items: center; gap: 2px; padding: 2px;
+  border: 1px solid var(--border); border-radius: 7px; background: var(--surface-alt, #f4f6fa); }
+.bmt-btn { border: none; background: transparent; color: var(--text-secondary); cursor: pointer;
+  font-size: 12.5px; padding: 4px 10px; border-radius: 5px; white-space: nowrap; }
+.bmt-btn:hover { color: var(--primary); }
+.bmt-btn.active { background: var(--primary); color: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+.bmt-count { display: inline-block; min-width: 16px; text-align: center; font-size: 10.5px;
+  background: rgba(255,255,255,.25); border-radius: 8px; padding: 0 4px; margin-left: 2px; }
+/* 20261201a：收藏板块表格 */
+.brief-fav-panel { padding: 4px 0; }
+.bfav-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+.bfav-group { margin-bottom: 12px; }
+.bfav-group-head { font-weight: 600; font-size: 13px; padding: 5px 2px; color: var(--text); }
+.bfav-table { width: 100%; border-collapse: collapse; table-layout: auto; min-width: 660px; }
+.bfav-table th, .bfav-table td { border: 1px solid var(--border); padding: 5px 7px; font-size: 12px; vertical-align: middle; text-align: left; }
+.bfav-table th { background: var(--surface-alt, #f4f6fa); font-weight: 600; white-space: nowrap; }
+.bfav-date { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.bfav-concept b { font-size: 12.5px; }
+.bfav-dim { display: inline-block; margin-left: 5px; padding: 0 4px; font-size: 10px; color: var(--muted); border: 1px solid var(--border); border-radius: 3px; }
+.bfav-kcell { min-width: 100px; }
+.bfav-follow { max-width: 330px; }
+.bfav-follow-item { margin-bottom: 3px; font-size: 11.5px; line-height: 1.5; }
+.bfav-follow-item:last-child { margin-bottom: 0; }
+.bfav-follow-item a { color: var(--primary); text-decoration: none; }
+.bfav-follow-item a:hover { text-decoration: underline; }
+.bfav-none { color: var(--muted); font-size: 11px; }
+.bfav-form { border: 1px solid var(--border); border-radius: 7px; padding: 10px; margin: 8px 0; background: var(--surface-alt, #f8fafc); }
+.bfav-form-title { font-weight: 600; font-size: 13px; margin-bottom: 8px; }
+.bfav-form-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
+.bfav-form-row label { display: flex; flex-direction: column; gap: 2px; font-size: 11.5px; color: var(--text-secondary); }
+.bfav-form-row label.span2 { flex: 1 1 320px; }
+.bfav-form-row .cell-input { min-width: 150px; }
+.bfav-form-actions { display: flex; gap: 8px; margin-top: 6px; }
+.bfav-add { margin-top: 4px; }
 .brief-time { font-size: 11.5px; color: var(--text-placeholder); font-variant-numeric: tabular-nums; }
 .brief-tag { font-size: 11px; padding: 1px 5px; border-radius: 4px; }
 .brief-tag.stock { background: rgba(230, 53, 37, .1); color: #b91c1c; }
