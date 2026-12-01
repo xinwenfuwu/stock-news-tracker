@@ -9543,6 +9543,27 @@ const app = createApp({
       showToast(ok ? ('已收藏到「收藏」板块：' + (fav.concept || '未填概念')) : '该新闻已收藏', ok ? 'success' : 'info');
     }
 
+    /* 20261201b：影响力事件 / 未来事件的每条新闻加收藏 → 复用上面已冻结的 toggleNewsFav/isNewsFav，
+     * 仅做「事件对象 → 新闻对象」的字段适配，不改任何收藏/打分/筛选规则。 */
+    function eventNewsOf(e) {
+      if (!e) return { text: '', time: '', url: '' };
+      const title = String(e.title || e.originTitle || '').trim();
+      const summary = String(e.summary || '').trim();
+      const text = (title + (summary && summary !== title ? ('：' + summary) : '')).slice(0, 240);
+      const time = String(e.reportTime || e.datetime || e.time || e.date || '');
+      const url = String(e.url || e.link || '');
+      return { text, time, url };
+    }
+    function eventFavConceptOf(e) {
+      const bull = (e && e.bullConcepts && e.bullConcepts[0]) ? String(e.bullConcepts[0]).trim() : '';
+      return bull || String((e && (e.conceptName || e.concept || e.tag)) || '').trim();
+    }
+    function isEventNewsFav(e) { return isNewsFav(eventNewsOf(e)); }
+    function toggleEventNewsFav(e) {
+      const concept = eventFavConceptOf(e);
+      toggleNewsFav(eventNewsOf(e), { key: 'infl', name: concept || '综合' });
+    }
+
     // 概念日K图：按概念名自动匹配东财板块 → 近 30 日日K，红涨绿跌；3 并发 + 缓存
     const nfKCache = new Map();
     const nfKBusy = new Set();
@@ -20129,6 +20150,8 @@ const app = createApp({
       onBriefDateChange, toggleBriefCat, moreBriefNews, hlBrief, autoLoadBriefs, loadBriefsNow,
       // 20261201a：新闻收藏（每日快讯 ⇄ 收藏 Tab）
       briefMainTab, setBriefMainTab, newsFavs, newsFavGroups, isNewsFav, toggleNewsFav,
+      // 20261201b：影响力事件 / 未来事件每条新闻收藏（复用同一收藏板块）
+      isEventNewsFav, toggleEventNewsFav,
       nfDayKHtml, nfFollowHtml, newsFavRefresh, nfLoading,
       nfFormOpen, nfFormId, nfForm, openNewsFavForm, saveNewsFavForm, delNewsFav,
       htTab, htMode, htLiveNote, hotTopicDate, hotTopicDateHasData, htCatFilter, htCategories, htRangeOptions, localSnapshotDates,

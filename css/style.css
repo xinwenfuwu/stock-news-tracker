@@ -940,6 +940,8 @@ body {
 @media (max-width: 640px) { .infl-event-list { height: 340px; max-height: 340px; } }
 .infl-event { align-items: flex-start; flex-direction: row; padding: 9px 10px; }
 .infl-title { font-size: 13px; font-weight: 600; color: var(--text); line-height: 1.35; }
+/* 20261201b：影响力事件/未来事件标题行收藏按钮（与新闻收藏同一套样式，仅做垂直对齐） */
+.infl-title-fav .news-fav-btn { vertical-align: middle; margin-left: 3px; }
 .infl-meta { display: flex; flex-wrap: wrap; gap: 6px 8px; margin-top: 3px; align-items: center; }
 .infl-region { padding: 1px 7px; border-radius: 999px; font-size: 11px; font-weight: 600; }
 .infl-region.r-cn { background: #fee2e2; color: #b91c1c; }
