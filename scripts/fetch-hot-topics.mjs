@@ -837,8 +837,8 @@ async function main() {
     console.warn('  [突发/人物抓取] 失败（不影响火热话题）：' + (e && e.message));
   }
 
-  // 20261201d：顺带刷新腾讯板块词典快照 data/tx-boards.json（收藏概念日K用）。
-  // 写在 data/ 根目录，随本 workflow 的 `git add -A data/tx-boards.json` 一起提交；失败不影响火热话题。
+  // 20261201d：顺带刷新腾讯板块词典快照 data/hot-topics/tx-boards.json（收藏概念日K用）。
+  // 落在 data/hot-topics/ 下，随本 workflow 既有的 `git add -A data/hot-topics` 一起提交；失败不影响火热话题。
   try {
     await import('./fetch-tx-boards.mjs');
   } catch (e) {

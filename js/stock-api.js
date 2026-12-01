@@ -1297,7 +1297,7 @@ const StockAPI = {
     this._txBoardListPromise = (async () => {
       let out = [];
       try {
-        const r = await this._fetchJson('data/tx-boards.json?_=' + Date.now(), 15000);
+        const r = await this._fetchJson('data/hot-topics/tx-boards.json?_=' + Date.now(), 15000);
         const list = r && Array.isArray(r.boards) ? r.boards : [];
         out = list.filter(x => x && x.code && x.name).map(x => ({ code: String(x.code), name: String(x.name), type: String(x.type || '') }));
       } catch (e) { /* 快照缺失/不可读 → 非浏览器环境再试直连 */ }

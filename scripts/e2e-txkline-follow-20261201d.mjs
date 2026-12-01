@@ -53,8 +53,8 @@ async function main() {
   check('版本戳统一为 ' + VER, tags.length > 0 && tags.every(t => t === VER), JSON.stringify(tags));
   check('auth-boot ASSET_V=' + VER, authTxt.includes("var ASSET_V = '" + VER + "'"));
   check('腾讯板块词典/日K/关键词 API 已加', ['async getTencentBoards(force)', 'async getTencentBoardKline(ptCode, count)', 'conceptKeywordsOf(name)'].every(k => apiTxt.includes(k)));
-  check('板块词典走同源快照（接口无 CORS）', apiTxt.includes("data/tx-boards.json?_=' + Date.now()") && apiTxt.includes('data/tx-boards.json'));
-  const snap = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'tx-boards.json'), 'utf8'));
+  check('板块词典走同源快照（接口无 CORS）', apiTxt.includes("data/hot-topics/tx-boards.json?_=' + Date.now()") && apiTxt.includes('tx-boards.json'));
+  const snap = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'hot-topics', 'tx-boards.json'), 'utf8'));
   check('板块快照已内置（>800 条）', snap.total > 800 && Array.isArray(snap.boards), String(snap.total));
   check('快照含人形机器人/机器人概念 pt 代码', ['人形机器人', '机器人概念', '人工智能'].every(n => snap.boards.some(b => b.name === n && /^pt/i.test(b.code))));
   check('概念日K主源腾讯（pt 代码走腾讯日K）', appTxt.includes("bkInfo.src === 'tx'") && appTxt.includes('StockAPI.getTencentBoardKline('));

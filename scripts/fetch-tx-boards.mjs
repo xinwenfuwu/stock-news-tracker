@@ -10,7 +10,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
-const OUT = path.join(ROOT, '..', 'data', 'tx-boards.json');
+const OUT = path.join(ROOT, '..', 'data', 'hot-topics', 'tx-boards.json');
 
 async function fetchPage(bt, off) {
   const url = 'https://proxy.finance.qq.com/cgi/cgi-bin/rank/pt/getRank?board_type=' + bt +
@@ -46,7 +46,7 @@ async function main() {
   if (boards.length < 100) throw new Error('板块词典过少：' + boards.length);
   const payload = { generatedAt: new Date().toISOString().replace('T', ' ').slice(0, 16) + ' UTC', source: '腾讯自选股板块排行（proxy.finance.qq.com）', total: boards.length, boards };
   fs.writeFileSync(OUT, JSON.stringify(payload), 'utf8');
-  console.log('[OK] data/tx-boards.json 共 ' + boards.length + ' 个板块（概念 ' + gn.length + ' + 行业 ' + hy.length + '，去重后）');
+  console.log('[OK] data/hot-topics/tx-boards.json 共 ' + boards.length + ' 个板块（概念 ' + gn.length + ' + 行业 ' + hy.length + '，去重后）');
 }
 // 20261201d：被 fetch-hot-topics.mjs 以 import 方式复用时不得退出进程，仅直接运行时才 exit(1)
 const _isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
