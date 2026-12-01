@@ -1271,6 +1271,95 @@ const StockAPI = {
     return JSON.parse(new TextDecoder('utf-8').decode(buf));
   },
 
+  /* ===================== 20261201d：腾讯板块词典 + 腾讯板块日K（概念日K主源） =====================
+   * 腾讯自选股板块排行接口（proxy.finance.qq.com）提供 行业(hy)/概念(gn) 全量板块，
+   * 代码形如 pt02003640（机器人概念）/ pt02GN2238（人形机器人）；
+   * 板块日K用 web.ifzq.gtimg.cn/appstock/app/newfqkline/get（fqkline 老接口对板块只回当日 1 根）。
+   * 全部为公开免费接口，零密钥；板块词典走仓库同源快照（接口无 CORS，浏览器不能直连），缓存 12 小时。 */
+
+  _txBoardList: null,
+  _txBoardListAt: 0,
+  _txBoardListFailAt: 0,
+  _txBoardListPromise: null,
+
+  /**
+   * 腾讯板块全量词典（行业 + 概念，≈840 条）。
+   * 主源 = 仓库同源快照 data/tx-boards.json（proxy.finance.qq.com 无 CORS 头，浏览器不能直连）；
+   * 快照由 GitHub Actions 定时刷新；非浏览器环境（Actions/Node）快照缺失时回退直连接口。
+   * @param {boolean} force 忽略 12h 缓存重新加载快照（失败熔断期内仍直接返回空）
+   * @returns {Promise<Array<{code,name,type}>>} code=pt 开头腾讯板块代码
+   */
+  async getTencentBoards(force) {
+    const TTL = 12 * 3600 * 1000;
+    if (!force && this._txBoardList && (Date.now() - this._txBoardListAt) < TTL) return this._txBoardList;
+    if (Date.now() - this._txBoardListFailAt < 60000) return this._txBoardList || [];
+    if (this._txBoardListPromise) return this._txBoardListPromise;
+    this._txBoardListPromise = (async () => {
+      let out = [];
+      try {
+        const r = await this._fetchJson('data/tx-boards.json?_=' + Date.now(), 15000);
+        const list = r && Array.isArray(r.boards) ? r.boards : [];
+        out = list.filter(x => x && x.code && x.name).map(x => ({ code: String(x.code), name: String(x.name), type: String(x.type || '') }));
+      } catch (e) { /* 快照缺失/不可读 → 非浏览器环境再试直连 */ }
+      if (!out.length && typeof window === 'undefined') {
+        // Node 环境（如 GitHub Actions 刷新快照前的兜底）：直连腾讯板块排行
+        for (const bt of ['gn', 'hy']) {
+          for (let off = 0; off < 1200; off += 200) {
+            const url = 'https://proxy.finance.qq.com/cgi/cgi-bin/rank/pt/getRank?board_type=' + bt +
+              '&sort_type=priceRatio&direct=down&offset=' + off + '&count=200&_=' + Date.now();
+            const j = await this._fetchJson(url, 15000);
+            const list = j && j.data && j.data.rank_list;
+            if (!Array.isArray(list) || !list.length) break;
+            list.forEach(x => {
+              if (x && x.code && x.name) out.push({ code: String(x.code), name: String(x.name), type: bt === 'gn' ? '概念' : '行业' });
+            });
+            const total = Number((j.data && j.data.total) || 0);
+            if (total && total <= off + list.length) break;
+          }
+        }
+      }
+      if (out.length) { this._txBoardList = out; this._txBoardListAt = Date.now(); }
+      else { this._txBoardListFailAt = Date.now(); }
+      return out;
+    })();
+    try { return await this._txBoardListPromise; }
+    finally { this._txBoardListPromise = null; }
+  },
+
+  /**
+   * 腾讯板块日K线（近 count 个交易日，升序；字段结构与东财版一致：{date,open,close,high,low,volume}）。
+   * @param {string} ptCode 腾讯板块代码（pt02003640 / pt02GN2238）
+   */
+  async getTencentBoardKline(ptCode, count) {
+    const code = String(ptCode || '').trim();
+    if (code.indexOf('pt') !== 0) return [];
+    const n = Math.max(2, Math.min(120, Number(count) || 30));
+    const url = 'https://web.ifzq.gtimg.cn/appstock/app/newfqkline/get?param=' + encodeURIComponent(code) + ',day,,,' + n + ',qfq&_=' + Date.now();
+    const j = await this._fetchJson(url, 15000);
+    const d = j && j.data && j.data[code];
+    const kl = d && (d.qfqday || d.day);
+    if (!Array.isArray(kl)) return [];
+    return kl.map(row => {
+      const b = { date: String(row[0] || ''), open: parseFloat(row[1]), close: parseFloat(row[2]), high: parseFloat(row[3]), low: parseFloat(row[4]), volume: parseFloat(row[5]), amount: 0 };
+      return (b.date && isFinite(b.close) && isFinite(b.open)) ? b : null;
+    }).filter(Boolean);
+  },
+
+  /** 概念/行业名 → 语义关键词（本体 + 别名，供新闻后续在真实快讯里检索；≥2 字防误判） */
+  conceptKeywordsOf(name) {
+    const n = String(name || '').trim();
+    if (!n) return [];
+    const out = [n];
+    const hit = SEMANTIC_CONCEPTS.find(x => x && (x.canonical === n || (Array.isArray(x.aliases) && x.aliases.indexOf(n) >= 0)));
+    if (hit && Array.isArray(hit.aliases)) {
+      hit.aliases.forEach(a => {
+        const s = String(a || '').trim();
+        if (s && s.length >= 2 && out.indexOf(s) < 0) out.push(s);
+      });
+    }
+    return out.slice(0, 6);
+  },
+
   /**
    * 竞速：并发执行多个任务，返回**最先拿到的非空结果**（对象场景，区别于 _raceFirstValid 的数组场景）。
    * 用于「同一份数据的多条取数路径同时开跑」，让最快可用的一条胜出，

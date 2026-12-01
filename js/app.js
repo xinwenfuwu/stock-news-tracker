@@ -9565,7 +9565,7 @@ const app = createApp({
       toggleNewsFav(eventNewsOf(e), { key: 'infl', name: concept || '综合' });
     }
 
-    // 概念日K图：与收藏表左侧「概念板块」一一对应，按概念名精确匹配东财板块 → 近 30 日日K，红涨绿跌；3 并发 + 缓存
+    // 概念日K图：与收藏表左侧「概念板块」一一对应，腾讯板块精确/前缀匹配为主源（东财兜底）→ 近 30 日日K，红涨绿跌；3 并发 + 缓存
     const nfKCache = new Map();
     const nfKBusy = new Set();
     const nfBoardCache = new Map();   // 概念名 → { bk, name }；只缓存成功解析，失败下次仍重试
@@ -9580,12 +9580,26 @@ const app = createApp({
       const n = String(name || '').trim();
       if (!n) return null;
       if (!force && nfBoardCache.has(n)) return nfBoardCache.get(n);
+      // 20261201d：主源改为腾讯板块（用户指定）；词典 12h 缓存 + 失败熔断，不在强制刷新时翻页重拉
+      try {
+        const boards = await StockAPI.getTencentBoards(false);
+        const list = Array.isArray(boards) ? boards : [];
+        const kw = n.toLowerCase();
+        // 精确同名优先（人形机器人 → pt02GN2238），其次前缀（机器人 → 机器人概念），最后包含
+        const hit = list.find(x => String(x.name || '').trim() === n)
+          || list.find(x => String(x.name || '').toLowerCase().indexOf(kw) === 0)
+          || list.find(x => String(x.name || '').indexOf(n) >= 0);
+        if (hit) {
+          const out = { bk: String(hit.code), name: String(hit.name), src: 'tx' };
+          nfBoardCache.set(n, out);
+          return out;
+        }
+      } catch (e) { /* 腾讯板块词典失败 → 东财兜底 */ }
       let res = [];
       try { res = await StockAPI.searchSectors(n); } catch (e) { res = []; }
       const list = Array.isArray(res) ? res : [];
-      // 精确同名优先：概念「人形机器人」取 BK1184 人形机器人，不被模糊结果里的其它机器人板块顶替
-      const hit = list.find(x => String((x && x.name) || '').trim() === n) || list[0] || null;
-      let bk = hit && (hit.bk || hit.code) ? StockAPI._normalizeBoardCode(hit.bk || hit.code) : '';
+      const ehit = list.find(x => String((x && x.name) || '').trim() === n) || list[0] || null;
+      let bk = ehit && (ehit.bk || ehit.code) ? StockAPI._normalizeBoardCode(ehit.bk || ehit.code) : '';
       if (!bk && BRIEF_CAT_BOARD_OVERRIDE[n]) {
         try {
           const alt = await StockAPI.searchSectors(BRIEF_CAT_BOARD_OVERRIDE[n]).catch(() => []);
@@ -9593,7 +9607,7 @@ const app = createApp({
           if (a && (a.bk || a.code)) bk = StockAPI._normalizeBoardCode(a.bk || a.code);
         } catch (e) { /* 兜底失败不影响主流程 */ }
       }
-      const out = bk ? { bk: bk, name: String((hit && hit.name) || n) } : null;
+      const out = bk ? { bk: bk, name: String((ehit && ehit.name) || n), src: 'east' } : null;
       if (out) nfBoardCache.set(n, out);   // 失败不缓存，手动刷新仍会重试
       return out;
     }
@@ -9605,7 +9619,10 @@ const app = createApp({
       nfKBusy.add(name);
       try {
         const bkInfo = await nfResolveBoard(name, !!force);
-        const bars = bkInfo ? await fetchBoardKline(bkInfo.bk, 30).catch(() => []) : [];
+        // 20261201d：腾讯板块（pt 开头）走腾讯日K；东财 BK 走原东财链路
+        let bars = [];
+        if (bkInfo && bkInfo.src === 'tx') bars = await StockAPI.getTencentBoardKline(bkInfo.bk, 30).catch(() => []);
+        if (!bars.length && bkInfo && bkInfo.src === 'east') bars = await fetchBoardKline(bkInfo.bk, 30).catch(() => []);
         nfKCache.set(name, bars || []);
       } catch (e) { nfKCache.set(name, []); }
       finally { nfKBusy.delete(name); nfVersion.value++; }
@@ -9664,7 +9681,8 @@ const app = createApp({
       return '<span title="' + _nfEsc(raw) + '">' + _nfEsc(short) + '</span>';
     }
 
-    // 新闻后续：该概念在本应用真实新闻池中的最近 2 条（归类明细优先，用户新闻池兜底）
+    // 新闻后续：该概念最新的 2 条真实新闻。来源：① 归类明细（概念/行业/题材统计）；
+    // ② 当前已加载快讯 briefItems 按概念语义关键词检索；③ 用户新闻池 D.news 兜底。
     function nfFollowHtml(f) {
       void nfVersion.value;
       const name = String((f && f.concept) || '').trim();
@@ -9676,8 +9694,16 @@ const app = createApp({
         if (hit && (hit.news || []).length) { news = hit.news.slice(); break; }
       }
       if (!news.length) {
-        news = (D.news || []).filter(x => String(x.content || x.text || '').indexOf(name) >= 0)
-          .map(x => ({ time: x.time || x.date || '', text: x.content || x.text || '', url: x.url || '' }));
+        // 20261201d：按概念本体 + 语义别名（StockAPI.conceptKeywordsOf）在已加载快讯与新闻池里检索
+        const kws = (StockAPI.conceptKeywordsOf ? StockAPI.conceptKeywordsOf(name) : null) || [];
+        const kwsAll = (kws.length ? kws : [name]);
+        if (kwsAll.indexOf(name) < 0) kwsAll.unshift(name);
+        const pick = arr => (arr || []).filter(x => {
+          const t = String(x.content || x.text || '');
+          return kwsAll.some(k => k && t.indexOf(k) >= 0);
+        }).map(x => ({ time: x.time || x.date || '', text: x.content || x.text || '', url: x.url || '' }));
+        news = pick(briefItems.value);
+        if (!news.length) news = pick(D.news || []);
       }
       news = news.slice().sort((a, b) => String(b.time || '').localeCompare(String(a.time || ''))).slice(0, 2);
       if (!news.length) return '<span class="bfav-none">暂无后续新闻</span>';
@@ -9693,7 +9719,11 @@ const app = createApp({
     }
     async function newsFavRefresh() {
       nfLoading.value = true;
-      try { await Promise.all((newsFavs.value || []).map(f => nfKLoad(f.concept, true))); }
+      try {
+        // 20261201d：先确保已加载最新一份快讯（新闻后续在真实快讯里检索），失败不阻塞日K刷新
+        try { await loadBriefsNow(); } catch (e) { /* 快讯加载失败不影响日K */ }
+        await Promise.all((newsFavs.value || []).map(f => nfKLoad(f.concept, true)));
+      }
       finally { nfLoading.value = false; nfVersion.value++; showToast('已刷新概念日K与新闻后续', 'info'); }
     }
 
