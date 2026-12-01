@@ -1,269 +1,20 @@
 {
-  "generatedAt": "2026-11-30 23:11",
+  "generatedAt": "2026-12-01 14:41",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 4,
-  "autoCount": 18,
+  "autoCount": 9,
   "events": [
     {
-      "id": "ab2pnbgw",
-      "title": "当地时间11月30日，法国巴黎上诉法院就前总统尼古拉·萨科齐涉嫌接受利比亚资金资助2007年总统竞选一案作出裁决，判处萨科齐5年实刑，但不立即收监。法院认定，萨科齐与其前高级顾问…",
-      "tag": "宏观/综合",
-      "region": "欧洲",
-      "concept": "macro",
-      "time": "2026-11-30 23:06",
-      "datetime": "2026-11-30 23:06",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapufa9966910.d.html",
-      "summary": "当地时间11月30日，法国巴黎上诉法院就前总统尼古拉·萨科齐涉嫌接受利比亚资金资助2007年总统竞选一案作出裁决，判处萨科齐5年实刑，但不立即收监。法院认定，萨科齐与其前高级顾问克洛德·盖昂、前内政部长布里斯·奥尔特弗共同犯有“有组织犯罪”罪。同时，法院撤销了对萨科齐涉及窝藏被挪用公共资金和非法竞选资金的相关指控。这意味着，与一审判决一样，萨科齐最终仅因“有组织犯罪”罪被定罪…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 41,
-      "_auto": true
-    },
-    {
-      "id": "aba5xc8v",
-      "title": "美国众议院外交事务委员会主席马斯特：黄仁勋可能在商务部内部获得了支持。",
-      "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-11-30 22:43",
-      "datetime": "2026-11-30 22:43",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapufa9951909.d.html",
-      "summary": "美国众议院外交事务委员会主席马斯特：黄仁勋可能在商务部内部获得了支持。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 33,
-      "momentum": 46,
-      "_auto": true
-    },
-    {
-      "id": "ab2tc0cx",
-      "title": "即将摘帽！300366，明天停牌",
-      "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-11-30 22:24",
-      "datetime": "2026-11-30 22:24",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/stock/zqgd/2026-11-30/doc-inkapuez3161005.shtml",
-      "summary": "ST创意即将摘帽，近期股价明显上涨。 11月30日晚，ST创意（300366）公告，公司撤销其他风险警示的申请已获得深圳证券交易所审核同意。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "_auto": true
-    },
-    {
-      "id": "abkp5kq7",
-      "title": "突发！两家上市公司同日披露：副总被立案并留置",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-11-30 19:39",
-      "datetime": "2026-11-30 19:39",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/stock/s/2026-11-30/doc-inkappxe9941910.shtml",
-      "summary": "红星资本局11月30日消息，上市公司国货航（001391.SZ）和哈铁科技（688459.SH）同日发布公告，披露高管被留置事项。 国货航副总裁王洪岩被查 11月30日，国货航发布公告称...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 38,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "abooa1js",
-      "title": "“小酒馆第一股”海伦司CEO辞职：一场未竟的“数字营销实验”",
-      "tag": "消费/零售",
-      "region": "全球",
-      "concept": "luxury",
-      "time": "2026-11-30 16:28",
-      "datetime": "2026-11-30 16:28",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/s/2026-11-30/doc-inkapcii3278636.shtml",
-      "summary": "来源：文轩财经 ©海伦司官微 海伦司的困境，本质上是“性价比”这一单一护城河在消费分级时代的失效。 观察员丨吴三畏 编辑丨党羽事实核查丨王恒 一场意外离场...",
-      "relatedStocks": [
-        "消费龙头"
-      ],
-      "bullConcepts": [
-        "内需消费"
-      ],
-      "bearConcepts": [
-        "高端可选消费"
-      ],
-      "bullIndustries": [
-        "零售",
-        "文旅"
-      ],
-      "bearIndustries": [
-        "奢侈品"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ab19tb4bi",
-      "title": "今日原油：布油或创6月以来首次月度下跌，供应过剩持续打压油价上涨空间",
-      "tag": "能源/资源",
-      "region": "全球",
-      "concept": "energy",
-      "time": "2026-11-30 14:37",
-      "datetime": "2026-11-30 14:37",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkanwzp0090966.shtml",
-      "summary": "11月30日，国际原油价格在亚洲交易时段小幅下跌。尽管波斯湾商业船只及能源基础设施仍面临袭击风险，但中东原油出口逐步恢复，叠加俄罗斯原油出口维持高位...",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 46,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "abe631mh",
-      "title": "20CM两连板科蓝软件：2020年、2022年年报存在虚假记载 12月2日复牌并实施其他风险警示简称变更为ST科蓝",
-      "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-11-30 22:07",
-      "datetime": "2026-11-30 22:07",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2548742",
-      "summary": "【20CM两连板科蓝软件：2020年、2022年年报存在虚假记载 12月2日复牌并实施其他风险警示简称变更为“ST科蓝”】财联社11月30日电，科蓝软件(300663.SZ)公告称，公司收到证监会北京证监局《行政处罚事先告知书》，认定公司2020年、2022年年报存在虚假记载，股票交易将被实施其他风险警示。公司股票及可转债于12月1日停牌一天，12月2日复牌，股票简称由“科蓝…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "_auto": true
-    },
-    {
-      "id": "ab1pwpdi1",
-      "title": "伊朗最高领袖下令全面重组情报体系，胡塞武装加大对沙特能源设施的袭击力度",
-      "tag": "能源/资源",
-      "region": "全球",
-      "concept": "energy",
-      "time": "2026-11-30 14:50",
-      "datetime": "2026-11-30 14:50",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkanwzm3324525.shtml",
-      "summary": "11月29日，伊朗议会议长卡利巴夫（Mohammad Baqer Qalibaf）表示，伊朗最高领袖穆杰塔巴·哈梅内伊已下令全面重组国家情报体系，以应对近年来多次发生的重大安全漏洞。",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ab1w3m00v",
-      "title": "伊朗最高安全官员警告：如果美国重启冲突 伊朗将制造“经济危机”",
+      "id": "ab16lr0my",
+      "title": "乌克兰总统泽连斯基在 X 平台上发文称：我们现在掌握了有关俄罗斯可能在早上对基辅和其他城市发动导弹袭击的信息。",
       "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-11-30 13:32",
-      "datetime": "2026-11-30 13:32",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkanwzm3270175.shtml",
-      "summary": "伊朗最高国家安全官员向华盛顿及其全球盟友发出严厉警告：如果美国总统特朗普重启与伊朗的战争，伊朗将引发“本世纪最严重的经济危机”。",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-01 14:39",
+      "datetime": "2026-12-01 14:39",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarhhe7461720.d.html",
+      "summary": "乌克兰总统泽连斯基在 X 平台上发文称：我们现在掌握了有关俄罗斯可能在早上对基辅和其他城市发动导弹袭击的信息。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -283,81 +34,55 @@
         "航空",
         "旅游"
       ],
-      "heat": 24,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "abd0rl26",
-      "title": "恒大汽车或将退市，许家印造车梦留下“一地鸡毛”",
-      "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-11-30 20:46",
-      "datetime": "2026-11-30 20:46",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/s/2026-11-30/doc-inkappxe9996853.shtml",
-      "summary": "来源：雷达Finance 雷达财经出品 文|丁禹 编|孟帅 恒大许家印昔日轰轰烈烈的造车梦，或即将在港股资本市场画下句号。 据恒大汽车11月27日晚披露的公告...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ab10vh61q",
-      "title": "聚石化学索赔持续推进 后续股民仍可起诉",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-11-30 17:54",
-      "datetime": "2026-11-30 17:54",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-11-30/doc-inkapirf3221177.shtml",
-      "summary": "近日，投资者诉广东聚石化学股份有限公司（简称：聚石化学，代码：688669）证券虚假陈述案持续推进。 曾代理投资者告赢150余家上市公司并获赔的浙江裕丰律师事务所厉健律师...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
       "heat": 29,
-      "momentum": 18,
+      "momentum": 41,
       "_auto": true
     },
     {
-      "id": "ab1me7lgg",
-      "title": "累计亏损超1000亿元！恒大系又一上市公司将退市",
+      "id": "abjeh3hq",
+      "title": "伊朗一家钢铁厂天然气管道爆炸，造成两名员工死亡。",
       "tag": "能源/资源",
-      "region": "中国",
-      "concept": "elec",
-      "time": "2026-11-30 17:00",
-      "datetime": "2026-11-30 17:00",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/s/2026-11-30/doc-inkapirf3187117.shtml",
-      "summary": "来源：中国房地产报 曾经的市值最高车企，即将作别资本市场。 中房报记者 曾冬梅丨广州报道 11月27日，联交所宣布拟取消中国恒大新能源汽车集团有限公司（以下简称“恒大汽...",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2026-12-01 14:26",
+      "datetime": "2026-12-01 14:26",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2549392",
+      "summary": "伊朗一家钢铁厂天然气管道爆炸，造成两名员工死亡。",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "_auto": true
+    },
+    {
+      "id": "ab1qfygyn",
+      "title": "沙特能源大臣：沙特石油出口规模远超外界想象",
+      "tag": "能源/资源",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2026-12-01 14:23",
+      "datetime": "2026-12-01 14:23",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2549385",
+      "summary": "【沙特能源大臣：沙特石油出口规模远超外界想象】财联社12月1日电，自伊朗战争爆发以来，沙特能源大臣阿卜杜勒-阿齐兹·本·萨勒曼亲王首次接受采访时表示，能源行业从未面临过比当前局势更严重的危机，但沙特目前“应对得相当从容”，石油出口规模更是“远超人们所能想象”。",
       "relatedStocks": [
         "中国石油",
         "紫金矿业"
@@ -378,143 +103,116 @@
         "化工"
       ],
       "heat": 29,
+      "momentum": 41,
+      "_auto": true
+    },
+    {
+      "id": "abkffc9t",
+      "title": "LFG投资控股公布于12月1日上午起停牌 原因待公布",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-01 09:14",
+      "datetime": "2026-12-01 09:14",
+      "source": "新浪港股",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-01/doc-inkaqrkn3158180.shtml",
+      "summary": "LFG投资控股（03938）发布公告，该公司股份将于2026年12月1日上午9时正起暂停买卖。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 42,
       "momentum": 18,
       "_auto": true
     },
     {
-      "id": "abyv3rm9",
-      "title": "伊朗货币再创新低，兑换市场上1美元可兑换300万里亚尔",
-      "tag": "金融/宏观",
+      "id": "ab7wpde",
+      "title": "韩国NH投资证券公司遭网络攻击 5102位员工和客户数据泄露",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-01 11:27",
+      "datetime": "2026-12-01 11:27",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqvsp3054118.shtml",
+      "summary": "韩国NH投资证券公司称，由于未经授权的外部访问，5102名客户、员工和其他人员的个人信息遭到泄露 泄露的数据包括5042名员工和合作公司员工的姓名、员工编号和部门名称。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "ab19yudua",
+      "title": "华泰期货：关注黄仁勋听证会及美国芯片出口政策",
+      "tag": "科技/AI",
       "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-11-30 15:49",
-      "datetime": "2026-11-30 15:49",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapcie7958129.shtml",
-      "summary": "伊朗货币再创新低，兑换市场上1美元可兑换300万里亚尔。战争期间美国对伊朗港口实施海上封锁，德黑兰持续承受经济重压。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "abg6dw47",
-      "title": "大众汽车将在柴油车排放丑闻十年后继续保留电动汽车充电网络",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-11-30 22:05",
-      "datetime": "2026-11-30 22:05",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapuew7803939.shtml",
-      "summary": "大众汽车曾因柴油车排放丑闻而被要求投资建设电动汽车充电网络，以方便电动汽车用户进行长途旅行。十年过去了，该公司仍然看好这一充电网络的未来。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "_auto": true
-    },
-    {
-      "id": "ab16260na",
-      "title": "墨西哥托纳拉附近发生6.8级地震。",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-11-30 21:43",
-      "datetime": "2026-11-30 21:43",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2548724",
-      "summary": "墨西哥托纳拉附近发生6.8级地震。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "_auto": true
-    },
-    {
-      "id": "abhzk5fc",
-      "title": "伦敦证交所高管呼吁英国政府扶持本国股市",
-      "tag": "宏观/综合",
-      "region": "欧洲",
-      "concept": "macro",
-      "time": "2026-11-30 16:40",
-      "datetime": "2026-11-30 16:40",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/world/2026-11-30/doc-inkapcie3541246.shtml",
-      "summary": "面对退市浪潮，这家拥有数百年历史的交易所承压，一名交易所高层表示，政府出台实质性举措吸引资金投资英国股票的需求正变得愈发紧迫。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ab1bgbg52",
-      "title": "0.40元的卓然已经停牌，索赔的已经开启",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-11-30 15:13",
-      "datetime": "2026-11-30 15:13",
+      "concept": "aiCapex",
+      "time": "2026-12-01 09:58",
+      "datetime": "2026-12-01 09:58",
       "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-11-30/doc-inkapcie3480228.shtml",
-      "summary": "*ST卓然（688121）的股价停在0.40元，已经停牌。 2026年10月28日，公司股票连续20个交易日每日收盘市值低于3亿元，触及科创板交易类强制退市情形...",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-01/doc-inkaqvsk7519747.shtml",
+      "summary": "来源：华泰期货 作者： 汪雅航 市场分析 国常会释放稳市组合拳。11月27日午间，国务院常务会议研究持续深化资本市场投融资综合改革工作...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 38,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "ab10uut51",
+      "title": "力劲科技于12月1日起停牌 以待刊发中期业绩",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-01 09:53",
+      "datetime": "2026-12-01 09:53",
+      "source": "新浪港股",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-01/doc-inkaqvsk7514524.shtml",
+      "summary": "力劲科技（00558）发布公告，于2026年11月30日下午2时49分，本公司接获其独立核数师就审阅本集团未经审核简明综合中期财务资料所发出的完整报告。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -535,16 +233,16 @@
       "_auto": true
     },
     {
-      "id": "ab1socswb",
-      "title": "*ST卓然停牌退市，投资者索赔登记启动",
+      "id": "abdof9uy",
+      "title": "复兴亚洲接获联交所额外复牌指引 继续停牌",
       "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-11-30 15:08",
-      "datetime": "2026-11-30 15:08",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-11-30/doc-inkapcie3478924.shtml",
-      "summary": "2026年11月30日，科创板公司*ST卓然（688121）股票继续停牌，最新收盘价0.40元。 此前公司股票已连续20个交易日每日收盘市值低于3亿元，触及交易类强制退市情形...",
+      "time": "2026-12-01 09:13",
+      "datetime": "2026-12-01 09:13",
+      "source": "新浪港股",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-01/doc-inkaqrks9810655.shtml",
+      "summary": "复兴亚洲（00274）公布，于2026年11月27日，公司接获联交所发出的函件，当中载有关于恢复公司股份买卖的额外指引：重新遵守第3.10（1）条 、3.21条及3.25条。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -559,6 +257,42 @@
       ],
       "bearIndustries": [
         "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "ab1yu6jz5",
+      "title": "加拿大政府在遭AI网络攻击后下线部分政府网站服务",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-01 12:29",
+      "datetime": "2026-12-01 12:29",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqzyh7515422.shtml",
+      "summary": "加拿大政府已下线一项政府网站服务，并警告其他网站也可能面临同样情况。该国表示，此次网络安全漏洞是在人工智能（AI）工具的协助下发动的。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
       ],
       "heat": 24,
       "momentum": 18,

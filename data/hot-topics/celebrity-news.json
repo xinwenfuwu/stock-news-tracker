@@ -1,89 +1,20 @@
 {
-  "generatedAt": "2026-11-30 23:11",
+  "generatedAt": "2026-12-01 14:41",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 4,
-  "autoCount": 7,
+  "autoCount": 9,
   "events": [
     {
-      "id": "apcyhr2l",
-      "title": "英国政府称，英国首相伯纳姆将在未来几天与OpenAI首席执行官奥特曼交谈。伯纳姆周六与Anthropic首席执行官及DeepMind董事长进行了交谈。",
-      "tag": "人物/奥尔特曼",
-      "region": "欧洲",
-      "concept": "ai",
-      "time": "2026-11-30 23:10",
-      "datetime": "2026-11-30 23:10",
+      "id": "ap1eq0rha",
+      "title": "消息称SpaceX遭淘汰 无缘美国太空导弹拦截器竞标",
+      "tag": "人物/马斯克",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-01 14:37",
+      "datetime": "2026-12-01 14:37",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapuez3192681.d.html",
-      "summary": "英国政府称，英国首相伯纳姆将在未来几天与OpenAI首席执行官奥特曼交谈。伯纳姆周六与Anthropic首席执行官及DeepMind董事长进行了交谈。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 96,
-      "_auto": true
-    },
-    {
-      "id": "apdjph0m",
-      "title": "欧洲央行行长拉加德：传导保护工具并非旨在处理任何单一成员国的根本性问题。",
-      "tag": "人物/拉加德",
-      "region": "中国",
-      "concept": "bank",
-      "time": "2026-11-30 23:06",
-      "datetime": "2026-11-30 23:06",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapufa9967386.d.html",
-      "summary": "欧洲央行行长拉加德：传导保护工具并非旨在处理任何单一成员国的根本性问题。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 51,
-      "momentum": 66,
-      "_auto": true
-    },
-    {
-      "id": "ap1f69u7j",
-      "title": "欧洲央行行长拉加德表示，通胀风险上行，经济增长风险下行。采取审慎的政策方针仍然是恰当的。",
-      "tag": "人物/拉加德",
-      "region": "中国",
-      "concept": "bank",
-      "time": "2026-11-30 22:35",
-      "datetime": "2026-11-30 22:35",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2548773",
-      "summary": "欧洲央行行长拉加德表示，通胀风险上行，经济增长风险下行。采取审慎的政策方针仍然是恰当的。",
+      "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarhhk9720629.d.html",
+      "summary": "【消息称SpaceX遭淘汰 无缘美国太空导弹拦截器竞标】知情人士透露，太空探索科技公司（SpaceX）已被排除在美国国防部一项太空导弹拦截器研发竞标之外。这项计划是美国总统特朗普提出的“金穹”（Golden Dome）防御系统的重要组成部分，整个系统预计耗资1850亿美元。知情人士报道称，美国国防部官员已将由全球首富马斯克领导的SpaceX、总部位于加州的初创公司Turion…",
       "relatedStocks": [
         "美股科技",
         "黄金"
@@ -103,122 +34,20 @@
         "高杠杆地产"
       ],
       "heat": 38,
-      "momentum": 41,
+      "momentum": 36,
       "_auto": true
     },
     {
-      "id": "apduj1bz",
-      "title": "开盘：特斯拉和Anthropic领涨纳指，美股延续上周科技股反弹势头",
-      "tag": "人物/马斯克",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-11-30 22:33",
-      "datetime": "2026-11-30 22:33",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapufa9943003.shtml",
-      "summary": "继上周美股强劲上涨后，随着科技股继续收复部分失地，美国股市周一走高。 纳斯达克综合指数上涨0.7%，标普500指数上涨0.5%，道琼斯工业平均指数上涨237点，涨幅0.5%。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 69,
-      "momentum": 51,
-      "_auto": true
-    },
-    {
-      "id": "apa5xc8v",
-      "title": "美国众议院外交事务委员会主席马斯特：黄仁勋可能在商务部内部获得了支持。",
-      "tag": "人物/黄仁勋",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-11-30 22:43",
-      "datetime": "2026-11-30 22:43",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapufa9951909.d.html",
-      "summary": "美国众议院外交事务委员会主席马斯特：黄仁勋可能在商务部内部获得了支持。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 33,
-      "momentum": 46,
-      "_auto": true
-    },
-    {
-      "id": "apklcdmz",
-      "title": "前OpenAI研究员阿申布伦纳：海力士将是强化学习时代的英伟达",
-      "tag": "人物/奥尔特曼",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-11-30 14:37",
-      "datetime": "2026-11-30 14:37",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkanwzp0090888.shtml",
-      "summary": "因预判人工智能高速发展而被誉为“AI先知”的利奥波德・阿申布伦纳，将SK海力士称作“强化学习时代的英伟达”。这一说法暗含一层判断：随着AI快速演进...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ap189zund",
-      "title": "白宫内部分歧加剧：以色列或单方面打击伊朗，特朗普政府对此深感担忧",
+      "id": "ap70wiy",
+      "title": "法国总统马克龙指出，美国总统特朗普不应“干涉”法国总统选举。马克龙星期一接受采访时说，他从未干涉过美国政治，他认为这是对双方和民众应有的尊重，“因此我认为最好不要干涉他国的选举”…",
       "tag": "人物/特朗普",
       "region": "美国",
       "concept": "defense",
-      "time": "2026-11-30 18:10",
-      "datetime": "2026-11-30 18:10",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapirf3221995.shtml",
-      "summary": "11月30日，据知情人士透露，特朗普政府部分高级官员越来越担忧以色列可能在未来数周内单方面对伊朗发动军事打击，尤其是在以色列总理内塔尼亚胡面临选后执政危机之际。",
+      "time": "2026-12-01 14:36",
+      "datetime": "2026-12-01 14:36",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarhhk9720013.d.html",
+      "summary": "法国总统马克龙指出，美国总统特朗普不应“干涉”法国总统选举。马克龙星期一接受采访时说，他从未干涉过美国政治，他认为这是对双方和民众应有的尊重，“因此我认为最好不要干涉他国的选举”。法国定于明年4月举行总统选举。在不久前进行的民调中，极右翼政党国民联盟候选人勒庞的支持率暂时领先。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -239,6 +68,238 @@
         "旅游"
       ],
       "heat": 24,
+      "momentum": 36,
+      "_auto": true
+    },
+    {
+      "id": "ap16lr0my",
+      "title": "乌克兰总统泽连斯基在 X 平台上发文称：我们现在掌握了有关俄罗斯可能在早上对基辅和其他城市发动导弹袭击的信息。",
+      "tag": "人物/泽连斯基",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-01 14:39",
+      "datetime": "2026-12-01 14:39",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarhhe7461720.d.html",
+      "summary": "乌克兰总统泽连斯基在 X 平台上发文称：我们现在掌握了有关俄罗斯可能在早上对基辅和其他城市发动导弹袭击的信息。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 29,
+      "momentum": 41,
+      "_auto": true
+    },
+    {
+      "id": "ap18ip6e7",
+      "title": "泽连斯基在 X 上发文：基辅相关部门已开始封闭部分道路，包括桥梁。",
+      "tag": "人物/泽连斯基",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-01 14:40",
+      "datetime": "2026-12-01 14:40",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarhhi2946970.d.html",
+      "summary": "泽连斯基在 X 上发文：基辅相关部门已开始封闭部分道路，包括桥梁。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "_auto": true
+    },
+    {
+      "id": "ap1w82obm",
+      "title": "雷军宣布，2027年1月1日起，小米YU7 GT售价将从38.99万起正式上调至40.99万元起。 ​",
+      "tag": "人物/雷军",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-01 14:26",
+      "datetime": "2026-12-01 14:26",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2549394",
+      "summary": "雷军宣布，2027年1月1日起，小米YU7 GT售价将从38.99万起正式上调至40.99万元起。 ​",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "_auto": true
+    },
+    {
+      "id": "ap1oon589",
+      "title": "艾森科特与特朗普通电话 讨论了应对伊朗威胁及解除哈马斯武装等问题",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-01 14:27",
+      "datetime": "2026-12-01 14:27",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarhhi2936350.shtml",
+      "summary": "以色列正直党领导人加迪·艾森科特的办公室称，艾森科特与美国总统特朗普通电话，双方讨论了“应对伊朗威胁、解除哈马斯武装、扩大亚伯拉罕协议”等问题。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "_auto": true
+    },
+    {
+      "id": "ap19wpuj9",
+      "title": "马斯克弟弟谈特斯拉与SpaceX合并：或将成为AI领域为数不多赢家之一",
+      "tag": "人物/马斯克",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-01 13:12",
+      "datetime": "2026-12-01 13:12",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqzyn9793909.shtml",
+      "summary": "埃隆·马斯克的弟弟金巴尔·马斯克认为，如果特斯拉和 SpaceX 合并，将更有机会在人工智能领域成为举足轻重的玩家。 在当地时间周一的一次活动上，金巴尔表示...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 38,
+      "momentum": 26,
+      "_auto": true
+    },
+    {
+      "id": "ap1nls1q4",
+      "title": "苹果指控OpenAI窃取481项商业秘密 并称硬件负责人扮演关键角色",
+      "tag": "人物/奥尔特曼",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-01 10:46",
+      "datetime": "2026-12-01 10:46",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqvsp3010497.shtml",
+      "summary": "苹果公司确认至少有481项商业秘密在其指控的OpenAI挖角过程中被窃取，并称OpenAI硬件负责人在这起涉嫌窃密的行动中发挥了关键作用。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 38,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "ap19yudua",
+      "title": "华泰期货：关注黄仁勋听证会及美国芯片出口政策",
+      "tag": "人物/黄仁勋",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-01 09:58",
+      "datetime": "2026-12-01 09:58",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-01/doc-inkaqvsk7519747.shtml",
+      "summary": "来源：华泰期货 作者： 汪雅航 市场分析 国常会释放稳市组合拳。11月27日午间，国务院常务会议研究持续深化资本市场投融资综合改革工作...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 38,
       "momentum": 18,
       "_auto": true
     },
