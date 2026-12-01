@@ -2531,13 +2531,17 @@ body {
 .bfav-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
 .bfav-group { margin-bottom: 12px; }
 .bfav-group-head { font-weight: 600; font-size: 13px; padding: 5px 2px; color: var(--text); }
-.bfav-table { width: 100%; border-collapse: collapse; table-layout: auto; min-width: 660px; }
+.bfav-table { width: 100%; border-collapse: collapse; table-layout: auto; min-width: 980px; }
 .bfav-table th, .bfav-table td { border: 1px solid var(--border); padding: 5px 7px; font-size: 12px; vertical-align: middle; text-align: left; }
 .bfav-table th { background: var(--surface-alt, #f4f6fa); font-weight: 600; white-space: nowrap; }
 .bfav-date { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.bfav-text { max-width: 300px; font-size: 11.5px; line-height: 1.5; word-break: break-word; }
+.bfav-text-link { color: var(--primary); text-decoration: none; }
+.bfav-text-link:hover { text-decoration: underline; }
 .bfav-concept b { font-size: 12.5px; }
 .bfav-dim { display: inline-block; margin-left: 5px; padding: 0 4px; font-size: 10px; color: var(--muted); border: 1px solid var(--border); border-radius: 3px; }
-.bfav-kcell { min-width: 100px; }
+.bfav-kcell { min-width: 120px; }
+.bfav-k-label { display: block; font-size: 10px; color: var(--muted); white-space: nowrap; margin-bottom: 2px; }
 .bfav-follow { max-width: 330px; }
 .bfav-follow-item { margin-bottom: 3px; font-size: 11.5px; line-height: 1.5; }
 .bfav-follow-item:last-child { margin-bottom: 0; }

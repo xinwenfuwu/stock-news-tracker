@@ -9484,8 +9484,9 @@ const app = createApp({
 
     /* ===================== 20261201a：新闻收藏（每日快讯 ⇄ 收藏 Tab） =====================
      * 每条新闻右侧 ☆ 收藏，收藏记录进 D.newsFavorites（Store 自动落盘 + Gist 同步）。
-     * 收藏板块按新闻日期分组，列：新闻日期 / 概念板块（该新闻涉及到的利好概念）/
-     * 概念日K图（东财板块日K自动匹配，红涨绿跌）/ 新闻后续（该概念真实最近新闻）/ 编辑删除。
+     * 收藏板块按新闻日期分组，列：新闻日期 / 新闻内容（点击打开原文来源）/
+     * 概念板块（该新闻涉及到的利好概念）/ 概念日K图（与左侧概念一一对应的东财板块日K，红涨绿跌）/
+     * 新闻后续（该概念真实最近新闻）/ 编辑删除。
      * 仅展示与管理，不参与任何筛选/打分/预测，不触碰任何已冻结规则。 */
     const briefMainTab = ref('brief');
     function setBriefMainTab(t) {
@@ -9551,7 +9552,7 @@ const app = createApp({
       const summary = String(e.summary || '').trim();
       const text = (title + (summary && summary !== title ? ('：' + summary) : '')).slice(0, 240);
       const time = String(e.reportTime || e.datetime || e.time || e.date || '');
-      const url = String(e.url || e.link || '');
+      const url = String(e.url || e.link || e.href || e.sourceUrl || e.newsUrl || e.originUrl || '');
       return { text, time, url };
     }
     function eventFavConceptOf(e) {
@@ -9564,17 +9565,47 @@ const app = createApp({
       toggleNewsFav(eventNewsOf(e), { key: 'infl', name: concept || '综合' });
     }
 
-    // 概念日K图：按概念名自动匹配东财板块 → 近 30 日日K，红涨绿跌；3 并发 + 缓存
+    // 概念日K图：与收藏表左侧「概念板块」一一对应，按概念名精确匹配东财板块 → 近 30 日日K，红涨绿跌；3 并发 + 缓存
     const nfKCache = new Map();
     const nfKBusy = new Set();
+    const nfBoardCache = new Map();   // 概念名 → { bk, name }；只缓存成功解析，失败下次仍重试
+    const _nfEsc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    function nfBoardLabel(name) {
+      const hit = nfBoardCache.get(String(name || '').trim());
+      if (!hit || !hit.name) return '';
+      const tip = '与左侧概念一一对应的东财板块：' + hit.name + (hit.bk ? ' ' + hit.bk : '');
+      return '<span class="bfav-k-label" title="' + _nfEsc(tip) + '">' + _nfEsc(hit.name) + '</span>';
+    }
+    async function nfResolveBoard(name, force) {
+      const n = String(name || '').trim();
+      if (!n) return null;
+      if (!force && nfBoardCache.has(n)) return nfBoardCache.get(n);
+      let res = [];
+      try { res = await StockAPI.searchSectors(n); } catch (e) { res = []; }
+      const list = Array.isArray(res) ? res : [];
+      // 精确同名优先：概念「人形机器人」取 BK1184 人形机器人，不被模糊结果里的其它机器人板块顶替
+      const hit = list.find(x => String((x && x.name) || '').trim() === n) || list[0] || null;
+      let bk = hit && (hit.bk || hit.code) ? StockAPI._normalizeBoardCode(hit.bk || hit.code) : '';
+      if (!bk && BRIEF_CAT_BOARD_OVERRIDE[n]) {
+        try {
+          const alt = await StockAPI.searchSectors(BRIEF_CAT_BOARD_OVERRIDE[n]).catch(() => []);
+          const a = (Array.isArray(alt) ? alt : []).find(x => String((x && x.name) || '').trim() === n) || (Array.isArray(alt) ? alt[0] : null);
+          if (a && (a.bk || a.code)) bk = StockAPI._normalizeBoardCode(a.bk || a.code);
+        } catch (e) { /* 兜底失败不影响主流程 */ }
+      }
+      const out = bk ? { bk: bk, name: String((hit && hit.name) || n) } : null;
+      if (out) nfBoardCache.set(n, out);   // 失败不缓存，手动刷新仍会重试
+      return out;
+    }
     async function nfKLoad(concept, force) {
       const name = String(concept || '').trim();
       if (!name || nfKBusy.has(name)) return;
-      if (!force && nfKCache.has(name)) return;
+      if (force) nfKCache.delete(name);
+      else if (nfKCache.has(name)) return;
       nfKBusy.add(name);
       try {
-        const bk = await resolveCatBoardCode({ name: name });
-        const bars = bk ? await fetchBoardKline(bk, 30).catch(() => []) : [];
+        const bkInfo = await nfResolveBoard(name, !!force);
+        const bars = bkInfo ? await fetchBoardKline(bkInfo.bk, 30).catch(() => []) : [];
         nfKCache.set(name, bars || []);
       } catch (e) { nfKCache.set(name, []); }
       finally { nfKBusy.delete(name); nfVersion.value++; }
@@ -9591,8 +9622,10 @@ const app = createApp({
     }
     function nfDayKHtml(f) {
       void nfVersion.value;
-      const bars = nfKCache.get(String((f && f.concept) || '').trim()) || [];
-      if (!bars.length) return '<span class="ind-wk-na">' + (nfLoading.value ? '⏳' : '暂无日K') + '</span>';
+      const name = String((f && f.concept) || '').trim();
+      const label = nfBoardLabel(name);
+      const bars = nfKCache.get(name) || [];
+      if (!bars.length) return label + '<span class="ind-wk-na">' + (nfLoading.value ? '⏳' : '暂无日K') + '</span>';
       const W = 92, H = 26, PAD = 2;
       let lo = Infinity, hi = -Infinity;
       bars.forEach(b => {
@@ -9600,7 +9633,7 @@ const app = createApp({
         if (isFinite(l) && l < lo) lo = l;
         if (isFinite(h) && h > hi) hi = h;
       });
-      if (!isFinite(lo) || !isFinite(hi)) return '<span class="ind-wk-na">暂无日K</span>';
+      if (!isFinite(lo) || !isFinite(hi)) return label + '<span class="ind-wk-na">暂无日K</span>';
       if (hi === lo) hi = lo + 1;
       const y = v => PAD + (hi - Number(v)) / (hi - lo) * (H - PAD * 2);
       const step = (W - PAD * 2) / bars.length;
@@ -9616,7 +9649,19 @@ const app = createApp({
       s += '</svg>';
       const first = bars[0], last = bars[bars.length - 1];
       const pct = (first && Number(first.close)) ? (Number(last.close) - Number(first.close)) / Number(first.close) * 100 : 0;
-      return '<span class="ind-wk-chart" title="概念日K（近' + bars.length + '日）· 区间 ' + (pct >= 0 ? '+' : '') + pct.toFixed(2) + '%">' + s + '</span>';
+      return label + '<span class="ind-wk-chart" title="' + _nfEsc((nfBoardCache.get(name) || {}).name || name) + ' 日K（近' + bars.length + '日）· 区间 ' + (pct >= 0 ? '+' : '') + pct.toFixed(2) + '%">' + s + '</span>';
+    }
+
+    // 新闻内容：收藏的新闻标题/正文；有原文链接时整段可点击，新标签打开新闻来源
+    function nfContentHtml(f) {
+      const raw = String((f && (f.text || f.content)) || '').trim();
+      if (!raw) return '<span class="bfav-none">—</span>';
+      const short = raw.length > 96 ? (raw.slice(0, 96) + '…') : raw;
+      const url = String((f && f.url) || '').trim();
+      if (/^https?:\/\//i.test(url)) {
+        return '<a class="bfav-text-link" href="' + _nfEsc(url) + '" target="_blank" rel="noopener noreferrer" title="' + _nfEsc(raw) + '">' + _nfEsc(short) + '</a>';
+      }
+      return '<span title="' + _nfEsc(raw) + '">' + _nfEsc(short) + '</span>';
     }
 
     // 新闻后续：该概念在本应用真实新闻池中的最近 2 条（归类明细优先，用户新闻池兜底）
@@ -11627,14 +11672,14 @@ const app = createApp({
     }
     /** 事件/新闻时间是否落在「近 n 交易日（上次收盘 ~ 本次收盘，15:00 换日）」范围内；n 为空时恒为 true。
      *  时间字段优先级：datetime（新闻精确时间）> time > date（事件日期）。
-     *  窗口 = [ 本次收盘往前 n 个交易日 15:00, 现在 ]；无任何时间信息的条目保留，避免整条被误剔除。 */
+     *  20261201c：选了范围后严格判定——无有效时间即不展示，避免旧闻/无日期条目混入交易日窗口。 */
     function newsInRange(e, n) {
       const days = Number(n) || 0;
       if (!days) return true;
       const raw = (e && (e.datetime || e.time || e.date)) || '';
-      if (!raw) return true;
+      if (!raw) return false;
       const t = new Date(String(raw).replace(' ', 'T')).getTime();
-      if (isNaN(t)) return true;
+      if (isNaN(t)) return false;
       const w = rangeWindow(days);
       return t >= w.startMs && t <= w.endMs;
     }
@@ -11921,16 +11966,16 @@ const app = createApp({
         const raw = rawAll.filter(e => !inflIsEvtIndexNews(e));
         // 20261119a：先按语义首报锚定（同义新闻取最早报道时间、排除一个月外旧闻），
         // 再用首报时间参与本面板自己的「近 N 日」范围筛选（不影响左侧影响力事件）
-        // 20261125b：突发 = 已发生 + 正在发生 + 未来还会生变 + 走势突变 的全球大事件。
-        //   「进行中·会生变」事件（延续词/高 momentum/持续演变标签）即使首报在窗口外也保留——
-        //   它们每天都在产生新进展、仍会影响后市，正是突发要抓的对象；普通单点快讯仍按交易日窗口过滤。
+        // 20261201c：突发 = 已发生 + 正在发生 + 未来还会生变 + 走势突变 的全球大事件。
+        //   「进行中·会生变」仅作卡片徽标，不再豁免交易日窗口——用户明确要求：选了「近 N 交易日」
+        //   后列表里的每条新闻首报时间都必须落在窗口内，禁止 11-08 这类旧闻混入「近 1 交易日」。
         const src0 = futureAnchorFirstReport(raw);
         src0.forEach(e => {
           e._ongoing = breakingIsOngoing(e);
           e._ongoingBadge = breakingOngoingBadge(e);
         });
         const src = Number(futureRangeDays.value)
-          ? src0.filter(e => e._ongoing || newsInRange(e, futureRangeDays.value))
+          ? src0.filter(e => newsInRange(e, futureRangeDays.value))
           : src0;
         // initial：首屏把这些 id 标记为已见，避免初始事件被误标红；非 initial：新 id 标红，加载后延迟标记为已见
         if (initial) { src0.forEach(e => futureSeenIds.value.add(e.id)); persistFutureSeen(); }
@@ -20152,7 +20197,7 @@ const app = createApp({
       briefMainTab, setBriefMainTab, newsFavs, newsFavGroups, isNewsFav, toggleNewsFav,
       // 20261201b：影响力事件 / 未来事件每条新闻收藏（复用同一收藏板块）
       isEventNewsFav, toggleEventNewsFav,
-      nfDayKHtml, nfFollowHtml, newsFavRefresh, nfLoading,
+      nfDayKHtml, nfFollowHtml, nfContentHtml, newsFavRefresh, nfLoading,
       nfFormOpen, nfFormId, nfForm, openNewsFavForm, saveNewsFavForm, delNewsFav,
       htTab, htMode, htLiveNote, hotTopicDate, hotTopicDateHasData, htCatFilter, htCategories, htRangeOptions, localSnapshotDates,
       htDailyLimit, htDailyMax,
