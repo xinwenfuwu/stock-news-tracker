@@ -1,20 +1,474 @@
 {
-  "generatedAt": "2026-12-01 14:41",
+  "generatedAt": "2026-12-02 09:33",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 4,
-  "autoCount": 9,
+  "autoCount": 14,
   "events": [
     {
-      "id": "ab16lr0my",
-      "title": "乌克兰总统泽连斯基在 X 平台上发文称：我们现在掌握了有关俄罗斯可能在早上对基辅和其他城市发动导弹袭击的信息。",
-      "tag": "地缘/政治",
+      "id": "ab101t5d9",
+      "title": "黄仁勋出席听证会：神情严肃通过安检，面对记者提问沉默",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-02 09:10",
+      "datetime": "2026-12-02 09:10",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkasyrp2636687.d.html",
+      "summary": "【黄仁勋出席听证会：神情严肃通过安检，面对记者提问沉默】12月1日，英伟达首席执行官黄仁勋在美国国会接受两个众议院委员会的闭门质询。在事先准备好的开场声明中，黄仁勋否认英伟达对美国国家安全构成威胁。黄仁勋坦言在个人生活中犯下严重错误，他希望家人走出伤害并称正在努力弥补。据悉，听证会现场可能会进行长达数小时、被称为“谋杀式盘问”的高强度质询。据报道，黄仁勋预计接受4名议员质询问…",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "_auto": true
+    },
+    {
+      "id": "ab53k6z3",
+      "title": "黄仁勋：不相信自己曾泄露过任何敏感或机密信息",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-02 09:33",
+      "datetime": "2026-12-02 09:33",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkasyrk7025305.d.html",
+      "summary": "【黄仁勋：不相信自己曾泄露过任何敏感或机密信息】当地时间12月1日，英伟达首席执行官黄仁勋赴美国国会参加众议院相关委员会闭门听证会。美国多家媒体披露了他为听证会准备的书面开场声明。黄仁勋首先回顾了英伟达从游戏图形芯片起家，逐步拓展至高性能计算、人工智能赛道的发展历程，将英伟达塑造为美国本土科技企业的成功案例。之后，黄仁勋分享了对全球AI竞争与技术管制的观点。他认为国家安全应当…",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "_auto": true
+    },
+    {
+      "id": "abtfez1c",
+      "title": "12月2日外盘头条：特朗普称不寻求与伊朗达成协议 敦促让黄仁勋回去工作 Cerebras与英伟达合作 股价大涨",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-02 05:31",
+      "datetime": "2026-12-02 05:31",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkaspzw9804419.shtml",
+      "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、特朗普：美国不寻求与伊朗达成协议 2、英伟达CFO称公司发展势头未受动荡影响 3...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "abjjc1nx",
+      "title": "微软CEO发文纪念巴菲特： 感谢沃伦教给我们的一切",
+      "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-01 14:39",
-      "datetime": "2026-12-01 14:39",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarhhe7461720.d.html",
-      "summary": "乌克兰总统泽连斯基在 X 平台上发文称：我们现在掌握了有关俄罗斯可能在早上对基辅和其他城市发动导弹袭击的信息。",
+      "time": "2026-12-02 07:35",
+      "datetime": "2026-12-02 07:35",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuis9461284.shtml",
+      "summary": "伯克希尔·哈撒韦名誉董事长沃伦·巴菲特（Warren Buffett）安详辞世，享年96岁，消息引发全球商界与投资界的深切缅怀。微软首席执行官萨提亚·纳德拉（Satya...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 60,
+      "momentum": 26,
+      "_auto": true
+    },
+    {
+      "id": "abvhrqpe",
+      "title": "大宗商品综述：油价飙升 油轮遇袭增多 镍价领涨 金价跌 加息预期升",
+      "tag": "科技/AI",
+      "region": "欧洲",
+      "concept": "ai",
+      "time": "2026-12-02 05:42",
+      "datetime": "2026-12-02 05:42",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkaspzw9809576.shtml",
+      "summary": "原油飙升，波斯湾油轮遇袭事件不断增加，再次引发市场对供应风险的担忧。此前一段时间，对明年供应过剩的预期主导市场交易。伦敦期铜上涨，人工智能（AI）相关股票反弹...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "ab1mhvzf7",
+      "title": "英伟达华盛顿GTC大会将展示太空计算机 公布美国本土制造计划",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-02 01:03",
+      "datetime": "2026-12-02 01:03",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkascna9972790.shtml",
+      "summary": "英伟达准备公布一系列人工智能（AI）技术进展，包括专为外太空设计的数据中心计算机，力图在经历数周丑闻和动荡后，将外界关注点重新拉回到技术本身。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "ab3budnl",
+      "title": "中信建投：海外AI产业链企稳 国产算力迎来密集利好",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-02 08:20",
+      "datetime": "2026-12-02 08:20",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2550247",
+      "summary": "【中信建投：海外AI产业链企稳 国产算力迎来密集利好】财联社12月2日电，中信建投研报称，美国MATCH法案拟将已售设备维保纳入限制，遭荷兰政府公开抵制，法案落地存变数，设备国产替代紧迫性持续强化。存储端，集邦下调2027年DRAM涨幅预期、NAND最早一季度转跌，行情由普涨转向结构分化。海外算力方面，黄仁勋复职缓解管理层不确定性，英伟达暂停东南亚四国发运、被标普列入负面观察…",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "_auto": true
+    },
+    {
+      "id": "ab1leph2t",
+      "title": "英伟达高管Powell处于休假状态 此前被曝与黄仁勋有婚外情",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-02 06:52",
+      "datetime": "2026-12-02 06:52",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuiu9711269.shtml",
+      "summary": "据一名知情人士透露，据报与英伟达首席执行官黄仁勋有过婚外情的一名公司高管目前处于休假状态，自两人关系遭媒体曝光以来，员工就没有在办公室见过她。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "ab1mqvlar",
+      "title": "原油：布伦特飙升 中东袭击事件盖过供应过剩担忧",
+      "tag": "能源/资源",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2026-12-02 05:43",
+      "datetime": "2026-12-02 05:43",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkaspzq7149815.shtml",
+      "summary": "原油飙升，波斯湾油轮遇袭事件不断增加，再次引发市场对供应风险的担忧。此前一段时间，对明年供应过剩的预期主导市场交易。",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "abik97e5",
+      "title": "特朗普称赞黄仁勋国会证词 敦促议员让其“回去忙正事”",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-02 01:21",
+      "datetime": "2026-12-02 01:21",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasitw9535308.shtml",
+      "summary": "美国总统唐纳德·特朗普对黄仁勋在众议院闭门作证时的证词表示赞赏，并敦促国会在本周听证结束后让这位英伟达首席执行官回去工作。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "abyz0k0z",
+      "title": "欧元区通胀五个月来首次降温，11月回落至3.7%，欧洲央行仍可能加息",
+      "tag": "金融/宏观",
+      "region": "中国",
+      "concept": "bank",
+      "time": "2026-12-01 22:28",
+      "datetime": "2026-12-01 22:28",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/money/forex/hbfx/2026-12-01/doc-inkarxcz2940375.shtml",
+      "summary": "文章来源：华尔街见闻 欧元区11月通胀率降至3.7%，核心通胀意外回落至2.4%，显示能源冲击向其他领域的传导暂时有限。但欧洲央行仍担忧能源成本和工资上涨推高未来物价...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "ab1nwguhz",
+      "title": "特朗普家族的加密帝国近几日遭遇6.5亿美元重创",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-02 07:50",
+      "datetime": "2026-12-02 07:50",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuiu9742396.shtml",
+      "summary": "一场惨烈的抛售重创了特朗普家族数字资产帝国核心地带的加密货币业务。其自有加密货币的崩盘暴露了这张盘根错节的商业网络的脆弱性，也让投资者承受了巨大的损失。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "_auto": true
+    },
+    {
+      "id": "ab1oai0ak",
+      "title": "官员称白宫未指示黄仁勋在国会作证时主张行政特权",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-02 01:13",
+      "datetime": "2026-12-02 01:13",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasitw9577096.shtml",
+      "summary": "一名白宫官员表示，白宫并未指示英伟达首席执行官黄仁勋周二在向众议院议员进行闭门作证时主张行政特权。 部分众议员此前提出，黄仁勋可能行使该特权...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "_auto": true
+    },
+    {
+      "id": "ab1ug98il",
+      "title": "俄罗斯袭击击中英国驻基辅大使官邸",
+      "tag": "地缘/政治",
+      "region": "欧洲",
+      "concept": "macro",
+      "time": "2026-12-01 22:03",
+      "datetime": "2026-12-01 22:03",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarxea9696313.shtml",
+      "summary": "英国首相伯纳姆表示，周二上午，英国驻基辅大使官邸被俄罗斯袭击产生的弹片击中。 据了解，所有工作人员均安全无恙、全部确认下落，建筑损坏程度轻微。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -33,266 +487,6 @@
       "bearIndustries": [
         "航空",
         "旅游"
-      ],
-      "heat": 29,
-      "momentum": 41,
-      "_auto": true
-    },
-    {
-      "id": "abjeh3hq",
-      "title": "伊朗一家钢铁厂天然气管道爆炸，造成两名员工死亡。",
-      "tag": "能源/资源",
-      "region": "全球",
-      "concept": "energy",
-      "time": "2026-12-01 14:26",
-      "datetime": "2026-12-01 14:26",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2549392",
-      "summary": "伊朗一家钢铁厂天然气管道爆炸，造成两名员工死亡。",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "_auto": true
-    },
-    {
-      "id": "ab1qfygyn",
-      "title": "沙特能源大臣：沙特石油出口规模远超外界想象",
-      "tag": "能源/资源",
-      "region": "全球",
-      "concept": "energy",
-      "time": "2026-12-01 14:23",
-      "datetime": "2026-12-01 14:23",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2549385",
-      "summary": "【沙特能源大臣：沙特石油出口规模远超外界想象】财联社12月1日电，自伊朗战争爆发以来，沙特能源大臣阿卜杜勒-阿齐兹·本·萨勒曼亲王首次接受采访时表示，能源行业从未面临过比当前局势更严重的危机，但沙特目前“应对得相当从容”，石油出口规模更是“远超人们所能想象”。",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 29,
-      "momentum": 41,
-      "_auto": true
-    },
-    {
-      "id": "abkffc9t",
-      "title": "LFG投资控股公布于12月1日上午起停牌 原因待公布",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-01 09:14",
-      "datetime": "2026-12-01 09:14",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-01/doc-inkaqrkn3158180.shtml",
-      "summary": "LFG投资控股（03938）发布公告，该公司股份将于2026年12月1日上午9时正起暂停买卖。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 42,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ab7wpde",
-      "title": "韩国NH投资证券公司遭网络攻击 5102位员工和客户数据泄露",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-01 11:27",
-      "datetime": "2026-12-01 11:27",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqvsp3054118.shtml",
-      "summary": "韩国NH投资证券公司称，由于未经授权的外部访问，5102名客户、员工和其他人员的个人信息遭到泄露 泄露的数据包括5042名员工和合作公司员工的姓名、员工编号和部门名称。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ab19yudua",
-      "title": "华泰期货：关注黄仁勋听证会及美国芯片出口政策",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-01 09:58",
-      "datetime": "2026-12-01 09:58",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-01/doc-inkaqvsk7519747.shtml",
-      "summary": "来源：华泰期货 作者： 汪雅航 市场分析 国常会释放稳市组合拳。11月27日午间，国务院常务会议研究持续深化资本市场投融资综合改革工作...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 38,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ab10uut51",
-      "title": "力劲科技于12月1日起停牌 以待刊发中期业绩",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-01 09:53",
-      "datetime": "2026-12-01 09:53",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-01/doc-inkaqvsk7514524.shtml",
-      "summary": "力劲科技（00558）发布公告，于2026年11月30日下午2时49分，本公司接获其独立核数师就审阅本集团未经审核简明综合中期财务资料所发出的完整报告。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "abdof9uy",
-      "title": "复兴亚洲接获联交所额外复牌指引 继续停牌",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-01 09:13",
-      "datetime": "2026-12-01 09:13",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-01/doc-inkaqrks9810655.shtml",
-      "summary": "复兴亚洲（00274）公布，于2026年11月27日，公司接获联交所发出的函件，当中载有关于恢复公司股份买卖的额外指引：重新遵守第3.10（1）条 、3.21条及3.25条。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ab1yu6jz5",
-      "title": "加拿大政府在遭AI网络攻击后下线部分政府网站服务",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-01 12:29",
-      "datetime": "2026-12-01 12:29",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqzyh7515422.shtml",
-      "summary": "加拿大政府已下线一项政府网站服务，并警告其他网站也可能面临同样情况。该国表示，此次网络安全漏洞是在人工智能（AI）工具的协助下发动的。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
       ],
       "heat": 24,
       "momentum": 18,

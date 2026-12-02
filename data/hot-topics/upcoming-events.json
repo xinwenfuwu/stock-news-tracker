@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-01 14:41",
+  "generatedAt": "2026-12-02 09:33",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
   "sourceCount": 4,
-  "calendarCount": 92,
-  "seedCount": 21,
-  "autoCount": 24,
+  "calendarCount": 84,
+  "seedCount": 20,
+  "autoCount": 23,
   "events": [
     {
       "id": "uc29",
@@ -26,71 +26,21 @@
       ]
     },
     {
-      "id": "au16zj9b6",
-      "title": "2026（第二届）“人工智能+”产业生态大会",
+      "id": "aucp8ksu",
+      "title": "我国人工智能核心产业规模超1.2万亿元",
       "tag": "科技/AI/日程",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "region": "中国",
       "scope": "cn",
       "concept": "llm",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-01 举行或公布，来源：每日经济新闻·财经日历。",
+      "source": "财联社",
+      "summary": "记者从正在北京举行的“人工智能+”产业生态大会上了解到，“人工智能+制造”专项行动实施以来，我国人工智能产业规模迈上新台阶，智能产品形成新增量。目前，我国人工智能核心产业规模超过1.2万亿元，企业数量超过6600家。工业和信息化部将持续推动攻坚高端芯片、底层算法等关键核心技术，前瞻布局类脑智能、世界模型等前沿技术，聚焦原材料、装备制造等重点行业，推广一批高…",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "uc30",
-      "title": "Blockchain Life 2026",
-      "tag": "会议/加密",
-      "date": "2026-12-01",
-      "region": "全球",
-      "scope": "world",
-      "location": "迪拜",
-      "concept": "crypto",
-      "source": "会议官网",
-      "importance": 62,
-      "summary": "全球区块链与加密资产大会，聚焦合规稳定币与RWA。",
-      "relatedStocks": [
-        "Coinbase",
-        "加密",
-        "稳定币"
-      ]
-    },
-    {
-      "id": "au1nyjxsi",
-      "title": "证监会：《违规转让证券案件行政处罚实施规则》",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-01",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "broker",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-01 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 52,
-      "_auto": true
-    },
-    {
-      "id": "au1ja0cxf",
-      "title": "中国-东盟自贸区3.0版升级议定书生效",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-01",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "broker",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-01 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 52,
+      "importance": 87,
       "_auto": true
     },
     {
@@ -111,6 +61,22 @@
       "_auto": true
     },
     {
+      "id": "auicbtwb",
+      "title": "联合国报告：全球人类发展进程放缓至历史最低点",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-02",
+      "region": "全球",
+      "scope": "world",
+      "concept": "macro",
+      "source": "财联社",
+      "summary": "【联合国报告：全球人类发展进程放缓至历史最低点】财联社12月2日电，联合国开发计划署12月1日发布的《2026年人类发展报告》显示，除新冠疫情期间，全球人类发展进程当前已放缓至历史最低点。报告显示，全球人类发展指数在2025年上升0.001点，仅为1999年至2019年年均增幅的五分之一。按照当前速度，达到“极高人类发展”水平的时间将从此前预测的2030年…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 59,
+      "_auto": true
+    },
+    {
       "id": "au1tyicte",
       "title": "黄仁勋听证会",
       "tag": "宏观/综合/日程",
@@ -124,22 +90,6 @@
         "宽基指数"
       ],
       "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "auv33gju",
-      "title": "预告：商务部12月3日召开12月第1次例行新闻发布会",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-03",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "broker",
-      "source": "财联社",
-      "summary": "【预告：商务部12月3日召开12月第1次例行新闻发布会】财联社12月1日电，商务部定于2026年12月3日(星期四)下午3时举行新闻发布会，新闻发言人介绍近期商务领域重点工作有关情况，并答记者问。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 62,
       "_auto": true
     },
     {
@@ -331,7 +281,7 @@
         "中国石油",
         "紫金矿业"
       ],
-      "importance": 65,
+      "importance": 69,
       "_auto": true
     },
     {
@@ -405,6 +355,24 @@
       "relatedStocks": [
         "全球宏观"
       ]
+    },
+    {
+      "id": "auects74",
+      "title": "美国参议员：卢特尼克不再愿意就英伟达及出口管制问题作证",
+      "tag": "科技/AI/日程",
+      "date": "2026-12-10",
+      "region": "美国",
+      "scope": "us",
+      "concept": "aiCapex",
+      "source": "环球市场播报",
+      "summary": "一位重量级参议员周二表示，美国商务部长霍华德·卢特尼克拒绝出席原定于12月10日在参议院银行委员会举行的听证会。 “据我了解，商务部长原本应该在下周出席听证...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "importance": 68,
+      "_auto": true
     },
     {
       "id": "au1p9auiy",
