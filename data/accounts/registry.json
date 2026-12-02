@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": 1794928314635,
+  "updatedAt": 1796226341717,
   "accounts": {
     "181": {
       "hash": "pbkdf2$150000$KjYyYMWup5jVGwvFBcCcOQ==$3U/UO6mfq2XHtEoimjRCc/0rz4seqfPAhnrte+JrXlw=",
@@ -215,17 +215,17 @@
       "disabled": false,
       "trialUntil": 1792671616825,
       "trialDays": 1,
-      "quotaMonths": 6,
+      "quotaMonths": 7,
       "disableDate": "",
       "registerDate": "",
-      "payMembershipUntil": 1808273554152,
+      "payMembershipUntil": 1814370333487,
       "paidAt": 1792721554152,
       "paidPlan": "6m",
       "paidAmount": 1000,
       "paidClaimIds": [],
       "placeholder": false,
       "createdAt": 1792585216825,
-      "updatedAt": 1792724675039
+      "updatedAt": 1796226341717
     },
     "锦汐": {
       "hash": "pbkdf2$150000$/Imdmvz+YiW9Mih0Cg9Lkw==$LPMRwE8ZCfmP4eyHAKOi0JslEl74Jggtuvr9376mVTM=",
