@@ -10,12 +10,12 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <title>股市信息分析系统</title>
-  <link rel="stylesheet" href="css/style.css?v=20261201d">
+  <link rel="stylesheet" href="css/style.css?v=20261202a">
   <!-- Vue 3 全局构建版（v3.4.21 · 自托管）
        原先走 unpkg.com CDN：国内网络对 unpkg 的连通性不稳定，一旦该请求长时间挂起，
        <head> 里的阻塞脚本会让整页停在白屏、后续 auth-boot.js 根本不会执行。
        改为同源托管后，启动链路不再依赖任何第三方 CDN。 -->
-  <script src="js/vue.global.prod.js?v=20261201d"></script>
+  <script src="js/vue.global.prod.js?v=20261202a"></script>
 </head>
 <body class="auth-locked">
   <!-- ===== 登录关卡：登录通过前业务脚本不会被加载 ===== -->
@@ -101,7 +101,7 @@
         <input class="auth-input" type="text" id="auth-renew-user" placeholder="用户名（你注册时用的）" maxlength="20" autocomplete="off">
         <div class="auth-renew-plans" id="auth-renew-plans"></div>
         <div class="auth-renew-qr" id="auth-renew-qr">
-          <div class="auth-renew-qrbox"><img id="auth-renew-wx" src="assets/wechat-pay-qr.jpg?v=20261201d" alt="微信支付收款码"><span>微信支付（扫码支付）</span></div>
+          <div class="auth-renew-qrbox"><img id="auth-renew-wx" src="assets/wechat-pay-qr.jpg?v=20261202a" alt="微信支付收款码"><span>微信支付（扫码支付）</span></div>
           <div class="muted small" style="margin-top:6px;color:#c2410c;font-weight:600">支付时请添加会员备注，付款成功截图保存</div>
         </div>
         <input class="auth-input" type="text" id="auth-renew-amount" inputmode="decimal" placeholder="支付金额（必填，如 1000）" autocomplete="off">
@@ -1712,7 +1712,7 @@
                   <div class="qr-row">
                     <div class="qr-box">
                       <div class="qr-cap">推荐使用微信支付</div>
-                      <img src="assets/wechat-pay-qr.jpg?v=20261201d" alt="微信支付收款码" class="qr-pay-img">
+                      <img src="assets/wechat-pay-qr.jpg?v=20261202a" alt="微信支付收款码" class="qr-pay-img">
                       <div class="qr-cap" style="margin-top:6px;color:#c2410c;font-weight:600">支付时请添加会员备注，付款成功截图保存</div>
                       <div class="qr-cap muted small">火柴盒网络服务</div>
                     </div>
@@ -1991,9 +1991,16 @@
                   <span class="sw-sep">-</span>
                   <input type="datetime-local" class="sw-input" v-model="dailyWinEnd" :disabled="hotTopicsLoading" @input="onHtWinManualEdit" title="统计结束时间：与上方红框内「今天/昨天/前天」联动，可手动改">
                   <button class="sw-btn" :disabled="hotTopicsLoading" @click="refreshDailyTopics" title="按上面这段时间重新统计每日话题（该时间段内的新闻）">🔄 {{ hotTopicsLoading ? '刷新中…' : '刷新' }}</button>
-                  <button class="sw-btn sw-btn-ghost" :disabled="hotTopicsLoading" @click="resetDailyWin" title="恢复默认：昨天 15:00 → 现在">重置</button>
+                  <button class="sw-btn sw-btn-ghost" :disabled="hotTopicsLoading" @click="resetDailyWin" title="恢复默认：上一交易日 15:00 → 当日 9:25（隔夜窗口）">重置</button>
                   <span class="sw-text" v-if="dailyWinText">{{ dailyWinText }}</span>
                   <span class="sw-hint muted small">↑ 本栏时间框随上方「今天 / 昨天 / 前天」变化</span>
+                </div>
+                <!-- 20261202a：刷新不出内容时的诊断条（解释原因 + 一键对齐数据源最新时刻） -->
+                <div class="ht-diag" v-if="htDiag.show">
+                  <span class="ht-diag-ico">⚠️</span>
+                  <span class="ht-diag-text">{{ htDiag.text }}</span>
+                  <button class="sw-btn sw-btn-day" v-if="htDiag.canUseLatest" :disabled="hotTopicsLoading" @click="htUseLatestData"
+                          title="把结束时间对齐到数据源里真正存在的最新一条新闻的时刻，再重算一次">按数据源最新时刻重算</button>
                 </div>
               </div>
 
@@ -2051,7 +2058,7 @@
                   🔄 {{ analysisLoading ? '刷新中…' : '刷新' }}
                 </button>
                 <button class="sw-btn sw-btn-ghost" :disabled="analysisLoading" @click="resetAnalysisWin"
-                        title="恢复默认：昨天 15:00 → 现在">重置</button>
+                        title="恢复默认：上一交易日 15:00 → 当日 9:25（隔夜窗口）">重置</button>
                 <span class="sw-text" v-if="analysisWinText">{{ analysisWinText }}</span>
               </div>
 
@@ -6746,14 +6753,14 @@
     </transition>
   </div>
 
-  <script src="js/auth.js?v=20261201d"></script>
-  <script src="js/auth-sync.js?v=20261201d"></script>
+  <script src="js/auth.js?v=20261202a"></script>
+  <script src="js/auth-sync.js?v=20261202a"></script>
   <!-- 边缘加速默认站点（batch37 治本：Cloudflare Worker 代理东财/腾讯，缓解 JSONP 限流误报）。
        若你所在地区 workers.dev 访问慢，可在「设置 → 行情加速地址」清空即恢复纯直连。 -->
   <script>window.__SNT_ACCEL__ = 'https://sichina.dpdns.org';</script>
   <!-- 扫码支付二维码渲染库（第三方 qrcodejs，本地托管避免外链失效）。renderQr 会先检测全局 QRCode 是否存在。 -->
-  <script src="assets/qrcode.min.js?v=20261201d"></script>
-  <script src="js/auth-boot.js?v=20261201d"></script>
+  <script src="assets/qrcode.min.js?v=20261202a"></script>
+  <script src="js/auth-boot.js?v=20261202a"></script>
   <!-- store / stock-api / hot-topics / app 由 auth-boot.js 在登录通过后动态装载，
        未登录时它们不会被下载，业务数据也不会进入内存 -->
 </body>

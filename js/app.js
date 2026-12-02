@@ -7606,14 +7606,23 @@ const app = createApp({
     let _analysisFlat = [];   // 最近一次统计的扁平数据（不进响应式，避免大数组的代理开销）
     let _analysisWin = null;  // 20261112c：最近一次统计的时间窗口，切换维度/点开弹窗时仍按同一窗口复核
     /* batch16：统计分析（跨站重合榜 / 主题分类统计）的统计时间窗口。
-     * 与快讯板块同口径：以每天 15:00 换日，默认「昨天 15:00 → 现在」，可改。 */
+     * 20261202a：默认值改为「隔夜窗口」= 上一交易日 15:00 → 当日 9:25（与红框「今天」按钮完全一致）。
+     * 用户明确要求：本栏默认结束时间不能是 15:00，必须是开盘前 9:25。 */
     const analysisWinStart = ref('');
     const analysisWinEnd = ref('');
     function resetAnalysisWin() {
       const HT = ht_();
-      if (!HT || !HT.defaultWindowStart) return;
-      analysisWinStart.value = HT.toLocalInputValue(HT.defaultWindowStart());
-      analysisWinEnd.value = HT.toLocalInputValue(HT.defaultWindowEnd());
+      const w = overnightShiftedDefaults(0);
+      if (!w || !HT || !HT.toLocalInputValue) {
+        if (!HT || !HT.defaultWindowStart) return;
+        analysisWinStart.value = HT.toLocalInputValue(HT.defaultWindowStart());
+        analysisWinEnd.value = HT.toLocalInputValue(HT.defaultWindowEnd());
+        return;
+      }
+      analysisWinStart.value = HT.toLocalInputValue(w.start);
+      analysisWinEnd.value = HT.toLocalInputValue(w.end);
+      htWinDay.value = 0;                        // 与「今天」按钮高亮一致
+      htSession.value = '';
     }
     resetAnalysisWin();
     const analysisWinText = computed(() => {
@@ -7640,11 +7649,44 @@ const app = createApp({
     const dailyWinStart = ref('');
     const dailyWinEnd = ref('');
     let _hotTopicsLoaded = false;
+    /* 20261202a：「刷新不出内容」诊断条。
+     * 只解释「为什么这个时段没有数据」并给出「按数据源最新时刻重算」的一键入口，
+     * 不参与任何过滤/统计口径，不把窗口外的新闻塞回列表。 */
+    const htDiag = ref({ show: false, text: '', canUseLatest: false });
+    let _htDataMaxTs = 0;
+    /** 把本栏结束时间对齐到数据源里真正存在的最新时刻，并重算一次（用户主动点击才执行）。 */
+    function htUseLatestData() {
+      const HT = ht_();
+      if (!HT || !HT.toLocalInputValue || !_htDataMaxTs) return;
+      const end = new Date(_htDataMaxTs + 60000);
+      let start = HT.fromLocalInputValue(dailyWinStart.value);
+      if (!start || start.getTime() >= end.getTime()) {
+        const cut = HT.WIN_CUTOFF_HOUR == null ? 15 : HT.WIN_CUTOFF_HOUR;
+        const dayStart = new Date(end.getFullYear(), end.getMonth(), end.getDate(), cut, 0, 0, 0);
+        if (end.getTime() < dayStart.getTime()) dayStart.setDate(dayStart.getDate() - 1);
+        start = dayStart;
+      }
+      dailyWinStart.value = HT.toLocalInputValue(start);
+      dailyWinEnd.value = HT.toLocalInputValue(end);
+      onHtWinManualEdit();
+      showToast('已按数据源最新时刻重算：' + HT.fmtWindowCN(start.getTime()) + ' → ' + HT.fmtWindowCN(end.getTime()), 'info');
+      return refreshDailyTopics();
+    }
+    /* 20261202a：默认时间框改为「隔夜窗口」——上一交易日 15:00 → 当日 9:25，
+     * 与红框「今天 / 昨天 / 前天」按钮同一套算法（含法定节假日）。 */
     function resetDailyWin() {
       const HT = ht_();
-      if (!HT || !HT.defaultWindowStart) return;
-      dailyWinStart.value = HT.toLocalInputValue(HT.defaultWindowStart());
-      dailyWinEnd.value = HT.toLocalInputValue(HT.defaultWindowEnd());
+      const w = overnightShiftedDefaults(0);
+      if (!w || !HT || !HT.toLocalInputValue) {
+        if (!HT || !HT.defaultWindowStart) return;
+        dailyWinStart.value = HT.toLocalInputValue(HT.defaultWindowStart());
+        dailyWinEnd.value = HT.toLocalInputValue(HT.defaultWindowEnd());
+        return;
+      }
+      dailyWinStart.value = HT.toLocalInputValue(w.start);
+      dailyWinEnd.value = HT.toLocalInputValue(w.end);
+      htWinDay.value = 0;
+      htSession.value = '';
     }
     resetDailyWin();
     const dailyWinText = computed(() => {
@@ -8128,12 +8170,16 @@ const app = createApp({
         return;
       }
       hotTopicsLoading.value = true;
+      htDiag.value = { show: false, text: '', canUseLatest: false };
+      _htDataMaxTs = 0;
       try {
         const wStartMs = ws.getTime(), wEndMs = we.getTime();
         const dates = HT.windowSnapshotDates(wStartMs, wEndMs);
         const bySource = new Map();      // 只保留设定时间范围内的条目
         let dayCount = 0;
         let skippedOut = 0;
+        const loadedDates = [];
+        const missingDates = [];
         for (const d of dates) {
           // 优先仓库内置最新快照（服务端每 2 小时生成，含新增来源如华尔街见闻）；
           // 本地缓存仅作离线回退，避免陈旧缓存（缺 wscn 等新增源）覆盖最新数据。
@@ -8143,8 +8189,9 @@ const app = createApp({
             if (r.ok) snap = await r.json();
           } catch (e) { /* 走本地回退 */ }
           if (!snap || !snap.sources) snap = getLocalHotTopicSnapshot(d);
-          if (!snap || !snap.sources) continue;
+          if (!snap || !snap.sources) { missingDates.push(d); continue; }
           dayCount++;
+          loadedDates.push(d);
           /* 20261112b 时间范围硬约束（用户要求：子类新闻发生时间不得超出设定时间段）。
            * 快照里大量条目没有逐条 time（实测约 72% 为空）。只有该快照的整个自然日
            * 都完全落在 [窗口起点, 窗口终点) 内时，无时间戳条目才能被证明属于窗口；
@@ -8158,6 +8205,14 @@ const app = createApp({
               bySource.set(s.rank, { rank: s.rank, key: s.key, name: s.name, color: s.color, items: [] });
             }
             const all = (s.items || []);
+            /* 20261202a：记录数据源里真正存在的最新时刻（不做过滤前判断），
+             * 用于「窗口内 0 条」时告诉用户是数据源没覆盖，而不是逻辑出错。 */
+            if (HT.parseBriefTime) {
+              for (let i = 0; i < all.length; i++) {
+                const t0 = all[i].time ? HT.parseBriefTime(all[i].time) : null;
+                if (t0 != null && t0 > _htDataMaxTs) _htDataMaxTs = t0;
+              }
+            }
             const items = all.filter(it => {
               const ts = it.time && HT.parseBriefTime ? HT.parseBriefTime(it.time) : null;
               if (ts != null) return HT.inWindow(ts, wStartMs, wEndMs);
@@ -8196,8 +8251,25 @@ const app = createApp({
         const srcCount = list.filter(s => s.items.length).length;
         const srcNote = ` · ${srcCount}/${list.length || 11} 个平台有数据`;
         const skipNote = skippedOut ? `；已排除 ${skippedOut} 条不在时间段内/无精确时间的新闻` : '';
-        if (!total) showToast(`时间段（${startStr} - ${endStr}）内没有火热话题数据${skipNote}`, 'info');
-        else showToast(`已加载 ${startStr} - ${endStr} 的火热话题（${total} 条${srcNote}）${skipNote}`, 'success');
+        if (!total) {
+          /* 20261202a：区分「数据源没覆盖这段时间」和「有其他原因」。
+           * 之前只弹一句 toast，用户看不出是抓取没更新还是前端坏了。 */
+          let why = '';
+          if (_htDataMaxTs && _htDataMaxTs < wStartMs) {
+            why = `数据源目前最新只到 ${HT.fmtWindowCN(_htDataMaxTs)}，比本窗口起点（${startStr}）还早 —— `
+              + '说明自动抓取还没覆盖这段时间（服务端每 2 小时一次，GitHub 偶发延迟），不是本页逻辑出错。';
+          } else if (_htDataMaxTs) {
+            why = `数据源最新到 ${HT.fmtWindowCN(_htDataMaxTs)}，但这段时间内没有可证明落在窗口里的条目`
+              + (missingDates.length ? `；缺少 ${missingDates.join('、')} 的快照。` : '。');
+          } else {
+            why = '完全没有取到任何快照（data/hot-topics/*.json 不存在或为空），请稍后重试。';
+          }
+          htDiag.value = { show: true, text: why, canUseLatest: _htDataMaxTs > 0 };
+          showToast(`时间段（${startStr} - ${endStr}）内没有火热话题数据${skipNote}`, 'info');
+        } else {
+          htDiag.value = { show: false, text: '', canUseLatest: false };
+          showToast(`已加载 ${startStr} - ${endStr} 的火热话题（${total} 条${srcNote}）${skipNote}`, 'success');
+        }
       } catch (e) {
         showToast('每日话题刷新失败：' + (e && e.message ? e.message : e), 'error');
       } finally {
@@ -20198,6 +20270,7 @@ const app = createApp({
       // 全球信息页：火热话题 + 格隆汇每日快讯
       hotTopicsSources, hotTopicsMerged, hotTopicsLoading, hotTopicsUpdated, refreshHotTopics,
       dailyWinStart, dailyWinEnd, dailyWinText, refreshDailyTopics, resetDailyWin,
+      htDiag, htUseLatestData,
       briefDates, briefDate, briefItems, briefKeyword, briefLoading, briefError, briefUi, briefPaused,
       briefFiltered, briefSearching, briefStatsList, briefBase, briefSenti, sentiClass, srcSenti,
       briefThemeStats, briefConceptStats, briefIndustryStats,
