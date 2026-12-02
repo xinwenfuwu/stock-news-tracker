@@ -996,8 +996,13 @@ body {
 .infl-cnimp.bull b { color: #dc2626; }
 .infl-cnimp.bear { color: #15803d; background: #f0fdf4; border-color: #bbf7d0; }
 .infl-cnimp.bear b { color: #16a34a; }
-/* 20261128e：影响天数 chip——量化多因子预测的利好概念预计上涨交易日数 */
+/* 20261202c：影响对象 chip——此条新闻影响到的市场对象（整个A股 / 板块 / 全球市场） */
+.infl-impact-target { padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; color: #1d4ed8; background: #eff6ff; border: 1px solid #bfdbfe; white-space: nowrap; }
+.infl-impact-target b { color: #1e40af; }
+/* 20261128e：影响天数 chip——20261202c 起为「对影响对象涨跌持续交易日数」 */
 .infl-impact-days { padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; color: #c2410c; background: #fff7ed; border: 1px solid #fed7aa; white-space: nowrap; }
+.infl-days-dir { display: inline-block; margin-left: 4px; padding: 0 4px; border-radius: 4px; font-size: 10px; line-height: 15px; vertical-align: 1px; }
+.infl-days-dir.bear { color: #15803d; background: #f0fdf4; border: 1px solid #bbf7d0; }
 .infl-impact-days b { color: #ea580c; }
 .infl-days-level { display: inline-block; margin-left: 5px; padding: 0 5px; border-radius: 4px; font-size: 10px; line-height: 16px; vertical-align: 1px; background: #ffedd5; color: #9a3412; border: 1px solid #fed7aa; }
 .infl-days-level.lv-S { color: #fff; background: #dc2626; border-color: #b91c1c; }

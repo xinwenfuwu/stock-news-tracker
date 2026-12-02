@@ -12438,6 +12438,139 @@ const app = createApp({
     }
     function computeImpactDays(e) { return computeImpactDaysDetailed(e).days; }
 
+    /* ===== 20261202c：影响对象 + 长周期影响天数（用户本次明确授权的冻结算法变更） =====
+     * 用户口径：在「影响天数」前新增「影响对象」指标——这条新闻影响的是谁（整个A股 / AI算力板块 / 全球市场 …）；
+     *   影响天数 = 这条新闻对其「影响对象」产生的上涨或下跌持续交易日数（可到 180，不再是旧的 1~10）。
+     *   例：国常会 → 影响对象「整个A股」→ 影响天数 180 交易日（示例，具体由量化模型推理）。
+     * 实现：
+     *   · 同步本地量化推理（确定性、无 Key 也能用、列表立刻有数据可排序）——不依赖任何外部模型；
+     *   · 若用户已在「设置→AI解读」配置大模型（DeepSeek 等），异步 3 并发调用大模型精修影响对象与天数，
+     *     结果按事件 id 缓存进 D.inflImpactAi（随 Store 落盘/云同步），完成后重算一次列表；
+     *   · 大模型失败/未配置 → 保留本地结果，不报错、不空值；不改动任何打分/筛选/预测/其他规则。 */
+    const INFL_TARGET_MACRO = [
+      [/国常会|国务院常务|中央经济工作会议|政治局会议|五年规划|全会|习近平|李强/, '整个A股', 'A股大盘'],
+      [/国务院|中共中央|证监会|央行|人民银行|财政部|降准|降息|印花税|注册制|资本市场/, '整个A股', 'A股大盘'],
+      [/美联储|美国国债|美债|美元|纳斯达克|标普|道琼斯|鲍威尔/, '美股/全球市场', '全球市场'],
+      [/全球|全世界|中东|俄乌|原油|OPEC|黄金|关税|贸易战/, '全球市场', '全球市场']
+    ];
+    const INFL_TARGET_CONCEPT = [
+      [/人工智能|AI|算力|大模型|GPT|DeepSeek|智能体/, 'AI/算力板块'],
+      [/机器人|具身智能|减速器/, '机器人板块'],
+      [/半导体|芯片|光刻|晶圆|国产替代|信创/, '半导体/国产替代板块'],
+      [/新能源车|电动车|锂电|固态电池|充电桩/, '新能源车板块'],
+      [/光伏|储能|风电|核电|电力|电网/, '新能源/电力板块'],
+      [/军工|航天|导弹|大飞机|低空经济/, '军工/低空板块'],
+      [/创新药|疫苗|医药|医疗|CXO/, '医药生物板块'],
+      [/房地产|楼市|房贷|地产/, '房地产板块'],
+      [/白酒|消费|零售|食品|旅游/, '消费板块'],
+      [/银行|券商|保险|金融/, '大金融板块'],
+      [/稀土|有色|黄金|煤炭|钢铁|化工/, '资源周期板块'],
+      [/国企改革|央企|中特估|并购重组/, '国企改革板块']
+    ];
+    /** 本地量化：影响对象（谁）+ 长周期影响天数（对该对象涨跌持续交易日）。纯函数、可解释。 */
+    function computeImpactTargetDetailed(e) {
+      const ev = e || {};
+      const t = [ev.title, ev.originTitle, ev.summary, ev.conceptName]
+        .concat(ev.bullConcepts || [], ev.bullIndustries || []).filter(Boolean).join(' ');
+      const dir = (ev.cnImp && ev.cnImp.dir) || (computeImpactDaysDetailed(ev).dir) || 'bull';
+      let target = '', basis = '';
+      for (const [re, tg, bs] of INFL_TARGET_MACRO) if (re.test(t)) { target = tg; basis = bs; break; }
+      if (!target) {
+        for (const [re, tg] of INFL_TARGET_CONCEPT) if (re.test(t)) { target = tg; basis = '概念/行业'; break; }
+      }
+      if (!target) {
+        const c = String(ev.conceptName || '').trim();
+        target = (c && c !== '综合') ? (c + '板块') : ((ev.region === 'us' || ev.region === 'world') ? '全球市场' : '整个A股');
+        basis = '涉及概念/区域';
+      }
+      // 长周期天数：催化层级 × 叙事想象空间 × 对象广度；对象越宏观、催化越强 → 持续越久。
+      const base = computeImpactDaysDetailed(ev);   // 复用已冻结六因子得分，不改其口径
+      let days;
+      if (basis === 'A股大盘') days = Math.round(90 + base.score * 0.9);      // 90~180
+      else if (basis === '全球市场') days = Math.round(60 + base.score * 0.8); // 60~140
+      else if (/板块/.test(target)) days = Math.round(20 + base.score * 0.7);  // 20~90
+      else days = Math.round(10 + base.score * 0.6);                            // 10~70
+      days = Math.max(1, Math.min(250, days));
+      return {
+        target, days, dir, basis, source: 'local',
+        why: '量化推理｜对象：' + target + '（' + basis + '）· ' + (dir === 'bear' ? '下跌' : '上涨') + '持续 ' + days + ' 交易日',
+        score: base.score
+      };
+    }
+    function computeImpactTarget(e) { return computeImpactTargetDetailed(e).target; }
+    /** 事件稳定 key：优先 id，回退 首报时间+标题 */
+    function inflImpactKey(e) {
+      const ev = e || {};
+      if (ev.id) return String(ev.id);
+      return String(ev.reportTime || ev._timeKey || ev.date || '') + '|' + String(ev.title || ev.originTitle || '');
+    }
+    /** 取影响对象信息：优先大模型缓存，回退本地量化 */
+    function impactTargetInfoOf(e) {
+      const ev = e || {};
+      const cached = (D.inflImpactAi || {})[inflImpactKey(ev)];
+      if (cached && cached.target && Number(cached.days) > 0) {
+        return {
+          target: String(cached.target), days: Math.max(1, Math.min(250, Math.round(Number(cached.days)))),
+          dir: cached.dir === 'bear' ? 'bear' : 'bull', basis: '大模型', source: 'ai',
+          why: '大模型推理｜对象：' + cached.target + ' · ' + (cached.dir === 'bear' ? '下跌' : '上涨') + '持续 ' + cached.days + ' 交易日'
+            + (cached.reason ? '（' + String(cached.reason).slice(0, 60) + '）' : ''),
+          score: (computeImpactTargetDetailed(ev).score)
+        };
+      }
+      return computeImpactTargetDetailed(ev);
+    }
+    /** 异步：用用户配置的大模型精修影响对象与长周期天数（3 并发 + 缓存，失败静默回退本地） */
+    const inflAiBusy = new Set();
+    let inflAiVer = 0;
+    async function inferOneImpactTarget(ev) {
+      const key = inflImpactKey(ev);
+      if (!key || !aiConfigured.value || inflAiBusy.has(key)) return false;
+      const local = computeImpactTargetDetailed(ev);
+      inflAiBusy.add(key);
+      try {
+        const t = [ev.title, ev.originTitle, ev.summary, ev.conceptName]
+          .concat(ev.bullConcepts || [], ev.bullIndustries || []).filter(Boolean).join(' ').slice(0, 600);
+        const sys = '你是资深 A 股量化分析师。判断这条新闻的影响对象与其产生的上涨/下跌持续交易日数。只输出 JSON，不要 Markdown 代码块、不要解释。';
+        const user = '新闻：' + t + '\n涉及区域：' + String(ev.region || '') + '\n'
+          + '请输出 JSON：{"target":"影响对象（如 整个A股 / AI算力板块 / 全球市场）","days":整数(1~250),"dir":"bull或bear","reason":"一句话理由(30字内)"}\n'
+          + '参考：本地量化初判对象=' + local.target + '、天数=' + local.days + '（不必照搬，独立判断即可）。';
+        const res = await callOpenAICompat([{ role: 'system', content: sys }, { role: 'user', content: user }],
+          { maxTokens: 200, timeoutMs: 60000 });
+        if (!res.ok) return false;
+        const mm = res.content.match(/\{[\s\S]*\}/);
+        if (!mm) return false;
+        let j = null; try { j = JSON.parse(mm[0]); } catch (e) { return false; }
+        const target = String(j.target || '').trim().slice(0, 24);
+        const days = Math.round(Number(j.days));
+        if (!target || !isFinite(days) || days < 1 || days > 250) return false;
+        if (!D.inflImpactAi || typeof D.inflImpactAi !== 'object') D.inflImpactAi = {};
+        D.inflImpactAi[key] = {
+          target, days, dir: j.dir === 'bear' ? 'bear' : 'bull',
+          reason: String(j.reason || '').slice(0, 80), at: Date.now(),
+          model: D.settings.aiModel || 'AI'
+        };
+        inflAiVer++;
+        return true;
+      } catch (e) { return false; }
+      finally { inflAiBusy.delete(key); }
+    }
+    async function scheduleInferImpactTargets(list) {
+      if (!aiConfigured.value || !(list || []).length) return;
+      const todo = (list || []).filter(e => !(D.inflImpactAi || {})[inflImpactKey(e)]);
+      if (!todo.length) return;
+      let i = 0;
+      const worker = async () => {
+        while (i < todo.length) {
+          const ev = todo[i++];
+          await inferOneImpactTarget(ev);
+        }
+      };
+      await Promise.all([0, 1, 2].map(worker));
+      // 全部完成后重算一次列表，让 AI 结果落到卡片（inflAiVer 供 E2E/调试读取）
+      if (inflAiVer > 0) loadInfluence();
+    }
+    function inflAiVersion() { return inflAiVer; }
+
     // ===== 20261119a：语义首报锚定引擎（影响力事件 / 未来事件 两个板块共用） =====
     // 用户口径：搜索范围=最近一个月发生的全网新闻；「文字不是百分比相同但含义相同」=同一新闻；
     //   同一新闻在不同平台/时间（误差几小时~几天）一律按首次报道时间锚定；
@@ -13297,12 +13430,19 @@ const app = createApp({
       const filtered = [...seedFiltered, ...autoForReg]
         .map(e => {
           const x = inflWithBullBear(withCnImp(resolveInfluence(e)));
-          const _id = computeImpactDaysDetailed(x);   // 20261128e：量化多因子预测利好概念上涨交易日
-          x.impactDays = _id.days;
+          const _id = computeImpactDaysDetailed(x);   // 20261128e：量化多因子六因子明细（已冻结，保留供解释）
           x.impactDaysInfo = _id;
+          // 20261202c：影响对象 + 长周期影响天数（对该对象涨跌持续交易日，1~250）
+          const _it = impactTargetInfoOf(x);
+          x.impactTarget = _it.target;
+          x.impactDays = _it.days;
+          x.impactDir = _it.dir;
+          x.impactTargetInfo = _it;
           return x;
         });
       inflEvents.value = sortInfluence(filtered);
+      // 20261202c：配置了大模型时异步精修影响对象/天数（不阻塞列表；结果缓存后自动重算一次）
+      scheduleInferImpactTargets(filtered);
       const _repN = filtered.filter(e => e.dateSource === 'report').length;
       const _autoN = autoForReg.length;
       inflDate.value = '全网首报时间（真实首次出现）· 近 ' + inflDays() + ' 交易日窗口（'
@@ -20252,6 +20392,8 @@ const app = createApp({
       inflRegion, inflEvents, inflLoading, inflError, inflDate, inflSortBy, setInflRegion, setInflSort, sortLabel, refreshInfluence, regionLabel, fmtAffected, impactScopeLabel,
       // 20261128b/c：地域判定与「重要程度」计算纯函数，暴露供验证/排查（只读、无副作用）
       inflAutoRegionOf, inflStrictRegionOf, computeChinaImpact, computeImpactDays, computeImpactDaysDetailed, inflImportanceScopeOf,
+      // 20261202c：影响对象 + 长周期影响天数（本地量化 + 大模型精修）
+      computeImpactTargetDetailed, computeImpactTarget, impactTargetInfoOf, inferOneImpactTarget, scheduleInferImpactTargets, inflAiVersion,
       // 20261109i：影响力事件只统计距今 10 日内（含今天），窗口标签用于面板展示
       INFL_WINDOW_DAYS, inflWindowLabel, inflWindowDays,
       // 20261110c：新闻范围（近 N 日）——两个面板各自独立，互不影响
