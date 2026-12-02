@@ -10,12 +10,12 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <title>股市信息分析系统</title>
-  <link rel="stylesheet" href="css/style.css?v=20261202a">
+  <link rel="stylesheet" href="css/style.css?v=20261202b">
   <!-- Vue 3 全局构建版（v3.4.21 · 自托管）
        原先走 unpkg.com CDN：国内网络对 unpkg 的连通性不稳定，一旦该请求长时间挂起，
        <head> 里的阻塞脚本会让整页停在白屏、后续 auth-boot.js 根本不会执行。
        改为同源托管后，启动链路不再依赖任何第三方 CDN。 -->
-  <script src="js/vue.global.prod.js?v=20261202a"></script>
+  <script src="js/vue.global.prod.js?v=20261202b"></script>
 </head>
 <body class="auth-locked">
   <!-- ===== 登录关卡：登录通过前业务脚本不会被加载 ===== -->
@@ -101,7 +101,7 @@
         <input class="auth-input" type="text" id="auth-renew-user" placeholder="用户名（你注册时用的）" maxlength="20" autocomplete="off">
         <div class="auth-renew-plans" id="auth-renew-plans"></div>
         <div class="auth-renew-qr" id="auth-renew-qr">
-          <div class="auth-renew-qrbox"><img id="auth-renew-wx" src="assets/wechat-pay-qr.jpg?v=20261202a" alt="微信支付收款码"><span>微信支付（扫码支付）</span></div>
+          <div class="auth-renew-qrbox"><img id="auth-renew-wx" src="assets/wechat-pay-qr.jpg?v=20261202b" alt="微信支付收款码"><span>微信支付（扫码支付）</span></div>
           <div class="muted small" style="margin-top:6px;color:#c2410c;font-weight:600">支付时请添加会员备注，付款成功截图保存</div>
         </div>
         <input class="auth-input" type="text" id="auth-renew-amount" inputmode="decimal" placeholder="支付金额（必填，如 1000）" autocomplete="off">
@@ -1712,7 +1712,7 @@
                   <div class="qr-row">
                     <div class="qr-box">
                       <div class="qr-cap">推荐使用微信支付</div>
-                      <img src="assets/wechat-pay-qr.jpg?v=20261202a" alt="微信支付收款码" class="qr-pay-img">
+                      <img src="assets/wechat-pay-qr.jpg?v=20261202b" alt="微信支付收款码" class="qr-pay-img">
                       <div class="qr-cap" style="margin-top:6px;color:#c2410c;font-weight:600">支付时请添加会员备注，付款成功截图保存</div>
                       <div class="qr-cap muted small">火柴盒网络服务</div>
                     </div>
@@ -1788,27 +1788,22 @@
             <!-- 限时优惠活动：按用户要求置于正文上方 -->
             <div class="notice-promo">
               <div class="notice-promo-title">🎁 限时优惠活动</div>
-              <p>介绍新增股友，可获得新股友 <b>10%</b> 费用的优惠奖励，直至新股友退出为止。</p>
+              <p>介绍新增股友，可获得新股友 <b>20% （按千位数）</b>会员费的优惠奖励，直至新股友退出为止。</p>
             </div>
 
             <div class="notice-body">
               <div class="notice-item">
                 <span class="notice-idx">一</span>
                 <div class="notice-text">
-                  <p>确定方向：当价值作用超过 50%，是炒股的价值投资；当资金作用大于 50%，是炒股的赌博概念。两者都有可能赚钱，但我们建议按照国家的政策去做。</p>
-                  <p>股票上涨赚钱，不是某一个指标促成的。就像盖房子，分为地基、框架、梁板、装修、家电，才能建成一个好房子。股票收获也是如此：</p>
+                  <p>一个人，共识一个事物或者股票，是不会涨的，10个人…1万个，1亿个人</p>
+                  <p>共识的群体基数越大，是股票上涨或下跌的必要条件</p>
                 </div>
               </div>
 
               <div class="notice-item">
                 <span class="notice-idx">二</span>
                 <div class="notice-text">
-                  <p>综合过程：股票利润是一个综合过程，这个过程需要满足五点：</p>
-                  <p>第一，不断积累的新闻总结、基本经济学、政治军事学常识、态势感知的能力和驾驭股票数据的能力（个人基础）；</p>
-                  <p>第二，择一待轮动风口的向上板块是上涨的前提（板块）；</p>
-                  <p>第三，此板块里基本面最好且低估值的股票是上涨的前提（个股）；</p>
-                  <p>第四点，判断等待风口轮动的时机（时机）；</p>
-                  <p>第五点，买卖操盘决策能力（买卖），此五点缺一不可。</p>
+                  <p>不要去贷款，不要做杠杆；投资国家大力推广的，国家当下急迫的，有价值的好股。买好股票，性价比高的股票；用好的工具，对于小白进去股市，就如小白进入你的行业，第一件事一定是好的炒股信息工具，如果你入行理发师，你的第一件事一定是买个好用的剪刀，顶尖理发师的剪刀需要上万块，梁圣因为研究出了好的工具deepseek，所以做到从10万赚到一百多亿。</p>
                 </div>
               </div>
 
@@ -6753,14 +6748,14 @@
     </transition>
   </div>
 
-  <script src="js/auth.js?v=20261202a"></script>
-  <script src="js/auth-sync.js?v=20261202a"></script>
+  <script src="js/auth.js?v=20261202b"></script>
+  <script src="js/auth-sync.js?v=20261202b"></script>
   <!-- 边缘加速默认站点（batch37 治本：Cloudflare Worker 代理东财/腾讯，缓解 JSONP 限流误报）。
        若你所在地区 workers.dev 访问慢，可在「设置 → 行情加速地址」清空即恢复纯直连。 -->
   <script>window.__SNT_ACCEL__ = 'https://sichina.dpdns.org';</script>
   <!-- 扫码支付二维码渲染库（第三方 qrcodejs，本地托管避免外链失效）。renderQr 会先检测全局 QRCode 是否存在。 -->
-  <script src="assets/qrcode.min.js?v=20261202a"></script>
-  <script src="js/auth-boot.js?v=20261202a"></script>
+  <script src="assets/qrcode.min.js?v=20261202b"></script>
+  <script src="js/auth-boot.js?v=20261202b"></script>
   <!-- store / stock-api / hot-topics / app 由 auth-boot.js 在登录通过后动态装载，
        未登录时它们不会被下载，业务数据也不会进入内存 -->
 </body>
