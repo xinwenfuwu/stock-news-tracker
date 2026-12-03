@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-02 13:41",
+  "generatedAt": "2026-12-03 14:55",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
   "sourceCount": 4,
   "calendarCount": 84,
   "seedCount": 20,
-  "autoCount": 24,
+  "autoCount": 28,
   "events": [
     {
       "id": "uc29",
@@ -26,89 +26,6 @@
       ]
     },
     {
-      "id": "au17v73sg",
-      "title": "李强同主要国际经济组织负责人举行“1+10”对话会",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-02",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "broker",
-      "source": "财联社",
-      "summary": "【李强同主要国际经济组织负责人举行“1+10”对话会】12月2日，国务院总理李强在厦门同主要国际经济组织负责人举行“1+10”对话会。新开行行长罗塞芙、世行行长彭安杰、国际货币基金组织总裁格奥尔基耶娃、世贸组织总干事伊维拉、联合国贸发会议代理秘书长马雷诺、国际劳工组织助理总干事汤普森、经合组织秘书长科尔曼、国际清算银行总经理德科斯、金融稳定理事会主席贝利、…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "auvk3vbj",
-      "title": "元点科技全球首发Matrix OS 1.0",
-      "tag": "科技/AI/日程",
-      "date": "2026-12-02",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "llm",
-      "source": "新浪科技",
-      "summary": "新浪科技讯 12月2日中午消息，元点科技在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会，全球首发面向物理AI的操作系统级平台Matrix OS 1.0...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "importance": 62,
-      "_auto": true
-    },
-    {
-      "id": "au1vpgljb",
-      "title": "比亚迪旗下方程豹“鲨鱼”皮卡上市发布会",
-      "tag": "新能源车/日程",
-      "date": "2026-12-02",
-      "region": "全球",
-      "scope": "world",
-      "concept": "green",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-02 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "importance": 59,
-      "_auto": true
-    },
-    {
-      "id": "au1mrd5qx",
-      "title": "东材科技董事长唐安斌：高端碳氢树脂实现稳定交付",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-02",
-      "region": "全球",
-      "scope": "world",
-      "concept": "macro",
-      "source": "财联社",
-      "summary": "【东材科技董事长唐安斌：高端碳氢树脂实现稳定交付】财联社12月2日电，东材科技召开2026年第三季度业绩说明会，董事长唐安斌表示，公司眉山“年产2万吨高速通信基板用电子材料项目”于今年7月开始投料试车，目前正处于试生产及产能爬坡阶段。高端碳氢树脂实现稳定交付，整体产能利用率在稳步提升之中。东材科技将根据市场需求及客户订单情况、产能利用情况以及未来发展规划，…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 59,
-      "_auto": true
-    },
-    {
-      "id": "aucrszly",
-      "title": "阿里旗下智能体编程平台Qoder发布QBot功能",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-02",
-      "region": "全球",
-      "scope": "world",
-      "concept": "macro",
-      "source": "新浪7×24",
-      "summary": "【阿里旗下智能体编程平台Qoder发布QBot功能】12月2日，在阿里云“码上2027”大会上，智能体编程平台Qoder发布QBot功能。据介绍，用户一句话输入目标，QBot即可动态组织多个Bot（机器人）分工协作，并根据任务进展推进交付。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 59,
-      "_auto": true
-    },
-    {
       "id": "au1tyicte",
       "title": "黄仁勋听证会",
       "tag": "宏观/综合/日程",
@@ -122,6 +39,75 @@
         "宽基指数"
       ],
       "importance": 72,
+      "_auto": true
+    },
+    {
+      "id": "au179v5uo",
+      "title": "美国参议院银行委员会在12月3日听证会前公布黄仁勋开场陈述",
+      "tag": "科技/AI/日程",
+      "date": "2026-12-03",
+      "region": "美国",
+      "scope": "us",
+      "concept": "aiCapex",
+      "source": "环球市场播报",
+      "summary": "美国参议院银行委员会在其网站上公布了英伟达首席执行官黄仁勋的陈述。该委员会定于12月3日举行公开听证会。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "importance": 72,
+      "_auto": true
+    },
+    {
+      "id": "auivll8m",
+      "title": "美国务卿：当前条件下乌克兰和平协议难以达成",
+      "tag": "地缘/政治/日程",
+      "date": "2026-12-03",
+      "region": "美国",
+      "scope": "us",
+      "concept": "defense",
+      "source": "财联社",
+      "summary": "【美国务卿：当前条件下乌克兰和平协议难以达成】财联社12月3日电，美国国务卿鲁比奥在接受媒体采访时表示，在当前条件下，达成解决乌克兰冲突的和平协议仍然很难，但华盛顿会继续努力寻找双方都能接受的解决方案。鲁比奥在布鲁塞尔举行的北约国家外长会期间对记者说：“目前，双方之间仍然存在分歧。我们会继续努力弥合这一分歧。”他指出，要通过谈判实现和平解决，双方必须就某些…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "importance": 62,
+      "_auto": true
+    },
+    {
+      "id": "autm5yd4",
+      "title": "蔚来秦力洪：全新ET5T将于2026 NIO Day开启预定",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-03",
+      "region": "全球",
+      "scope": "world",
+      "concept": "macro",
+      "source": "新浪科技",
+      "summary": "新浪科技讯 12月3日中午消息，蔚来近日发布2026年三季度财报。三季度总营收339.6亿元，同比增长55.8%；实现经营利润1.2亿元，净利润8.4亿元，连续四个季度盈利。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 59,
+      "_auto": true
+    },
+    {
+      "id": "aun3nc8m",
+      "title": "英特尔计划2027年将Granite Rapids产能提高一倍以上",
+      "tag": "科技/AI/日程",
+      "date": "2026-12-03",
+      "region": "全球",
+      "scope": "world",
+      "concept": "ai",
+      "source": "财联社",
+      "summary": "【英特尔计划2027年将Granite Rapids产能提高一倍以上】财联社12月3日电，在第30届瑞银全球科技与人工智能大会上，英特尔首席财务官Dave Zinsner表示，随着数据中心客户需求持续增长，公司计划2027年将Granite Rapids产能提高一倍以上，爱尔兰工厂相关晶圆产出预计接近翻倍。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "importance": 59,
       "_auto": true
     },
     {
@@ -159,6 +145,55 @@
       "_auto": true
     },
     {
+      "id": "au16912rd",
+      "title": "2026装备制造业发展大会",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-04",
+      "region": "中国",
+      "scope": "cn",
+      "concept": "broker",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-04 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 72,
+      "_auto": true
+    },
+    {
+      "id": "au1vqgthz",
+      "title": "首届中药供应链博览会12月4日至6日在山西举办",
+      "tag": "贸易/供应链/日程",
+      "date": "2026-12-04",
+      "region": "全球",
+      "scope": "world",
+      "concept": "trade",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-04 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "跨境电商",
+        "航运"
+      ],
+      "importance": 69,
+      "_auto": true
+    },
+    {
+      "id": "au1q5zzqk",
+      "title": "2026智能底盘技术论坛12月4日举行",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-04",
+      "region": "全球",
+      "scope": "world",
+      "concept": "macro",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-04 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 69,
+      "_auto": true
+    },
+    {
       "id": "uc32",
       "title": "NeurIPS 2026（全球AI顶会）",
       "tag": "会议/AI",
@@ -175,6 +210,22 @@
         "算力",
         "大模型"
       ]
+    },
+    {
+      "id": "au1dfi9wf",
+      "title": "第40届神经信息处理系统大会12月6日至12日在澳大利亚悉尼举行",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-06",
+      "region": "全球",
+      "scope": "world",
+      "concept": "macro",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-06 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 69,
+      "_auto": true
     },
     {
       "id": "uc33",
@@ -195,22 +246,6 @@
         "航空装备",
         "无人机"
       ]
-    },
-    {
-      "id": "au1qi78ws",
-      "title": "第十六届中国航展",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-07",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "broker",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-07 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 72,
-      "_auto": true
     },
     {
       "id": "au17lzqbt",
@@ -389,6 +424,22 @@
       ]
     },
     {
+      "id": "au13vhc49",
+      "title": "第二十二届中国（国际）调味品及食品配料博览会",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-11",
+      "region": "中国",
+      "scope": "cn",
+      "concept": "broker",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-11 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 68,
+      "_auto": true
+    },
+    {
       "id": "au1p9auiy",
       "title": "2026大湾区农产品交易会暨土特产精品博览会",
       "tag": "宏观/综合/日程",
@@ -536,6 +587,22 @@
       "relatedStocks": [
         "军工",
         "黄金"
+      ],
+      "importance": 68,
+      "_auto": true
+    },
+    {
+      "id": "au4651ny",
+      "title": "美商务部长卢特尼克",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-17",
+      "region": "美国",
+      "scope": "us",
+      "concept": "usMacro",
+      "source": "环球市场播报",
+      "summary": "美国参议院金融委员会一名发言人周三表示，商务部长卢特尼克将于12月17日出席该委员会的听证会。该委员会周二表示，卢特尼克曾推翻出席作证的决定...",
+      "relatedStocks": [
+        "宽基指数"
       ],
       "importance": 68,
       "_auto": true

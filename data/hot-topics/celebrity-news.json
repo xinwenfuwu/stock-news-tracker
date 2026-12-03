@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-02 13:41",
+  "generatedAt": "2026-12-03 14:55",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 4,
-  "autoCount": 9,
+  "autoCount": 7,
   "events": [
     {
-      "id": "ap3b4j5f",
-      "title": "法国总统马克龙在美国《政治报》12月1日发布的访谈中表示，欧洲人工智能（AI）发展相对落后，但在电力、人才等方面仍具备追赶的有利条件。他呼吁欧洲在AI方面实现战略自主。马克龙说，…",
-      "tag": "人物/马克龙",
+      "id": "apdp1ni0",
+      "title": "OpenAI、Anthropic、微软紧急呼吁升级至高级加密方案",
+      "tag": "人物/奥尔特曼",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-02 13:10",
-      "datetime": "2026-12-02 13:10",
+      "time": "2026-12-03 14:41",
+      "datetime": "2026-12-03 14:41",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkatmfk9369768.d.html",
-      "summary": "法国总统马克龙在美国《政治报》12月1日发布的访谈中表示，欧洲人工智能（AI）发展相对落后，但在电力、人才等方面仍具备追赶的有利条件。他呼吁欧洲在AI方面实现战略自主。马克龙说，当前，欧洲AI发展节奏和规模均不够理想，资金投入规模不及美国和中国。他还强调改革欧洲金融体系以更好撬动私人资本的重要性，认为当前欧洲部分储蓄流向了美国资本市场，为美国科技创新提供了资金。(新华社)",
+      "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavunf2244230.d.html",
+      "summary": "【OpenAI、Anthropic、微软紧急呼吁升级至高级加密方案】多家美国科技企业深夜联合发出罕见倡议，呼吁各类机构 “尽快加速迁移” 至新一代加密标准。一名高管在社交平台发文警示：“切勿忽视此事，不要低估其风险。”周三，OpenAI、Anthropic 与 Cloudflare 在线发文表示，多家大型科技企业共同呼吁各类机构采用后量子密码，该标准旨在抵御先进量子计算机潜在…",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -36,57 +36,54 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
-      "momentum": 26,
+      "heat": 42,
+      "momentum": 36,
       "_auto": true
     },
     {
-      "id": "apytyo",
-      "title": "近12小时闭门听证后，黄仁勋在安保人员护送下沉默离场",
-      "tag": "人物/黄仁勋",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-02 13:03",
-      "datetime": "2026-12-02 13:03",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkatmfi2588838.d.html",
-      "summary": "【近12小时闭门听证后，黄仁勋在安保人员护送下沉默离场】当地时间12月1日，英伟达首席执行官黄仁勋赴美国国会参加众议院相关委员会闭门听证会。 美媒记者拍摄的画面显示，在长达11个多小时的听证会结束后，黄仁勋在多名安保人员护送下离开现场。面对记者提问，他始终未作回应。（环球时报）",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "_auto": true
-    },
-    {
-      "id": "ap1kkqyd2",
-      "title": "“股神”沃伦·巴菲特辞世 比尔·盖茨发文深情悼念：他是我生命中的导师与父亲般的人物",
+      "id": "apvo2fdr",
+      "title": "“一项艰巨而美好的挑战”：巴菲特家族基金会每年需捐出至少80亿美元",
       "tag": "人物/巴菲特",
       "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-02 08:07",
-      "datetime": "2026-12-02 08:07",
+      "concept": "usFinance",
+      "time": "2026-12-03 14:31",
+      "datetime": "2026-12-03 14:31",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasyrs9620304.shtml",
-      "summary": "传奇投资家、伯克希尔·哈撒韦名誉董事长沃伦·巴菲特于美国当地时间12月1日安详离世，享年96岁。消息公布后，微软联合创始人比尔·盖茨（Bill Gates）在社交平台 X...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkavunh9015178.shtml",
+      "summary": "传奇投资者沃伦・巴菲特于周二辞世，他留下价值1630亿美元的伯克希尔・哈撒韦股票。为避免产生不利税务后果，其家族旗下多家基金会每年必须拿出至少80亿美元用于公益事业。...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "_auto": true
+    },
+    {
+      "id": "apchf335",
+      "title": "马斯克纵向一体化的最新尝试 —— 收购一家德国机床厂商",
+      "tag": "人物/马斯克",
+      "region": "欧洲",
+      "concept": "macro",
+      "time": "2026-12-03 13:57",
+      "datetime": "2026-12-03 13:57",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkavunf2214721.shtml",
+      "summary": "德国机床厂商Emag在这十年间，受本国深度工业衰退影响，连年亏损，去年不得不裁掉三分之一员工。于是今年 4 月，Emag突然转向以求自救：它在领英发文称...",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -102,54 +99,21 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 69,
-      "momentum": 18,
+      "heat": 24,
+      "momentum": 26,
       "_auto": true
     },
     {
-      "id": "ap1kmzyth",
-      "title": "“股神”巴菲特去世，享年96岁，生前捐赠逾720亿美元财富",
-      "tag": "人物/巴菲特",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-02 07:33",
-      "datetime": "2026-12-02 07:33",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuiu9732197.shtml",
-      "summary": "伯克希尔哈撒韦公司当地时间12月1日发布公告称，公司名誉董事长沃伦·巴菲特去世，享年96岁。 巴菲特——这位来自美国中西部、作风朴实的“奥马哈先知”（Oracle of...",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 82,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ap15dfmyq",
-      "title": "高盛推介AI交易新策略：买入SpaceX芯片债券 卖出数据中心债券",
-      "tag": "人物/马斯克",
+      "id": "ap18v3ey3",
+      "title": "OpenAI 表示其模型将在Grok Build上提供",
+      "tag": "人物/奥尔特曼",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-02 06:51",
-      "datetime": "2026-12-02 06:51",
+      "time": "2026-12-03 07:57",
+      "datetime": "2026-12-03 07:57",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuiu9710888.shtml",
-      "summary": "高盛集团的银行家正建议投资者买入该行上月协助承销的SpaceX相关芯片债券，认为与数据中心债券相比，这些债券提供相近收益而风险更低。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkavcqp2281538.shtml",
+      "summary": "OpenAI发布消息称：OpenAI 和 SpaceX 的团队经过不懈努力，达成了一项新协议，将包括 Astra 在内的 OpenAI 模型引入 @Build（原 Cursor）。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -171,55 +135,21 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 47,
+      "heat": 56,
       "momentum": 18,
       "_auto": true
     },
     {
-      "id": "ap1n80j63",
-      "title": "突发！特朗普：已无意与伊达成协议！伊朗称已制定应对计划！国际油价大涨！",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "shale",
-      "time": "2026-12-02 07:28",
-      "datetime": "2026-12-02 07:28",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-02/doc-inkasuir2681306.shtml",
-      "summary": "来源：期货日报 早上好，先来关注下重要消息。 特朗普：美国已无意与伊朗达成协议以结束冲突 据央视新闻消息，美国总统特朗普12月1日表示...",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ap18hu3sb",
-      "title": "黄仁勋国会闭门问询结束，持续近12小时！后续还有两场国会活动",
+      "id": "ap18914u7",
+      "title": "美众议员Meeks：英伟达总法律顾问Teter对黄仁勋重新出任CEO有担忧",
       "tag": "人物/黄仁勋",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-02 10:35",
-      "datetime": "2026-12-02 10:35",
+      "time": "2026-12-03 08:51",
+      "datetime": "2026-12-03 08:51",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatexq9611451.shtml",
-      "summary": "英伟达CEO黄仁勋在美国国会的闭门问询已经结束。这场问询于美国东部时间12月1日上午9时左右（北京时间12月1日晚10时左右）开始，经过长时间的问询，于当日晚间结束...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkavcqq9106533.shtml",
+      "summary": "美国众议院民主党议员Gregory Meeks在一档节目中称，英伟达总法律顾问Tim Teter对黄仁勋重新出任CEO有担忧。他表示，Teter对英伟达与总统特朗普就获准出口的芯片向政府缴纳...",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -241,69 +171,71 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
+      "heat": 42,
       "momentum": 18,
       "_auto": true
     },
     {
-      "id": "ap6ty470",
-      "title": "特朗普重申不再寻求与伊朗达成协议 日元汇率跌至7月底以来最低水平",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-02 06:59",
-      "datetime": "2026-12-02 06:59",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkasuir2662011.shtml",
-      "summary": "文章来源：财联社 隔夜股市 美东时间周二，美股三大指数集体收涨，纳指涨1.31%，标普500指数涨0.82%，道指涨0.22%。其中，道指日线六连涨，纳指、标普500指数三连涨。",
+      "id": "ap1uyjx4k",
+      "title": "SpaceX与英伟达合作设计太空超算平台，马斯克称未来重量将大幅减轻",
+      "tag": "人物/马斯克",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-03 13:07",
+      "datetime": "2026-12-03 13:07",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkavqei2310428.shtml",
+      "summary": "SpaceX首席执行官埃隆·马斯克周三预测，该公司与英伟达共同开发的轨道计算平台将迎来重大升级，使其相较于当前版本更高效、更轻便。",
       "relatedStocks": [
-        "美股科技",
-        "黄金"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "黄金",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 38,
+      "momentum": 26,
+      "_auto": true
+    },
+    {
+      "id": "ap1h6iv8k",
+      "title": "媒体：特朗普已向盟友询问国防部长赫格塞思的潜在替代人选",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-03 07:50",
+      "datetime": "2026-12-03 07:50",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkavcqq9053613.shtml",
+      "summary": "媒体引述四位知情人士报道称，美国总统唐纳德·特朗普已向助手和盟友询问国防部长皮特·赫格塞思的潜在替代人选；目前尚不清楚特朗普是否打算换人。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
         "防御板块"
       ],
       "bearConcepts": [
-        "高估值成长股"
+        "周期股"
       ],
       "bullIndustries": [
-        "银行",
-        "黄金"
+        "公用事业"
       ],
       "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ap1qtb3ss",
-      "title": "美国民主党议员拟调查马斯克及DOGE削弱消费者金融保护局的行为",
-      "tag": "人物/马斯克",
-      "region": "美国",
-      "concept": "retail",
-      "time": "2026-12-02 07:41",
-      "datetime": "2026-12-02 07:41",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuin7077957.shtml",
-      "summary": "美国众议员Maxine Waters计划调查马斯克及政府效率部（DOGE）在削弱消费者金融保护局过程中所扮演的角色，显示民主党即将于明年1月掌控国会之际的政策优先事项。",
-      "relatedStocks": [
-        "消费龙头"
-      ],
-      "bullConcepts": [
-        "内需消费"
-      ],
-      "bearConcepts": [
-        "高端可选消费"
-      ],
-      "bullIndustries": [
-        "零售",
-        "文旅"
-      ],
-      "bearIndustries": [
-        "奢侈品"
+        "顺周期"
       ],
       "heat": 24,
       "momentum": 18,

@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-02 13:41",
+  "generatedAt": "2026-12-03 14:55",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 4,
-  "autoCount": 10,
+  "autoCount": 8,
   "events": [
     {
-      "id": "abl7z0ob",
-      "title": "俄罗斯国防部：袭击了乌克兰波尔塔瓦地区的天然气分配中心。",
+      "id": "ab6j79wh",
+      "title": "消息人士称，由于金价暴跌令借款人承压，印度各银行寻求印度储备银行提供救济。",
       "tag": "能源/资源",
       "region": "全球",
       "concept": "energy",
-      "time": "2026-12-02 13:04",
-      "datetime": "2026-12-02 13:04",
+      "time": "2026-12-03 14:33",
+      "datetime": "2026-12-03 14:33",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkatmfi2589173.d.html",
-      "summary": "俄罗斯国防部：袭击了乌克兰波尔塔瓦地区的天然气分配中心。",
+      "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavunh9016029.d.html",
+      "summary": "消息人士称，由于金价暴跌令借款人承压，印度各银行寻求印度储备银行提供救济。",
       "relatedStocks": [
         "中国石油",
         "紫金矿业"
@@ -34,21 +34,85 @@
         "航空运输",
         "化工"
       ],
-      "heat": 33,
+      "heat": 47,
+      "momentum": 61,
+      "_auto": true
+    },
+    {
+      "id": "abnn3t1m",
+      "title": "据美国方面消息，位于中非共和国首都班吉的一栋建筑12月1日晚发生火灾，造成7人受伤。据悉，这栋建筑用于安置30名被美国政府强制遣返的来自不同国家的移民，其中7人在火灾中受伤，被送…",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-03 14:39",
+      "datetime": "2026-12-03 14:39",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavunh9020049.d.html",
+      "summary": "据美国方面消息，位于中非共和国首都班吉的一栋建筑12月1日晚发生火灾，造成7人受伤。据悉，这栋建筑用于安置30名被美国政府强制遣返的来自不同国家的移民，其中7人在火灾中受伤，被送往医院接受救治。移民代理律师表示，这起事件暴露出美国政府将移民遣返至第三国的巨大危害，表明美国政府完全漠视移民群体的安危。（央视新闻）",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
       "momentum": 36,
       "_auto": true
     },
     {
-      "id": "abxrogjf",
-      "title": "俄罗斯国防部：在黑海袭击了一艘为乌克兰军队运送货物的船只。",
+      "id": "ab11a39q4",
+      "title": "看图：经霍尔木兹海峡驶出的液化天然气运输船数量回升至战前水平的一半以上",
+      "tag": "能源/资源",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2026-12-03 14:42",
+      "datetime": "2026-12-03 14:42",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavunh9021953.d.html",
+      "summary": "【看图：经霍尔木兹海峡驶出的液化天然气运输船数量回升至战前水平的一半以上】Kpler统计数据显示，截至11月29日，按10日移动均值计算，满载液化天然气、经霍尔木兹海峡驶出波斯湾的船只数量升至每日约1.8艘，为美伊战争爆发以来最高值。该运量已超过2月份水平的一半。数据显示，2月均值为每日3.11艘。",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "_auto": true
+    },
+    {
+      "id": "ab1dfs96d",
+      "title": "苏丹西部一处联合国设施遭无人机袭击",
       "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-02 13:03",
-      "datetime": "2026-12-02 13:03",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkatmfn9574882.d.html",
-      "summary": "俄罗斯国防部：在黑海袭击了一艘为乌克兰军队运送货物的船只。",
+      "time": "2026-12-03 14:02",
+      "datetime": "2026-12-03 14:02",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2551770",
+      "summary": "财联社12月3日电，联合国负责苏丹地区人道主义事务协调的官员丹尼斯·布朗当地时间12月3日发表声明称，苏丹西部南达尔富尔州首府尼亚拉市的一处联合国设施2日夜间遭遇无人机袭击。声明没有提及此次袭击是否造成人员伤亡。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -68,21 +132,55 @@
         "航空",
         "旅游"
       ],
-      "heat": 33,
-      "momentum": 36,
+      "heat": 24,
+      "momentum": 26,
       "_auto": true
     },
     {
-      "id": "abytyo",
-      "title": "近12小时闭门听证后，黄仁勋在安保人员护送下沉默离场",
+      "id": "abswb8ji",
+      "title": "阿根廷南部一化工厂发生爆炸",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-03 14:06",
+      "datetime": "2026-12-03 14:06",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2551775",
+      "summary": "财联社12月3日电，据当地媒体报道，阿根廷南部丘布特省一座化工厂2日晚发生爆炸，目前事故原因和伤亡情况不明。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "_auto": true
+    },
+    {
+      "id": "ab18914u7",
+      "title": "美众议员Meeks：英伟达总法律顾问Teter对黄仁勋重新出任CEO有担忧",
       "tag": "科技/AI",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-02 13:03",
-      "datetime": "2026-12-02 13:03",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkatmfi2588838.d.html",
-      "summary": "【近12小时闭门听证后，黄仁勋在安保人员护送下沉默离场】当地时间12月1日，英伟达首席执行官黄仁勋赴美国国会参加众议院相关委员会闭门听证会。 美媒记者拍摄的画面显示，在长达11个多小时的听证会结束后，黄仁勋在多名安保人员护送下离开现场。面对记者提问，他始终未作回应。（环球时报）",
+      "time": "2026-12-03 08:51",
+      "datetime": "2026-12-03 08:51",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkavcqq9106533.shtml",
+      "summary": "美国众议院民主党议员Gregory Meeks在一档节目中称，英伟达总法律顾问Tim Teter对黄仁勋重新出任CEO有担忧。他表示，Teter对英伟达与总统特朗普就获准出口的芯片向政府缴纳...",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -104,21 +202,21 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
-      "momentum": 26,
+      "heat": 42,
+      "momentum": 18,
       "_auto": true
     },
     {
-      "id": "ab4ixvm3",
-      "title": "李强同主要国际经济组织负责人举行“1+10”对话会",
+      "id": "ab1mwe874",
+      "title": "业聚医疗公布于12月3日上午起短暂停牌 待刊发公司内幕消息",
       "tag": "宏观/综合",
       "region": "中国",
       "concept": "broker",
-      "time": "2026-12-02 13:28",
-      "datetime": "2026-12-02 13:28",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2550543",
-      "summary": "【李强同主要国际经济组织负责人举行“1+10”对话会】12月2日，国务院总理李强在厦门同主要国际经济组织负责人举行“1+10”对话会。新开行行长罗塞芙、世行行长彭安杰、国际货币基金组织总裁格奥尔基耶娃、世贸组织总干事伊维拉、联合国贸发会议代理秘书长马雷诺、国际劳工组织助理总干事汤普森、经合组织秘书长科尔曼、国际清算银行总经理德科斯、金融稳定理事会主席贝利、亚投行行长邹加怡出席…",
+      "time": "2026-12-03 09:08",
+      "datetime": "2026-12-03 09:08",
+      "source": "新浪港股",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-03/doc-inkaviwm2215298.shtml",
+      "summary": "业聚医疗（06929）发布公告，本公司的股份将于2026年12月3日上午九时正起短暂停牌，以待刊发根据香港《公司收购及合并守则》而作出的公告，其载有本公司内幕消息。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -134,51 +232,21 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 24,
-      "momentum": 36,
-      "_auto": true
-    },
-    {
-      "id": "abjjc1nx",
-      "title": "微软CEO发文纪念巴菲特： 感谢沃伦教给我们的一切",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-02 07:35",
-      "datetime": "2026-12-02 07:35",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuis9461284.shtml",
-      "summary": "伯克希尔·哈撒韦名誉董事长沃伦·巴菲特（Warren Buffett）安详辞世，享年96岁，消息引发全球商界与投资界的深切缅怀。微软首席执行官萨提亚·纳德拉（Satya...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 60,
+      "heat": 33,
       "momentum": 18,
       "_auto": true
     },
     {
-      "id": "ab18hu3sb",
-      "title": "黄仁勋国会闭门问询结束，持续近12小时！后续还有两场国会活动",
+      "id": "abeqcrve",
+      "title": "美国参议院银行委员会在12月3日听证会前公布黄仁勋开场陈述",
       "tag": "科技/AI",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-02 10:35",
-      "datetime": "2026-12-02 10:35",
+      "time": "2026-12-03 08:54",
+      "datetime": "2026-12-03 08:54",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatexq9611451.shtml",
-      "summary": "英伟达CEO黄仁勋在美国国会的闭门问询已经结束。这场问询于美国东部时间12月1日上午9时左右（北京时间12月1日晚10时左右）开始，经过长时间的问询，于当日晚间结束...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkavcqp2332757.shtml",
+      "summary": "美国参议院银行委员会在其网站上公布了英伟达首席执行官黄仁勋的陈述。该委员会定于12月3日举行公开听证会。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -202,135 +270,6 @@
       ],
       "heat": 24,
       "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ab1leph2t",
-      "title": "英伟达高管Powell处于休假状态 此前被曝与黄仁勋有婚外情",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-02 06:52",
-      "datetime": "2026-12-02 06:52",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuiu9711269.shtml",
-      "summary": "据一名知情人士透露，据报与英伟达首席执行官黄仁勋有过婚外情的一名公司高管目前处于休假状态，自两人关系遭媒体曝光以来，员工就没有在办公室见过她。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "abax04xd",
-      "title": "中原建业于12月2日上午短暂停牌 原因待公布",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-02 11:17",
-      "datetime": "2026-12-02 11:17",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-02/doc-inkatexh6979183.shtml",
-      "summary": "中原建业（09982）发布公告，该公司股份已于2026年12月2日上午9时17分起短暂停止买卖。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ab1nwguhz",
-      "title": "特朗普家族的加密帝国近几日遭遇6.5亿美元重创",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-02 07:50",
-      "datetime": "2026-12-02 07:50",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuiu9742396.shtml",
-      "summary": "一场惨烈的抛售重创了特朗普家族数字资产帝国核心地带的加密货币业务。其自有加密货币的崩盘暴露了这张盘根错节的商业网络的脆弱性，也让投资者承受了巨大的损失。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "_auto": true
-    },
-    {
-      "id": "ab1jbnugt",
-      "title": "12月2日午间涨停分析",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-02 11:54",
-      "datetime": "2026-12-02 11:54",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2550465",
-      "summary": "财联社12月2日电，今日午盘全市场共53股涨停，连板股总数9只，28股封板未遂，封板率为65%（不含ST股、退市股）。焦点股方面，华为产业链的荣联科技9天6板、常山北明5连板、拓维信息5连板、光迅科技4连板，机器人概念股天创股份4连板。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
       "_auto": true
     },
     {
