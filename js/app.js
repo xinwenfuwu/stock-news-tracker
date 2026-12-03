@@ -12015,36 +12015,78 @@ const app = createApp({
       const k = futureSortBy.value;
       if (k === 'date') return '日期';
       if (k === 'time') return '时间';
-      if (k === 'surge') return '飙升度';
+      if (k === 'surge') return '冲击度';
       if (k === 'cnimp') return '对中影响度';
       return (k === 'people') ? '影响人数' : '影响股民数';
     }
-    // 20261109c：飙升度 = 时间最近(40%) + 热度最高(35%) + 上升最快(25%)，0~100。
-    // 公式由本工具设定：recency 按距现在的小时数在 168h(7天)窗口内线性衰减，heat/momentum 为事件自带热度与扩散速度。
+    // 20261203b：飙升度 → 冲击度。口径（用户 2026-12-03 明确）：
+    //   冲击度 = 突发事件对「过去制度 / 既有规则秩序」的冲击程度，0~100。
+    //   ① 制度冲击 0~50：是否推翻 / 废止 / 替代 / 重构既有制度、规则、标准、秩序；
+    //   ② 全球报道密度 0~30：从全球新闻池（11 平台快照 + 今日头条 + 同花顺，最近一个月）
+    //      按时间段统计语义同题报道条数，体现「新闻铺天盖地」；
+    //   ③ 社会反应 0~20：各国重视 / 股市反应 / 资本反应 / 专家反应（辅助信号，权重低于制度冲击）。
+    // 不按时间衰减——时间窗口由新闻池筛选保证，冲击度只衡量「冲击了什么、冲击多大」。
     function _evtTimeMs(e) {
       const s = e && (e.datetime || e.time);
       if (!s) return null;
       const t = new Date(String(s).replace(' ', 'T'));
       return isNaN(t.getTime()) ? null : t.getTime();
     }
-    function computeSurge(e) {
-      const heat = Math.max(0, Math.min(100, Number(e && e.heat) || 0));
-      const momentum = Math.max(0, Math.min(100, Number(e && e.momentum) || 0));
-      let recency = 50;   // 无时间信息时取中值
-      const ms = _evtTimeMs(e);
-      if (ms != null) {
-        const hrs = (Date.now() - ms) / 3600000;
-        if (hrs >= 0) recency = Math.max(0, Math.min(100, 100 - (hrs / 168) * 100));
+    // 制度冲击词典：强冲击（推翻/废止/替代/量子加密体系等）25 分，中冲击 12，弱冲击 6，累计封顶 50。
+    const SHOCK_STRONG_RE = /推翻|颠覆|废止|废除|取缔|政变|修宪|退群|协议破裂|制度变革|标准更替|替代现有|淘汰现有|解禁|禁令|制裁|脱钩|断供|出口管制|量子|加密|密码|quantum|后量子/i;
+    const SHOCK_MID_RE = /改革|重构|重写|新规|监管|立法|限制|审查|调查|起诉|下台|辞职|调整|新标准|问责/i;
+    const SHOCK_WEAK_RE = /变化|变动|升级|表态|警告|争议|博弈/i;
+    // 社会反应四类辅助信号，各 5 分，累计封顶 20。
+    const SHOCK_STATE_RE = /联合国|G7|G20|欧盟|白宫|国会|央行|各国|多国|政府|监管层/i;
+    const SHOCK_MARKET_RE = /股价|涨停|跌停|暴跌|大涨|市值|A股|美股|港股|板块异动|概念股|期货|金价|油价/i;
+    const SHOCK_CAPITAL_RE = /融资|估值|收购|并购|基金|风投|资本|投资|上市|IPO/i;
+    const SHOCK_EXPERT_RE = /专家|分析师|学者|研究|警告|报告|机构/i;
+    /** 全球新闻池里与该事件语义同题的报道条数（复用影响力事件的语义词集，口径一致） */
+    function _shockSameNewsCount(e) {
+      const title = String(e && (e.title || e.originTitle) || '');
+      if (!title || !Array.isArray(_inflNewsFlat) || !_inflNewsFlat.length) return 0;
+      const A = semTokensMemo(title);
+      if (!A.size) return 0;
+      let n = 0;
+      for (const it of _inflNewsFlat) {
+        const B = semTokensMemo(String(it && it.text || ''));
+        if (!B.size) continue;
+        let inter = 0;
+        A.forEach(x => { if (B.has(x)) inter++; });
+        if (inter / Math.min(A.size, B.size) >= SEM_SAME_THRESHOLD) n++;
       }
-      return Math.round(0.40 * recency + 0.35 * heat + 0.25 * momentum);
+      return n;
     }
-    // 飙升度配色：≥80 红(火爆) / ≥60 橙(升温) / 其余 蓝(平稳)
-    function surgeClass(s) {
+    function computeShock(e) {
+      if (!e) return 0;
+      const text = String(e.title || '') + ' ' + String(e.summary || '');
+      // ① 制度冲击（0~50）
+      let institution = 0;
+      if (SHOCK_STRONG_RE.test(text)) institution += 25;
+      if (SHOCK_MID_RE.test(text)) institution += 12;
+      if (SHOCK_WEAK_RE.test(text)) institution += 6;
+      institution = Math.min(50, institution);
+      // ② 全球报道密度（0~30）
+      const n = _shockSameNewsCount(e);
+      const density = n >= 8 ? 30 : n >= 4 ? 22 : n >= 2 ? 14 : n >= 1 ? 8 : 0;
+      // ③ 社会反应（0~20）
+      let reaction = 0;
+      if (SHOCK_STATE_RE.test(text)) reaction += 5;
+      if (SHOCK_MARKET_RE.test(text)) reaction += 5;
+      if (SHOCK_CAPITAL_RE.test(text)) reaction += 5;
+      if (SHOCK_EXPERT_RE.test(text)) reaction += 5;
+      return Math.max(5, Math.min(100, Math.round(institution + density + reaction)));
+    }
+    /** 兼容旧字段名：surge 继续写入，供既有模板 / 旧测试读取，数值与冲击度一致 */
+    function computeSurge(e) { return computeShock(e); }
+    // 冲击度配色：≥80 红(强冲击) / ≥60 橙(中等冲击) / 其余 蓝(一般)
+    function shockClass(s) {
       s = Number(s) || 0;
       if (s >= 80) return 'surge-hot';
       if (s >= 60) return 'surge-warm';
       return 'surge-normal';
     }
+    const surgeClass = shockClass;
     function _evtSortTime(e) { const ms = _evtTimeMs(e); return ms == null ? 0 : ms; }
     function sortFuture(list) {
       const k = futureSortBy.value;
@@ -12137,7 +12179,8 @@ const app = createApp({
       let list = [];
       let allUpcoming = null;
       if (reg === 'breaking') {
-        const remote = await fetchBreakingEvents(seq);
+        // 20261203b：冲击度的「全球报道密度」依赖全球新闻池，先确保池已加载（缓存命中后极快）
+        const [remote] = await Promise.all([fetchBreakingEvents(seq), inflEnsureNews()]);
         // 20261120g：突发子版块剔除指数类新闻（ETF/涨跌停连板/股指播报）
         const rawAll = (remote && remote.length) ? remote : BREAKING_EVENTS_SEED;
         const raw = rawAll.filter(e => !inflIsEvtIndexNews(e));
@@ -12157,20 +12200,20 @@ const app = createApp({
         // initial：首屏把这些 id 标记为已见，避免初始事件被误标红；非 initial：新 id 标红，加载后延迟标记为已见
         if (initial) { src0.forEach(e => futureSeenIds.value.add(e.id)); persistFutureSeen(); }
         list = src.map(e => withCnImp(resolveFutureImpact(e)));
-        list.forEach(e => { e.surge = computeSurge(e); e._new = !futureSeenIds.value.has(e.id); });
+        list.forEach(e => { e.shock = computeShock(e); e.surge = e.shock; e._new = !futureSeenIds.value.has(e.id); });
         list = sortFuture(list);
         if (!initial) {
           setTimeout(() => { src0.forEach(e => futureSeenIds.value.add(e.id)); persistFutureSeen(); }, 80);
         }
       } else if (reg === 'people') {
-        const remote = await fetchCelebrityNews(seq);
+        const [remote] = await Promise.all([fetchCelebrityNews(seq), inflEnsureNews()]);
         // 20261120g：人物子版块同样剔除指数类新闻
         const rawAll = (remote && remote.length) ? remote : CELEBRITY_EVENTS_SEED;
         const raw = rawAll.filter(e => !inflIsEvtIndexNews(e));
         const src0 = futureAnchorFirstReport(raw);
         const src = Number(futureRangeDays.value) ? src0.filter(e => newsInRange(e, futureRangeDays.value)) : src0;
         list = src.map(e => withCnImp(resolveFutureImpact(e)));
-        list.forEach(e => { e.surge = computeSurge(e); e._new = false; });   // 人物为静态榜单，不标红
+        list.forEach(e => { e.shock = computeShock(e); e.surge = e.shock; e._new = false; });   // 人物为静态榜单，不标红
         list = sortFuture(list);
       } else {
         // 20261109e：优先用多源聚合快照；失败回退内嵌精选底库（同样覆盖中美及全球重大事件）
@@ -12181,7 +12224,7 @@ const app = createApp({
         // 统一按「今天」过滤：已结束剔除，今日举行与会期进行中的一律保留
         // 20261110k：若设置了「近 N 日」范围，「未来」子版块只保留距今不超过 N 天的事件
         const all = src.filter(isUpcoming).filter(e => futureWithinDays(e, futureRangeDays.value)).map(e => withCnImp(resolveFutureImpact(e)));
-        all.forEach(e => { e._scope = upcomingScope(e); e.surge = computeSurge(e); });
+        all.forEach(e => { e._scope = upcomingScope(e); e.shock = computeShock(e); e.surge = e.shock; });
         allUpcoming = all;
         list = (scopeAtStart === 'all') ? [...all] : all.filter(e => e._scope === scopeAtStart);
         list = sortFuture(list);
@@ -20477,7 +20520,7 @@ const app = createApp({
       inflInfoHidden, toggleInflInfo,
       // 20261108j：未来事件（突发 + 未来，独立于影响力事件）
       futureRegion, futureEvents, futureLoading, futureError, futureDate, futureLastRefresh, futureSortBy, futureAutoRefresh, futureRefreshMs,
-      futureRegionLabel, daysFromToday, setFutureRegion, refreshFuture, futureSortLabel, setFutureSort, setFutureAutoRefresh, setFutureRefreshMs, surgeClass,
+      futureRegionLabel, daysFromToday, setFutureRegion, refreshFuture, futureSortLabel, setFutureSort, setFutureAutoRefresh, setFutureRefreshMs, surgeClass, shockClass, computeShock,
       futureScope, futureScopeLabel, futureScopeCounts, setFutureScope, futureIsOngoing,
       // 20261125b：突发「进行中·会生变·突变」判定
       breakingIsOngoing, breakingOngoingBadge,

@@ -10,12 +10,12 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <title>股市信息分析系统</title>
-  <link rel="stylesheet" href="css/style.css?v=20261203a">
+  <link rel="stylesheet" href="css/style.css?v=20261203b">
   <!-- Vue 3 全局构建版（v3.4.21 · 自托管）
        原先走 unpkg.com CDN：国内网络对 unpkg 的连通性不稳定，一旦该请求长时间挂起，
        <head> 里的阻塞脚本会让整页停在白屏、后续 auth-boot.js 根本不会执行。
        改为同源托管后，启动链路不再依赖任何第三方 CDN。 -->
-  <script src="js/vue.global.prod.js?v=20261203a"></script>
+  <script src="js/vue.global.prod.js?v=20261203b"></script>
 </head>
 <body class="auth-locked">
   <!-- ===== 登录关卡：登录通过前业务脚本不会被加载 ===== -->
@@ -101,7 +101,7 @@
         <input class="auth-input" type="text" id="auth-renew-user" placeholder="用户名（你注册时用的）" maxlength="20" autocomplete="off">
         <div class="auth-renew-plans" id="auth-renew-plans"></div>
         <div class="auth-renew-qr" id="auth-renew-qr">
-          <div class="auth-renew-qrbox"><img id="auth-renew-wx" src="assets/wechat-pay-qr.jpg?v=20261203a" alt="微信支付收款码"><span>微信支付（扫码支付）</span></div>
+          <div class="auth-renew-qrbox"><img id="auth-renew-wx" src="assets/wechat-pay-qr.jpg?v=20261203b" alt="微信支付收款码"><span>微信支付（扫码支付）</span></div>
           <div class="muted small" style="margin-top:6px;color:#c2410c;font-weight:600">支付时请添加会员备注，付款成功截图保存</div>
         </div>
         <input class="auth-input" type="text" id="auth-renew-amount" inputmode="decimal" placeholder="支付金额（必填，如 1000）" autocomplete="off">
@@ -1712,7 +1712,7 @@
                   <div class="qr-row">
                     <div class="qr-box">
                       <div class="qr-cap">推荐使用微信支付</div>
-                      <img src="assets/wechat-pay-qr.jpg?v=20261203a" alt="微信支付收款码" class="qr-pay-img">
+                      <img src="assets/wechat-pay-qr.jpg?v=20261203b" alt="微信支付收款码" class="qr-pay-img">
                       <div class="qr-cap" style="margin-top:6px;color:#c2410c;font-weight:600">支付时请添加会员备注，付款成功截图保存</div>
                       <div class="qr-cap muted small">火柴盒网络服务</div>
                     </div>
@@ -4221,7 +4221,7 @@
                 <button class="infl-sort-btn" :class="{active: futureSortBy==='investors'}" @click="setFutureSort('investors')">按影响股民数</button>
                 <button class="infl-sort-btn" :class="{active: futureSortBy==='people'}" @click="setFutureSort('people')">按影响人数</button>
                 <button class="infl-sort-btn" :class="{active: futureSortBy==='cnimp'}" @click="setFutureSort('cnimp')" title="对中影响度：事件对中国行业与概念的影响程度（满分100），利好影响得分红色、利空影响得分绿色">按对中</button>
-                <button class="infl-sort-btn" v-if="futureRegion!=='future'" :class="{active: futureSortBy==='surge'}" @click="setFutureSort('surge')">按飙升度</button>
+                <button class="infl-sort-btn" v-if="futureRegion!=='future'" :class="{active: futureSortBy==='surge'}" @click="setFutureSort('surge')" title="冲击度（0~100）：突发事件对过去制度 / 既有规则秩序的冲击程度 = 制度冲击(50) + 全球新闻池时间段内同题报道密度(30) + 社会反应(20)">按冲击度</button>
                 <button class="infl-sort-btn" v-if="futureRegion!=='future'" :class="{active: futureSortBy==='time'}" @click="setFutureSort('time')">按时间</button>
                 <button class="infl-sort-btn" v-if="futureRegion==='future'" :class="{active: futureSortBy==='date'}" @click="setFutureSort('date')">按日期</button>
                 <span class="muted small infl-sort-hint">当前：{{ futureSortLabel() }}</span>
@@ -4236,7 +4236,8 @@
 
               <!-- 20261128b：突发/未来语义说明 -->
               <p class="muted small" v-if="futureRegion==='breaking'" style="margin:6px 0 8px">
-                ⚡ <b>突发口径（20261128b）：</b>只收<b>已发生、正在发生、还没完结、未来还会生变且走势突变性大</b>的全球大事件。标「🔄 进行中·会生变 / ⚡ 走势突变 / ⏳ 后续待发生」的事件<b>不受「近 N 交易日」首报窗口限制</b>（事态每天都在产生新进展、仍影响后市）；单点快讯仍按窗口过滤。
+                ⚡ <b>突发口径（20261128b）：</b>只收<b>已发生、正在发生、还没完结、未来还会生变且走势突变性大</b>的全球大事件。标「🔄 进行中·会生变 / ⚡ 走势突变 / ⏳ 后续待发生」的事件<b>不受「近 N 交易日」首报窗口限制</b>（事态每天都在产生新进展、仍影响后市）；单点快讯仍按窗口过滤。<br>
+                🔥 <b>冲击度（20261203b）：</b>按<b>突发事件对过去制度 / 既有规则秩序的冲击程度</b>打分（0~100）= 制度冲击(50) + 全球新闻池时间段内同题报道密度(30) + 社会反应(20)，越高表示对既有规则冲击越大；不按时间衰减。
               </p>
               <p class="muted small" v-if="futureRegion==='future'" style="margin:6px 0 8px">
                 🛡 <b>预防止损口径（20261128b）：</b>「未来」只跟踪<b>尚未发生、即将发生</b>的大事件（会议 / 峰会 / 数据发布 / 政策落地 / 财报等），用于<b>提前预防风险与设定止损位</b>。已结束事件自动剔除；卡片按距今天数倒计时，越临近越需关注。
@@ -4291,7 +4292,7 @@
                       </span>
                       <span class="infl-affected infl-people">影响人数 <b>{{ fmtAffected(e.affectedPeople) }}</b>人</span>
                       <span class="infl-affected">影响股民数 <b>{{ fmtAffected(e.affected) }}</b>人<span class="infl-share" v-if="e.investorShare">（占 {{ e.investorShare }}%）</span></span>
-                      <span v-if="e.surge != null && futureRegion!=='future'" class="infl-surge" :class="surgeClass(e.surge)">🔥飙升度 {{ e.surge }}</span>
+                      <span v-if="e.shock != null && futureRegion!=='future'" class="infl-surge" :class="shockClass(e.shock)" :title="'冲击度（0~100）：突发事件对过去制度 / 既有规则秩序的冲击程度 = 制度冲击(50) + 全球新闻池时间段内同题报道密度(30) + 社会反应(20)，不按时间衰减'">🔥冲击度 {{ e.shock }}</span>
                       <!-- 20261117a：对中影响度（满分100）——利好影响得分红色 / 利空影响得分绿色 -->
                       <span class="infl-cnimp" :class="(e.cnImp && e.cnImp.dir==='bear') ? 'bear' : 'bull'"
                             :title="'对中：该事件对中国行业与概念的影响程度（满分100）· ' + ((e.cnImp && e.cnImp.dir==='bear') ? '利空影响（得分绿色）' : '利好影响（得分红色）')">对中 <b>{{ e.cnImp ? e.cnImp.score : '—' }}</b></span>
@@ -6751,14 +6752,14 @@
     </transition>
   </div>
 
-  <script src="js/auth.js?v=20261203a"></script>
-  <script src="js/auth-sync.js?v=20261203a"></script>
+  <script src="js/auth.js?v=20261203b"></script>
+  <script src="js/auth-sync.js?v=20261203b"></script>
   <!-- 边缘加速默认站点（batch37 治本：Cloudflare Worker 代理东财/腾讯，缓解 JSONP 限流误报）。
        若你所在地区 workers.dev 访问慢，可在「设置 → 行情加速地址」清空即恢复纯直连。 -->
   <script>window.__SNT_ACCEL__ = 'https://sichina.dpdns.org';</script>
   <!-- 扫码支付二维码渲染库（第三方 qrcodejs，本地托管避免外链失效）。renderQr 会先检测全局 QRCode 是否存在。 -->
-  <script src="assets/qrcode.min.js?v=20261203a"></script>
-  <script src="js/auth-boot.js?v=20261203a"></script>
+  <script src="assets/qrcode.min.js?v=20261203b"></script>
+  <script src="js/auth-boot.js?v=20261203b"></script>
   <!-- store / stock-api / hot-topics / app 由 auth-boot.js 在登录通过后动态装载，
        未登录时它们不会被下载，业务数据也不会进入内存 -->
 </body>
