@@ -12022,8 +12022,10 @@ const app = createApp({
     // 20261203b：飙升度 → 冲击度。口径（用户 2026-12-03 明确）：
     //   冲击度 = 突发事件对「过去制度 / 既有规则秩序」的冲击程度，0~100。
     //   ① 制度冲击 0~50：是否推翻 / 废止 / 替代 / 重构既有制度、规则、标准、秩序；
-    //   ② 全球报道密度 0~30：从全球新闻池（11 平台快照 + 今日头条 + 同花顺，最近一个月）
-    //      按时间段统计语义同题报道条数，体现「新闻铺天盖地」；
+    //      20261203c：临界主题（抗量子/后量子密码替代现有加密体系等）直接取满 50，
+    //      使这类新闻按冲击度排序时排第一；词典可扩充，以后同类主题自动生效。
+    //   ② 全球报道密度 0~30：从全球新闻池（11 平台快照 + 今日头条 + 今日头条前50热榜 + 同花顺，
+    //      最近一个月）按时间段统计语义同题报道条数，体现「新闻铺天盖地」；
     //   ③ 社会反应 0~20：各国重视 / 股市反应 / 资本反应 / 专家反应（辅助信号，权重低于制度冲击）。
     // 不按时间衰减——时间窗口由新闻池筛选保证，冲击度只衡量「冲击了什么、冲击多大」。
     function _evtTimeMs(e) {
@@ -12032,6 +12034,9 @@ const app = createApp({
       const t = new Date(String(s).replace(' ', 'T'));
       return isNaN(t.getTime()) ? null : t.getTime();
     }
+    // 20261203c：制度级「临界冲击」主题（整条改写既有规则/标准，如后量子密码替代 RSA）直接取满 50，
+    // 使这类全网大热事件按冲击度排序时排在一般强/中冲击事件之前；词典可扩展，后续同类主题自动生效。
+    const SHOCK_CRITICAL_RE = /抗量子|后量子|量子加密|量子密码|量子安全|格密码|post[- ]?quantum|PQC|NIST.*(密码|加密)|quantum.*(crypt|encrypt|secur)|加密体系|密码体系|RSA-?\d{3,4}|换密码|推翻.*制度|废除.*制度|修宪|军事政变/i;
     // 制度冲击词典：强冲击（推翻/废止/替代/量子加密体系等）25 分，中冲击 12，弱冲击 6，累计封顶 50。
     const SHOCK_STRONG_RE = /推翻|颠覆|废止|废除|取缔|政变|修宪|退群|协议破裂|制度变革|标准更替|替代现有|淘汰现有|解禁|禁令|制裁|脱钩|断供|出口管制|量子|加密|密码|quantum|后量子/i;
     const SHOCK_MID_RE = /改革|重构|重写|新规|监管|立法|限制|审查|调查|起诉|下台|辞职|调整|新标准|问责/i;
@@ -12057,17 +12062,36 @@ const app = createApp({
       }
       return n;
     }
+    /** 20261203c：今日头条前 50 热榜中与事件同题的条数（榜位越靠前越能体现「全网火热」） */
+    function _shockHotBoardCount(e) {
+      const title = String(e && (e.title || e.originTitle) || '');
+      if (!title || !Array.isArray(_inflHotBoard) || !_inflHotBoard.length) return 0;
+      const A = semTokensMemo(title);
+      if (!A.size) return 0;
+      let n = 0;
+      for (const h of _inflHotBoard) {
+        const B = semTokensMemo(String(h && h.title || ''));
+        if (!B.size) continue;
+        let inter = 0;
+        A.forEach(x => { if (B.has(x)) inter++; });
+        if (inter / Math.min(A.size, B.size) >= SEM_SAME_THRESHOLD) n++;
+      }
+      return n;
+    }
     function computeShock(e) {
       if (!e) return 0;
       const text = String(e.title || '') + ' ' + String(e.summary || '');
-      // ① 制度冲击（0~50）
+      // ① 制度冲击（0~50）：临界主题（后量子密码迁移等）取满，其它按强/中/弱累计。
       let institution = 0;
-      if (SHOCK_STRONG_RE.test(text)) institution += 25;
-      if (SHOCK_MID_RE.test(text)) institution += 12;
-      if (SHOCK_WEAK_RE.test(text)) institution += 6;
-      institution = Math.min(50, institution);
-      // ② 全球报道密度（0~30）
-      const n = _shockSameNewsCount(e);
+      if (SHOCK_CRITICAL_RE.test(text)) institution = 50;
+      else {
+        if (SHOCK_STRONG_RE.test(text)) institution += 25;
+        if (SHOCK_MID_RE.test(text)) institution += 12;
+        if (SHOCK_WEAK_RE.test(text)) institution += 6;
+        institution = Math.min(50, institution);
+      }
+      // ② 全球报道密度（0~30）：全球新闻池同题报道 + 今日头条前 50 热榜同题条数（最多折算 3 条）
+      const n = _shockSameNewsCount(e) + Math.min(3, _shockHotBoardCount(e));
       const density = n >= 8 ? 30 : n >= 4 ? 22 : n >= 2 ? 14 : n >= 1 ? 8 : 0;
       // ③ 社会反应（0~20）
       let reaction = 0;
@@ -12079,6 +12103,8 @@ const app = createApp({
     }
     /** 兼容旧字段名：surge 继续写入，供既有模板 / 旧测试读取，数值与冲击度一致 */
     function computeSurge(e) { return computeShock(e); }
+    /** 调试/验证用：今日头条前 50 热榜中与事件同题的条数 */
+    function shockHotBoardCount(e) { return _shockHotBoardCount(e); }
     // 冲击度配色：≥80 红(强冲击) / ≥60 橙(中等冲击) / 其余 蓝(一般)
     function shockClass(s) {
       s = Number(s) || 0;
@@ -12182,7 +12208,10 @@ const app = createApp({
         // 20261203b：冲击度的「全球报道密度」依赖全球新闻池，先确保池已加载（缓存命中后极快）
         const [remote] = await Promise.all([fetchBreakingEvents(seq), inflEnsureNews()]);
         // 20261120g：突发子版块剔除指数类新闻（ETF/涨跌停连板/股指播报）
-        const rawAll = (remote && remote.length) ? remote : BREAKING_EVENTS_SEED;
+        const rawAll0 = (remote && remote.length) ? remote : BREAKING_EVENTS_SEED;
+        // 20261203c：全球新闻池里的制度级高冲击主题（后量子密码迁移等）实时补录进突发池，
+        // 抓取快照未及时更新时也能出现，并按冲击度排序置顶。
+        const rawAll = buildShockBreakingEvents(rawAll0);
         const raw = rawAll.filter(e => !inflIsEvtIndexNews(e));
         // 20261119a：先按语义首报锚定（同义新闻取最早报道时间、排除一个月外旧闻），
         // 再用首报时间参与本面板自己的「近 N 日」范围筛选（不影响左侧影响力事件）
@@ -12825,6 +12854,7 @@ const app = createApp({
     //       未命中 → 回退到重锚日期、dateSource='fallback'（精选事件不因快照缺口消失）。
     // 窗口筛选与「按时间排序」均使用这个口径；卡片展示「全网首报」时间。
     let _inflNewsFlat = [];        // 全历史全网新闻（含 time），非响应式避免大数组代理开销
+    let _inflHotBoard = [];        // 20261203c：今日头条前 50 热榜（rank/title/hot），并入新闻池并参与冲击度
     let _inflNewsLoading = false;
     /** 生成 [fromISO, toISO] 之间的日期列表（含两端） */
     function inflDateRangeISO(fromISO, toISO) {
@@ -12893,7 +12923,11 @@ const app = createApp({
         const thsPromise = (typeof StockAPI !== 'undefined' && StockAPI && StockAPI.fetchThsLiveBriefs)
           ? StockAPI.fetchThsLiveBriefs({ maxPages: 12, untilTime: fromMs, endTime: toMs }).catch(() => [])
           : Promise.resolve([]);
-        const [snaps, toutiaoSnaps, thsLive] = await Promise.all([dailyPromise, toutiaoPromise, thsPromise]);
+        // 20261203c：今日头条前 50 热榜（榜位 + HotValue）并入新闻池，参与冲击度同题报道密度。
+        // 快照由 scripts/fetch-breaking-events.mjs 落盘，随 GitHub Pages 一起发布；失败不影响原新闻池。
+        const hotBoardPromise = fetch('./data/hot-topics/toutiao-hotboard.json', { cache: 'no-store' })
+          .then(r => r.ok ? r.json() : null).catch(() => null);
+        const [snaps, toutiaoSnaps, thsLive, hotBoard] = await Promise.all([dailyPromise, toutiaoPromise, thsPromise, hotBoardPromise]);
         snaps.forEach(s => {
           if (!s || !s.sources) return;
           // 20261119b：带上来源平台名（src.name），供自动聚合事件展示「来源」用
@@ -12915,6 +12949,12 @@ const app = createApp({
         (thsLive || []).forEach(it => {
           if (it && it.text && it.time) flat.push({ text: String(it.text), time: String(it.time), src: '同花顺快讯' });
         });
+        // 今日头条前 50 热榜：榜位与热度值单独留档供冲击度计算；文本并入新闻池。
+        _inflHotBoard = (Array.isArray(hotBoard && hotBoard.items) ? hotBoard.items : [])
+          .filter(h => h && h.title).slice(0, 50)
+          .map(h => ({ rank: Number(h.rank) || 0, title: String(h.title), hot: Number(h.hot) || 0, url: String(h.url || '') }));
+        const hotTime = String((hotBoard && hotBoard.generatedAt) || '').slice(0, 16) || new Date().toLocaleString('zh-CN', { hour12: false });
+        _inflHotBoard.forEach(h => flat.push({ text: h.title, time: hotTime, src: '今日头条热榜Top' + h.rank }));
         // 新增来源可能与快照重复；按「正文 + 分钟级时间」去重，保留最早报道，不改变首报口径
         const seenNews = new Set();
         const uniqFlat = [];
@@ -12936,6 +12976,72 @@ const app = createApp({
       }
       })();
       await _inflNewsPromise;
+    }
+    /* 20261203c：全球新闻池 → 突发事件的通用高冲击补录。
+     * 以后只要某主题命中 SHOCK_CRITICAL_RE（制度级改写，如抗量子/后量子密码替代现有加密体系），
+     * 即使抓取快照尚未生成对应事件，也会按所选时间窗从全球新闻池实时聚类成突发事件，
+     * 并按 computeShock 的 50 分制度冲击排到「按冲击度」第一位。 */
+    function shockTopicKey(text) {
+      const s = String(text || '');
+      if (/抗量子|后量子|量子加密|量子密码|量子安全|格密码|post[- ]?quantum|PQC|NIST|quantum|加密体系|密码体系|RSA-?\d{3,4}|换密码/i.test(s)) return '后量子密码迁移';
+      if (/修宪|军事政变|废除.*制度|推翻.*制度/.test(s)) return '制度重构';
+      if (/退群|退出.*协定|协议破裂|断交|贸易战|出口管制|断供/.test(s)) return '国际规则冲击';
+      return '';
+    }
+    function buildShockBreakingEvents(raw) {
+      const out = Array.isArray(raw) ? [...raw] : [];
+      if (!_inflNewsAllLoaded || !_inflNewsFlat.length) return out;
+      const days = Number(futureRangeDays.value) || 0;
+      const w = days ? rangeWindow(days) : null;
+      const groups = new Map();
+      for (const it of _inflNewsFlat) {
+        const text = String(it && it.text || '');
+        const key = shockTopicKey(text);
+        if (!key) continue;
+        const t = new Date(String(it.time || '').replace(' ', 'T')).getTime();
+        if (isNaN(t)) continue;
+        if (w) { if (t < w.startMs || t > w.endMs) continue; }
+        else if (t < Date.now() - 7 * 86400000) continue;   // 未选范围只收最近 7 天
+        const g = groups.get(key) || { key, items: [] };
+        g.items.push({ it, t });
+        groups.set(key, g);
+      }
+      let made = 0;
+      for (const g of groups.values()) {
+        if (made >= 6) break;
+        const items = g.items.sort((a, b) => a.t - b.t);
+        let rep = items[0].it;
+        for (const x of items) if (String(x.it.text || '').length > String(rep.text || '').length) rep = x.it;
+        const title = String(rep.text || '').slice(0, 60);
+        const first = String(items[0].it.time || '').slice(0, 16);
+        // 同一制度级主题若抓取快照里已有事件，只补充报道数，不再生成近似重复卡片
+        const dup = out.find(e => shockTopicKey(String(e && e.title || '')) === g.key
+          || semSimilarity(String(e && e.title || ''), title) >= 0.45);
+        if (dup) {
+          dup._shockReports = Math.max(Number(dup._shockReports) || 0, items.length);
+          continue;
+        }
+        const region = /美国|白宫|NSA|NIST|硅谷|美股|美联储/.test(title) ? '美国' : '全球';
+        const ev = {
+          id: 'shock-' + g.key + '-' + String(items[0].t).slice(0, 10).replace(/-/g, ''),
+          title,
+          summary: String(rep.text || '').slice(0, 160) + (items.length > 1 ? `（全网 ${items.length} 条同题报道）` : ''),
+          tag: g.key === '后量子密码迁移' ? '科技/制度冲击' : '宏观/制度冲击',
+          region,
+          concept: g.key === '后量子密码迁移' ? 'ai' : 'macro',
+          time: first, datetime: first,
+          source: Array.from(new Set(items.map(x => String(x.it.src || '').replace(/Top\d+$/, '')).filter(Boolean))).slice(0, 3).join('·') || '全球新闻池',
+          relatedStocks: [],
+          url: String(rep.url || ''),
+          shockHint: 50,
+          _shockReports: items.length,
+          _globalShock: true,
+          _auto: true
+        };
+        out.unshift(ev);
+        made++;
+      }
+      return out;
     }
     /** 20261119a：语义首报匹配——「含义相同（非字面百分比相同）即为同一新闻」。
      *  用语义引擎（2-gram 词集 + 同义词归一键 + 包含度）匹配该事件标题，
@@ -13589,6 +13695,7 @@ const app = createApp({
         // 20261118f：强制重新拉取全历史全网快照后按真实首报时间重算
         _inflNewsAllLoaded = false;
         _inflNewsFlat = [];
+        _inflHotBoard = [];
         _inflNewsPromise = null;                     // 20261120e：清空旧加载Promise，确保强制重载真正发起新请求
         _inflAutoCache = { key: null, list: [] };   // 20261119b：快照重建后自动聚合缓存一并失效
         _inflSeedRepVer++;                          // 20261120h：强制刷新 → seed 首报缓存一并失效
@@ -20521,6 +20628,7 @@ const app = createApp({
       // 20261108j：未来事件（突发 + 未来，独立于影响力事件）
       futureRegion, futureEvents, futureLoading, futureError, futureDate, futureLastRefresh, futureSortBy, futureAutoRefresh, futureRefreshMs,
       futureRegionLabel, daysFromToday, setFutureRegion, refreshFuture, futureSortLabel, setFutureSort, setFutureAutoRefresh, setFutureRefreshMs, surgeClass, shockClass, computeShock,
+      shockTopicKey, buildShockBreakingEvents, shockHotBoardCount,
       futureScope, futureScopeLabel, futureScopeCounts, setFutureScope, futureIsOngoing,
       // 20261125b：突发「进行中·会生变·突变」判定
       breakingIsOngoing, breakingOngoingBadge,

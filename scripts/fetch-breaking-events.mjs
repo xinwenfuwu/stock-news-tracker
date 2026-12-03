@@ -42,6 +42,8 @@ const ROOT = join(__dirname, '..');
 const OUT_BREAK = join(ROOT, 'data', 'hot-topics', 'breaking-events.json');
 const OUT_PEOPLE = join(ROOT, 'data', 'hot-topics', 'celebrity-news.json');
 const OUT_UPCOMING = join(ROOT, 'data', 'hot-topics', 'upcoming-events.json');
+// 20261203c：今日头条前 50 热榜独立快照（榜位 + 热度值），供前端「冲击度」新闻池计入
+const OUT_HOTBOARD = join(ROOT, 'data', 'hot-topics', 'toutiao-hotboard.json');
 // 人工精选底库保留在旧路径（研判字段完整），每轮从这里读取、输出到上面的新路径
 const SEED_BREAK = join(ROOT, 'data', 'breaking-events.json');
 const SEED_PEOPLE = join(ROOT, 'data', 'celebrity-news.json');
@@ -303,6 +305,8 @@ async function srcNbdCalendar() {
 
 /** 突发大事件信号词（权重）；候选需累计权重 >= 4 */
 const BREAK_RULES = [
+  // 20261203c：制度级科技冲击（后量子密码迁移 / AI 破解加密体系）——用户明确要求必须能进突发池
+  { re: /(抗量子|后量子|量子加密|量子密码|量子安全|量子攻击算法|格密码|后量子密码学|post[- ]?quantum|PQC|NIST.*(密码|加密)|quantum.*(crypt|encrypt|secur)|加密体系|密码体系|RSA-?\d{3,4}|换密码)/i, w: 12 },
   { re: /(爆炸|袭击|遇袭|空袭|爆炸案|恐怖袭击)/, w: 5 },
   { re: /(丑闻|婚外情|私情|性侵|被捕|逮捕|起诉|定罪|辞职|下台|弹劾)/, w: 4 },
   { re: /(突发|紧急|刚刚|骤然|意外|紧急召开)/, w: 3 },
@@ -316,6 +320,24 @@ const BREAK_RULES = [
   { re: /(断交|峰会破裂|谈判破裂|退群|脱钩)/, w: 3 },
   { re: /(黄仁勋|英伟达CEO|CEO.*(辞|涉|被|承认|爆))/, w: 4 }
 ];
+
+/* 20261203c：通用「制度冲击」打分（与前端 computeShock 同口径，用于抓取阶段排序）。
+ * 临界 = 整条改写既有规则/标准（如后量子密码替代 RSA），取满 50；
+ * 强 / 中 / 弱分别 25 / 12 / 6，累计封顶 50。以后新增其它制度级主题，
+ * 只需在 SHOCK_CRITICAL_RE 里加信号词，即可自动进突发池并排到前面。 */
+const SHOCK_CRITICAL_RE = /(抗量子|后量子|量子加密|量子密码|量子安全|格密码|post[- ]?quantum|PQC|NIST.*(密码|加密)|quantum.*(crypt|encrypt|secur)|加密体系|密码体系|RSA-?\d{3,4}|换密码|推翻.*制度|废除.*制度|修宪|军事政变)/i;
+const SHOCK_STRONG_RE = /(推翻|颠覆|废止|废除|取缔|政变|修宪|退群|协议破裂|制度变革|标准更替|替代现有|淘汰现有|解禁|禁令|制裁|脱钩|断供|出口管制|量子|加密|密码|quantum|后量子)/i;
+const SHOCK_MID_RE = /(改革|重构|重写|新规|监管|立法|限制|审查|调查|起诉|下台|辞职|调整|新标准|问责)/i;
+const SHOCK_WEAK_RE = /(变化|变动|升级|表态|警告|争议|博弈)/i;
+function shockWeight(text) {
+  const s = String(text || '');
+  if (SHOCK_CRITICAL_RE.test(s)) return 50;
+  let w = 0;
+  if (SHOCK_STRONG_RE.test(s)) w += 25;
+  if (SHOCK_MID_RE.test(s)) w += 12;
+  if (SHOCK_WEAK_RE.test(s)) w += 6;
+  return Math.min(50, w);
+}
 
 /** 明显不是「突发新闻」的科普 / 盘点 / 常识 / 观点类 */
 const NOISE_RE = /(注意事项|指南|科普|盘点|如何|怎么办|复盘|回顾|周报|日报|早报|晚报|汇总|一览|须知|攻略|小贴士|有哪些|是什么|为何|为什么|解读|点评|观察|深度|专题)/;
@@ -651,6 +673,7 @@ function buildEvent(it, kind, signals) {
     bullIndustries: t.bullInd,
     bearIndustries: t.bearInd,
     heat, momentum,
+    shockHint: shockWeight(it.title + ' ' + it.summary),   // 20261203c：制度冲击分，供前端透明展示/排序参考
     _auto: true
   };
 }
@@ -738,7 +761,10 @@ export async function main() {
   });
   console.log(`候选：突发 ${breakCand.length} 条 / 人物 ${peopleCand.length} 条`);
 
-  const score = it => (Date.now() - it.tsMs < 3600000 ? 14 : 0)
+  // 20261203c：制度冲击权重优先于「近 1 小时 + 关键词重复」——
+  // 后量子密码迁移这类全网大热但词频分散的制度级事件不会被地缘/灾害快讯挤出候选池。
+  const score = it => shockWeight(it.title + ' ' + it.summary) * 4
+    + (Date.now() - it.tsMs < 3600000 ? 14 : 0)
     + keywords(it.title).reduce((s, kw) => s + Math.min(byKw.get(kw) || 0, 5), 0);
   const pick = (cand, max, kind) => {
     const sorted = [...cand].sort((a, b) => score(b) - score(a) || b.tsMs - a.tsMs);
@@ -780,6 +806,23 @@ export async function main() {
   };
   write(OUT_BREAK, eventsBreak, autoBreak.length);
   write(OUT_PEOPLE, eventsPeople, autoPeople.length);
+
+  // 20261203c：今日头条前 50 热榜落盘（榜位 + HotValue 保留），前端 inflEnsureNews 读取后
+  // 并入全球新闻池，参与冲击度「新闻铺天盖地 / 社会反应」计算。热榜无真实发生时间，
+  // 只记快照生成时间，不参与「全网首报」锚定（前端按最早时间取，天然不会抢锚）。
+  const hotBoard = items.filter(it => it.heatOnly).slice(0, 50).map((it, i) => ({
+    rank: i + 1,
+    title: String(it.title || ''),
+    hot: Number(it.hot) || 0,
+    url: String(it.url || ''),
+    time: fmtBJ(it.tsMs)
+  }));
+  if (hotBoard.length) {
+    writeFileSync(OUT_HOTBOARD, JSON.stringify({
+      generatedAt, source: '今日头条热榜', count: hotBoard.length, items: hotBoard
+    }, null, 2) + '\n', 'utf8');
+    console.log(`✓ data/hot-topics/toutiao-hotboard.json：前 ${hotBoard.length} 条热榜计入新闻池`);
+  }
   console.log('完成，数据时间 ' + generatedAt + '（北京时间）');
 }
 
