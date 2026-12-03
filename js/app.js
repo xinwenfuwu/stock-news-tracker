@@ -8156,10 +8156,57 @@ const app = createApp({
     }
 
     /**
+     * 20261203a：每日话题「按时间窗实时补抓」。
+     * 服务端快照每 2 小时才生成一次，GitHub Actions 偶发节流时会留下整段窗口空白；
+     * 这里用浏览器可直连的实时快讯接口（同花顺 / 东方财富 / 格隆汇）按 [start, end) 抓取补齐，
+     * 只负责「把真实新闻取回来」，不改变任何时间过滤、打分、筛选、预测口径。
+     * 任一源失败都静默跳过，不影响其余源与快照结果。
+     */
+    async function fetchDailyLiveForWindow(wStartMs, wEndMs) {
+      const HT = ht_();
+      const proxies = String((D.settings && D.settings.proxyUrl) || '')
+        .split(/[\s,;]+/).map(s => s.trim()).filter(Boolean);
+      const tasks = [
+        { key: 'ths', name: '同花顺', p: StockAPI.fetchThsLiveBriefs({ maxPages: 50, untilTime: wStartMs, endTime: wEndMs }) },
+        { key: 'eastmoney', name: '东方财富', p: StockAPI.fetchEmLiveBriefs({ maxPages: 50, untilTime: wStartMs, endTime: wEndMs, proxyUrl: proxies[0] || '' }) },
+        { key: 'gelonghui', name: '格隆汇', p: StockAPI.fetchGelonghuiLiveBriefsDirect(40, 50, { untilMs: wStartMs, endMs: wEndMs }) }
+      ];
+      const settled = await Promise.allSettled(tasks.map(t => t.p));
+      const out = [];
+      const win = { startMs: wStartMs, endMs: wEndMs };
+      for (let i = 0; i < settled.length; i++) {
+        const r = settled[i];
+        if (!r || r.status !== 'fulfilled' || !Array.isArray(r.value)) continue;
+        const meta = tasks[i];
+        const order = (typeof HotTopics !== 'undefined' && Array.isArray(HotTopics.SOURCE_ORDER))
+          ? HotTopics.SOURCE_ORDER.find(s => s.key === meta.key) : null;
+        const seen = new Set();
+        const items = [];
+        r.value.forEach(it => {
+          if (!it || !it.time) return;
+          const k = (it.id != null ? 'i:' + it.id : 't:' + String(it.text || '') + '|' + it.time);
+          if (seen.has(k)) return;
+          seen.add(k);
+          // 双保险：接口层已按窗口裁剪，这里再按同一口径精筛，区间外一条都不进列表
+          if (HT && HT.itemInWin && !HT.itemInWin(it, win)) return;
+          items.push(it);
+        });
+        if (items.length) out.push({
+          rank: order ? order.rank : (i + 1),
+          key: meta.key,
+          name: order ? order.name : meta.name,
+          color: order ? order.color : '#888888',
+          items
+        });
+      }
+      return out;
+    }
+
+    /**
      * 每日话题（时间段模式）：加载该时间段内跨天合并的火热话题。
      * 与统计分析同口径（15:00 换日、起止可改）：按窗口覆盖的日期逐个读快照，
      * 按源聚合、按条目时间戳精筛落在区间内的新闻，最后按源展示（每个源区间内按时间倒序）。
-     * 未配置代理时纯读同源仓库快照；不依赖任何实时增强，合规免费。
+     * 20261203a：快照之外再按同一时间窗实时补抓一次，解决服务端定时抓取节流造成的整段空白。
      */
     async function refreshDailyTopics() {
       const HT = ht_();
@@ -8222,6 +8269,32 @@ const app = createApp({
             bySource.get(s.rank).items.push(...items);
           }
         }
+
+        /* 20261203a：实时补抓并按窗口合并。只叠加「有精确时间且落在窗口内」的新闻；
+         * 快照已有的同一条（同 id 或同 文本+时间）不重复计入。 */
+        let liveAdded = 0;
+        let liveGroups = 0;
+        try {
+          const groups = await fetchDailyLiveForWindow(wStartMs, wEndMs);
+          for (const g of groups) {
+            let dst = bySource.get(g.rank);
+            if (!dst) {
+              dst = { rank: g.rank, key: g.key, name: g.name, color: g.color, items: [] };
+              bySource.set(g.rank, dst);
+            }
+            const seen = new Set(dst.items.map(it => (it.id != null ? 'i:' + it.id : 't:' + String(it.text || '') + '|' + it.time)));
+            g.items.forEach(it => {
+              const k = (it.id != null ? 'i:' + it.id : 't:' + String(it.text || '') + '|' + it.time);
+              if (seen.has(k)) return;
+              seen.add(k);
+              dst.items.push(it);
+              liveAdded++;
+              const t0 = it.time && HT.parseBriefTime ? HT.parseBriefTime(it.time) : null;
+              if (t0 != null && t0 > _htDataMaxTs) _htDataMaxTs = t0;
+            });
+            if (g.items.length) liveGroups++;
+          }
+        } catch (e) { /* 实时源不可达时保留快照结果，不阻断展示 */ }
         const list = [...bySource.values()].sort((a, b) => a.rank - b.rank);
         /* 20261112c 最终保险：与统计分析同一条规则——每日话题列表里每一条新闻
          * 都必须能用逐条 time 证明落在设定窗口内，无时间/解析失败/窗口外一律不展示。 */
@@ -8243,7 +8316,8 @@ const app = createApp({
         hotTopicsMerged.value = buildMergedList(skeleton);
         const startStr = HT.fmtWindowCN(ws.getTime());
         const endStr = HT.fmtWindowCN(we.getTime());
-        hotTopicsUpdated.value = `${startStr} - ${endStr}（覆盖 ${dayCount} 天，按时间段合并）`;
+        const dayNote = dayCount ? `覆盖 ${dayCount} 天` : '快照未覆盖';
+        hotTopicsUpdated.value = `${startStr} - ${endStr}（${dayNote}${liveAdded ? ' + 实时补抓 ' + liveAdded + ' 条' : ''}，按时间段合并）`;
         _hotTopicsLoaded = true;
         const total = list.reduce((n, s) => n + s.items.length, 0);
         /* 20261113a：直接反馈「有几个平台在这个时间段里真正拿到了新闻」，
@@ -8264,11 +8338,12 @@ const app = createApp({
           } else {
             why = '完全没有取到任何快照（data/hot-topics/*.json 不存在或为空），请稍后重试。';
           }
+          why += `；本次已尝试同花顺 / 东方财富 / 格隆汇实时补抓，${liveGroups ? '实时源也未返回窗口内条目' : '实时源当前不可达'}。`;
           htDiag.value = { show: true, text: why, canUseLatest: _htDataMaxTs > 0 };
           showToast(`时间段（${startStr} - ${endStr}）内没有火热话题数据${skipNote}`, 'info');
         } else {
           htDiag.value = { show: false, text: '', canUseLatest: false };
-          showToast(`已加载 ${startStr} - ${endStr} 的火热话题（${total} 条${srcNote}）${skipNote}`, 'success');
+          showToast(`已加载 ${startStr} - ${endStr} 的火热话题（${total} 条${srcNote}${liveAdded ? '，实时补抓 ' + liveAdded + ' 条' : ''}）${skipNote}`, 'success');
         }
       } catch (e) {
         showToast('每日话题刷新失败：' + (e && e.message ? e.message : e), 'error');
@@ -20411,7 +20486,7 @@ const app = createApp({
       toggleDoubaoKeyForm, saveDoubaoKey, clearDoubaoKey, openDoubaoGuide,
       // 全球信息页：火热话题 + 格隆汇每日快讯
       hotTopicsSources, hotTopicsMerged, hotTopicsLoading, hotTopicsUpdated, refreshHotTopics,
-      dailyWinStart, dailyWinEnd, dailyWinText, refreshDailyTopics, resetDailyWin,
+      dailyWinStart, dailyWinEnd, dailyWinText, refreshDailyTopics, resetDailyWin, fetchDailyLiveForWindow,
       htDiag, htUseLatestData,
       briefDates, briefDate, briefItems, briefKeyword, briefLoading, briefError, briefUi, briefPaused,
       briefFiltered, briefSearching, briefStatsList, briefBase, briefSenti, sentiClass, srcSenti,
