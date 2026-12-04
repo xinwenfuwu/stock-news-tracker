@@ -1,130 +1,11 @@
 {
-  "generatedAt": "2026-12-04 14:50",
+  "generatedAt": "2026-12-05 00:50",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
-  "sourceCount": 4,
-  "calendarCount": 70,
-  "seedCount": 20,
-  "autoCount": 25,
+  "sourceCount": 3,
+  "calendarCount": 58,
+  "seedCount": 18,
+  "autoCount": 19,
   "events": [
-    {
-      "id": "uc29",
-      "title": "AWS re:Invent 2026",
-      "tag": "会议/云",
-      "date": "2026-11-30",
-      "endDate": "2026-12-04",
-      "region": "美国",
-      "scope": "us",
-      "location": "拉斯维加斯",
-      "concept": "aiCapex",
-      "source": "全球科技活动日历",
-      "importance": 82,
-      "summary": "亚马逊云科技年度大会，自研AI芯片、推理服务与资本开支指引常在此发布。",
-      "relatedStocks": [
-        "亚马逊",
-        "云计算",
-        "AI芯片"
-      ]
-    },
-    {
-      "id": "uc31",
-      "title": "美国11月非农就业报告",
-      "tag": "数据/就业",
-      "date": "2026-12-04",
-      "region": "美国",
-      "scope": "us",
-      "location": "华盛顿",
-      "concept": "usMacro",
-      "source": "美国劳工统计局(BLS)",
-      "importance": 90,
-      "summary": "12月FOMC前最重要的就业数据，影响降息路径与美元流动性定价。",
-      "relatedStocks": [
-        "美股",
-        "美债",
-        "黄金"
-      ]
-    },
-    {
-      "id": "auzsodv",
-      "title": "美国银行：黄金市场2027年仍充满挑战 需等利率拐点确认",
-      "tag": "金融/宏观/日程",
-      "date": "2026-12-04",
-      "region": "美国",
-      "scope": "us",
-      "concept": "usFinance",
-      "source": "财联社",
-      "summary": "【美国银行：黄金市场2027年仍充满挑战 需等利率拐点确认】财联社12月4日电，美国银行金属研究主管Michael Widmer在周四2027年金属和矿业展望发布会上表示，在美联储结束货币政策紧缩周期之前，黄金将难以获得持续的上涨动力。美银在其2027年官方展望中，将黄金平均价格预期下调至每盎司4438美元，较此前预测的每盎司4813美元下降7.8%。但该…",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "importance": 77,
-      "_auto": true
-    },
-    {
-      "id": "au17ktamu",
-      "title": "浦江创新论坛2026脑机接口会议",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-04",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "broker",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-04 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "au16912rd",
-      "title": "2026装备制造业发展大会",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-04",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "broker",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-04 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "au1vqgthz",
-      "title": "首届中药供应链博览会12月4日至6日在山西举办",
-      "tag": "贸易/供应链/日程",
-      "date": "2026-12-04",
-      "region": "全球",
-      "scope": "world",
-      "concept": "trade",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-04 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "跨境电商",
-        "航运"
-      ],
-      "importance": 69,
-      "_auto": true
-    },
-    {
-      "id": "au1q5zzqk",
-      "title": "2026智能底盘技术论坛12月4日举行",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-04",
-      "region": "全球",
-      "scope": "world",
-      "concept": "macro",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-04 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 69,
-      "_auto": true
-    },
     {
       "id": "uc32",
       "title": "NeurIPS 2026（全球AI顶会）",
@@ -356,23 +237,6 @@
       ]
     },
     {
-      "id": "auvrezt5",
-      "title": "美国非农就业数据即将出炉 将考验美债收益率波动及美联储利率预期",
-      "tag": "金融/宏观/日程",
-      "date": "2026-12-11",
-      "region": "美国",
-      "scope": "us",
-      "concept": "usFinance",
-      "source": "新浪7×24",
-      "summary": "【美国非农就业数据即将出炉 将考验美债收益率波动及美联储利率预期】如果美国就业报告弱于预期，那么将可能成为利率波动的一个新触发因素，迫使交易员重新评估他们对美联储2027年政策轨迹的预期。尽管市场已完全消化下周加息25个基点的预期，但债券交易员一直在为最终转向降息加大对冲力度。如果周五公布的劳动力市场数据弱于预期，则可能在12月利率决议公布前支撑市场情绪。…",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "importance": 88,
-      "_auto": true
-    },
-    {
       "id": "au13vhc49",
       "title": "第二十二届中国（国际）调味品及食品配料博览会",
       "tag": "宏观/综合/日程",
@@ -591,15 +455,15 @@
       "_auto": true
     },
     {
-      "id": "au1cykq9f",
-      "title": "Anthropic",
+      "id": "au1otfkah",
+      "title": "Anthropic股价连续7个交易日上涨 盘中创上市新高",
       "tag": "科技/AI/日程",
       "date": "2026-12-21",
       "region": "美国",
       "scope": "us",
       "concept": "aiCapex",
-      "source": "环球市场播报",
-      "summary": "纳斯达克宣布，Anthropic 将在 12 月的年度成分股调整中纳入纳斯达克 100 指数，生效日为 12 月 21 日。此时距离其创纪录的 IPO 仅过去两周。",
+      "source": "财联社",
+      "summary": "【Anthropic股价连续7个交易日上涨 盘中创上市新高 将于12月21日纳入纳指100】财联社12月4日电，Anthropic（ANT）股价连续第7个交易日上涨，盘中最高触及124.08美元，创上市以来新高。截至目前，股价报123.93美元，上涨2.39%。纳斯达克此前宣布，Anthropic将于12月21日开盘前正式纳入纳斯达克100指数，成为该指数…",
       "relatedStocks": [
         "英伟达",
         "微软",

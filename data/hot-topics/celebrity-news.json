@@ -1,96 +1,20 @@
 {
-  "generatedAt": "2026-12-04 14:50",
+  "generatedAt": "2026-12-05 00:50",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 4,
-  "autoCount": 7,
+  "sourceCount": 3,
+  "autoCount": 6,
   "events": [
     {
-      "id": "apdznt2c",
-      "title": "黄仁勋接受美国国会问询累计约15小时 英伟达回应",
-      "tag": "人物/黄仁勋",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-04 14:35",
-      "datetime": "2026-12-04 14:35",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2553010",
-      "summary": "【黄仁勋接受美国国会问询累计约15小时 英伟达回应】财联社12月4日电，英伟达12月4日就黄仁勋接受美国国会问询一事回应界面新闻称，黄仁勋本周接受了总时长约15小时的问询，公司总法律顾问Tim Teter另提供了10小时证词。 英伟达表示，黄仁勋在问询中称，公司始终遵守出口管制法规，并已采取多项新举措。 英伟达表示，黄仁勋就供应链安全提出四点内容：一是所有芯片企业都必须遵守出…",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "半导体",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "电子",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 25,
-      "_auto": true
-    },
-    {
-      "id": "ap26o6su",
-      "title": "量子风险引爆比特币大跌！马斯克火速站台：你的币目前安全，长期前景良好",
-      "tag": "人物/马斯克",
-      "region": "全球",
-      "concept": "quantum",
-      "time": "2026-12-04 10:21",
-      "datetime": "2026-12-04 10:21",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkaxtci1860039.shtml",
-      "summary": "文章来源：财联社 美东时间周四，比特币遭遇大幅抛售，单日暴跌14%，市场担忧量子计算未来可能攻破比特币底层加密机制，引发资金出逃。",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "数字货币",
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 25,
-      "_auto": true
-    },
-    {
-      "id": "apgfhcoy",
-      "title": "纳斯达克100指数期货下跌2.6%，此前有报道称OpenAI营收未达预期。",
+      "id": "ap1ebaqq4",
+      "title": "市场消息：OpenAI 在新闻机构版权诉讼中的胜诉判决被推翻。",
       "tag": "人物/奥尔特曼",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-04 13:57",
-      "datetime": "2026-12-04 13:57",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2552973",
-      "summary": "纳斯达克100指数期货下跌2.6%，此前有报道称OpenAI营收未达预期。",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-05 00:19",
+      "datetime": "2026-12-05 00:19",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkayyxf5025736.d.html",
+      "summary": "市场消息：OpenAI 在新闻机构版权诉讼中的胜诉判决被推翻。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -114,94 +38,84 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 47,
-      "momentum": 31,
-      "shockHint": 0,
+      "heat": 69,
+      "momentum": 66,
+      "shockHint": 25,
       "_auto": true
     },
     {
-      "id": "ap1n5ot6e",
-      "title": "传特斯拉和SpaceX拟圣诞节前宣布合并，特斯拉董事长：正推进相关讨论，但双方尚未达成协议",
-      "tag": "人物/马斯克",
+      "id": "ap1k787lj",
+      "title": "以色列看守政府总理、利库德集团领导人内塔尼亚胡4日发表视频声明，再次呼吁竞争对手与其组建联合政府，并提出同意成立国家调查委员会，并冻结司法改革计划。内塔尼亚胡在声明中呼吁“团结”…",
+      "tag": "人物/内塔尼亚胡",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-04 10:03",
-      "datetime": "2026-12-04 10:03",
-      "source": "新浪科技",
-      "url": "https://finance.sina.com.cn/tech/2026-12-04/doc-inkaxnvq9957376.shtml",
-      "summary": "新浪科技讯 12月4日上午消息，有报道称，特斯拉与SpaceX之间的合并谈判正显著提速。马斯克旗下这两家公司正加紧敲定合并条款，目标是在圣诞节前宣布交易。",
+      "time": "2026-12-05 00:09",
+      "datetime": "2026-12-05 00:09",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkayyxf5021369.d.html",
+      "summary": "以色列看守政府总理、利库德集团领导人内塔尼亚胡4日发表视频声明，再次呼吁竞争对手与其组建联合政府，并提出同意成立国家调查委员会，并冻结司法改革计划。内塔尼亚胡在声明中呼吁“团结”，称他愿意在联合政府中轮流出任总理时后出任总理，是“为了真正保障以色列的安全”作出的让步。他还承诺成立一个由双方选定法官组成的国家调查委员会，并冻结司法改革。（新华社）",
       "relatedStocks": [
-        "军工",
-        "黄金"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "军工",
-        "避险资产"
+        "防御板块"
       ],
       "bearConcepts": [
-        "风险资产"
+        "周期股"
       ],
       "bullIndustries": [
-        "军工",
-        "黄金"
+        "公用事业"
       ],
       "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 38,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap5g402y",
-      "title": "特朗普为黄仁勋撑腰，连发帖文攻击两名民主党参议员：翻出沃诺克、沃伦旧账！",
-      "tag": "人物/黄仁勋",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-04 10:02",
-      "datetime": "2026-12-04 10:02",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxnvs9766183.shtml",
-      "summary": "美国总统特朗普在英伟达CEO黄仁勋出席国会听证会期间，连续在社交媒体发文，一边公开为黄仁勋辩护，一边猛烈抨击民主党参议员拉斐尔·沃诺克（Raphael...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
+        "顺周期"
       ],
       "heat": 24,
-      "momentum": 18,
+      "momentum": 26,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ap1mru3bc",
+      "title": "白宫国家经济委员会主任哈塞特谈美国总统特朗普对黄仁勋的信任：这属于董事会层面的事。",
+      "tag": "人物/黄仁勋",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-04 23:55",
+      "datetime": "2026-12-04 23:55",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayyxk8530879.d.html",
+      "summary": "白宫国家经济委员会主任哈塞特谈美国总统特朗普对黄仁勋的信任：这属于董事会层面的事。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 78,
+      "momentum": 36,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ap23fbq1",
-      "title": "特朗普AI工作组敲定时间表 六家公司拟年底前聘请外部审计机构",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-04 10:56",
-      "datetime": "2026-12-04 10:56",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxtcq9681968.shtml",
-      "summary": "特朗普政府与六家领先的人工智能公司就推进AI自愿性规范的时间表达成一致，其中包括在12月31日前聘请外部审计机构。 这一时间表源自美国总统唐纳德·特朗普政府人工智能工作...",
+      "id": "apcg2uri",
+      "title": "OpenAI：加州政府机构可使用ChatGPT企业版，无需支付每用户月度平台费，使用费享五折优惠。",
+      "tag": "人物/奥尔特曼",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-05 00:03",
+      "datetime": "2026-12-05 00:03",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkayyxf5019222.d.html",
+      "summary": "OpenAI：加州政府机构可使用ChatGPT企业版，无需支付每用户月度平台费，使用费享五折优惠。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -225,43 +139,76 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
-      "momentum": 18,
+      "heat": 51,
+      "momentum": 46,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "apl6d5r8",
-      "title": "特朗普签署能源与基础设施许可法案，使其正式成为法律",
+      "id": "ap1s921sd",
+      "title": "市场消息：特朗普表示，有人邀请他介入美国职业棒球大联盟的停摆事宜。",
       "tag": "人物/特朗普",
       "region": "美国",
-      "concept": "shale",
-      "time": "2026-12-04 08:04",
-      "datetime": "2026-12-04 08:04",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxnvq9857426.shtml",
-      "summary": "美国总统唐纳德·特朗普周四签署了一项关于基础设施许可的综合性法案。该法案旨在加快能源项目的建设，但批评人士指出，它削弱了对环境以及美洲原住民场所的保护。",
+      "concept": "usMacro",
+      "time": "2026-12-05 00:23",
+      "datetime": "2026-12-05 00:23",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkayyxk8541165.d.html",
+      "summary": "市场消息：特朗普表示，有人邀请他介入美国职业棒球大联盟的停摆事宜。",
       "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "油气",
-        "贵金属"
+        "防御板块"
       ],
       "bearConcepts": [
-        "高耗能制造"
+        "周期股"
       ],
       "bullIndustries": [
-        "石油开采",
-        "贵金属"
+        "公用事业"
       ],
       "bearIndustries": [
-        "航空运输",
-        "化工"
+        "顺周期"
       ],
-      "heat": 46,
-      "momentum": 18,
+      "heat": 42,
+      "momentum": 56,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apa6upy7",
+      "title": "英伟达：黄仁勋正留在圣克拉拉专注工作。",
+      "tag": "人物/黄仁勋",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-05 00:16",
+      "datetime": "2026-12-05 00:16",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkayyxq2060201.d.html",
+      "summary": "英伟达：黄仁勋正留在圣克拉拉专注工作。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 38,
+      "momentum": 36,
       "shockHint": 0,
       "_auto": true
     },
