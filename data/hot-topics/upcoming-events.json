@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-03 14:55",
+  "generatedAt": "2026-12-04 14:50",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
   "sourceCount": 4,
-  "calendarCount": 84,
+  "calendarCount": 70,
   "seedCount": 20,
-  "autoCount": 28,
+  "autoCount": 25,
   "events": [
     {
       "id": "uc29",
@@ -26,91 +26,6 @@
       ]
     },
     {
-      "id": "au1tyicte",
-      "title": "黄仁勋听证会",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-03",
-      "region": "美国",
-      "scope": "us",
-      "concept": "usMacro",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-03 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "au179v5uo",
-      "title": "美国参议院银行委员会在12月3日听证会前公布黄仁勋开场陈述",
-      "tag": "科技/AI/日程",
-      "date": "2026-12-03",
-      "region": "美国",
-      "scope": "us",
-      "concept": "aiCapex",
-      "source": "环球市场播报",
-      "summary": "美国参议院银行委员会在其网站上公布了英伟达首席执行官黄仁勋的陈述。该委员会定于12月3日举行公开听证会。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "auivll8m",
-      "title": "美国务卿：当前条件下乌克兰和平协议难以达成",
-      "tag": "地缘/政治/日程",
-      "date": "2026-12-03",
-      "region": "美国",
-      "scope": "us",
-      "concept": "defense",
-      "source": "财联社",
-      "summary": "【美国务卿：当前条件下乌克兰和平协议难以达成】财联社12月3日电，美国国务卿鲁比奥在接受媒体采访时表示，在当前条件下，达成解决乌克兰冲突的和平协议仍然很难，但华盛顿会继续努力寻找双方都能接受的解决方案。鲁比奥在布鲁塞尔举行的北约国家外长会期间对记者说：“目前，双方之间仍然存在分歧。我们会继续努力弥合这一分歧。”他指出，要通过谈判实现和平解决，双方必须就某些…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "importance": 62,
-      "_auto": true
-    },
-    {
-      "id": "autm5yd4",
-      "title": "蔚来秦力洪：全新ET5T将于2026 NIO Day开启预定",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-03",
-      "region": "全球",
-      "scope": "world",
-      "concept": "macro",
-      "source": "新浪科技",
-      "summary": "新浪科技讯 12月3日中午消息，蔚来近日发布2026年三季度财报。三季度总营收339.6亿元，同比增长55.8%；实现经营利润1.2亿元，净利润8.4亿元，连续四个季度盈利。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 59,
-      "_auto": true
-    },
-    {
-      "id": "aun3nc8m",
-      "title": "英特尔计划2027年将Granite Rapids产能提高一倍以上",
-      "tag": "科技/AI/日程",
-      "date": "2026-12-03",
-      "region": "全球",
-      "scope": "world",
-      "concept": "ai",
-      "source": "财联社",
-      "summary": "【英特尔计划2027年将Granite Rapids产能提高一倍以上】财联社12月3日电，在第30届瑞银全球科技与人工智能大会上，英特尔首席财务官Dave Zinsner表示，随着数据中心客户需求持续增长，公司计划2027年将Granite Rapids产能提高一倍以上，爱尔兰工厂相关晶圆产出预计接近翻倍。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "importance": 59,
-      "_auto": true
-    },
-    {
       "id": "uc31",
       "title": "美国11月非农就业报告",
       "tag": "数据/就业",
@@ -127,6 +42,23 @@
         "美债",
         "黄金"
       ]
+    },
+    {
+      "id": "auzsodv",
+      "title": "美国银行：黄金市场2027年仍充满挑战 需等利率拐点确认",
+      "tag": "金融/宏观/日程",
+      "date": "2026-12-04",
+      "region": "美国",
+      "scope": "us",
+      "concept": "usFinance",
+      "source": "财联社",
+      "summary": "【美国银行：黄金市场2027年仍充满挑战 需等利率拐点确认】财联社12月4日电，美国银行金属研究主管Michael Widmer在周四2027年金属和矿业展望发布会上表示，在美联储结束货币政策紧缩周期之前，黄金将难以获得持续的上涨动力。美银在其2027年官方展望中，将黄金平均价格预期下调至每盎司4438美元，较此前预测的每盎司4813美元下降7.8%。但该…",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "importance": 77,
+      "_auto": true
     },
     {
       "id": "au17ktamu",
@@ -424,6 +356,23 @@
       ]
     },
     {
+      "id": "auvrezt5",
+      "title": "美国非农就业数据即将出炉 将考验美债收益率波动及美联储利率预期",
+      "tag": "金融/宏观/日程",
+      "date": "2026-12-11",
+      "region": "美国",
+      "scope": "us",
+      "concept": "usFinance",
+      "source": "新浪7×24",
+      "summary": "【美国非农就业数据即将出炉 将考验美债收益率波动及美联储利率预期】如果美国就业报告弱于预期，那么将可能成为利率波动的一个新触发因素，迫使交易员重新评估他们对美联储2027年政策轨迹的预期。尽管市场已完全消化下周加息25个基点的预期，但债券交易员一直在为最终转向降息加大对冲力度。如果周五公布的劳动力市场数据弱于预期，则可能在12月利率决议公布前支撑市场情绪。…",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "importance": 88,
+      "_auto": true
+    },
+    {
       "id": "au13vhc49",
       "title": "第二十二届中国（国际）调味品及食品配料博览会",
       "tag": "宏观/综合/日程",
@@ -436,7 +385,7 @@
       "relatedStocks": [
         "宽基指数"
       ],
-      "importance": 68,
+      "importance": 72,
       "_auto": true
     },
     {
@@ -452,7 +401,7 @@
       "relatedStocks": [
         "宽基指数"
       ],
-      "importance": 65,
+      "importance": 69,
       "_auto": true
     },
     {
@@ -592,22 +541,6 @@
       "_auto": true
     },
     {
-      "id": "au4651ny",
-      "title": "美商务部长卢特尼克",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-17",
-      "region": "美国",
-      "scope": "us",
-      "concept": "usMacro",
-      "source": "环球市场播报",
-      "summary": "美国参议院金融委员会一名发言人周三表示，商务部长卢特尼克将于12月17日出席该委员会的听证会。该委员会周二表示，卢特尼克曾推翻出席作证的决定...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 68,
-      "_auto": true
-    },
-    {
       "id": "au1imstc4",
       "title": "2026第五届热塑性复合材料产业大会",
       "tag": "宏观/综合/日程",
@@ -653,6 +586,24 @@
       "relatedStocks": [
         "美股科技",
         "黄金"
+      ],
+      "importance": 58,
+      "_auto": true
+    },
+    {
+      "id": "au1cykq9f",
+      "title": "Anthropic",
+      "tag": "科技/AI/日程",
+      "date": "2026-12-21",
+      "region": "美国",
+      "scope": "us",
+      "concept": "aiCapex",
+      "source": "环球市场播报",
+      "summary": "纳斯达克宣布，Anthropic 将在 12 月的年度成分股调整中纳入纳斯达克 100 指数，生效日为 12 月 21 日。此时距离其创纪录的 IPO 仅过去两周。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "importance": 58,
       "_auto": true
