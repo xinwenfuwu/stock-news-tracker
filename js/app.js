@@ -10511,6 +10511,8 @@ const app = createApp({
         ecom:    { name: '跨境电商 / 物流',   n:  60000000, r: 0.40 },
         sat:     { name: '卫星互联网 / 通信', n:  50000000, r: 0.25 },
         cyber:   { name: '网络安全 / 数据',   n:  42000000, r: 0.45 },
+        // 20261204b：量子科技 / 后量子加密（抗量子密码迁移属制度级科技主题，全球传导）
+        quantum: { name: '全球量子科技 / 加密', n: 55000000, r: 0.30, scope: 'global' },
         luxury:  { name: '全球消费 / 奢侈品', n:  35000000, r: 0.32 },
         sports:  { name: '赛事经济 / 文旅',   n:  28000000, r: 0.36 }
       },
@@ -10536,7 +10538,9 @@ const app = createApp({
         seed:       { name: '种业 / 农业',      n:   6000000, r: 0.40 },
         compute:    { name: '算力券 / 智算',    n:   4500000, r: 0.18 },
         metro:      { name: '城轨 / 基建',      n:   3200000, r: 0.50 },
-        dramaOut:   { name: '短剧出海 / 传媒',  n:   2000000, r: 0.11, scope: 'global' }
+        dramaOut:   { name: '短剧出海 / 传媒',  n:   2000000, r: 0.11, scope: 'global' },
+        // 20261204b：量子科技 / 信息安全（国产量子通信、抗量子密码迁移）
+        quantum:    { name: '量子科技 / 信息安全', n: 12000000, r: 0.22, scope: 'global' }
       },
       us: {
         // 20261112a：以下概念是「全球传导型」——美债/通胀/降息、芯片出口、原油、跨境上市与支付等，
@@ -10562,7 +10566,9 @@ const app = createApp({
         stream:    { name: '美国流媒体 / 传媒', n:  8500000, r: 0.16, scope: 'global' },
         airline:   { name: '美国航空 / 出行',  n:  7000000, r: 0.48 },
         endow:     { name: '美国高校基金 / 税', n:  5000000, r: 0.22 },
-        space:     { name: '美国商业航天',     n:  3500000, r: 0.18 }
+        space:     { name: '美国商业航天',     n:  3500000, r: 0.18 },
+        // 20261204b：量子 / 加密安全（NSA 后量子迁移、科技巨头加密标准倡议）
+        quantum:   { name: '美国量子 / 加密安全', n: 16000000, r: 0.20, scope: 'global' }
       }
     };
     /* 20261112a：概念索引扁平化——60 个概念键全局唯一，按「概念」查，不再按「事件所属页签」查。
@@ -12228,7 +12234,9 @@ const app = createApp({
           : src0;
         // initial：首屏把这些 id 标记为已见，避免初始事件被误标红；非 initial：新 id 标红，加载后延迟标记为已见
         if (initial) { src0.forEach(e => futureSeenIds.value.add(e.id)); persistFutureSeen(); }
-        list = src.map(e => withCnImp(resolveFutureImpact(e)));
+        // 20261204b：突发卡片的利好/利空也走主体校正——新闻主体所属子概念（如后量子加密→量子科技）
+        //   必须排在第一位，抓取快照里的粗粒度主题模板不再顶掉真正的主体受益方。
+        list = src.map(e => inflWithBullBear(withCnImp(resolveFutureImpact(e))));
         list.forEach(e => { e.shock = computeShock(e); e.surge = e.shock; e._new = !futureSeenIds.value.has(e.id); });
         list = sortFuture(list);
         if (!initial) {
@@ -12241,7 +12249,7 @@ const app = createApp({
         const raw = rawAll.filter(e => !inflIsEvtIndexNews(e));
         const src0 = futureAnchorFirstReport(raw);
         const src = Number(futureRangeDays.value) ? src0.filter(e => newsInRange(e, futureRangeDays.value)) : src0;
-        list = src.map(e => withCnImp(resolveFutureImpact(e)));
+        list = src.map(e => inflWithBullBear(withCnImp(resolveFutureImpact(e))));
         list.forEach(e => { e.shock = computeShock(e); e.surge = e.shock; e._new = false; });   // 人物为静态榜单，不标红
         list = sortFuture(list);
       } else {
@@ -12981,6 +12989,25 @@ const app = createApp({
      * 以后只要某主题命中 SHOCK_CRITICAL_RE（制度级改写，如抗量子/后量子密码替代现有加密体系），
      * 即使抓取快照尚未生成对应事件，也会按所选时间窗从全球新闻池实时聚类成突发事件，
      * 并按 computeShock 的 50 分制度冲击排到「按冲击度」第一位。 */
+    /* 20261204b：制度级主题 → 利好/利空标签（与抓取脚本 TOPICS、主体规则同口径）。
+     * 根因：新闻池补录的事件标题被截到 60 字，可能不含「量子」等主体词，
+     *   只靠标题做动态扫描会漏掉真正的主体受益方（用户实测：抗量子加密新闻被标成 AI算力/半导体）。
+     * 现在按「制度级主题」直接给定主体概念，标题截断不影响判定。 */
+    const SHOCK_TOPIC_TAGS = {
+      '后量子密码迁移': {
+        concept: 'quantum', tag: '科技/量子',
+        bullC: ['量子科技', '网络安全', '国产替代'], bearC: ['传统加密体系'],
+        bullI: ['电子', '计算机', '通信'], bearI: ['传统IT服务']
+      },
+      '制度重构': {
+        concept: 'macro', tag: '宏观/制度冲击',
+        bullC: ['防御板块'], bearC: ['周期股'], bullI: ['公用事业'], bearI: ['顺周期']
+      },
+      '国际规则冲击': {
+        concept: 'trade', tag: '贸易/供应链',
+        bullC: ['国产替代', '内需'], bearC: ['出口链'], bullI: ['内需消费'], bearI: ['出口制造', '航运']
+      }
+    };
     function shockTopicKey(text) {
       const s = String(text || '');
       if (/抗量子|后量子|量子加密|量子密码|量子安全|格密码|post[- ]?quantum|PQC|NIST|quantum|加密体系|密码体系|RSA-?\d{3,4}|换密码/i.test(s)) return '后量子密码迁移';
@@ -13022,18 +13049,23 @@ const app = createApp({
           continue;
         }
         const region = /美国|白宫|NSA|NIST|硅谷|美股|美联储/.test(title) ? '美国' : '全球';
+        const ttags = SHOCK_TOPIC_TAGS[g.key] || null;
         const ev = {
           id: 'shock-' + g.key + '-' + String(items[0].t).slice(0, 10).replace(/-/g, ''),
           title,
           summary: String(rep.text || '').slice(0, 160) + (items.length > 1 ? `（全网 ${items.length} 条同题报道）` : ''),
-          tag: g.key === '后量子密码迁移' ? '科技/制度冲击' : '宏观/制度冲击',
+          tag: ttags ? ttags.tag : (g.key === '后量子密码迁移' ? '科技/制度冲击' : '宏观/制度冲击'),
           region,
-          concept: g.key === '后量子密码迁移' ? 'ai' : 'macro',
+          concept: ttags ? ttags.concept : (g.key === '后量子密码迁移' ? 'ai' : 'macro'),
           time: first, datetime: first,
           source: Array.from(new Set(items.map(x => String(x.it.src || '').replace(/Top\d+$/, '')).filter(Boolean))).slice(0, 3).join('·') || '全球新闻池',
           relatedStocks: [],
           url: String(rep.url || ''),
           shockHint: 50,
+          bullConcepts: ttags ? [...ttags.bullC] : undefined,
+          bearConcepts: ttags ? [...ttags.bearC] : undefined,
+          bullIndustries: ttags ? [...ttags.bullI] : undefined,
+          bearIndustries: ttags ? [...ttags.bearI] : undefined,
           _shockReports: items.length,
           _globalShock: true,
           _auto: true
@@ -13074,7 +13106,9 @@ const app = createApp({
     }
     // 自动事件概念映射：按特异性从高到低排列，第一个命中的生效；未命中用区域默认概念
     const INFL_AUTO_CONCEPT_HINTS = [
-      [/稳定币|比特币|数字货币|加密|区块链/, 'crypto'],
+      // 20261204b：量子/后量子加密必须排在数字货币之前，且裸「加密」不再等同加密货币
+      [/抗量子|后量子|量子加密|量子密码|量子安全|量子计算|量子通信|量子科技|格密码|PQC|RSA|加密体系|密码体系/i, 'quantum'],
+      [/稳定币|比特币|以太坊|加密货币|加密资产|数字货币|区块链/, 'crypto'],
       [/稀土|锂矿|关键矿产|钨|钴/, 'rare'],
       [/网络安全|数据泄露|黑客攻击/, 'cyber'],
       [/卫星互联网|低轨卫星|星链/, 'sat'],
@@ -13509,6 +13543,87 @@ const app = createApp({
       c19: { good: { c: ['城轨', '基建'], i: ['轨交设备', '建筑施工'] }, bad: { c: [], i: [] } },
       c20: { good: { c: ['短剧出海', '传媒'], i: ['短剧平台', '出海服务'] }, bad: { c: [], i: [] } }
     };
+    /* ===== 20261204b：通用「新闻主体 → 子概念」规则 =====
+     * 用户口径：一条新闻的最大利好，必须是它报道的**主体所属子概念**。
+     *   例：抗量子 / 后量子加密 → 量子科技（而不是笼统的「AI算力 / 半导体」）。
+     * 主体被明确打压（管制/禁令/制裁/停产/亏损…）时，主体概念改判「利空」。
+     * 规则表按「主体优先级」排列：越靠前越接近新闻主体，会排在利好/利空第一位。
+     * 与抓取脚本 scripts/fetch-breaking-events.mjs 的 SUBJECT_RULES 同一口径，两端一致。 */
+    const INFL_SUBJECT_RULES = [
+      { re: /抗量子|后量子|量子加密|量子密码|量子安全|格密码|PQC|post[- ]?quantum|量子密钥|RSA|加密体系|密码体系/i, c: ['量子科技', '网络安全'], i: ['电子', '计算机', '通信'] },
+      { re: /量子计算|量子比特|量子芯片|量子通信|量子科技|量子技术|量子保密|量子股/, c: ['量子科技'], i: ['电子', '计算机'] },
+      { re: /网络攻击|黑客攻击|数据泄露|信息泄露|勒索软件|网络入侵|APT攻击/i, c: ['网络安全'], i: ['计算机'] },
+      { re: /比特币|加密货币|加密资产|稳定币|区块链|数字资产|代币/, c: ['数字货币'], i: ['计算机'] },
+      { re: /人形机器人|具身智能|Optimus/i, c: ['人形机器人', '机器人'], i: ['机械设备'] },
+      { re: /固态电池|半固态|全固态/, c: ['固态电池'], i: ['电力设备'] },
+      { re: /稀土|永磁|钕铁硼/, c: ['稀土永磁'], i: ['有色金属'] },
+      { re: /光模块|CPO|硅光/, c: ['光通信'], i: ['通信'] },
+      { re: /创新药|ADC|GLP-1|减肥药|单抗/i, c: ['创新药'], i: ['医药生物'] },
+      { re: /疫苗|mRNA/i, c: ['疫苗'], i: ['医药生物'] },
+      { re: /军工|导弹|战机|国防|军演/, c: ['军工'], i: ['国防军工'] },
+      { re: /黄金|金价|贵金属/, c: ['贵金属'], i: ['有色金属'] },
+      { re: /原油|油价|OPEC|页岩油/i, c: ['石油'], i: ['石油石化'] },
+      { re: /光伏|硅料|硅片/, c: ['光伏'], i: ['电力设备'] },
+      { re: /储能|工商业储/, c: ['储能'], i: ['电力设备'] },
+      { re: /卫星互联网|星链|低轨卫星/, c: ['卫星互联网'], i: ['通信'] },
+      { re: /商业航天|民营火箭|火箭发射/, c: ['商业航天'], i: ['国防军工'] },
+      { re: /低空经济|eVTOL|飞行汽车/i, c: ['低空经济'], i: ['国防军工'] },
+      { re: /数据要素|数据确权|数据交易/, c: ['数据要素'], i: ['计算机'] },
+      { re: /半导体|芯片|晶圆|光刻|集成电路/, c: ['半导体'], i: ['电子'] },
+      { re: /大模型|OpenAI|Anthropic|ChatGPT|Claude|Gemini|DeepSeek|\bAI\b/i, c: ['人工智能'], i: ['计算机'] },
+      { re: /算力|数据中心|IDC|智算/i, c: ['算力'], i: ['计算机', '通信'] }
+    ];
+    const INFL_SUBJECT_BEAR_RE = /出口管制|禁止出口|禁令|制裁|限制出口|下架|处罚|罚款|立案|调查|停产|裁员|退市|暴跌|大跌|亏损|暂停|末日|崩盘|归零|恐慌|抛售|被破解|被攻破|遭破解|失守|跌破|跌向|下探|下跌|下行|跳水|重挫|下挫|走低|腰斩|承压|破位|抛压/;
+    /** 按新闻主体返回受益 / 受损概念与行业（去重，保持规则表顺序 = 主体优先级）
+     *  利空判定：负面词只归属于「离它最近的那个主体」，不会串到别的主体头上。
+     *   例：「比特币失守5.1万美元，Anthropic成果触及密码体系」——失守算比特币(利空)，Anthropic 仍利好。 */
+    function inflSubjectTags(text) {
+      const s = String(text || '');
+      const hits = [];
+      for (const r of INFL_SUBJECT_RULES) {
+        const m = s.match(r.re);
+        if (m) hits.push({ r, i: m.index, L: m[0].length });
+      }
+      const bull = [], bear = [], bullInd = [], bearInd = [];
+      if (!hits.length) return { bull, bear, bullInd, bearInd };
+      const bearRe = new RegExp(INFL_SUBJECT_BEAR_RE.source, 'g');
+      const bearPos = [];
+      let bm;
+      while ((bm = bearRe.exec(s)) !== null) {
+        bearPos.push(bm.index);
+        if (!bm[0].length) bearRe.lastIndex++;
+      }
+      hits.forEach((h, k) => {
+        const lo = h.i - 10, hi = h.i + h.L + 10;
+        const neg = bearPos.some(p => {
+          if (p < lo || p > hi) return false;
+          return !hits.some((o, j) => j !== k && p >= o.i - 2 && p <= o.i + o.L + 2);
+        });
+        (neg ? bear : bull).push(...h.r.c);
+        (neg ? bearInd : bullInd).push(...(h.r.i || []));
+      });
+      const uniq = a => Array.from(new Set(a.filter(Boolean)));
+      return { bull: uniq(bull), bear: uniq(bear), bullInd: uniq(bullInd), bearInd: uniq(bearInd) };
+    }
+    /** 把主体概念并入事件的利好/利空（主体永远排在第一位），并保证同一概念不会同时出现在两边 */
+    function inflApplySubject(e, text) {
+      const s = (text == null) ? (String(e.title || '') + ' ' + String(e.summary || '')) : String(text || '');
+      const st = inflSubjectTags(s);
+      if (!st.bull.length && !st.bear.length) return e;
+      const uniq = a => Array.from(new Set(a.filter(Boolean)));
+      const curB = Array.isArray(e.bullConcepts) ? e.bullConcepts : [];
+      const curX = Array.isArray(e.bearConcepts) ? e.bearConcepts : [];
+      const curBI = Array.isArray(e.bullIndustries) ? e.bullIndustries : [];
+      const curXI = Array.isArray(e.bearIndustries) ? e.bearIndustries : [];
+      const bullC = uniq([...st.bull, ...curB]).slice(0, 6);
+      const bearC = uniq([...st.bear, ...curX]).filter(x => bullC.indexOf(x) < 0).slice(0, 6);
+      const bullI = uniq([...st.bullInd, ...curBI]).slice(0, 6);
+      const bearI = uniq([...st.bearInd, ...curXI]).filter(x => bullI.indexOf(x) < 0).slice(0, 6);
+      e.bullConcepts = bullC; e.bearConcepts = bearC;
+      e.bullIndustries = bullI; e.bearIndustries = bearI;
+      return e;
+    }
+
     /** 20261120f：按事件新闻内容动态计算「利好/利空 概念与行业」——
      *   用 hot-topics 的概念/行业词表扫描事件文本，命中即候选；方向用 conceptSentiment 裁决
      *   （含战争/加息/石油特例视角 + 通用多空词典），bull→利好、bear→利空、neutral→不计。
@@ -13559,11 +13674,14 @@ const app = createApp({
       };
       const C = scan(HT.BRIEF_CONCEPT_DIMS, HT.BRIEF_CONCEPT_KEYWORDS, 6);
       const I = scan(HT.BRIEF_INDUSTRY_DIMS, HT.BRIEF_INDUSTRY_KEYWORDS, 6);
-      if (!C.bull.length && !C.bear.length && !I.bull.length && !I.bear.length) return null;
-      return {
+      const st = inflSubjectTags(text);
+      if (!C.bull.length && !C.bear.length && !I.bull.length && !I.bear.length
+        && !st.bull.length && !st.bear.length) return null;
+      // 20261204b：主体概念优先——先放主体（量子科技等），再放词表扫描结果
+      return inflApplySubject({
         bullConcepts: C.bull, bearConcepts: C.bear,
         bullIndustries: I.bull, bearIndustries: I.bear
-      };
+      }, text);
     }
     /** 给影响力事件补齐「利好/利空 概念与行业」标签：seed 用静态表（人工校准）→ 动态内容判定兜底；
      *  自动聚合事件（auto）动态内容判定优先 → 静态概念键兜底。 */
@@ -13590,7 +13708,10 @@ const app = createApp({
           }
         }
       }
-      return e;
+      // 20261204b：无论标签来自静态表还是动态扫描，都做一次「主体概念校正」——
+      //   保证新闻主体所属子概念（如后量子加密 → 量子科技）永远出现在利好/利空第一位，
+      //   旧的粗粒度主题模板（AI算力/半导体/国产替代）不会再顶掉真正的主体受益方。
+      return inflApplySubject(e);
     }
     function loadInfluence() {
       const reg = inflRegion.value;
@@ -20619,6 +20740,7 @@ const app = createApp({
       inflAutoRegionOf, inflStrictRegionOf, computeChinaImpact, computeImpactDays, computeImpactDaysDetailed, inflImportanceScopeOf,
       // 20261202c：影响对象 + 长周期影响天数（本地量化 + 大模型精修）
       computeImpactTargetDetailed, computeImpactTarget, impactTargetInfoOf, inferOneImpactTarget, scheduleInferImpactTargets, inflAiVersion,
+      inflSubjectTags, inflApplySubject, inflWithBullBear,
       // 20261109i：影响力事件只统计距今 10 日内（含今天），窗口标签用于面板展示
       INFL_WINDOW_DAYS, inflWindowLabel, inflWindowDays,
       // 20261110c：新闻范围（近 N 日）——两个面板各自独立，互不影响

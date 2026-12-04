@@ -384,8 +384,77 @@ const PEOPLE = [
 ];
 const SPEECH_RE = /(表示|称|宣布|警告|透露|回应|发文|发帖|呼吁|批评|暗示|表态|宣称|炮轰|敦促|接受采访|专访|演讲|发声|建议|预计|预测|否认|承认|道歉|誓言|承诺|说|指出|强调)/;
 
+/* 20261204b：通用「新闻主体 → 子概念」规则（前端 INFL_SUBJECT_RULES 同口径）。
+ * 口径：一条新闻的最大利好，必须是它报道的主体所属子概念。
+ *   例：抗量子 / 后量子加密 → 量子科技（而不是笼统的 AI算力 / 半导体）。
+ * 主体被明确管制 / 禁令 / 制裁 / 下滑时，主体概念进「利空」。
+ * 以后新增题材只需在这张表加一行，突发卡片的利好/利空自动生效。 */
+const SUBJECT_RULES = [
+  { re: /(抗量子|后量子|量子加密|量子密码|量子安全|格密码|PQC|post[- ]?quantum|量子密钥|RSA|加密体系|密码体系)/i, c: ['量子科技', '网络安全'], ind: ['电子', '计算机', '通信'] },
+  { re: /(量子计算|量子比特|量子芯片|量子通信|量子科技|量子技术|量子保密|量子股)/, c: ['量子科技'], ind: ['电子', '计算机'] },
+  { re: /(网络攻击|黑客攻击|数据泄露|信息泄露|勒索软件|网络入侵|APT攻击)/i, c: ['网络安全'], ind: ['计算机'] },
+  { re: /(比特币|加密货币|加密资产|稳定币|区块链|数字资产|代币)/, c: ['数字货币'], ind: ['计算机'] },
+  { re: /(人形机器人|具身智能|Optimus)/i, c: ['人形机器人', '机器人'], ind: ['机械设备'] },
+  { re: /(固态电池|半固态|全固态)/, c: ['固态电池'], ind: ['电力设备'] },
+  { re: /(稀土|永磁|钕铁硼)/, c: ['稀土永磁'], ind: ['有色金属'] },
+  { re: /(光模块|CPO|硅光)/, c: ['光通信'], ind: ['通信'] },
+  { re: /(创新药|ADC|GLP-1|减肥药|单抗)/i, c: ['创新药'], ind: ['医药生物'] },
+  { re: /(疫苗|mRNA)/i, c: ['疫苗'], ind: ['医药生物'] },
+  { re: /(军工|导弹|战机|国防|军演)/, c: ['军工'], ind: ['国防军工'] },
+  { re: /(黄金|金价|贵金属)/, c: ['贵金属'], ind: ['有色金属'] },
+  { re: /(原油|油价|OPEC|页岩油)/i, c: ['石油'], ind: ['石油石化'] },
+  { re: /(光伏|硅料|硅片)/, c: ['光伏'], ind: ['电力设备'] },
+  { re: /(储能|工商业储)/, c: ['储能'], ind: ['电力设备'] },
+  { re: /(卫星互联网|星链|低轨卫星)/, c: ['卫星互联网'], ind: ['通信'] },
+  { re: /(商业航天|民营火箭|火箭发射)/, c: ['商业航天'], ind: ['国防军工'] },
+  { re: /(低空经济|eVTOL|飞行汽车)/i, c: ['低空经济'], ind: ['国防军工'] },
+  { re: /(数据要素|数据确权|数据交易)/, c: ['数据要素'], ind: ['计算机'] },
+  { re: /(半导体|芯片|晶圆|光刻|集成电路)/, c: ['半导体'], ind: ['电子'] },
+  { re: /(大模型|OpenAI|Anthropic|ChatGPT|Claude|Gemini|DeepSeek|\bAI\b)/i, c: ['人工智能'], ind: ['计算机'] },
+  { re: /(算力|数据中心|IDC|智算)/i, c: ['算力'], ind: ['计算机', '通信'] }
+];
+// 主体被明确打压的信号：主体概念改判利空（只在该主体词附近 ±24 字内生效，避免整条新闻被一个负面词带偏）
+const SUBJECT_BEAR_RE = /(出口管制|禁止出口|禁令|制裁|限制出口|下架|处罚|罚款|立案|调查|停产|裁员|退市|暴跌|大跌|亏损|暂停|末日|崩盘|归零|恐慌|抛售|被破解|被攻破|遭破解|失守|跌破|跌向|下探|下跌|下行|跳水|重挫|下挫|走低|腰斩|承压|破位|抛压)/;
+/** 按新闻主体返回受益 / 受损概念与行业（去重，保持规则表顺序 = 主体优先级）
+ *  利空判定：负面词只归属于「离它最近的那个主体」，不会串到别的主体头上。
+ *   例：「比特币失守5.1万美元，Anthropic成果触及密码体系」——失守算比特币(利空)，Anthropic 仍利好。 */
+function subjectTags(text) {
+  const s = String(text || '');
+  const hits = [];
+  for (const r of SUBJECT_RULES) {
+    const m = s.match(r.re);
+    if (m) hits.push({ r, i: m.index, L: m[0].length });
+  }
+  const bull = [], bear = [], bullInd = [], bearInd = [];
+  if (!hits.length) return { bull, bear, bullInd, bearInd };
+  const bearRe = new RegExp(SUBJECT_BEAR_RE.source, 'g');
+  const bearPos = [];
+  let bm;
+  while ((bm = bearRe.exec(s)) !== null) {
+    bearPos.push(bm.index);
+    if (!bm[0].length) bearRe.lastIndex++;
+  }
+  hits.forEach((h, k) => {
+    const lo = h.i - 10, hi = h.i + h.L + 10;
+    const neg = bearPos.some(p => {
+      if (p < lo || p > hi) return false;
+      // 该负面词若落在别的主体词紧邻范围（±2 字）内，归属别的主体
+      return !hits.some((o, j) => j !== k && p >= o.i - 2 && p <= o.i + o.L + 2);
+    });
+    (neg ? bear : bull).push(...h.r.c);
+    (neg ? bearInd : bullInd).push(...(h.r.ind || []));
+  });
+  const uniq = a => Array.from(new Set(a));
+  return { bull: uniq(bull), bear: uniq(bear), bullInd: uniq(bullInd), bearInd: uniq(bearInd) };
+}
+
 /** 主题 → 三套区域下的合法 concept 键 + 利好/利空研判（与前端 CONCEPT_SCOPE 对齐） */
 const TOPICS = [
+  // 20261204b：量子 / 后量子加密必须排在 ai 之前——否则含 OpenAI/Anthropic 的量子新闻会被 AI 主题抢走
+  { key: 'quantum', re: /(抗量子|后量子|量子加密|量子密码|量子安全|量子计算|量子通信|量子科技|量子比特|量子芯片|格密码|PQC|post[- ]?quantum|quantum|RSA|加密体系|密码体系|加密标准)/i,
+    concept: { world: 'quantum', us: 'quantum', cn: 'quantum' }, tag: '科技/量子',
+    bull: ['量子科技', '网络安全', '国产替代'], bear: ['传统加密体系'],
+    bullInd: ['电子', '计算机', '通信'], bearInd: ['传统IT服务'], stocks: ['国盾量子', '光迅科技', '科大国创'] },
   { key: 'ai', re: /(AI|人工智能|英伟达|NVIDIA|算力|大模型|GPU|OpenAI|Anthropic|ChatGPT|数据中心|芯片|半导体|台积电|AMD|昇腾|光刻)/i,
     concept: { world: 'ai', us: 'aiCapex', cn: 'llm' }, tag: '科技/AI',
     bull: ['AI算力', '半导体', '国产替代'], bear: ['传统软件'],
@@ -410,7 +479,8 @@ const TOPICS = [
     concept: { world: 'green', us: 'evTax', cn: 'nev' }, tag: '新能源车',
     bull: ['智能驾驶', '动力电池'], bear: ['传统车企'],
     bullInd: ['智能驾驶', '锂电池'], bearInd: ['传统汽车制造'], stocks: ['特斯拉', '比亚迪'] },
-  { key: 'crypto', re: /(比特币|以太坊|加密|币安|区块链|稳定币|数字货币|爆仓)/,
+  // 20261204b：去掉裸「加密」——它会把「抗量子加密 / 加密方案 / 加密标准」全部误判成数字货币
+  { key: 'crypto', re: /(比特币|以太坊|加密货币|加密资产|加密市场|币安|区块链|稳定币|数字货币|数字资产|爆仓)/,
     concept: { world: 'crypto', us: 'stable', cn: 'dataEl' }, tag: '数字货币',
     bull: ['区块链', '稳定币'], bear: ['高杠杆投机'],
     bullInd: ['金融科技', '区块链'], bearInd: ['传统支付'], stocks: ['Coinbase', 'MicroStrategy'] },
@@ -636,6 +706,14 @@ function keywords(title) {
 function buildEvent(it, kind, signals) {
   const cls = classify(it.title + ' ' + it.summary);
   const t = cls.topic;
+  // 20261204b：新闻主体概念优先——主体所属子概念排在利好/利空首位，
+  //   主题模板只作补充（量子加密这类新闻不会再被 AI 主题的「AI算力/半导体」顶掉主体）。
+  const subj = subjectTags(it.title + ' ' + it.summary);
+  const uniq = a => Array.from(new Set(a.filter(Boolean)));
+  const bullC = uniq([...subj.bull, ...t.bull]).slice(0, 6);
+  const bearC = uniq([...subj.bear, ...t.bear].filter(x => bullC.indexOf(x) < 0)).slice(0, 6);
+  const bullI = uniq([...subj.bullInd, ...t.bullInd]).slice(0, 6);
+  const bearI = uniq([...subj.bearInd, ...t.bearInd].filter(x => bullI.indexOf(x) < 0)).slice(0, 6);
   const kws = keywords(it.title);
   // 真实热度信号：该条关键词在全部抓取条目（含热榜话题）里被多少条提到
   let rawMentions = 0;
@@ -668,10 +746,10 @@ function buildEvent(it, kind, signals) {
     url: it.url,
     summary: it.summary || it.title,
     relatedStocks: t.stocks,
-    bullConcepts: t.bull,
-    bearConcepts: t.bear,
-    bullIndustries: t.bullInd,
-    bearIndustries: t.bearInd,
+    bullConcepts: bullC,
+    bearConcepts: bearC,
+    bullIndustries: bullI,
+    bearIndustries: bearI,
     heat, momentum,
     shockHint: shockWeight(it.title + ' ' + it.summary),   // 20261203c：制度冲击分，供前端透明展示/排序参考
     _auto: true

@@ -1,250 +1,267 @@
 {
-  "generatedAt": "2026-12-03 21:47",
+  "generatedAt": "2026-12-04 09:36",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 4,
   "autoCount": 18,
   "events": [
     {
-      "id": "ab1s8njou",
-      "title": "Quantum X Labs响应美国政府推动抗量子加密的号召，利用IBM和IonQ技术展示加密破解突破。",
-      "tag": "数字货币",
+      "id": "ab1192ye9",
+      "title": "比特币一度失守5.1万美元，Anthropic的研究成果已触及现有密码体系的理论基础，AI安全市场或将实现高速增长；ChatGPT付费用户突破1亿，OpenAI新智能体Dots扩…",
+      "tag": "科技/量子",
       "region": "美国",
-      "concept": "stable",
-      "time": "2026-12-03 20:50",
-      "datetime": "2026-12-03 20:50",
+      "concept": "quantum",
+      "time": "2026-12-04 08:47",
+      "datetime": "2026-12-04 08:47",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2552399",
-      "summary": "Quantum X Labs响应美国政府推动抗量子加密的号召，利用IBM和IonQ技术展示加密破解突破。",
+      "url": "https://www.cls.cn/detail/2552530",
+      "summary": "①因对人工智能加密安全的担忧，比特币跳水一度失守5.1万美元，分析师认为Anthropic的研究成果已触及现有密码体系的理论基础，看好全球AI安全市场或将实现高速增长，这家公司发布了全球首个抗量子密码平滑迁移解决方案； ②OpenAI新智能体Dots扩大服务范围，机构称2026年是智能体商业化的验证之年，行业未来3年复合增速将超过100%，这家公司发布国内首个安全AI智能体；…",
       "relatedStocks": [
-        "Coinbase",
-        "MicroStrategy"
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
       ],
       "bullConcepts": [
-        "区块链",
-        "稳定币"
+        "量子科技",
+        "网络安全",
+        "人工智能",
+        "国产替代"
       ],
       "bearConcepts": [
-        "高杠杆投机"
+        "数字货币",
+        "传统加密体系"
       ],
       "bullIndustries": [
-        "金融科技",
-        "区块链"
+        "电子",
+        "计算机",
+        "通信"
       ],
       "bearIndustries": [
-        "传统支付"
+        "传统IT服务"
       ],
-      "heat": 38,
-      "momentum": 36,
+      "heat": 47,
+      "momentum": 41,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "abb6ywmk",
+      "title": "网络安全、量子科技概念大幅高开 格尔软件等多股涨停",
+      "tag": "科技/量子",
+      "region": "全球",
+      "concept": "quantum",
+      "time": "2026-12-04 09:26",
+      "datetime": "2026-12-04 09:26",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2552665",
+      "summary": "【网络安全、量子科技概念大幅高开 格尔软件等多股涨停】财联社12月4日电，早盘网络安全、量子科技概念大幅高开，格尔软件、吉大正元走出5天4板，神州信息、电科网安、大唐电信一字涨停，三未信安、科大国创、国盾量子涨超9%。消息面上，Anthropic、谷歌和微软等8家大型科技公司联合呼吁加快采用抗量子密码技术。",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "人工智能",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 41,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "abvoa6l4",
+      "title": "知情人士：OpenAI和Anthropic取得的技术突破并未攻破RSA-2048加密技术",
+      "tag": "科技/量子",
+      "region": "美国",
+      "concept": "quantum",
+      "time": "2026-12-04 04:13",
+      "datetime": "2026-12-04 04:13",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxafv0019921.shtml",
+      "summary": "OpenAI和Anthropic取得的技术突破促使美国国家安全局（NSA）及科技行业本周发出警告，敦促企业紧急采用先进加密技术。 多名知情人士表示，相关发现表明...",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "人工智能",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 47,
+      "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
     {
       "id": "ab1wuk06f",
       "title": "美国国家安全局发布网络安全警告后，科技巨头呼吁部署后量子加密",
-      "tag": "科技/AI",
+      "tag": "科技/量子",
       "region": "美国",
-      "concept": "aiCapex",
+      "concept": "quantum",
       "time": "2026-12-03 21:04",
       "datetime": "2026-12-03 21:04",
       "source": "环球市场播报",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkawmix2163266.shtml",
       "summary": "核心要点微软、Anthropic、Cloudflare 等科技巨头呼吁采用安全性更强的加密技术，抵御量子计算机带来的安全风险。周四盘前交易，CrowdStrike、帕洛阿尔托网络、IBM...",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
       ],
       "bullConcepts": [
-        "AI算力",
-        "半导体",
+        "量子科技",
+        "网络安全",
+        "人工智能",
         "国产替代"
       ],
       "bearConcepts": [
-        "传统软件"
+        "传统加密体系"
       ],
       "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "电子",
+        "计算机",
+        "通信"
       ],
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 29,
-      "momentum": 26,
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab9va4ow",
+      "title": "IBM敦促立即向后量子密码技术过渡",
+      "tag": "科技/量子",
+      "region": "全球",
+      "concept": "quantum",
+      "time": "2026-12-04 03:05",
+      "datetime": "2026-12-04 03:05",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkawvxt2087256.shtml",
+      "summary": "IBM敦促企业和政府立即加快向后量子密码技术过渡，理由是人工智能驱动的网络攻击以及持续存在的“先收集、后解密”威胁。",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
     {
       "id": "ab2j22dm",
       "title": "AI密码学突破引发“比特币末日”恐慌",
-      "tag": "科技/AI",
+      "tag": "科技/量子",
       "region": "全球",
-      "concept": "ai",
+      "concept": "quantum",
       "time": "2026-12-03 21:36",
       "datetime": "2026-12-03 21:36",
       "source": "环球市场播报",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkawmkf0071153.shtml",
       "summary": "加密货币的根基是高强度加密技术，其设计目标就是尽可能保障比特币与其他数字代币的安全。 如今，不少加密领域的核心支持者开始担心：这套如同堡垒一般的加密体系...",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
       ],
       "bullConcepts": [
-        "AI算力",
-        "半导体",
+        "量子科技",
+        "网络安全",
+        "人工智能",
         "国产替代"
       ],
       "bearConcepts": [
-        "传统软件"
+        "数字货币",
+        "传统加密体系"
       ],
       "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "电子",
+        "计算机",
+        "通信"
       ],
       "bearIndustries": [
         "传统IT服务"
       ],
       "heat": 24,
-      "momentum": 36,
+      "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
     {
       "id": "ab1s6oj5g",
       "title": "量子安全担忧升温，比特币暴跌13%",
-      "tag": "科技/AI",
+      "tag": "科技/量子",
       "region": "美国",
-      "concept": "aiCapex",
+      "concept": "quantum",
       "time": "2026-12-03 21:07",
       "datetime": "2026-12-03 21:07",
       "source": "环球市场播报",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkawmix2166076.shtml",
       "summary": "核心要点情报机构发出警示：人工智能技术进步或将破坏现有密码体系，加密货币价格应声下跌。但美国多家机构表示：“相关技术进展并不会对现有密码体系造成即刻...",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
       ],
       "bullConcepts": [
-        "AI算力",
-        "半导体",
+        "量子科技",
+        "网络安全",
         "国产替代"
       ],
       "bearConcepts": [
-        "传统软件"
+        "数字货币",
+        "传统加密体系"
       ],
       "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab1qmurlv",
-      "title": "国内网络安全龙头称国内正加速后量子密码体系建设，机构称AI挑战新一代后量子密码标准，密码安全重要性凸显，这家公司在商用量子加密通讯领域的软硬件产品具有一定的先发优势",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-03 20:43",
-      "datetime": "2026-12-03 20:43",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2552075",
-      "summary": "①国内网络安全龙头称国内正加速后量子密码体系建设，机构称AI挑战新一代后量子密码标准，密码安全重要性凸显，这家公司在商用量子加密通讯领域的软硬件产品具有一定的先发优势； ②世界半导体贸易统计组织预测2027年全球半导体市场或增44%，规模达2.59万亿美元，机构称半导体设备和材料细分蓬勃发展，这家公司主要从事环氧塑封料与电子胶黏剂的生产； ③这家电子元器件公司具备深厚的国资背…",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "abg48pt3",
-      "title": "连续2天“20cm”涨停！688030：抗量子密码，未形成直接收入",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-03 20:25",
-      "datetime": "2026-12-03 20:25",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-03/doc-inkawmkc0228505.shtml",
-      "summary": "连续两个交易日20%涨停后，山石网科紧急提示风险，称公司抗量子密码能力未形成直接收入。 12月3日晚，山石网科（688030）发布股票交易风险提示公告称，12月3日...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 26,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab1w1js1z",
-      "title": "AI 破解加密算法？美政府警告比特币私钥或面临风险",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-03 16:42",
-      "datetime": "2026-12-03 16:42",
-      "source": "智通财经APP",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-03/doc-inkavyum0179706.shtml",
-      "summary": "据 Woofun AI 消息，美国国家安全局于周三发出紧急警示，指出多家人工智能企业已私下披露现有加密系统存在潜在安全漏洞，并敦促敏感网络管理者加速向抗量子技术迁移。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "电子",
+        "计算机",
+        "通信"
       ],
       "bearIndustries": [
         "传统IT服务"
@@ -255,37 +272,41 @@
       "_auto": true
     },
     {
-      "id": "ab1xwgrz1",
-      "title": "加密货币下跌 美国科技巨头紧急呼吁过渡到后量子密码学",
-      "tag": "数字货币",
+      "id": "abg6yj5i",
+      "title": "12月4日外盘头条：特朗普再次力挺黄仁勋 AI技术突破并未攻破RSA加密技术 叙利亚海军司令在沙特阿拉伯身亡",
+      "tag": "科技/量子",
       "region": "美国",
-      "concept": "stable",
-      "time": "2026-12-03 16:17",
-      "datetime": "2026-12-03 16:17",
+      "concept": "quantum",
+      "time": "2026-12-04 03:22",
+      "datetime": "2026-12-04 03:22",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkavyui0333940.shtml",
-      "summary": "加密货币周四挫跌，比特币逼近两年低点。此前美国科技公司罕见地联合呼吁加强加密技术，这加剧了整个加密行业的担忧。全球交易量最大的加密货币比特币跌幅超过5%，至约56...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxafv0004169.shtml",
+      "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、特朗普再次力挺黄仁勋 称若未发现问题就应结束对英伟达的调查 2、消息称特斯拉与 SpaceX 拟于圣诞节前宣布超级合并...",
       "relatedStocks": [
-        "Coinbase",
-        "MicroStrategy"
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
       ],
       "bullConcepts": [
-        "区块链",
-        "稳定币"
+        "量子科技",
+        "网络安全",
+        "人工智能",
+        "国产替代"
       ],
       "bearConcepts": [
-        "高杠杆投机"
+        "传统加密体系"
       ],
       "bullIndustries": [
-        "金融科技",
-        "区块链"
+        "电子",
+        "计算机",
+        "通信"
       ],
       "bearIndustries": [
-        "传统支付"
+        "传统IT服务"
       ],
-      "heat": 24,
+      "heat": 42,
       "momentum": 18,
-      "shockHint": 50,
+      "shockHint": 37,
       "_auto": true
     },
     {
@@ -305,6 +326,124 @@
         "台积电"
       ],
       "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "数字货币",
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 25,
+      "_auto": true
+    },
+    {
+      "id": "ab1shm687",
+      "title": "比特币暴跌引发避险资金涌入，黄金价格大幅飙升",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-04 02:20",
+      "datetime": "2026-12-04 02:20",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkawvxu8846834.shtml",
+      "summary": "随着加密货币市场遭遇抛售潮、刺激投资者蜂拥买入黄金避险，金价周四大幅飙升，即便美国国债在此期间回吐了早盘涨幅。 现货黄金盘中突破每盎司 3，770 美元...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "贵金属",
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "数字货币",
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "有色金属",
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "计算机",
+        "高杠杆地产"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 25,
+      "_auto": true
+    },
+    {
+      "id": "ab65gm9",
+      "title": "AI破译“素数难题”尚早，加密市场先迎信任危机",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-03 23:55",
+      "datetime": "2026-12-03 23:55",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkawrrv2135179.shtml",
+      "summary": "近期全球风险资产波动加剧，但对美股交易员而言，眼下的局面其实本可能更糟——截至目前，美股大盘的回调幅度与加密货币市场的惨烈暴跌相比，仍算相当克制。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "数字货币",
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 25,
+      "_auto": true
+    },
+    {
+      "id": "ab1uj39uu",
+      "title": "特朗普再次力挺黄仁勋 称若未发现问题就应结束对英伟达的调查",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-04 02:35",
+      "datetime": "2026-12-04 02:35",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkawvxu8864696.shtml",
+      "summary": "美国总统唐纳德·特朗普在对英伟达的调查问题上向国会施压，并为英伟达首席执行官黄仁勋辩护。 特朗普周四在社交媒体上的言论强化了他对黄仁勋不同寻常的强力支持...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
         "AI算力",
         "半导体",
         "国产替代"
@@ -320,22 +459,59 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 25,
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "ab4p5pqy",
-      "title": "汇金科技索赔时效尚未届满 后续股民仍可起诉",
+      "id": "ab1ckvq3g",
+      "title": "原油：油价止步两连涨 年末交易员减仓盖过美伊冲突升级影响",
+      "tag": "能源/资源",
+      "region": "美国",
+      "concept": "shale",
+      "time": "2026-12-04 05:15",
+      "datetime": "2026-12-04 05:15",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxafs8780939.shtml",
+      "summary": "原油期货在两连涨后回落，交易员在年末交投清淡之际获利了结，尽管美国与伊朗围绕霍尔木兹海峡的冲突再度升级。 能源交易商Davenport Energy投资组合经理Toby Copson表示...",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "石油",
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油石化",
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abfr1h7g",
+      "title": "近期，国务院安全生产委员会印发《国家消防工作“十五五”规划》，对“十五五”时期消防事业高质量发展的总体要求、重点任务、政策措施等作出全面安排，持续提升全社会抗御火灾能力和综合应急…",
       "tag": "宏观/综合",
       "region": "中国",
       "concept": "broker",
-      "time": "2026-12-03 18:29",
-      "datetime": "2026-12-03 18:29",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-03/doc-inkawfai0104411.shtml",
-      "summary": "近日，备受关注的投资者诉珠海汇金科技股份有限公司（证券简称：汇金科技，证券代码：300561）证券虚假陈述案持续推进。",
+      "time": "2026-12-04 09:29",
+      "datetime": "2026-12-04 09:29",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxnvn8703525.d.html",
+      "summary": "近期，国务院安全生产委员会印发《国家消防工作“十五五”规划》，对“十五五”时期消防事业高质量发展的总体要求、重点任务、政策措施等作出全面安排，持续提升全社会抗御火灾能力和综合应急救援水平。（新华社）",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -351,22 +527,22 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 12,
+      "heat": 33,
+      "momentum": 46,
+      "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab3z5tau",
-      "title": "国际清算银行：稳定币需求有助压低美国短期国债收益率并推高美元",
+      "id": "ab7dltdr",
+      "title": "恐慌指标升至FTX崩盘以来最高 交易员警惕比特币跌向4万美元",
       "tag": "金融/宏观",
       "region": "美国",
       "concept": "usFinance",
-      "time": "2026-12-03 21:04",
-      "datetime": "2026-12-03 21:04",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2552413",
-      "summary": "【国际清算银行：稳定币需求有助压低美国短期国债收益率并推高美元】财联社12月3日电，国际清算银行发表的一篇研究论文指出，规模达3000亿美元的稳定币市场进一步扩张，可能压低美国短期国债收益率并推动美元走强。论文显示，每有35亿美元资金流入稳定币，三个月期美国国债收益率就会下降4个基点，美元则升值0.3%。论文警告称，随着市场扩大，如果稳定币发行商为满足赎回需求而迅速抛售所持资…",
+      "time": "2026-12-03 22:53",
+      "datetime": "2026-12-03 22:53",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkawrsa9982119.shtml",
+      "summary": "比特币周四暴跌至接近5万美元，一项恐慌指标升至FTX崩盘后所见的水平。交易员正为价格进一步下跌做准备。 比特币Volmex隐含波动率指数飙升逾60%，至87左右...",
       "relatedStocks": [
         "美股科技",
         "黄金"
@@ -376,6 +552,7 @@
         "防御板块"
       ],
       "bearConcepts": [
+        "数字货币",
         "高估值成长股"
       ],
       "bullIndustries": [
@@ -383,42 +560,12 @@
         "黄金"
       ],
       "bearIndustries": [
+        "计算机",
         "高杠杆地产"
       ],
-      "heat": 42,
-      "momentum": 46,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab114oj5i",
-      "title": "沃伦就黄仁勋听证会表态：聚焦腐败问题。",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-03 21:42",
-      "datetime": "2026-12-03 21:42",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkawmkf0073866.d.html",
-      "summary": "沃伦就黄仁勋听证会表态：聚焦腐败问题。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 0,
       "_auto": true
     },
     {
@@ -451,90 +598,30 @@
         "航空",
         "旅游"
       ],
-      "heat": 46,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abbxe6yb",
-      "title": "沃伦：黄仁勋在会议上试图“模仿小鹿斑比”。",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-03 21:43",
-      "datetime": "2026-12-03 21:43",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkawmkc0263694.d.html",
-      "summary": "沃伦：黄仁勋在会议上试图“模仿小鹿斑比”。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
       "heat": 24,
-      "momentum": 36,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "abl401yy",
-      "title": "停牌核查完成，5连板牛股复牌！",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-03 21:04",
-      "datetime": "2026-12-03 21:04",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-03/doc-inkawmkc0248470.shtml",
-      "summary": "来源：资本秘闻 12月3日晚间，*ST瑞茂（600180）披露公告称，公司就近期股票交易情况进行了核查。鉴于相关核查工作已完成，公司股票将于12月4日起复牌。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab13bkrrp",
-      "title": "外交部：中方对于美国对华出口芯片管制的立场是一贯的",
+      "id": "ab1sy8zzg",
+      "title": "DoorDash披露遭AI驱动的网络攻击，部分用户信息泄露",
       "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-03 15:17",
-      "datetime": "2026-12-03 15:17",
-      "source": "央视新闻客户端",
-      "url": "https://finance.sina.com.cn/china/2026-12-03/doc-inkavuna6349524.shtml",
-      "summary": "12月3日，外交部发言人毛宁主持例行记者会。有记者就英伟达公司首席执行官黄仁勋在美国国会山出席闭门听证会相关问题提问。",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-04 07:37",
+      "datetime": "2026-12-04 07:37",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxhpu9784939.shtml",
+      "summary": "外卖配送平台DoorDash在其网站上披露，该公司在 11 月份发现，有“未经授权者”利用人工智能工具获取了用户信息。 DoorDash表示，包括姓名、电子邮件地址...",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
+        "网络安全",
+        "人工智能",
         "AI算力",
         "半导体",
         "国产替代"
@@ -543,6 +630,7 @@
         "传统软件"
       ],
       "bullIndustries": [
+        "计算机",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -550,69 +638,42 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 47,
-      "momentum": 18,
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab1xr06l6",
-      "title": "德国驻乌克兰大使馆遭空袭波及受损，德国召见俄罗斯大使",
-      "tag": "宏观/综合",
-      "region": "欧洲",
-      "concept": "macro",
-      "time": "2026-12-03 19:37",
-      "datetime": "2026-12-03 19:37",
+      "id": "ab8oub97",
+      "title": "鲁比奥告诉北约盟友 俄罗斯无意认真谈判结束乌克兰战争",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-04 07:17",
+      "datetime": "2026-12-04 07:17",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkawfaa9015424.shtml",
-      "summary": "12月3日，德国外交部长瓦德富尔表示，德国驻乌克兰首都基辅的大使馆在俄罗斯周三发动的空袭中遭到波及，使馆窗户被震碎，财产严重受损，但未造成人员伤亡。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxhps9964180.shtml",
+      "summary": "据媒体援引知情人士透露，美国国务卿马尔科·鲁比奥告诉北约盟国的官员，俄罗斯并无诚意与乌克兰谈判达成和平协议。 这位美国最高外交官的私下言论...",
       "relatedStocks": [
-        "宽基指数"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "周期股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "公用事业"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
+        "航空",
+        "旅游"
       ],
-      "heat": 46,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abimbsia",
-      "title": "岭南退市不挡索赔，两类投资者可登记",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-03 19:04",
-      "datetime": "2026-12-03 19:04",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-03/doc-inkawfaf0318354.shtml",
-      "summary": "2026年12月2日，深市主板公司*ST岭南（002717）的投资者索赔仍在推进。公司股票及可转债将被终止上市并转入退市板块挂牌转让。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
