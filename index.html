@@ -10,12 +10,12 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <title>股市信息分析系统</title>
-  <link rel="stylesheet" href="css/style.css?v=20261203c">
+  <link rel="stylesheet" href="css/style.css?v=20261204a">
   <!-- Vue 3 全局构建版（v3.4.21 · 自托管）
        原先走 unpkg.com CDN：国内网络对 unpkg 的连通性不稳定，一旦该请求长时间挂起，
        <head> 里的阻塞脚本会让整页停在白屏、后续 auth-boot.js 根本不会执行。
        改为同源托管后，启动链路不再依赖任何第三方 CDN。 -->
-  <script src="js/vue.global.prod.js?v=20261203c"></script>
+  <script src="js/vue.global.prod.js?v=20261204a"></script>
 </head>
 <body class="auth-locked">
   <!-- ===== 登录关卡：登录通过前业务脚本不会被加载 ===== -->
@@ -101,7 +101,7 @@
         <input class="auth-input" type="text" id="auth-renew-user" placeholder="用户名（你注册时用的）" maxlength="20" autocomplete="off">
         <div class="auth-renew-plans" id="auth-renew-plans"></div>
         <div class="auth-renew-qr" id="auth-renew-qr">
-          <div class="auth-renew-qrbox"><img id="auth-renew-wx" src="assets/wechat-pay-qr.jpg?v=20261203c" alt="微信支付收款码"><span>微信支付（扫码支付）</span></div>
+          <div class="auth-renew-qrbox"><img id="auth-renew-wx" src="assets/wechat-pay-qr.jpg?v=20261204a" alt="微信支付收款码"><span>微信支付（扫码支付）</span></div>
           <div class="muted small" style="margin-top:6px;color:#c2410c;font-weight:600">支付时请添加会员备注，付款成功截图保存</div>
         </div>
         <input class="auth-input" type="text" id="auth-renew-amount" inputmode="decimal" placeholder="支付金额（必填，如 1000）" autocomplete="off">
@@ -481,6 +481,9 @@
             <span class="bsort-dir" v-if="briefCatSort.field !== 'pct'">{{ briefCatSort.dir === 'asc' ? '↑ 升序' : '↓ 降序' }}</span>
             <button type="button" class="btn btn-sm" style="margin-left:10px" :disabled="streakBusy" @click="refreshStreaks" title="计算各子类板块连涨/连跌天数(天) 与 新闻热度连升/连降天数(闻)">📈 算连涨连跌<span v-if="streakBusy">…</span></button>
             <span class="muted small" style="margin-left:auto">点击子类名或 📊 查看成分股</span>
+          </div>
+          <div class="bc-senti-rule" style="margin:6px 0 2px;font-size:12px;color:#475569;background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:5px 9px">
+            🔴 <b>数字红=新闻趋势利好该子概念 / 🟢 绿=利空该子概念</b>（20261204a 口径：按分句主体归属判定，比特币/国债等外部主体的涨跌不算到本概念头上；如"比特币暴跌、量子股升"→量子科技判红）
           </div>
           <div class="brief-dims" v-if="briefFiltered.length">
             <!-- 概念归类 -->
@@ -1712,7 +1715,7 @@
                   <div class="qr-row">
                     <div class="qr-box">
                       <div class="qr-cap">推荐使用微信支付</div>
-                      <img src="assets/wechat-pay-qr.jpg?v=20261203c" alt="微信支付收款码" class="qr-pay-img">
+                      <img src="assets/wechat-pay-qr.jpg?v=20261204a" alt="微信支付收款码" class="qr-pay-img">
                       <div class="qr-cap" style="margin-top:6px;color:#c2410c;font-weight:600">支付时请添加会员备注，付款成功截图保存</div>
                       <div class="qr-cap muted small">火柴盒网络服务</div>
                     </div>
@@ -4237,7 +4240,7 @@
               <!-- 20261128b：突发/未来语义说明 -->
               <p class="muted small" v-if="futureRegion==='breaking'" style="margin:6px 0 8px">
                 ⚡ <b>突发口径（20261128b）：</b>只收<b>已发生、正在发生、还没完结、未来还会生变且走势突变性大</b>的全球大事件。标「🔄 进行中·会生变 / ⚡ 走势突变 / ⏳ 后续待发生」的事件<b>不受「近 N 交易日」首报窗口限制</b>（事态每天都在产生新进展、仍影响后市）；单点快讯仍按窗口过滤。<br>
-                🔥 <b>冲击度（20261203c）：</b>按<b>突发事件对过去制度 / 既有规则秩序的冲击程度</b>打分（0~100）= 制度冲击(50) + 全球新闻池同题报道密度(30) + 社会反应(20)，越高表示对既有规则冲击越大；不按时间衰减。<b>抗量子 / 后量子密码替代现有加密体系</b>等制度级主题制度冲击直接取满 50，按冲击度排序置顶；新闻池含<b>今日头条前 50 热榜</b>（榜位与热度计入报道密度），此类高冲击事件即使抓取快照未更新也会按时间窗实时补录。
+                🔥 <b>冲击度（20261204a）：</b>按<b>突发事件对过去制度 / 既有规则秩序的冲击程度</b>打分（0~100）= 制度冲击(50) + 全球新闻池同题报道密度(30) + 社会反应(20)，越高表示对既有规则冲击越大；不按时间衰减。<b>抗量子 / 后量子密码替代现有加密体系</b>等制度级主题制度冲击直接取满 50，按冲击度排序置顶；新闻池含<b>今日头条前 50 热榜</b>（榜位与热度计入报道密度），此类高冲击事件即使抓取快照未更新也会按时间窗实时补录。
               </p>
               <p class="muted small" v-if="futureRegion==='future'" style="margin:6px 0 8px">
                 🛡 <b>预防止损口径（20261128b）：</b>「未来」只跟踪<b>尚未发生、即将发生</b>的大事件（会议 / 峰会 / 数据发布 / 政策落地 / 财报等），用于<b>提前预防风险与设定止损位</b>。已结束事件自动剔除；卡片按距今天数倒计时，越临近越需关注。
@@ -6752,14 +6755,14 @@
     </transition>
   </div>
 
-  <script src="js/auth.js?v=20261203c"></script>
-  <script src="js/auth-sync.js?v=20261203c"></script>
+  <script src="js/auth.js?v=20261204a"></script>
+  <script src="js/auth-sync.js?v=20261204a"></script>
   <!-- 边缘加速默认站点（batch37 治本：Cloudflare Worker 代理东财/腾讯，缓解 JSONP 限流误报）。
        若你所在地区 workers.dev 访问慢，可在「设置 → 行情加速地址」清空即恢复纯直连。 -->
   <script>window.__SNT_ACCEL__ = 'https://sichina.dpdns.org';</script>
   <!-- 扫码支付二维码渲染库（第三方 qrcodejs，本地托管避免外链失效）。renderQr 会先检测全局 QRCode 是否存在。 -->
-  <script src="assets/qrcode.min.js?v=20261203c"></script>
-  <script src="js/auth-boot.js?v=20261203c"></script>
+  <script src="assets/qrcode.min.js?v=20261204a"></script>
+  <script src="js/auth-boot.js?v=20261204a"></script>
   <!-- store / stock-api / hot-topics / app 由 auth-boot.js 在登录通过后动态装载，
        未登录时它们不会被下载，业务数据也不会进入内存 -->
 </body>

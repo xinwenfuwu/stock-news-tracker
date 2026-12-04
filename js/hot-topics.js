@@ -1266,6 +1266,99 @@
    * ============================================================ */
   const SENT_BULL = ['大涨','上涨','飙升','新高','历史新高','利好','盈利','扭亏','超预期','上调','回购','中标','突破','扩张','改善','复苏','回暖','订单饱满','受益','提价','签大单','放量','涨停','积极','看好','净利增','营收增','增长','大增','分红','派息','扩产','供不应求','量价齐升','业绩超预期','盈利预喜','机构看好','买入评级','上调目标价'];
   const SENT_BEAR = ['大跌','下跌','下滑','下降','亏损','大降','暴跌','新低','利空','低于预期','下调','减持','风险','制裁','暂停','裁员','诉讼','暴雷','违约','看空','承压','走弱','环比降','同比降','净利降','营收降','跌停','低迷','萎缩','负增长','退坡','收紧','停产','停工','被调查','立案','警示','商誉减值','资产减值','业绩变脸','亏损扩大','评级下调','目标价下调'];
+
+  /* ============================================================
+   * 20261204a：子概念方向判定规则（用户明确要求，写入规则逻辑）
+   * 用户口径：「新闻的趋势利好子概念 → 数字红色(bull)；利空 → 数字绿色(bear)」。
+   *
+   * 旧口径的缺陷（已复现）：对整条新闻做无差别多空词统计，不区分「谁是主体、谁受益」。
+   *   例：「比特币暴跌拖累加密货币…量子和网络安全股升」→ 命中 SENT_BEAR['暴跌']
+   *   被判 bear(绿)，但这条新闻对「量子科技/网络安全」实际是利好(红)。
+   *
+   * 新规则（分句主体归属 + 概念专属信号），三步：
+   *   ① 分句：按中文标点/换行切句，逐句判定；
+   *   ② 主体归属：一句里若「利空词」描述的是别的资产（比特币/银行/国债…），
+   *      而本概念是受益方（涨/升/走强/替代/需求），该利空不计入本概念；
+   *   ③ 概念专属利好信号：突破/部署/呼吁/加速/迁移/升级/订单/涨停/大涨…
+   *      对本概念方向为 bull；制裁/禁令/下滑/亏损/被查/停产…且主体是本概念为 bear。
+   * 适用范围：题材归类 / 概念归类 / 行业归类 三栏 count 着色、多空事件弹窗单条判定，
+   *   共用同一套 conceptSentiment / newsSentimentOf 入口；战争/加息/石油三类用户已定义
+   *   的特殊视角保持原样（冻结逻辑，不动）。
+   * ============================================================ */
+  // 与「本子概念」无关的资产/主体：其涨跌不应决定本概念的红绿
+  const DIR_FOREIGN_SUBJECT = ['比特币','加密货币','数字货币','加密资产','数字代币','国债','美债','债券','美元','黄金','白银','贵金属','原油','油价','银行股','银行板块','楼市','房价','房地产'];
+  // 明确利好「本子概念」的信号（尤其科技/产业趋势：热度、政策、需求、进展、资金）
+  const DIR_BULL_SIGNAL = ['大涨','上涨','飙升','拉升','走强','走高','攀升','股升','普涨','反弹','升温','涨停','涨超','大涨超','创新高','新高','放量','受益','利好','看好','突破','突破性','技术突破','重大突破','全球首次','全球首个','加速','加快','推进','部署','呼吁','响应','迁移','升级','替代','落地','量产','商用','中标','签大单','订单','订单饱满','供不应求','扩产','提价','政策支持','扶持','加大投入','加码','需求旺','需求爆发','机构看好','买入评级','上调目标价','重点关注','热议','关注升温','讨论','扩容','采购','招标','纳入','入选','首次','全球首','认可','布局'];
+  // 明确利空「本子概念」的信号
+  const DIR_BEAR_SIGNAL = ['大跌','下跌','暴跌','跳水','跌停','走弱','下挫','下滑','下降','亏损','大降','低于预期','下调','减持','风险','制裁','禁令','断供','出口管制','暂停','裁员','诉讼','暴雷','违约','看空','承压','萎缩','负增长','退坡','收紧','停产','停工','被调查','立案','警示','造假','处罚','罚款','终止','取消','延后','延期','失败','事故','召回','被制裁','遭制裁','限制'];
+  // 概念专属别名：某概念在新闻里被提及时，即便句中没有概念全名也能识别归属
+  const DIR_CONCEPT_ALIAS = {
+    '量子科技': ['量子','量子计算','量子通信','量子密码','量子密钥','量子比特','量子安全','后量子','抗量子','PQC','量子股','量子芯片'],
+    '量子计算': ['量子','量子科技','量子通信','量子密码','后量子','抗量子','量子比特','量子芯片'],
+    '网络安全': ['网络安全','数据安全','信息安全','密码','加密','后量子','抗量子','网安','防火墙','态势感知','勒索病毒','护网'],
+    '半导体': ['半导体','芯片','晶圆','封测','光刻','集成电路','GPU','算力芯片'],
+    '数字货币': ['数字货币','加密货币','比特币','数字资产','代币']
+  };
+  /** 取概念在本规则下的别名（含自身） */
+  function dirConceptAliases(name) {
+    const nm = String(name || '').trim();
+    return (DIR_CONCEPT_ALIAS[nm] || []).concat([nm]).filter(Boolean);
+  }
+  /** 按中文标点切分句子 */
+  function dirSplitClauses(text) {
+    return String(text || '').split(/[，,。；;！!？?、：:\n\r]+|\s+/).map(s => s.trim()).filter(Boolean);
+  }
+  /** 取一句里命中的概念别名（本概念是否被这句描述） */
+  function dirHitOwnConcept(clause, aliases) {
+    for (let i = 0; i < aliases.length; i++) if (clause.indexOf(aliases[i]) >= 0) return aliases[i];
+    return '';
+  }
+  /**
+   * 子概念方向判定（单条新闻 → 'bull'|'bear'|'neutral'）
+   * @param {string} name 子概念名（题材/概念/行业共用）
+   * @param {string} text 新闻正文
+   * @returns {'bull'|'bear'|'neutral'}
+   */
+  function conceptNewsDirection(name, text) {
+    const t = String(text || '');
+    if (!t) return 'neutral';
+    const ai = getEffectiveAiSenti(t);
+    if (ai) return ai;                       // 大模型逐条标签优先级最高
+    const aliases = dirConceptAliases(name);
+    const clauses = dirSplitClauses(t);
+    let bull = 0, bear = 0;
+    let ownSeen = false;        // 是否出现过「本概念」被直接描述的句子
+    let foreignOnly = true;     // 所有带信号句是否都只涉及外部主体（本概念从未被点名）
+    for (const cl of clauses) {
+      const own = dirHitOwnConcept(cl, aliases);
+      let b = 0, s = 0;
+      for (let i = 0; i < DIR_BULL_SIGNAL.length; i++) if (cl.indexOf(DIR_BULL_SIGNAL[i]) >= 0) b++;
+      for (let i = 0; i < DIR_BEAR_SIGNAL.length; i++) if (cl.indexOf(DIR_BEAR_SIGNAL[i]) >= 0) s++;
+      if (!b && !s) continue;
+      const hasForeign = DIR_FOREIGN_SUBJECT.some(w => cl.indexOf(w) >= 0);
+      if (hasForeign && !own) {
+        // 纯外部主体句（比特币/国债/银行…且未点名本概念）：完全不计入本概念方向
+        continue;
+      }
+      foreignOnly = false;
+      if (own) ownSeen = true;
+      if (own && hasForeign) {
+        // 外部主体句但本概念也被点名：只计利好(本概念受益)，外部利空不算
+        if (b > 0) bull += b;
+      } else {
+        // 本概念主导句 / 无明确主体句：利好、利空都计入
+        bull += b; bear += s;
+      }
+    }
+    if (bull === 0 && bear === 0) {
+      // 全部是外部主体句 → 与本概念无关，判中性，绝不用通用词典把外部利空算到本概念头上
+      if (foreignOnly) return 'neutral';
+      return newsSentiment(t);   // 其余兜底：沿用通用词典
+    }
+    if (bear > bull) return 'bear';
+    if (bull > bear) return 'bull';
+    return 'neutral';
+  }
   function newsSentiment(text) {
     const t = String(text || '');
     const ai = getEffectiveAiSenti(t);
@@ -1285,12 +1378,13 @@
    *   避免 AI 与关键词两套口径混算（AI 逐批就绪期间口径依然纯正）；
    *   全部未判断时完全回退原关键词口径（未配置 AI 的用户零变化）。
    */
-  function computeCategorySentiment(newsArr) {
+  function computeCategorySentiment(newsArr, conceptName) {
     let aiBull = 0, aiBear = 0, aiN = 0;
     let kwBull = 0, kwBear = 0;
     for (const it of (newsArr || [])) {
       const t = (it && it.text) || '';
-      const s = newsSentiment(t);
+      // 20261204a：有概念名时用「子概念方向判定」（利好该概念→红/利空→绿），否则沿用通用词典
+      const s = conceptName ? conceptNewsDirection(conceptName, t) : newsSentiment(t);
       if (getEffectiveAiSenti(t)) {
         aiN++;
         if (s === 'bull') aiBull++; else if (s === 'bear') aiBear++;
@@ -1490,7 +1584,8 @@
     // 「上涨/上调/新高」当利好、却漏判「预计降价/需求下调/供应恢复」的系统性误判。
     // AI 已判断该批新闻时仍交给 computeCategorySentiment，保持「🤖 大模型」按钮语义。
     if (isOilTheme(nm) && aiSentiCovered(newsArr) === 0) return oilSentiment(newsArr);
-    return computeCategorySentiment(newsArr);   // 其余概念：通用 A 股多空（红=利好该行业、绿=利空）
+    // 20261204a：其余概念统一用「子概念方向判定」——利好该子概念→红(bull)，利空→绿(bear)
+    return computeCategorySentiment(newsArr, nm);
   }
 
   /**
@@ -1558,7 +1653,8 @@
       return c.bull > c.bear ? 'bull' : 'bear';
     }
     if (isOilTheme(nm) && !ai) return oilNewsSentiment(t);
-    return newsSentiment(t);
+    // 20261204a：与 conceptSentiment 同口径——利好该子概念→红(bull)，利空→绿(bear)
+    return conceptNewsDirection(nm, t);
   }
 
   /**
@@ -1995,6 +2091,8 @@
     BRIEF_MODES, BRIEF_OTHER_KEY,
     // batch-senti：多空着色——利好(bull)→红 / 利空(bear)→绿（新闻数量数字同源逻辑）
     computeCategorySentiment, newsSentiment, sentiClass, conceptSentiment,
+    // 20261204a：子概念方向判定规则（利好→红 / 利空→绿，分句主体归属）
+    conceptNewsDirection, dirSplitClauses, dirConceptAliases,
     // 20261116a：单条新闻多空判定（子概念多空事件统计弹窗用；战争/美债加息/石油走各自视角）
     newsSentimentOf,
     // 20261112d：同名子概念统一裁决 + 概念级 AI 标签
