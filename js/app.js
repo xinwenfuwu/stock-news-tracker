@@ -12022,7 +12022,7 @@ const app = createApp({
       if (k === 'date') return '日期';
       if (k === 'time') return '时间';
       if (k === 'surge') return '冲击度';
-      if (k === 'cnimp') return '对中影响度';
+      if (k === 'cnimp') return '对中国';
       return (k === 'people') ? '影响人数' : '影响股民数';
     }
     // 20261203b：飙升度 → 冲击度。口径（用户 2026-12-03 明确）：
@@ -12352,19 +12352,18 @@ const app = createApp({
       if (D) D.inflInfoHidden = inflInfoHidden.value;
     }
     function regionLabel(r) { return r === 'cn' ? '中国' : r === 'us' ? '美国' : '全世界'; }
-    // ===== 20261117a / 20261128c：「重要程度」影响度（排序指标 cnimp）=====
-    // 字段含义：新闻池中的新闻对「中国产业 + 中国股市」的影响程度，满分 100。
-    // 影响力事件面板显示名由「对中」改为「重要程度」；字段键 cnimp 与合肥模式提示沿用旧名，不改数据契约。
-    // 得分配色：利好影响 → 红色；利空影响 → 绿色（中国股市惯例：涨红跌绿）。
-    // 可解释的构成口径（合计封顶 100、保底 5）：
-    //   ① 基础分 20；
-    //   ② 中国产业影响：事件文本（标题/摘要/概念/多空标签/相关股票）命中的中国产业词，每个 +6，封顶 24；
-    //   ③ 中国股市影响：A股/沪深/涨停/北向资金/IPO 等市场词 + 相关股票数 + 影响股民数强度，封顶 14；
-    //   ④ 受众广度：影响人数对数缩放，1 亿人 → 满强度 14 分；
-    //   ⑤ 新闻池佐证：新闻池中与事件语义相同、且命中中国产业/股市关键词的报道条数，封顶 20；
-    //   ⑥ 中国区域加权：事件属 🇨🇳 中国子版块 +8。
-    // 方向判定：优先看「命中中国词表的多空标签」谁主导；无标签时看全部多空标签；
-    //   再无标签回退 HotTopics.newsSentimentOf 文本情绪（与子概念多空着色同一套口径）。
+    // ===== 20261204d：「对中国」比例（排序指标 cnimp）=====
+    // 字段含义：新闻事件对中国受影响概念/行业市场的影响比例（%），按比例从大到小排序。
+    // 计算逻辑（用户 2026-12-04 指定）：对中国比例 = 中国受影响市场规模 ÷ 中国该概念/行业市场总规模 × 100。
+    //   例：算力市场中国 1 万亿美元；美国禁止英伟达服务器对华供给，中国采用英伟达服务器产生的算力
+    //       有 8000 亿美元 → 8000/10000 = 80%，利好国产替代与华为昇腾。
+    // 估算方式（可解释规则，不引外部数据）：
+    //   ① 显式金额：文本中出现「X 亿美元 / X 万亿美元」→ 作为受影响规模，÷ 市场规模表 → 精确比例；
+    //   ② 无显式金额 → 按事件强度分级：强冲击（断供/禁售/出口管制/制裁/脱钩/禁止）80%；
+    //      中冲击（限制/审查/关税/调查/暂停）50%；弱冲击（呼吁/表态/关注/拟/计划）25%；
+    //      未命中中国概念/行业词 → 5%（对中国市场基本无影响）；
+    //   ③ 有显式金额但查不到市场规模 → 取 max(40%, 强度分级)，金额 ≥500 亿美元按 80% 计。
+    // 字段键 cnimp 与旧数据契约不变，score = 对中国比例（%）；dir 判定沿用：利好红 / 利空绿。
     const CN_INDUSTRY_WORDS = ['国产替代','信创','稀土','军工','电网','储能','光伏','锂电','新能源','医保','房贷','白酒','消费','跨境电商','人民币','基建','钢铁','煤炭','电力','环保','绿电','芯片','半导体','算力','数据中心','数字经济','低空经济','机器人','汽车','新能源车','地产','银行','保险','农业','大飞机','北斗','5G','6G','短剧','游戏','影视','旅游','免税','一带一路','中欧班列','出口','关税','能源安全','粮食安全','科技自主','碳交易','环保工程','电力运营','电力设备','智能驾驶','AI应用','先进封装','高股息','医药','医疗','人工智能','量子','核电','风电','氢能','消费电子','食品饮料','化工','机械','传媒','教育'];
     const CN_STOCK_WORDS = ['A股','沪深','上证','深证','创业板','科创板','北交所','港股','中概股','H股','涨停','跌停','成交额','北向资金','两融','融资融券','IPO','新股','券商','基金','险资','股民','市值','指数','大盘','上证指数','深证成指','创业板指','恒生指数','定增','减持','增持','回购','分红','财报','业绩','龙头股','概念股','股价'];
     const CN_IMPACT_WORDS = CN_INDUSTRY_WORDS.concat(CN_STOCK_WORDS);
@@ -12456,25 +12455,70 @@ const app = createApp({
     }
     function computeChinaImpact(e) {
       const ev = e || {};
-      const scope = inflImportanceScopeOf(ev);          // cn=中国境内；us/world=世界境内
-      const sets = _impWordSets(scope);
       const tagBull = [].concat(ev.bullConcepts || [], ev.bullIndustries || []);
       const tagBear = [].concat(ev.bearConcepts || [], ev.bearIndustries || []);
       const stocks = Array.isArray(ev.relatedStocks) ? ev.relatedStocks : [];
       const text = [ev.title, ev.summary, ev.conceptName].concat(tagBull, tagBear, stocks).filter(Boolean).join(' ');
-      const industryHits = _cnCountHits(text, sets.ind, 4);
-      const marketWordHits = _cnCountHits(text, sets.mkt, 3);
-      const stockHits = Math.min(2, Math.ceil(stocks.length / 2));
-      // 1 亿人 / 1 亿股民 → 满强度
-      const peopleInt = Math.min(1, Math.log10(Math.max(1, Number(ev.affectedPeople) || 1)) / 8);
-      const investInt = Math.min(1, Math.log10(Math.max(1, Number(ev.affected) || 1)) / 8);
+      const scope = inflImportanceScopeOf(ev);
       const corr = _cnPoolCorroboration(ev, scope);
-      const sIndustry = Math.min(24, industryHits * 6);
-      const sMarket = Math.min(14, marketWordHits * 4 + stockHits * 2 + Math.round(investInt * 4));
-      const sPeople = Math.round(peopleInt * 14);
-      const sPool = Math.min(20, corr.related * 2 + corr.industry * 2 + corr.market * 2);
-      const sRegion = scope === 'cn' ? 8 : 0;
-      const score = Math.max(5, Math.min(100, Math.round(20 + sIndustry + sMarket + sPeople + sPool + sRegion)));
+      // ① 显式金额（亿美元）：优先取「受影响语义分句」（采用/依赖/受影响/受损/损失/替代/缺口…），
+      //    其次中国相关分句；避免把“中国市场总规模 1 万亿美元”这类背景数字误当作受影响规模。
+      const reAmt = /([\d,.]+)\s*(万亿|亿)\s*美元/g;
+      const scanAmt = s => {
+        let v = 0, m;
+        reAmt.lastIndex = 0;
+        while ((m = reAmt.exec(s)) !== null) {
+          const x = parseFloat(String(m[1]).replace(/,/g, ''));
+          if (isFinite(x)) v = Math.max(v, m[2] === '万亿' ? x * 10000 : x);
+        }
+        return v;
+      };
+      const P1_RE = /采用|依赖|受影响|受损|损失|替代|缺口|用到|需要|涉及/;
+      const CN_RE = /中国|对华|国产|华为|大陆/;
+      let amtP1 = 0, amtCN = 0;
+      String(text || '').split(/[，,。；;！!？?\n\r]/).forEach(cl => {
+        const a = scanAmt(cl);
+        if (!a) return;
+        if (P1_RE.test(cl)) amtP1 = Math.max(amtP1, a);
+        else if (CN_RE.test(cl)) amtCN = Math.max(amtCN, a);
+      });
+      const amount = amtP1 || amtCN || scanAmt(text);
+      // ② 中国市场规模表（亿美元，中国市场口径；算力 1 万亿美元为用户 2026-12-04 指定锚点，其余为可调整估值）
+      const CN_MARKET_SIZE = [
+        [/算力|数据中心|IDC|智算/, 10000],
+        [/新能源车|电动汽车|智能驾驶|汽车/, 1600],
+        [/半导体|芯片|晶圆|光刻|集成电路|先进封装/, 1800],
+        [/军工|国防|战机|导弹/, 2000],
+        [/人工智能|大模型|AI应用|\bAI\b/, 900],
+        [/国产替代|信创|自主可控|科技自主/, 800],
+        [/光伏|硅料|硅片/, 800],
+        [/储能|锂电|电池|固态电池/, 700],
+        [/机器人|人形机器人|具身智能/, 300],
+        [/卫星互联网|商业航天|低轨卫星/, 200],
+        [/低空经济|飞行汽车|eVTOL/i, 100],
+        [/网络安全|信息安全|数据要素/, 150],
+        [/稀土|永磁/, 60]
+      ];
+      let marketSize = null;
+      for (const pair of CN_MARKET_SIZE) { if (pair[0].test(text)) marketSize = Math.max(marketSize || 0, pair[1]); }
+      // ③ 强度分级（无显式金额时的可解释估算）
+      const STRONG_RE = /断供|禁售|停售|停止(供货|租赁|销售|服务)|禁止(出口|销售|租赁|供应|向中国|对华)|不得(向中国|对华)|对华(禁令|限制|出口管制|断供)|出口管制|制裁|脱钩|断链|禁令|禁止|叫停/;
+      const MID_RE = /限制|审查|加征关税|关税|调查|暂停|收紧|否决|阻断/;
+      const WEAK_RE = /呼吁|表态|关注|拟|计划|研究|考虑|讨论|评估|预期|传闻|消息人士/;
+      const cnWordHit = _cnCountHits(text, CN_INDUSTRY_WORDS, 1) > 0 || /中国|对华|华 |沪深|A股/i.test(text);
+      // 强度分级只对「与中国市场有关」的事件生效；未命中中国概念/行业词 → 5%（对中国市场基本无影响）
+      const tier = !cnWordHit ? 5
+        : STRONG_RE.test(text) ? 80 : MID_RE.test(text) ? 50 : WEAK_RE.test(text) ? 25 : 20;
+      // ④ 对中国比例（%）：显式金额优先精确计算，其次强度分级
+      let pct;
+      if (amount > 0 && marketSize) {
+        pct = Math.max(5, Math.min(100, Math.round(amount / marketSize * 100)));
+      } else if (amount > 0) {
+        pct = Math.min(100, Math.max(40, tier, amount >= 500 ? 80 : Math.round(amount / 100)));
+      } else {
+        pct = tier;
+      }
+      const score = pct;
       let dir;
       const cb = _cnHitCount(tagBull), cx = _cnHitCount(tagBear);
       if (cb || cx) dir = (cb >= cx) ? 'bull' : 'bear';
@@ -12486,9 +12530,9 @@ const app = createApp({
           dir = (s === 'bear') ? 'bear' : 'bull';
         } catch (err) { dir = 'bull'; }
       }
-      return { score, dir, detail: {
-        industry: sIndustry, market: sMarket, people: sPeople,
-        pool: sPool, region: sRegion, reports: corr.related,
+      return { score, dir, pct, detail: {
+        pct, amount: amount || null, marketSize: marketSize || null,
+        tier, reports: corr.related,
         scope, scopeLabel: scope === 'cn' ? '中国境内' : '世界境内'
       } };
     }
@@ -13550,6 +13594,8 @@ const app = createApp({
      * 规则表按「主体优先级」排列：越靠前越接近新闻主体，会排在利好/利空第一位。
      * 与抓取脚本 scripts/fetch-breaking-events.mjs 的 SUBJECT_RULES 同一口径，两端一致。 */
     const INFL_SUBJECT_RULES = [
+      // 20261204d（用户指定）：对华断供/禁售场景 → 利好国产替代与华为昇腾（例：禁止英伟达服务器对华，中国算力 8000/10000=80%）
+      { re: /(英伟达|NVIDIA|AMD|英特尔|高通|美光|台积电|ASML|超微|甲骨文|IBM|微软|惠普|戴尔)[^。；]{0,60}(断供|禁售|停售|停止(供货|租赁|销售|服务)|禁止(出口|销售|租赁|供应|向中国|对华)|不得(向中国|对华)|对华(禁令|限制|出口管制|断供))|美国(禁止|限制|要求)[^。；]{0,60}(中国|对华|英伟达|NVIDIA|AI芯片|算力|服务器)|对华(断供|禁售|限售)/i, c: ['国产替代', '华为昇腾'], i: ['计算机', '通信'] },
       { re: /抗量子|后量子|量子加密|量子密码|量子安全|格密码|PQC|post[- ]?quantum|量子密钥|RSA|加密体系|密码体系/i, c: ['量子科技', '网络安全'], i: ['电子', '计算机', '通信'] },
       { re: /量子计算|量子比特|量子芯片|量子通信|量子科技|量子技术|量子保密|量子股/, c: ['量子科技'], i: ['电子', '计算机'] },
       { re: /网络攻击|黑客攻击|数据泄露|信息泄露|勒索软件|网络入侵|APT攻击/i, c: ['网络安全'], i: ['计算机'] },

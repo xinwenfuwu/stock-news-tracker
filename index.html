@@ -936,12 +936,12 @@
               </div>
               <div class="table-wrap table-scroll-x">
                 <table class="data-table hfei-evt-table">
-                  <thead><tr><th>子版块</th><th>事件</th><th class="num-col">对中</th><th>方向</th><th>对中国行业 / 概念的影响</th></tr></thead>
+                  <thead><tr><th>子版块</th><th>事件</th><th class="num-col">对中国</th><th>方向</th><th>对中国行业 / 概念的影响</th></tr></thead>
                   <tbody>
                     <tr v-for="(e, i) in hfeiReport.ai.topEvents" :key="'te'+i">
                       <td :data-label="'子版块'"><span class="hfei-src">{{ e.source }}</span></td>
                       <td :data-label="'事件'">{{ e.title }}</td>
-                      <td class="num-col" :data-label="'对中'">{{ e.score }}</td>
+                      <td class="num-col" :data-label="'对中国'">{{ e.score }}%</td>
                       <td :data-label="'方向'"><span class="hfei-side" :class="'is-' + e.dir">{{ e.dir === 'bear' ? '利空' : '利好' }}</span></td>
                       <td :data-label="'影响'">{{ e.why }}</td>
                     </tr>
@@ -4223,7 +4223,7 @@
                 <span class="muted small">排序依据：</span>
                 <button class="infl-sort-btn" :class="{active: futureSortBy==='investors'}" @click="setFutureSort('investors')">按影响股民数</button>
                 <button class="infl-sort-btn" :class="{active: futureSortBy==='people'}" @click="setFutureSort('people')">按影响人数</button>
-                <button class="infl-sort-btn" :class="{active: futureSortBy==='cnimp'}" @click="setFutureSort('cnimp')" title="对中影响度：事件对中国行业与概念的影响程度（满分100），利好影响得分红色、利空影响得分绿色">按对中</button>
+                <button class="infl-sort-btn" :class="{active: futureSortBy==='cnimp'}" @click="setFutureSort('cnimp')" title="对中国：事件对中国概念/行业市场的影响比例（%）= 受影响规模 ÷ 中国该市场规模，按比例从大到小排序，利好红色、利空绿色">按对中国</button>
                 <button class="infl-sort-btn" v-if="futureRegion!=='future'" :class="{active: futureSortBy==='surge'}" @click="setFutureSort('surge')" title="冲击度（0~100）：制度冲击(50，抗量子/后量子等制度级主题取满) + 全球新闻池同题报道密度(30，含今日头条前50热榜) + 社会反应(20)">按冲击度</button>
                 <button class="infl-sort-btn" v-if="futureRegion!=='future'" :class="{active: futureSortBy==='time'}" @click="setFutureSort('time')">按时间</button>
                 <button class="infl-sort-btn" v-if="futureRegion==='future'" :class="{active: futureSortBy==='date'}" @click="setFutureSort('date')">按日期</button>
@@ -4285,9 +4285,9 @@
                       <span class="infl-affected infl-people">影响人数 <b>{{ fmtAffected(e.affectedPeople) }}</b>人</span>
                       <span class="infl-affected">影响股民数 <b>{{ fmtAffected(e.affected) }}</b>人<span class="infl-share" v-if="e.investorShare">（占 {{ e.investorShare }}%）</span></span>
                       <span v-if="e.shock != null && futureRegion!=='future'" class="infl-surge" :class="shockClass(e.shock)" :title="'冲击度（0~100）：制度冲击(50，抗量子/后量子等制度级主题取满) + 全球新闻池同题报道密度(30，含今日头条前50热榜) + 社会反应(20)，不按时间衰减'">🔥冲击度 {{ e.shock }}</span>
-                      <!-- 20261117a：对中影响度（满分100）——利好影响得分红色 / 利空影响得分绿色 -->
+                      <!-- 20261204d：对中国比例（%）——利好红色 / 利空绿色 -->
                       <span class="infl-cnimp" :class="(e.cnImp && e.cnImp.dir==='bear') ? 'bear' : 'bull'"
-                            :title="'对中：该事件对中国行业与概念的影响程度（满分100）· ' + ((e.cnImp && e.cnImp.dir==='bear') ? '利空影响（得分绿色）' : '利好影响（得分红色）')">对中 <b>{{ e.cnImp ? e.cnImp.score : '—' }}</b></span>
+                            :title="'对中国：事件对中国概念/行业市场的影响比例（%）= 受影响规模 ÷ 中国该市场规模，按比例从大到小排序 · ' + ((e.cnImp && e.cnImp.dir==='bear') ? '利空影响（绿色）' : '利好影响（红色）')">对中国 <b>{{ e.cnImp ? e.cnImp.score + '%' : '—' }}</b></span>
                       <span v-if="e.location" class="infl-location">📍 {{ e.location }}</span>
                       <span v-if="e.datetime || e.time" class="infl-report-time" :title="e._sameNewsCount > 1 ? ('🕐 该新闻首次报道时间（按含义相同即为同一新闻的口径，在最近一个月内 ' + e._sameNewsCount + ' 条不同平台/时间的同义报道中最早的一条；各条原报道时间：' + e._origDatetime + '）') : '🕐 新闻首次报道时间（最近一个月内）'">🕐 首报 {{ e.datetime || e.time }}<template v-if="e._sameNewsCount > 1"> · {{ e._sameNewsCount }} 家同题</template></span>
                       <span v-if="e.date">📅 {{ e.date }}<template v-if="e.endDate && e.endDate !== e.date"> ~ {{ e.endDate }}</template></span>
