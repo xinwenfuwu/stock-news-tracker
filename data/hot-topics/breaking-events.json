@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05 18:29",
+  "generatedAt": "2026-12-05 20:00",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 4,
+  "sourceCount": 6,
   "autoCount": 18,
   "events": [
     {
@@ -37,7 +37,39 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 78,
+      "heat": 83,
+      "momentum": 18,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "abl4k9r2",
+      "title": "OpenAI 声称攻克四维光滑庞加莱猜想，六篇论文 465 页数学证明仍待独立验证",
+      "tag": "科技/科学突破",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-05 17:41",
+      "datetime": "2026-12-05 17:41",
+      "source": "IT之家",
+      "url": "/1/037/501.htm",
+      "summary": "OpenAI 发布 6 篇共 465 页预印本论文，声称利用霍瓦诺夫同调构造出奇异四维球面，证伪四维光滑庞加莱猜想，并附核心命题的 Lean 形式化证明。目前成果尚未经数学界独立验证。#OpenAI#",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 69,
       "momentum": 18,
       "shockHint": 50,
       "_auto": true
@@ -365,6 +397,42 @@
       "_auto": true
     },
     {
+      "id": "ab1pjmxsh",
+      "title": "Arkham 回应“中本聪钱包异动”：消息不实，系统被黑导致地址被添加虚假标签",
+      "tag": "数字货币",
+      "region": "全球",
+      "concept": "crypto",
+      "time": "2026-12-05 19:54",
+      "datetime": "2026-12-05 19:54",
+      "source": "IT之家",
+      "url": "/1/037/531.htm",
+      "summary": "区块链数据分析平台 Arkham 发布说明，称系统遭黑客入侵，攻击者向部分比特币地址添加虚假的“中本聪”标签，12 月 3 日以来的 130 笔早期比特币奖励转移被误认为中本聪操作，实际对应早期矿工，#比特币# 价格一度下跌后部分收复。",
+      "relatedStocks": [
+        "Coinbase",
+        "MicroStrategy"
+      ],
+      "bullConcepts": [
+        "数字货币",
+        "区块链",
+        "稳定币"
+      ],
+      "bearConcepts": [
+        "高杠杆投机"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "金融科技",
+        "区块链"
+      ],
+      "bearIndustries": [
+        "传统支付"
+      ],
+      "heat": 65,
+      "momentum": 41,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
       "id": "ab17m4ke7",
       "title": "爱沙尼亚警告俄罗斯 称战时可能封锁波罗的海",
       "tag": "地缘/政治",
@@ -400,6 +468,111 @@
       "_auto": true
     },
     {
+      "id": "ab1aujuf3",
+      "title": "乌克兰国家石油天然气公司称，俄罗斯袭击了三个地区的天然气和石油设施。",
+      "tag": "能源/资源",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2026-12-05 19:53",
+      "datetime": "2026-12-05 19:53",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2553909",
+      "summary": "乌克兰国家石油天然气公司称，俄罗斯袭击了三个地区的天然气和石油设施。",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 47,
+      "momentum": 61,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abdg7777",
+      "title": "首位破解苹果 iPhone 的传奇黑客乔治 · 霍兹自认编程能力不如 AI：190 天前还曾断言“智能体不会编程”，称 DeepSeek 梁文锋将成为这个时代的英雄",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-05 19:46",
+      "datetime": "2026-12-05 19:46",
+      "source": "IT之家",
+      "url": "/1/037/528.htm",
+      "summary": "17 岁解锁初代 iPhone 的传奇黑客乔治 · 霍兹发文承认，AI 在代码编写、GPU 内核开发等领域已超越自己，同时担忧 AI 技术发展风险，盛赞梁文锋等开源 AI 研究者。##AI发展## ##黑客动态##",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1hg3d0q",
+      "title": "沈海高速福鼎段事故隧道已恢复左侧车道单向通行",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-05 19:54",
+      "datetime": "2026-12-05 19:54",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcathq8025186.d.html",
+      "summary": "【沈海高速福鼎段事故隧道已恢复左侧车道单向通行】12月5日0时许，沈海高速宁德福鼎段吉坑隧道内发生重型半挂货车起火事故，已造成26人遇难。事故发生后，多个部门的救援人员赶到现场展开救援和伤员救治工作。总台记者在现场看到，因火灾事故封闭的沈海高速A道福建福鼎往霞浦方向吉坑隧道已恢复左侧车道单向通行。（央视新闻）",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
       "id": "ab1691e0q",
       "title": "也门胡塞武装5日说，也门首都萨那和西南部塔伊兹省遭沙特阿拉伯空袭，已致多人死伤。据胡塞武装控制的马西拉电视台当天报道，萨那拜尼哈里斯区一家肥皂和洗涤剂生产厂遭袭，造成多人死伤。萨…",
       "tag": "宏观/综合",
@@ -426,113 +599,6 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1a4unx0",
-      "title": "乌克兰总统泽连斯基：遗憾的是，弹道导弹依然难以应对。我们需要为“爱国者”防空系统提供更多的拦截弹，以保护民众免受这种弹道导弹威胁。我们的合作伙伴继续提供援助至关重要。基辅和卡尼夫…",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-05 17:22",
-      "datetime": "2026-12-05 17:22",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcanzh4930188.d.html",
-      "summary": "乌克兰总统泽连斯基：遗憾的是，弹道导弹依然难以应对。我们需要为“爱国者”防空系统提供更多的拦截弹，以保护民众免受这种弹道导弹威胁。我们的合作伙伴继续提供援助至关重要。基辅和卡尼夫在昨晚及整个上午都遭到了袭击。不幸的是，此次袭击造成了四人死亡。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 33,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab3ryg6d",
-      "title": "乌克兰总统泽连斯基：昨晚，俄罗斯对乌克兰境内的多个目标发动了大规模袭击。俄方动用了123架攻击型无人机、25枚巡航导弹以及弹道导弹。乌方成功拦截了所有的巡航导弹和绝大多数无人机。",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-05 17:22",
-      "datetime": "2026-12-05 17:22",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcanzh4930055.d.html",
-      "summary": "乌克兰总统泽连斯基：昨晚，俄罗斯对乌克兰境内的多个目标发动了大规模袭击。俄方动用了123架攻击型无人机、25枚巡航导弹以及弹道导弹。乌方成功拦截了所有的巡航导弹和绝大多数无人机。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 33,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1n6eqvq",
-      "title": "卡塔尔能源大臣：卡塔尔的珍珠天然气制油工厂在遭伊朗袭击后已完成维修，将在几周内投入运营。",
-      "tag": "能源/资源",
-      "region": "全球",
-      "concept": "energy",
-      "time": "2026-12-05 16:50",
-      "datetime": "2026-12-05 16:50",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcanyu4850765.d.html",
-      "summary": "卡塔尔能源大臣：卡塔尔的珍珠天然气制油工厂在遭伊朗袭击后已完成维修，将在几周内投入运营。",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 60,
       "momentum": 26,
       "shockHint": 0,
       "_auto": true
@@ -568,78 +634,6 @@
       "bearIndustries": [
         "航空运输",
         "化工"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab358l3u",
-      "title": "英国军情六处负责人麦特·里德表示，我们并非注定要走向战争。与俄罗斯的冲突并非“不可避免”；英国无意让俄罗斯在战略上遭受失败；其机构正在追踪人工智能带来的“潜在灾难性”新兴风险。",
-      "tag": "科技/AI",
-      "region": "欧洲",
-      "concept": "ai",
-      "time": "2026-12-05 16:45",
-      "datetime": "2026-12-05 16:45",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcanyu4847544.d.html",
-      "summary": "英国军情六处负责人麦特·里德表示，我们并非注定要走向战争。与俄罗斯的冲突并非“不可避免”；英国无意让俄罗斯在战略上遭受失败；其机构正在追踪人工智能带来的“潜在灾难性”新兴风险。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abay8r6w",
-      "title": "武装分子袭击巴基斯坦Barrick Mining铜金矿项目并劫持人质",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-05 14:48",
-      "datetime": "2026-12-05 14:48",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcahsr4731333.shtml",
-      "summary": "据官员称，武装分子袭击了Barrick Mining公司在巴基斯坦西南部俾路支省的一个铜金矿项目，并劫持了包括外国公民在内的多人为人质。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
       ],
       "heat": 24,
       "momentum": 18,

@@ -12042,7 +12042,9 @@ const app = createApp({
     }
     // 20261203c：制度级「临界冲击」主题（整条改写既有规则/标准，如后量子密码替代 RSA）直接取满 50，
     // 使这类全网大热事件按冲击度排序时排在一般强/中冲击事件之前；词典可扩展，后续同类主题自动生效。
-    const SHOCK_CRITICAL_RE = /抗量子|后量子|量子加密|量子密码|量子安全|格密码|post[- ]?quantum|PQC|NIST.*(密码|加密)|quantum.*(crypt|encrypt|secur)|加密体系|密码体系|RSA-?\d{3,4}|换密码|推翻.*制度|废除.*制度|修宪|军事政变/i;
+    // 20261205b：新增全球级科学突破词典（用户指示：OpenAI 攻克庞加莱猜想这类新闻必须冲击度第一），
+    //   与抓取脚本 SHOCK_CRITICAL_RE 同口径。
+    const SHOCK_CRITICAL_RE = /抗量子|后量子|量子加密|量子密码|量子安全|格密码|post[- ]?quantum|PQC|NIST.*(密码|加密)|quantum.*(crypt|encrypt|secur)|加密体系|密码体系|RSA-?\d{3,4}|换密码|推翻.*制度|废除.*制度|修宪|军事政变|猜想|证伪|数学突破|数学证明|庞加莱|哥德巴赫|黎曼猜想|诺贝尔奖|菲尔兹奖|科学突破|攻克.{0,12}(猜想|难题|世纪难题)|首次证明|核聚变|常温超导|室温超导|引力波|暗物质|外星生命|AGI|超级智能/i;
     // 制度冲击词典：强冲击（推翻/废止/替代/量子加密体系等）25 分，中冲击 12，弱冲击 6，累计封顶 50。
     const SHOCK_STRONG_RE = /推翻|颠覆|废止|废除|取缔|政变|修宪|退群|协议破裂|制度变革|标准更替|替代现有|淘汰现有|解禁|禁令|制裁|脱钩|断供|出口管制|量子|加密|密码|quantum|后量子/i;
     const SHOCK_MID_RE = /改革|重构|重写|新规|监管|立法|限制|审查|调查|起诉|下台|辞职|调整|新标准|问责/i;
@@ -13003,10 +13005,11 @@ const app = createApp({
         });
         // 今日头条前 50 热榜：榜位与热度值单独留档供冲击度计算；文本并入新闻池。
         _inflHotBoard = (Array.isArray(hotBoard && hotBoard.items) ? hotBoard.items : [])
-          .filter(h => h && h.title).slice(0, 50)
-          .map(h => ({ rank: Number(h.rank) || 0, title: String(h.title), hot: Number(h.hot) || 0, url: String(h.url || '') }));
+          .filter(h => h && h.title).slice(0, 100)
+          .map(h => ({ rank: Number(h.rank) || 0, title: String(h.title), hot: Number(h.hot) || 0, url: String(h.url || ''), src: String(h.source || '') }));
         const hotTime = String((hotBoard && hotBoard.generatedAt) || '').slice(0, 16) || new Date().toLocaleString('zh-CN', { hour12: false });
-        _inflHotBoard.forEach(h => flat.push({ text: h.title, time: hotTime, src: '今日头条热榜Top' + h.rank }));
+        // 20261205b：热榜来源名用快照里的 source 字段（百度热搜并入后不再硬编码头条）
+        _inflHotBoard.forEach(h => flat.push({ text: h.title, time: hotTime, src: String(h.src || ('今日头条热榜Top' + h.rank)) }));
         // 新增来源可能与快照重复；按「正文 + 分钟级时间」去重，保留最早报道，不改变首报口径
         const seenNews = new Set();
         const uniqFlat = [];
@@ -13050,6 +13053,11 @@ const app = createApp({
       '国际规则冲击': {
         concept: 'trade', tag: '贸易/供应链',
         bullC: ['国产替代', '内需'], bearC: ['出口链'], bullI: ['内需消费'], bearI: ['出口制造', '航运']
+      },
+      // 20261205b：全球级科学突破（如 OpenAI 攻克庞加莱猜想）——主体利好人工智能/AI算力
+      '重大科学突破': {
+        concept: 'ai', tag: '科技/科学突破',
+        bullC: ['人工智能', 'AI算力', '国产替代'], bearC: [], bullI: ['AI应用', '算力基础设施', '计算机'], bearI: []
       }
     };
     function shockTopicKey(text) {
@@ -13057,6 +13065,8 @@ const app = createApp({
       if (/抗量子|后量子|量子加密|量子密码|量子安全|格密码|post[- ]?quantum|PQC|NIST|quantum|加密体系|密码体系|RSA-?\d{3,4}|换密码/i.test(s)) return '后量子密码迁移';
       if (/修宪|军事政变|废除.*制度|推翻.*制度/.test(s)) return '制度重构';
       if (/退群|退出.*协定|协议破裂|断交|贸易战|出口管制|断供/.test(s)) return '国际规则冲击';
+      // 20261205b：全球级科学突破（庞加莱猜想等）——量子判断在前，含 AI 主体的科学新闻不会被抢走
+      if (/猜想|证伪|数学突破|数学证明|庞加莱|哥德巴赫|黎曼猜想|诺贝尔奖|菲尔兹奖|科学突破|攻克.{0,12}(猜想|难题)|首次证明|核聚变|常温超导|室温超导|引力波|暗物质|外星生命|AGI|超级智能/i.test(s)) return '重大科学突破';
       return '';
     }
     function buildShockBreakingEvents(raw) {

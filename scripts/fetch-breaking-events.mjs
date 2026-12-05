@@ -52,7 +52,7 @@ const SEED_UPCOMING = join(ROOT, 'data', 'upcoming-events.json');
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36';
 const TIMEOUT = 9000;
 const MAX_AUTO_BREAK = 18;   // 自动突发最多保留条数
-const MAX_AUTO_PEOPLE = 16;  // 自动人物最多保留条数
+const MAX_AUTO_PEOPLE = 24;  // 自动人物最多保留条数（20261205b：新增公司条目后候选变多）
 const KEEP_HOURS = 72;       // 只保留近 72 小时的真实新闻
 const MAX_AUTO_UPCOMING = 55;      // 自动未来事件最多保留条数
 const UPCOMING_WINDOW_DAYS = 210;  // 未来事件窗口（约 7 个月）
@@ -268,9 +268,90 @@ async function srcGelonghui() {
   } catch (e) { console.warn('  [格隆汇] ' + e.message); return []; }
 }
 
+// 20261205b：全球级科学/科技新闻源扩充（用户指示：OpenAI 攻克庞加莱猜想这类全球大新闻
+// 财经快讯源不报道、必须能进突发池并排第一）。
+async function fetchText(url, headers = {}) {
+  const r = await withTimeout(fetch(url, {
+    headers: Object.assign({ 'User-Agent': UA, 'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8', 'Accept-Language': 'zh-CN,zh;q=0.9,en;q=0.8' }, headers)
+  }), TIMEOUT, url);
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  return await r.text();
+}
+
+/** IT之家新闻列表：全球科技/科学突破第一落点（实测 OpenAI 攻克庞加莱猜想就在此源），hitcount 作热度 */
+async function srcITHome() {
+  try {
+    const u = 'https://api.ithome.com/json/newslist/news';
+    const j = await fetchRaw(u, { Referer: 'https://www.ithome.com/' });
+    const arr = (j && j.newslist) || [];
+    return arr.map(it => {
+      const title = cut(it.title, 90);
+      if (!title) return null;
+      return {
+        title, summary: cut(it.description || it.title, 190),
+        tsMs: parseTs(it.postdate),
+        url: it.url || 'https://www.ithome.com/',
+        source: 'IT之家',
+        hot: Number(it.hitcount || 0) || 0
+      };
+    }).filter(Boolean);
+  } catch (e) { console.warn('  [IT之家] ' + e.message); return []; }
+}
+
+/** 百度热搜：全网热点话题（heatOnly，无真实时间，只作热度信号 / 制度级升格候选） */
+async function srcBaiduHot() {
+  try {
+    const u = 'https://top.baidu.com/api/board?platform=wise&tab=realtime';
+    const j = await fetchRaw(u, { Referer: 'https://top.baidu.com/' });
+    const cards = (j && j.data && j.data.cards) || [];
+    // 结构：cards[].content[].content[]（两层嵌套，实测 51 条），字段 word/url/isTop/hotScore
+    const notes = cards.flatMap(c => (c && c.content) || [])
+      .flatMap(c => (Array.isArray(c && c.content) && c.content.length ? c.content : [c]))
+      .filter(n => n && (n.word || n.query));
+    return notes.map((n, i) => {
+      const title = cut(n.word || n.query, 90);
+      return {
+        title, summary: cut(n.word || n.query, 190),
+        tsMs: Date.now(),
+        url: n.url || 'https://top.baidu.com/board',
+        source: '百度热搜',
+        hot: Number(n.hotScore || n.hotValue || 0) || 0,
+        heatOnly: true
+      };
+    }).filter(x => x.title);
+  } catch (e) { console.warn('  [百度热搜] ' + e.message); return []; }
+}
+
+/** Google News RSS（全球新闻，GitHub Actions 服务器可直连；本机网络不通时 best-effort 跳过） */
+async function srcGoogleNews() {
+  try {
+    const u = 'https://news.google.com/rss/search?q=' + encodeURIComponent('(OpenAI OR 人工智能 OR 科学突破 OR 数学 OR 物理学) when:2d') + '&hl=zh-CN&gl=CN&ceid=CN:zh-Hans';
+    const xml = await fetchText(u);
+    const out = [];
+    const items = xml.split('<item>').slice(1);
+    for (const seg of items) {
+      const t = (seg.match(/<title>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/title>/) || [])[1] || '';
+      const d = (seg.match(/<pubDate>([\s\S]*?)<\/pubDate>/) || [])[1] || '';
+      const l = (seg.match(/<link>([\s\S]*?)<\/link>/) || [])[1] || '';
+      const title = cleanText(t);
+      if (!title) continue;
+      out.push({
+        title: cut(title, 90), summary: cut(title, 190),
+        tsMs: d ? parseTs(d) : Date.now(),
+        url: l || 'https://news.google.com/',
+        source: 'Google News', hot: 0
+      });
+      if (out.length >= 40) break;
+    }
+    return out;
+  } catch (e) { console.warn('  [Google News] ' + e.message); return []; }
+}
+
 const SOURCES = [
   ['新浪滚动', srcSinaRoll], ['财联社', srcCls], ['华尔街见闻', srcWscn],
-  ['新浪7×24', srcSina7x24], ['今日头条热榜', srcToutiao], ['格隆汇', srcGelonghui]
+  ['新浪7×24', srcSina7x24], ['今日头条热榜', srcToutiao], ['格隆汇', srcGelonghui],
+  // 20261205b：全球实时新闻源（科技/科学第一落点 + 全网热搜 + 全球新闻）
+  ['IT之家', srcITHome], ['百度热搜', srcBaiduHot], ['Google News', srcGoogleNews]
 ];
 
 /* ---------------- 未来事件专用：结构化财经日历（20261109e） ----------------
@@ -307,6 +388,8 @@ async function srcNbdCalendar() {
 const BREAK_RULES = [
   // 20261203c：制度级科技冲击（后量子密码迁移 / AI 破解加密体系）——用户明确要求必须能进突发池
   { re: /(抗量子|后量子|量子加密|量子密码|量子安全|量子攻击算法|格密码|后量子密码学|post[- ]?quantum|PQC|NIST.*(密码|加密)|quantum.*(crypt|encrypt|secur)|加密体系|密码体系|RSA-?\d{3,4}|换密码)/i, w: 12 },
+  // 20261205b：全球级科学突破（用户指示：OpenAI 攻克庞加莱猜想这类全球大新闻必须进突发池并排第一）
+  { re: /(猜想|证伪|数学突破|数学证明|定理|庞加莱|哥德巴赫|黎曼猜想|诺贝尔奖|菲尔兹奖|科学突破|重大发现|攻克.{0,12}(猜想|难题|世纪难题)|首次证明|核聚变|常温超导|室温超导|引力波|暗物质|外星生命|地外文明|AGI|超级智能)/i, w: 12 },
   { re: /(爆炸|袭击|遇袭|空袭|爆炸案|恐怖袭击)/, w: 5 },
   { re: /(丑闻|婚外情|私情|性侵|被捕|逮捕|起诉|定罪|辞职|下台|弹劾)/, w: 4 },
   { re: /(突发|紧急|刚刚|骤然|意外|紧急召开)/, w: 3 },
@@ -325,7 +408,7 @@ const BREAK_RULES = [
  * 临界 = 整条改写既有规则/标准（如后量子密码替代 RSA），取满 50；
  * 强 / 中 / 弱分别 25 / 12 / 6，累计封顶 50。以后新增其它制度级主题，
  * 只需在 SHOCK_CRITICAL_RE 里加信号词，即可自动进突发池并排到前面。 */
-const SHOCK_CRITICAL_RE = /(抗量子|后量子|量子加密|量子密码|量子安全|格密码|post[- ]?quantum|PQC|NIST.*(密码|加密)|quantum.*(crypt|encrypt|secur)|加密体系|密码体系|RSA-?\d{3,4}|换密码|推翻.*制度|废除.*制度|修宪|军事政变)/i;
+const SHOCK_CRITICAL_RE = /(抗量子|后量子|量子加密|量子密码|量子安全|格密码|post[- ]?quantum|PQC|NIST.*(密码|加密)|quantum.*(crypt|encrypt|secur)|加密体系|密码体系|RSA-?\d{3,4}|换密码|推翻.*制度|废除.*制度|修宪|军事政变|猜想|证伪|数学突破|数学证明|庞加莱|哥德巴赫|黎曼猜想|诺贝尔奖|菲尔兹奖|科学突破|攻克.{0,12}(猜想|难题|世纪难题)|首次证明|核聚变|常温超导|室温超导|引力波|暗物质|外星生命|AGI|超级智能)/i;
 const SHOCK_STRONG_RE = /(推翻|颠覆|废止|废除|取缔|政变|修宪|退群|协议破裂|制度变革|标准更替|替代现有|淘汰现有|解禁|禁令|制裁|脱钩|断供|出口管制|量子|加密|密码|quantum|后量子)/i;
 const SHOCK_MID_RE = /(改革|重构|重写|新规|监管|立法|限制|审查|调查|起诉|下台|辞职|调整|新标准|问责)/i;
 const SHOCK_WEAK_RE = /(变化|变动|升级|表态|警告|争议|博弈)/i;
@@ -342,28 +425,95 @@ function shockWeight(text) {
 /** 明显不是「突发新闻」的科普 / 盘点 / 常识 / 观点类 */
 const NOISE_RE = /(注意事项|指南|科普|盘点|如何|怎么办|复盘|回顾|周报|日报|早报|晚报|汇总|一览|须知|攻略|小贴士|有哪些|是什么|为何|为什么|解读|点评|观察|深度|专题)/;
 
-/** 世界名人（含常见别名 / 关联实体），每人最多保留 2 条，保证多样性 */
+/* 20261205b：热榜重大事件升格候选（修订 20261203c「热榜绝不进候选」规则——用户指示：
+ * OpenAI 攻克庞加莱猜想这类全球大新闻在财经快讯源不报道、只出现在热榜话题里，
+ * 若热榜永远不进候选则永远漏收）。升格条件（防科普刷屏）：
+ *   ① 命中全球级/制度级信号词（科学突破 + 制度冲击）；② 非 NOISE_RE 科普盘点；
+ *   ③ 标题 ≥ 12 字；④ 每个热榜源最多升格 2 条。其余热榜条目仍只作热度信号。 */
+const HOTBOARD_CRITICAL_RE = /(猜想|证伪|数学突破|数学证明|庞加莱|哥德巴赫|黎曼|诺贝尔奖|菲尔兹|科学突破|重大发现|攻克|首次证明|核聚变|常温超导|室温超导|引力波|暗物质|外星生命|地外文明|AGI|超级智能|抗量子|后量子|量子加密|加密体系|密码体系|PQC|修宪|军事政变|宣战|停战|核试验|紧急状态)/i;
+function hotboardPromote(hbItems, now) {
+  const out = [];
+  const perSrc = new Map();
+  for (const it of hbItems) {
+    const text = String(it.title || '');
+    if (text.length < 12) continue;
+    if (NOISE_RE.test(text)) continue;
+    if (!HOTBOARD_CRITICAL_RE.test(text) && !SHOCK_CRITICAL_RE.test(text)) continue;
+    const src = String(it.source || '热榜快讯');
+    const n = perSrc.get(src) || 0;
+    if (n >= 2) continue;   // 每源最多 2 条
+    perSrc.set(src, n + 1);
+    out.push({
+      title: text,
+      summary: text,
+      tsMs: now,
+      url: it.url || '',
+      source: src,
+      hot: Number(it.hot) || 0,
+      _promoted: true
+    });
+    if (out.length >= 4) break;
+  }
+  return out;
+}
+
+/** 世界名人（含常见别名 / 关联实体），每人最多保留 2 条，保证多样性。
+ * 20261205b（用户指示）：人物页新增「目前世界最火的科技公司 + 世界前100级公司」的
+ * 宣布/发言新闻追踪 —— 公司条目置顶在个人之前（含 OpenAI 的新闻优先归公司主体，
+ * 而不是被「奥尔特曼」条目抢先）。 */
 const PEOPLE = [
-  { name: '马斯克', re: /(马斯克|Musk|特斯拉|xAI|SpaceX|星链)/i },
+  // —— 世界最火科技公司（20261205b）——
+  { name: 'OpenAI', re: /OpenAI|奥尔特曼|ChatGPT|Sora/i },
+  { name: 'Anthropic', re: /Anthropic|Claude|阿莫迪/i },
+  { name: '谷歌', re: /谷歌|Google|皮查伊|Gemini|DeepMind|哈萨比斯/i },
+  { name: '微软', re: /微软|Microsoft|纳德拉/i },
+  { name: '英伟达', re: /英伟达|NVIDIA|黄仁勋/i },
+  { name: 'Meta', re: /Meta|扎克伯格|Facebook/i },
+  { name: '苹果', re: /苹果|Apple|库克/i },
+  { name: '特斯拉', re: /特斯拉|Tesla/i },
+  { name: 'SpaceX', re: /SpaceX|星舰|星链/i },
+  { name: 'xAI', re: /xAI|Grok/i },
+  { name: '亚马逊', re: /亚马逊|Amazon/i },
+  { name: '台积电', re: /台积电|TSMC/i },
+  { name: '三星', re: /三星|Samsung/i },
+  { name: '博通', re: /博通|Broadcom/i },
+  { name: '甲骨文', re: /甲骨文|Oracle/i },
+  { name: '英特尔', re: /英特尔|Intel/i },
+  { name: 'AMD', re: /\bAMD\b|苏姿丰/i },
+  { name: 'Adobe', re: /Adobe/i },
+  { name: '华为', re: /华为|任正非|昇腾/i },
+  { name: '字节跳动', re: /字节跳动|抖音集团|TikTok|张一鸣/i },
+  { name: '腾讯', re: /腾讯|马化腾/i },
+  { name: '阿里巴巴', re: /阿里巴巴|阿里集团|马云/i },
+  { name: '小米', re: /小米|雷军/i },
+  { name: '比亚迪', re: /比亚迪|王传福/i },
+  { name: '宁德时代', re: /宁德时代/i },
+  { name: '京东', re: /京东/i },
+  { name: '拼多多', re: /拼多多|Temu/i },
+  { name: '美团', re: /美团/i },
+  { name: 'Netflix', re: /Netflix|网飞/i },
+  { name: '迪士尼', re: /迪士尼|Disney/i },
+  { name: '伯克希尔', re: /伯克希尔|巴菲特|Buffett/i },
+  { name: '软银', re: /软银|孙正义/i },
+  { name: '辉瑞', re: /辉瑞|Pfizer/i },
+  { name: '强生', re: /强生|Johnson/i },
+  // —— 世界名人（原有，20261205b 前已含的条目顺延在公司之后）——
+  { name: '马斯克', re: /(马斯克|Musk)/i },
   { name: '黄仁勋', re: /(黄仁勋|Jensen Huang|英伟达CEO)/i },
   { name: '特朗普', re: /(特朗普|Trump)/i },
   { name: '拜登', re: /(拜登|Biden)/i },
   { name: '普京', re: /(普京|Putin)/i },
   { name: '巴菲特', re: /(巴菲特|Buffett)/i },
-  { name: '奥尔特曼', re: /(奥尔特曼|Altman|OpenAI)/i },
+  { name: '奥尔特曼', re: /(奥尔特曼|Altman)/i },
   { name: '扎克伯格', re: /(扎克伯格|Zuckerberg)/i },
   { name: '库克', re: /(库克|Tim Cook)/i },
   { name: '贝佐斯', re: /(贝佐斯|Bezos)/i },
-  { name: '孙正义', re: /(孙正义|软银)/ },
   { name: '索罗斯', re: /(索罗斯|Soros)/i },
   { name: '达利欧', re: /(达利欧|Dalio|桥水)/i },
-  { name: '马云', re: /(马云|阿里巴巴创始人)/ },
   { name: '马化腾', re: /(马化腾)/ },
   { name: '雷军', re: /(雷军)/ },
   { name: '任正非', re: /(任正非)/ },
-  { name: '王传福', re: /(王传福)/ },
   { name: '余承东', re: /(余承东)/ },
-  { name: '张一鸣', re: /(张一鸣)/ },
   { name: '李彦宏', re: /(李彦宏)/ },
   { name: '鲍威尔', re: /(鲍威尔|Powell)/i },
   { name: '耶伦', re: /(耶伦|Yellen)/i },
@@ -373,7 +523,6 @@ const PEOPLE = [
   { name: '内塔尼亚胡', re: /(内塔尼亚胡|Netanyahu)/i },
   { name: '泽连斯基', re: /(泽连斯基|Zelensky)/i },
   { name: '莫迪', re: /(莫迪|Modi)/i },
-  { name: '苏姿丰', re: /(苏姿丰|Lisa Su)/i },
   { name: '纳德拉', re: /(纳德拉|Nadella)/i },
   { name: '皮查伊', re: /(皮查伊|Pichai)/i },
   { name: '戴蒙', re: /(戴蒙|Jamie Dimon)/i },
@@ -413,7 +562,9 @@ const SUBJECT_RULES = [
   { re: /(数据要素|数据确权|数据交易)/, c: ['数据要素'], ind: ['计算机'] },
   { re: /(半导体|芯片|晶圆|光刻|集成电路)/, c: ['半导体'], ind: ['电子'] },
   { re: /(大模型|OpenAI|Anthropic|ChatGPT|Claude|Gemini|DeepSeek|\bAI\b)/i, c: ['人工智能'], ind: ['计算机'] },
-  { re: /(算力|数据中心|IDC|智算)/i, c: ['算力'], ind: ['计算机', '通信'] }
+  { re: /(算力|数据中心|IDC|智算)/i, c: ['算力'], ind: ['计算机', '通信'] },
+  // 20261205b：重大科学突破主体 → 利好人工智能/AI算力（OpenAI/DeepMind 等攻克猜想类新闻）
+  { re: /(庞加莱|哥德巴赫|黎曼猜想|数学突破|数学证明|诺贝尔奖|菲尔兹奖|科学突破|首次证明|核聚变|常温超导|室温超导|引力波|暗物质)/, c: ['人工智能', 'AI算力'], ind: ['计算机', 'AI应用'] }
 ];
 // 主体被明确打压的信号：主体概念改判利空（只在该主体词附近 ±24 字内生效，避免整条新闻被一个负面词带偏）
 const SUBJECT_BEAR_RE = /(出口管制|禁止出口|禁令|制裁|限制出口|下架|处罚|罚款|立案|调查|停产|裁员|退市|暴跌|大跌|亏损|暂停|末日|崩盘|归零|恐慌|抛售|被破解|被攻破|遭破解|失守|跌破|跌向|下探|下跌|下行|跳水|重挫|下挫|走低|腰斩|承压|破位|抛压)/;
@@ -457,6 +608,13 @@ const TOPICS = [
     concept: { world: 'quantum', us: 'quantum', cn: 'quantum' }, tag: '科技/量子',
     bull: ['量子科技', '网络安全', '国产替代'], bear: ['传统加密体系'],
     bullInd: ['电子', '计算机', '通信'], bearInd: ['传统IT服务'], stocks: ['国盾量子', '光迅科技', '科大国创'] },
+  // 20261205b：全球级科学突破（猜想/证明/诺贝尔等）。注意含 AI 主体的科学新闻
+  //   例「OpenAI 攻克庞加莱猜想」——同时命中 science 与 ai，science 排在前面，
+  //   主体利好（人工智能/AI算力）由 SUBJECT_RULES 的大模型规则补充。
+  { key: 'science', re: /(庞加莱|哥德巴赫|黎曼猜想|猜想|证伪|数学突破|数学证明|定理|诺贝尔奖|菲尔兹奖|科学突破|重大发现|首次证明|核聚变|常温超导|室温超导|引力波|暗物质|外星生命|地外文明|超级智能)/,
+    concept: { world: 'ai', us: 'aiCapex', cn: 'llm' }, tag: '科技/科学突破',
+    bull: ['人工智能', 'AI算力', '国产替代'], bear: [],
+    bullInd: ['AI应用', '算力基础设施', '计算机'], bearInd: [], stocks: ['AI应用', '算力'] },
   { key: 'ai', re: /(AI|人工智能|英伟达|NVIDIA|算力|大模型|GPU|OpenAI|Anthropic|ChatGPT|数据中心|芯片|半导体|台积电|AMD|昇腾|光刻)/i,
     concept: { world: 'ai', us: 'aiCapex', cn: 'llm' }, tag: '科技/AI',
     bull: ['AI算力', '半导体', '国产替代'], bear: ['传统软件'],
@@ -784,10 +942,16 @@ export async function main() {
     seen.add(key);
     return true;
   });
-  // 热榜只有话题无真实时间，只作热度信号，绝不进入候选
+  // 热榜只有话题无真实时间，默认只作热度信号。20261205b 修订（用户指示：OpenAI 攻克
+  // 庞加莱猜想只出现在热榜话题里、财经快讯不报道，导致全球级新闻漏收）：
+  // 命中全球级/制度级词典的热榜话题升格为突发候选（每源限 2 条 + 科普过滤）。
+  const hotRaw = items.filter(it => it.heatOnly);
+  const promoted = hotboardPromote(hotRaw, Date.now());
   const newsItems = items.filter(it => !it.heatOnly);
-  const hotTitles = items.filter(it => it.heatOnly).map(it => it.title);
-  console.log(`合计 ${all.length} 条 → 去重/时效过滤后 ${items.length} 条（真实新闻 ${newsItems.length} + 热榜信号 ${hotTitles.length}），可用源 ${okSources}/${SOURCES.length}`);
+  const hotTitles = hotRaw.map(it => it.title);
+  const breakPool = promoted.length ? [...newsItems, ...promoted] : newsItems;
+  if (promoted.length) console.log(`  热榜重大事件升格 ${promoted.length} 条：${promoted.map(p => p.title.slice(0, 18)).join(' / ')}`);
+  console.log(`合计 ${all.length} 条 → 去重/时效过滤后 ${items.length} 条（真实新闻 ${newsItems.length} + 热榜信号 ${hotTitles.length} + 升格 ${promoted.length}），可用源 ${okSources}/${SOURCES.length}`);
 
   // 20261109e：未来事件不依赖「突发新闻是否充足」。即便 6 路新闻源全挂，
   // 只要财经日历或精选底库可用，也照常生成 upcoming-events.json，保证今日/未来事件不消失。
@@ -826,7 +990,7 @@ export async function main() {
   const signals = { byKw, recentByKw, hotTitles, personOf };
 
   // 候选筛选：突发要求高权重信号且非科普盘点；人物要求「发言 / 表态 / 主角」
-  const breakCand = newsItems.filter(it => {
+  const breakCand = breakPool.filter(it => {
     if (NOISE_RE.test(it.title)) return false;
     let w = 0;
     for (const r of BREAK_RULES) if (r.re.test(it.title + ' ' + it.summary)) w += r.w;
@@ -890,18 +1054,30 @@ export async function main() {
   // 20261203c：今日头条前 50 热榜落盘（榜位 + HotValue 保留），前端 inflEnsureNews 读取后
   // 并入全球新闻池，参与冲击度「新闻铺天盖地 / 社会反应」计算。热榜无真实发生时间，
   // 只记快照生成时间，不参与「全网首报」锚定（前端按最早时间取，天然不会抢锚）。
-  const hotBoard = items.filter(it => it.heatOnly).slice(0, 50).map((it, i) => ({
+  // 20261205b：百度热搜同口径并入（items 带 source 字段区分来源）。
+  const hotBoard = [...hotRaw].slice(0, 50).map((it, i) => ({
     rank: i + 1,
     title: String(it.title || ''),
     hot: Number(it.hot) || 0,
     url: String(it.url || ''),
+    source: String(it.source || '今日头条热榜'),
     time: fmtBJ(it.tsMs)
   }));
-  if (hotBoard.length) {
+  const hotBaidu = [...hotRaw].filter(it => it.source === '百度热搜').slice(0, 50)
+    .map((it, i) => ({
+      rank: 50 + i + 1,
+      title: String(it.title || ''),
+      hot: Number(it.hot) || 0,
+      url: String(it.url || ''),
+      source: '百度热搜',
+      time: fmtBJ(it.tsMs)
+    }));
+  const hotAll = [...hotBoard, ...hotBaidu];
+  if (hotAll.length) {
     writeFileSync(OUT_HOTBOARD, JSON.stringify({
-      generatedAt, source: '今日头条热榜', count: hotBoard.length, items: hotBoard
+      generatedAt, source: '今日头条热榜+百度热搜', count: hotAll.length, items: hotAll
     }, null, 2) + '\n', 'utf8');
-    console.log(`✓ data/hot-topics/toutiao-hotboard.json：前 ${hotBoard.length} 条热榜计入新闻池`);
+    console.log(`✓ data/hot-topics/toutiao-hotboard.json：前 ${hotAll.length} 条热榜计入新闻池（头条 ${hotBoard.length} + 百度 ${hotBaidu.length}）`);
   }
   console.log('完成，数据时间 ' + generatedAt + '（北京时间）');
 }
