@@ -1,56 +1,170 @@
 {
-  "generatedAt": "2026-12-05 08:49",
+  "generatedAt": "2026-12-05 18:29",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 3,
-  "autoCount": 5,
+  "sourceCount": 4,
+  "autoCount": 15,
   "events": [
     {
-      "id": "ap1uyoc7l",
-      "title": "特朗普证实一架F-16战机在霍尔木兹海峡地区坠毁",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-05 08:03",
-      "datetime": "2026-12-05 08:03",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2553733",
-      "summary": "财联社12月5日电，美国总统特朗普当地时间12月4日接受采访时证实，美军一架F-16战机在霍尔木兹海峡地区坠毁，飞行员获救且“状态很好”，战机坠毁原因暂不清楚。稍早前，据《华尔街日报》援引知情人士报道，美军一架F-16战机在霍尔木兹海峡附近坠毁，飞行员被一艘美国无人艇救起。有知情人士称，该飞行员当时正在这一水域附近“执行任务”。目前，美方仍在调查坠机原因。",
+      "id": "apqigpsf",
+      "title": "盘前：OpenAI营收未达目标 纳指期货跌1.61%",
+      "tag": "人物/奥尔特曼",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-04 21:20",
+      "datetime": "2026-12-04 21:20",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayurs2107134.shtml",
+      "summary": "周五股市下跌，因有报道称OpenAI未能达到营收目标，令人工智能投资热潮再遭打击，与此同时，加密货币市场持续遭遇抛售，进一步加剧了市场的避险情绪。",
       "relatedStocks": [
-        "美股科技",
-        "黄金"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "军工",
-        "黄金",
-        "防御板块"
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "高估值成长股"
+        "数字货币",
+        "传统软件"
       ],
       "bullIndustries": [
-        "国防军工",
-        "银行",
-        "黄金"
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "高杠杆地产"
+        "传统IT服务"
       ],
-      "heat": 38,
-      "momentum": 36,
+      "heat": 65,
+      "momentum": 18,
+      "shockHint": 25,
+      "_auto": true
+    },
+    {
+      "id": "ap1kpqghz",
+      "title": "12月5日外盘头条：英伟达官宣推迟提交10-Q文件 Anthropic和OpenAI料将面临欧盟正式调查 比特币跌破5万美元",
+      "tag": "人物/奥尔特曼",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-05 06:11",
+      "datetime": "2026-12-05 06:11",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmnz4916333.shtml",
+      "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、万斯会见卡塔尔和阿联酋官员，协调对伊朗沟通事宜 2、美联储降息或有助于抑制通胀...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "数字货币",
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 87,
+      "momentum": 18,
       "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "ap12jg5rn",
-      "title": "特朗普称手握否决权，民主党立法仍需与其协商",
-      "tag": "人物/特朗普",
+      "id": "apt3v8sz",
+      "title": "美国政府在黄仁勋辞职后撤销了其安全许可",
+      "tag": "人物/黄仁勋",
       "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-05 08:01",
-      "datetime": "2026-12-05 08:01",
+      "concept": "aiCapex",
+      "time": "2026-12-05 02:08",
+      "datetime": "2026-12-05 02:08",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffc4942989.shtml",
+      "summary": "一位匿名的美国能源部官员称，黄仁勋从英伟达辞职后就被撤销了安全许可。 这位官员表示，根据标准程序，一个人不再任职于当初为其申请安全许可的公司后该许可便会被终止。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ap16tz5sb",
+      "title": "马斯克旗下美国太空探索技术公司（SpaceX），计划引导约1000颗“星链”互联网卫星脱离原有轨道，这些卫星按计划将在重返大气层时完全烧毁。据悉，此举将在近地轨道上为新款卫星腾出…",
+      "tag": "人物/马斯克",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-05 17:31",
+      "datetime": "2026-12-05 17:31",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazrvm5192989.d.html",
-      "summary": "【特朗普称手握否决权，民主党立法仍需与其协商】特朗普：“我拥有否决权。”特朗普表示，民主党想要法案获得通过，仍然必须和他谈判。特朗普称，已有11位知名民主党人士致电他，表达合作意愿，其中包括参议员、众议员以及州长。",
+      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcanzh4934386.d.html",
+      "summary": "马斯克旗下美国太空探索技术公司（SpaceX），计划引导约1000颗“星链”互联网卫星脱离原有轨道，这些卫星按计划将在重返大气层时完全烧毁。据悉，此举将在近地轨道上为新款卫星腾出位置。“星链”目前在轨卫星约1.1万颗，此次计划报废的卫星数量约占9%。 SpaceX旗下卫星通信系统“星链”日前在社交媒体平台发文称，“星链”团队提高了自身安全标准，要求每颗在役卫星必须与地面站始终…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "卫星互联网",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "通信",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 33,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1a4unx0",
+      "title": "乌克兰总统泽连斯基：遗憾的是，弹道导弹依然难以应对。我们需要为“爱国者”防空系统提供更多的拦截弹，以保护民众免受这种弹道导弹威胁。我们的合作伙伴继续提供援助至关重要。基辅和卡尼夫…",
+      "tag": "人物/泽连斯基",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-05 17:22",
+      "datetime": "2026-12-05 17:22",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcanzh4930188.d.html",
+      "summary": "乌克兰总统泽连斯基：遗憾的是，弹道导弹依然难以应对。我们需要为“爱国者”防空系统提供更多的拦截弹，以保护民众免受这种弹道导弹威胁。我们的合作伙伴继续提供援助至关重要。基辅和卡尼夫在昨晚及整个上午都遭到了袭击。不幸的是，此次袭击造成了四人死亡。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -63,6 +177,7 @@
         "风险资产"
       ],
       "bullIndustries": [
+        "国防军工",
         "军工",
         "黄金"
       ],
@@ -70,22 +185,92 @@
         "航空",
         "旅游"
       ],
-      "heat": 24,
+      "heat": 33,
       "momentum": 26,
-      "shockHint": 12,
+      "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "apg0vb90",
-      "title": "库克、苏姿丰、陈福阳亮相台积电新厂动土典礼",
-      "tag": "人物/库克",
+      "id": "ap3ryg6d",
+      "title": "乌克兰总统泽连斯基：昨晚，俄罗斯对乌克兰境内的多个目标发动了大规模袭击。俄方动用了123架攻击型无人机、25枚巡航导弹以及弹道导弹。乌方成功拦截了所有的巡航导弹和绝大多数无人机。",
+      "tag": "人物/泽连斯基",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-05 17:22",
+      "datetime": "2026-12-05 17:22",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcanzh4930055.d.html",
+      "summary": "乌克兰总统泽连斯基：昨晚，俄罗斯对乌克兰境内的多个目标发动了大规模袭击。俄方动用了123架攻击型无人机、25枚巡航导弹以及弹道导弹。乌方成功拦截了所有的巡航导弹和绝大多数无人机。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 33,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap12gciys",
+      "title": "拉加德将出任世界经济论坛董事会主席",
+      "tag": "人物/拉加德",
+      "region": "中国",
+      "concept": "bank",
+      "time": "2026-12-05 10:01",
+      "datetime": "2026-12-05 10:01",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/world/gjcj/2026-12-05/doc-inkazwcm1774185.shtml",
+      "summary": "瑞士日内瓦当地时间12月4日，世界经济论坛董事会经全体一致表决，拟聘任现任欧洲央行行长克里斯蒂娜・拉加德（Christine Lagarde）担任论坛主席...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 38,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1rcaec0",
+      "title": "英伟达：黄仁勋不出席台积电美国工厂动工仪式 其他高层将出席",
+      "tag": "人物/黄仁勋",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-05 08:37",
-      "datetime": "2026-12-05 08:37",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazrux4884996.d.html",
-      "summary": "【库克、苏姿丰、陈福阳亮相台积电新厂动土典礼】台积电举行美国亚利桑纳州Fab21 P5新厂动土典礼，苹果董事会执行董事长库克、AMD CEO苏姿丰、博通执行长陈福阳及高通执行长Cristiano Amon上台致词祝贺时，希望台积电能提供更多产能。台积电于美国时间4日举行Fab21 P5新厂区动土典礼，库克上台致词祝贺时表示，我们很自豪能成为这座晶圆厂的第一个客户，也是最大的客…",
+      "time": "2026-12-05 01:05",
+      "datetime": "2026-12-05 01:05",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkayyxq2082537.shtml",
+      "summary": "英伟达在通过电子邮件发送的声明中表示，公司高层将代表英伟达出席周五在亚利桑那州举行的台积电芯片制造厂动工仪式。 首席执行官黄仁勋本周在华盛顿“与国会进行了广泛接触...",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -108,28 +293,97 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
-      "momentum": 36,
+      "heat": 29,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "apma7657",
-      "title": "Anthropic：已就前沿模型发展节奏问题与OpenAI进行了交流",
-      "tag": "人物/奥尔特曼",
+      "id": "ap1flibt7",
+      "title": "巴菲特净资产达1570亿美元 —— 他的巨额财富如今流向何方",
+      "tag": "人物/巴菲特",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-04 20:44",
+      "datetime": "2026-12-04 20:44",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayqis5480809.shtml",
+      "summary": "沃伦・巴菲特历经七十载积累，坐拥约 1570 亿美元财富，但这笔财富几乎不会留给自家后代。 据雅虎财经测算，他的财富几乎全部是伯克希尔‑哈撒韦公司股票...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1m0e1cb",
+      "title": "特斯拉股东大会：尚未达成与SpaceX的合并交易",
+      "tag": "人物/马斯克",
       "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-05 03:30",
-      "datetime": "2026-12-05 03:30",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2553693",
-      "summary": "Anthropic表示，已就前沿模型发展节奏问题与OpenAI进行了交流。",
+      "concept": "green",
+      "time": "2026-12-04 18:17",
+      "datetime": "2026-12-04 18:17",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayizp5197207.shtml",
+      "summary": "三项提案全部获得通过 在周四特斯拉年度股东大会上，这家电动汽车厂商基本没有就其与 SpaceX 潜在合并事宜展开讨论。 特斯拉董事会主席罗宾・登霍尔姆表示...",
+      "relatedStocks": [
+        "特斯拉",
+        "比亚迪"
+      ],
+      "bullConcepts": [
+        "智能驾驶",
+        "动力电池"
+      ],
+      "bearConcepts": [
+        "传统车企"
+      ],
+      "bullIndustries": [
+        "智能驾驶",
+        "锂电池"
+      ],
+      "bearIndustries": [
+        "传统汽车制造"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apoof7nc",
+      "title": "比尔·盖茨警示：AI 将让网络攻击常态化，未来数年或每周登上新闻头条",
+      "tag": "人物/盖茨",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-04 17:04",
+      "datetime": "2026-12-04 17:04",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayizp2495877.shtml",
+      "summary": "微软联合创始人比尔・盖茨周四在旧金山举办的一场AI峰会表示，随着人工智能技术快速发展，重大网络安全事件将愈发频繁，未来几年可能每周都会登上新闻头条。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
+        "网络安全",
         "人工智能",
         "AI算力",
         "半导体",
@@ -147,45 +401,140 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 29,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "apauwjs",
-      "title": "黄仁勋下周四出席美国众议院情报委员会闭门听证会",
-      "tag": "人物/黄仁勋",
+      "id": "ap1volgwa",
+      "title": "住不住特朗普自家的酒店？一场G20峰会引出的外交难题",
+      "tag": "人物/特朗普",
       "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-05 06:58",
-      "datetime": "2026-12-05 06:58",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2553725",
-      "summary": "【黄仁勋下周四出席美国众议院情报委员会闭门听证会】财联社12月5日电，英伟达CEO黄仁勋将于12月10日出席美国众议院情报委员会闭门听证会。",
+      "concept": "defense",
+      "time": "2026-12-05 02:15",
+      "datetime": "2026-12-05 02:15",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8450916.shtml",
+      "summary": "法国总统埃马纽埃尔·马克龙刻意选择不住在那里。阿根廷总统哈维尔·米莱则欣然入住。本月二十国集团（G20）峰会期间，各国领导人是否接受唐纳德·特朗普在迈阿密高尔夫度假村...",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "传统软件"
+        "风险资产"
       ],
       "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "航空",
+        "旅游"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1dm22e2",
+      "title": "巴菲特曾挡住激进投资者，如今伯克希尔董事会严阵以待，迎接新威胁",
+      "tag": "人物/巴菲特",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-04 18:06",
+      "datetime": "2026-12-04 18:06",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayize9784550.shtml",
+      "summary": "首席执行官格雷格・阿贝尔将要面对一批投资者：他们不再包容伯克希尔的独特模式，一旦股票跑输大盘，也更愿意直接表达不满",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap69l5yk",
+      "title": "特朗普任命驻联合国大使沃尔兹为白宫新闻秘书 将于下月履新",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-05 13:22",
+      "datetime": "2026-12-05 13:22",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaaky5013626.shtml",
+      "summary": "美国总统唐纳德·特朗普任命其驻联合国大使迈克·沃尔兹为新的白宫新闻秘书，在其所属共和党中期选举惨败后，填补了政府中最受关注的职位之一。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 46,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apeo0rv9",
+      "title": "内塔尼亚胡再次呼吁组建联合政府",
+      "tag": "人物/内塔尼亚胡",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-05 06:22",
+      "datetime": "2026-12-05 06:22",
+      "source": "环球网",
+      "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkazmpe8406394.shtml",
+      "summary": "本文转自【新华网】；新华社耶路撒冷12月4日电（记者庞昕熠 王卓伦）以色列看守政府总理、利库德集团领导人内塔尼亚胡4日发表视频声明...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
