@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": 1796477184089,
+  "updatedAt": 1796477186308,
   "accounts": {
     "181": {
       "hash": "pbkdf2$150000$KjYyYMWup5jVGwvFBcCcOQ==$3U/UO6mfq2XHtEoimjRCc/0rz4seqfPAhnrte+JrXlw=",
@@ -568,12 +568,12 @@
       "updatedAt": 1796477184089
     },
     "member3": {
-      "hash": "pbkdf2$150000$Nn67sqFC2ky7IEiq8051Aw==$z4qxqQosZLvTWxMACxgKluST/bKw7GqySFgb71dQqzs=",
+      "hash": "pbkdf2$150000$21Q7e19galH0WdZhuzAf/g==$wMSBoc6vl3aJ7PdhNkLiEhytVAkNWmgqdEni6c/B4do=",
       "pwSeal": "IC1CP6Llhbrm",
       "role": "user",
       "status": "active",
       "disabled": false,
-      "trialUntil": 1796563513883,
+      "trialUntil": 1796563583650,
       "trialDays": 1,
       "quotaMonths": 0,
       "disableDate": "",
@@ -585,7 +585,7 @@
       "paidClaimIds": [],
       "placeholder": false,
       "createdAt": 1796477049911,
-      "updatedAt": 1796477117297
+      "updatedAt": 1796477186308
     }
   }
 }
