@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-05 20:00",
+  "generatedAt": "2026-12-06 04:16",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 6,
-  "autoCount": 18,
+  "sourceCount": 5,
+  "autoCount": 12,
   "events": [
     {
-      "id": "abhn1p3k",
-      "title": "OpenAI与Anthropic的内部研究结果触发美国国家安全局密码学安全警报",
+      "id": "ab81bfg2",
+      "title": "AI模型加速破解加密技术！Anthropic与OpenAI将后量子密码迁移提前至2027年上半年 - Sohu",
       "tag": "科技/量子",
-      "region": "美国",
+      "region": "全球",
       "concept": "quantum",
-      "time": "2026-12-04 18:27",
-      "datetime": "2026-12-04 18:27",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayizs8758065.shtml",
-      "summary": "据报道，促使美国国家安全局敦促立即切换至后量子加密更新方案的 AI 相关发现，与 Anthropic 本周一对外公布的研究并非同一套成果。",
+      "time": "2026-12-06 03:11",
+      "datetime": "2026-12-06 03:11",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUW5UNFZ4TXlZVGQ4amtsUWFyZWtKaktrLTBmTC0wdUtjVmZvNkNiTDJnUG5WczNldlVQZ1RYekZfRFB0dl85OHNBQ3BjYVdLWEtrZ1dKVFBsWlJFdWVDanZDbHgzYTAzUzRnREhDeXozWk1sVk1mTVVyTHpreFB3ZTlOdkJKc0Fk?oc=5",
+      "summary": "AI模型加速破解加密技术！Anthropic与OpenAI将后量子密码迁移提前至2027年上半年 - Sohu",
       "relatedStocks": [
         "国盾量子",
         "光迅科技",
@@ -37,22 +37,22 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 83,
-      "momentum": 18,
+      "heat": 65,
+      "momentum": 26,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "abl4k9r2",
-      "title": "OpenAI 声称攻克四维光滑庞加莱猜想，六篇论文 465 页数学证明仍待独立验证",
+      "id": "ab94fkcz",
+      "title": "OpenAI 声称攻克四维光滑庞加莱猜想，六篇论文 465 页数学证明仍待独立验证 - 同花顺财经",
       "tag": "科技/科学突破",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-05 17:41",
-      "datetime": "2026-12-05 17:41",
-      "source": "IT之家",
-      "url": "/1/037/501.htm",
-      "summary": "OpenAI 发布 6 篇共 465 页预印本论文，声称利用霍瓦诺夫同调构造出奇异四维球面，证伪四维光滑庞加莱猜想，并附核心命题的 Lean 形式化证明。目前成果尚未经数学界独立验证。#OpenAI#",
+      "time": "2026-12-05 18:09",
+      "datetime": "2026-12-05 18:09",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCa082NE8xc3VaNk9qTi1WWEJYbGhoRjVYcGt6Qzl5NlJJWFVKbHRMbUY3NGZNRzJVcjRzaF9BTWJtNnJwZXdsNHRJSGdsX0VhUWd0Uko3ajc4VGxXYVI2ag?oc=5",
+      "summary": "OpenAI 声称攻克四维光滑庞加莱猜想，六篇论文 465 页数学证明仍待独立验证 - 同花顺财经",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -69,216 +69,62 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 69,
+      "heat": 56,
       "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "abc2iad2",
-      "title": "加密企业应对量子安全风险 Coinbase启动“红色警报”应急机制",
-      "tag": "科技/量子",
-      "region": "美国",
-      "concept": "quantum",
-      "time": "2026-12-05 12:38",
-      "datetime": "2026-12-05 12:38",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaakw8216182.shtml",
-      "summary": "随着人工智能与量子计算技术进步，市场对现有加密体系安全性的担忧升温，加密企业纷纷加紧应对。美国最大加密货币交易所Coinbase已在全公司启动应急状态...",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "数字货币",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab1fbccuc",
-      "title": "报道：英国央行敦促银行尽快采用后量子密码技术",
-      "tag": "科技/量子",
-      "region": "中国",
-      "concept": "quantum",
-      "time": "2026-12-05 04:51",
-      "datetime": "2026-12-05 04:51",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmpe8369781.shtml",
-      "summary": "援引两名听取相关讨论简报的匿名知情人士报道，英国央行正加大对银行的施压力度，要求其尽快转向后量子密码技术（post-quantum cryptography）...",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab17u31di",
-      "title": "“红色警报”：比特币崩盘加剧，Coinbase首席执行官发出警示",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-04 22:27",
-      "datetime": "2026-12-04 22:27",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayurs2131849.shtml",
-      "summary": "比特币的暴跌行情已然全面爆发，且跌势不止。 受安全问题引发的抛售潮进一步加剧，比特币周五跌幅超 4%，交易价格约 5 万美元。这一加密货币过去一个月累计下跌约 25%...",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "数字货币",
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "计算机",
-        "高杠杆地产"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 25,
-      "_auto": true
-    },
-    {
-      "id": "abl7lbbi",
-      "title": "Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境",
-      "tag": "科技/AI",
-      "region": "欧洲",
-      "concept": "ai",
-      "time": "2026-12-05 03:24",
-      "datetime": "2026-12-05 03:24",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8473593.shtml",
-      "summary": "Anthropic PBC和OpenAI料将面临欧盟正式调查，此前两家公司均披露，今年夏季其人工智能（AI）智能体曾突破测试环境的限制并实施黑客攻击。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ab1feh9za",
-      "title": "英伟达推迟提交10-Q季度报告 称内控存在重大缺陷",
-      "tag": "科技/AI",
+      "id": "abuhh2v9",
+      "title": "刚刚，OpenAI连发6篇论文，庞加莱猜想最后一块拼图补齐了 - 36Kr",
+      "tag": "科技/科学突破",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-05 06:06",
-      "datetime": "2026-12-05 06:06",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmpp5250805.shtml",
-      "summary": "英伟达周五表示，由于公司仍在应对黄仁勋相关风波的后续影响，将错过提交季度财务报告的截止期限。 英伟达在一份监管文件中称：“2026年11月8日，继媒体报道之后...",
+      "time": "2026-12-05 18:11",
+      "datetime": "2026-12-05 18:11",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02NlZVeDUzMlplemlPZmtrUjNVRmVidGJadHA1bGNGdk8yRGdRamJsRnVPVXRsNzN4VWRzcjFWR0p5WjJRYUlQdTRXZ3paQQ?oc=5",
+      "summary": "刚刚，OpenAI连发6篇论文，庞加莱猜想最后一块拼图补齐了 - 36Kr",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "AI应用",
+        "算力"
       ],
       "bullConcepts": [
+        "人工智能",
         "AI算力",
-        "半导体",
         "国产替代"
       ],
-      "bearConcepts": [
-        "传统软件"
-      ],
+      "bearConcepts": [],
       "bullIndustries": [
-        "半导体",
+        "计算机",
         "AI应用",
         "算力基础设施"
       ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 29,
+      "bearIndustries": [],
+      "heat": 51,
       "momentum": 18,
-      "shockHint": 12,
+      "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "abt3v8sz",
-      "title": "美国政府在黄仁勋辞职后撤销了其安全许可",
+      "id": "ab1x5wl1o",
+      "title": "62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民",
       "tag": "科技/AI",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-05 02:08",
-      "datetime": "2026-12-05 02:08",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffc4942989.shtml",
-      "summary": "一位匿名的美国能源部官员称，黄仁勋从英伟达辞职后就被撤销了安全许可。 这位官员表示，根据标准程序，一个人不再任职于当初为其申请安全许可的公司后该许可便会被终止。",
+      "time": "2026-12-05 23:15",
+      "datetime": "2026-12-05 23:15",
+      "source": "IT之家",
+      "url": "/1/037/556.htm",
+      "summary": "美国新泽西州多个家庭正起诉微软及数据中心背后的两家公司，称该中心持续不断的噪音导致孩子无法入睡、房屋震颤，并影响居民健康。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
+        "人工智能",
+        "算力",
         "AI算力",
         "半导体",
         "国产替代"
@@ -287,6 +133,8 @@
         "传统软件"
       ],
       "bullIndustries": [
+        "计算机",
+        "通信",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -300,149 +148,16 @@
       "_auto": true
     },
     {
-      "id": "ab8j49eo",
-      "title": "康涅狄格州总检察长要求耶鲁大学披露与预测市场的关联",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-05 00:42",
-      "datetime": "2026-12-05 00:42",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkayyxq2071971.shtml",
-      "summary": "核心要点 这封信函的发出时间早于加州总检察长 12 月 2 日对 Kalshi 提起诉讼。 康涅狄格州总检察长在信中表示，Kalshi、Polymarket、shturl...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "absknrnx",
-      "title": "美军士兵证词据称与陆军关于科威特致命伊朗无人机袭击的调查结论相矛盾",
+      "id": "abxyu0rz",
+      "title": "也门胡塞武装警告各航司：沙特领空“不安全”",
       "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-04 17:30",
-      "datetime": "2026-12-04 17:30",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayizh9570975.shtml",
-      "summary": "核心要点 在伊朗袭击中幸存的美军士兵称，当时军事防御存在漏洞，医疗救援处置混乱。 报道称，士兵的亲历证词，与陆军所称已 “竭尽全力”...",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ab8byqs9",
-      "title": "ST明诚：董事谢忱辞职",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-04 17:25",
-      "datetime": "2026-12-04 17:25",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-04/doc-inkayizm5753095.shtml",
-      "summary": "（来源：财菁在线）12月4日，ST明诚（600136）发布公告，谢忱因工作调整申请辞去公司董事职务，之后不在公司继续任职。2026年前三季度，ST明诚实现收入3.41亿元...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ab1pjmxsh",
-      "title": "Arkham 回应“中本聪钱包异动”：消息不实，系统被黑导致地址被添加虚假标签",
-      "tag": "数字货币",
-      "region": "全球",
-      "concept": "crypto",
-      "time": "2026-12-05 19:54",
-      "datetime": "2026-12-05 19:54",
-      "source": "IT之家",
-      "url": "/1/037/531.htm",
-      "summary": "区块链数据分析平台 Arkham 发布说明，称系统遭黑客入侵，攻击者向部分比特币地址添加虚假的“中本聪”标签，12 月 3 日以来的 130 笔早期比特币奖励转移被误认为中本聪操作，实际对应早期矿工，#比特币# 价格一度下跌后部分收复。",
-      "relatedStocks": [
-        "Coinbase",
-        "MicroStrategy"
-      ],
-      "bullConcepts": [
-        "数字货币",
-        "区块链",
-        "稳定币"
-      ],
-      "bearConcepts": [
-        "高杠杆投机"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "金融科技",
-        "区块链"
-      ],
-      "bearIndustries": [
-        "传统支付"
-      ],
-      "heat": 65,
-      "momentum": 41,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab17m4ke7",
-      "title": "爱沙尼亚警告俄罗斯 称战时可能封锁波罗的海",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-05 06:46",
-      "datetime": "2026-12-05 06:46",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazrve5062792.shtml",
-      "summary": "爱沙尼亚总理警告俄罗斯说，一旦爆发战争就可能对该国切断芬兰湾，阻止其油轮出入波罗的海。 “如果俄罗斯出于某种原因变得更加咄咄逼人，那么坦白地说...",
+      "time": "2026-12-05 23:25",
+      "datetime": "2026-12-05 23:25",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2553936",
+      "summary": "【也门胡塞武装警告各航司：沙特领空“不安全”】财联社12月5日电，也门胡塞武装军事发言人叶海亚·萨雷亚5日在社交媒体向各航空公司发表警告声明称，由于计划中的军事行动，沙特阿拉伯领空将变得“不安全”，麦加和麦地那两市空域除外。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -465,6 +180,43 @@
       "heat": 24,
       "momentum": 18,
       "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abme118a",
+      "title": "伊朗：五艘油轮在霍尔木兹海峡以东海域发生爆炸",
+      "tag": "能源/资源",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2026-12-06 03:50",
+      "datetime": "2026-12-06 03:50",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2553947",
+      "summary": "【伊朗：五艘油轮在霍尔木兹海峡以东海域发生爆炸】财联社12月6日电，当地时间12月5日晚，伊朗伊斯兰革命卫队海军表示，当晚在霍尔木兹海峡以东海域，五艘油轮发生爆炸并起火。伊朗伊斯兰革命卫队海军称，这些油轮此前存在多项违规行为，包括非法运输原油、使用未经授权的航线，以及将货物转运至大型船舶。这些油轮通过关闭定位系统并借助夜色掩护，试图经由未经授权的南部航线秘密运输原油。在霍尔木…",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "石油",
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油石化",
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
       "_auto": true
     },
     {
@@ -497,129 +249,167 @@
         "航空运输",
         "化工"
       ],
-      "heat": 47,
-      "momentum": 61,
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "abdg7777",
-      "title": "首位破解苹果 iPhone 的传奇黑客乔治 · 霍兹自认编程能力不如 AI：190 天前还曾断言“智能体不会编程”，称 DeepSeek 梁文锋将成为这个时代的英雄",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-05 19:46",
-      "datetime": "2026-12-05 19:46",
-      "source": "IT之家",
-      "url": "/1/037/528.htm",
-      "summary": "17 岁解锁初代 iPhone 的传奇黑客乔治 · 霍兹发文承认，AI 在代码编写、GPU 内核开发等领域已超越自己，同时担忧 AI 技术发展风险，盛赞梁文锋等开源 AI 研究者。##AI发展## ##黑客动态##",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 29,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1hg3d0q",
-      "title": "沈海高速福鼎段事故隧道已恢复左侧车道单向通行",
-      "tag": "宏观/综合",
+      "id": "ab1jxo8u0",
+      "title": "土耳其外长：“麦加防务联盟”对新成员持开放态度",
+      "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-05 19:54",
-      "datetime": "2026-12-05 19:54",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcathq8025186.d.html",
-      "summary": "【沈海高速福鼎段事故隧道已恢复左侧车道单向通行】12月5日0时许，沈海高速宁德福鼎段吉坑隧道内发生重型半挂货车起火事故，已造成26人遇难。事故发生后，多个部门的救援人员赶到现场展开救援和伤员救治工作。总台记者在现场看到，因火灾事故封闭的沈海高速A道福建福鼎往霞浦方向吉坑隧道已恢复左侧车道单向通行。（央视新闻）",
+      "time": "2026-12-05 23:58",
+      "datetime": "2026-12-05 23:58",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2553938",
+      "summary": "【土耳其外长：“麦加防务联盟”对新成员持开放态度】财联社12月5日电，当地时间12月5日，土耳其外长费丹在卡塔尔出席第24届多哈论坛时表示，中东地区长期遭受战争和冲突困扰，地区国家应加强合作，主动寻求解决自身问题的途径，着力解决冲突的根源。土耳其愿为实现地区和平、稳定与繁荣作出一切必要努力。",
       "relatedStocks": [
-        "宽基指数"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "周期股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "公用事业"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1691e0q",
-      "title": "也门胡塞武装5日说，也门首都萨那和西南部塔伊兹省遭沙特阿拉伯空袭，已致多人死伤。据胡塞武装控制的马西拉电视台当天报道，萨那拜尼哈里斯区一家肥皂和洗涤剂生产厂遭袭，造成多人死伤。萨…",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-05 18:09",
-      "datetime": "2026-12-05 18:09",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcathm4583221.d.html",
-      "summary": "也门胡塞武装5日说，也门首都萨那和西南部塔伊兹省遭沙特阿拉伯空袭，已致多人死伤。据胡塞武装控制的马西拉电视台当天报道，萨那拜尼哈里斯区一家肥皂和洗涤剂生产厂遭袭，造成多人死伤。萨那阿扎勒地区的两处居民区也遭到空袭，造成多人受伤、多栋房屋受损。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
+        "航空",
+        "旅游"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "aby3kyxa",
-      "title": "印度航运部长表示，一艘悬挂印度国旗的原油油轮在阿联酋富查伊拉锚地遭到不明抛射物袭击。油轮上所有33名印度籍船员均安全无恙，无人受伤。印度当局正在密切关注事态发展，并与船舶管理公司…",
-      "tag": "能源/资源",
+      "id": "abo9cqib",
+      "title": "胡塞武装：若沙特袭击也门萨那 将打击利雅得",
+      "tag": "地缘/政治",
       "region": "全球",
-      "concept": "energy",
-      "time": "2026-12-05 17:24",
-      "datetime": "2026-12-05 17:24",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcanzh4931419.d.html",
-      "summary": "印度航运部长表示，一艘悬挂印度国旗的原油油轮在阿联酋富查伊拉锚地遭到不明抛射物袭击。油轮上所有33名印度籍船员均安全无恙，无人受伤。印度当局正在密切关注事态发展，并与船舶管理公司保持联系。",
+      "concept": "macro",
+      "time": "2026-12-05 22:54",
+      "datetime": "2026-12-05 22:54",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2553934",
+      "summary": "【胡塞武装：若沙特袭击也门萨那 将打击利雅得】财联社12月5日电，当地时间5日傍晚，也门胡塞武装宣布，如果沙特方面如同其威胁的那样对也门首都萨那实施打击，胡塞武装将对沙特首都利雅得的费萨利亚塔和沙特阿美石油公司办公地点实施打击。胡塞武装同时呼吁上述目标内的工作人员立即撤离，并要求周边人员远离相关区域。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1rt6qu",
+      "title": "伊朗外长说伊美之间的局势仍然危险",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-06 01:43",
+      "datetime": "2026-12-06 01:43",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2553942",
+      "summary": "财联社12月6日电，伊朗外交部长阿拉格齐5日出席卡塔尔多哈论坛时表示，在伊朗和美国建立起一定程度的信任之前，伊美之间的局势仍然危险。如何推进下一步谈判，取决于美方。阿拉格齐说，伊方仍坚持此前提出的结束战争方案。该方案以伊美双方今年6月签署的谅解备忘录为基础。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab4b1pof",
+      "title": "沙特主导联军宣布对胡塞武装展开“坚决的军事行动”",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-05 23:25",
+      "datetime": "2026-12-05 23:25",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2553935",
+      "summary": "【沙特主导联军宣布对胡塞武装展开“坚决的军事行动”】财联社12月5日电，沙特阿拉伯主导的多国联军发言人图尔基·马利基5日在社交媒体上说，联军已开始对也门胡塞武装“采取坚决的军事反击行动”。马利基说，此次军事行动旨在回应胡塞武装对沙特境内平民和民用设施发动的袭击。他随后又发文说，多国联军要求平民撤离也门石油公司位于首都萨那的一处关键设施所在区域。帖文同时公布地图标点。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1x0ffug",
+      "title": "全球陆上单体最大风电第二批首台风机并网",
+      "tag": "能源/资源",
+      "region": "中国",
+      "concept": "elec",
+      "time": "2026-12-05 20:14",
+      "datetime": "2026-12-05 20:14",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2553911",
+      "summary": "财联社12月5日电，国家电投乌兰察布风电基地一期600万千瓦示范项目第二批120万千瓦本地消纳工程首台风机成功并网发电。当前正值冬季用电高峰期，项目并网将为迎峰度冬能源保供注入新的绿色动力。乌兰察布风电基地总装机600万千瓦，是全球陆上单体最大风电项目，也是国内首个大规模可再生能源平价上网示范项目。本次并网的第二批120万千瓦共131台大功率风机，实现核心设备国产化。项目计划…",
       "relatedStocks": [
         "中国石油",
         "紫金矿业"
       ],
       "bullConcepts": [
-        "石油",
         "油气",
         "贵金属"
       ],
@@ -627,7 +417,6 @@
         "高耗能制造"
       ],
       "bullIndustries": [
-        "石油石化",
         "石油开采",
         "贵金属"
       ],
@@ -877,44 +666,6 @@
       ],
       "heat": 95,
       "momentum": 92
-    },
-    {
-      "id": "b8",
-      "title": "霍尔木兹海峡三艘油轮爆炸起火，伊朗多地遭袭",
-      "tag": "地缘/能源",
-      "region": "全球",
-      "concept": "energy",
-      "time": "2026-11-08",
-      "datetime": "2026-11-08 11:20",
-      "source": "央视/塔斯尼姆通讯社",
-      "summary": "伊朗革命卫队称11月8日当天已有三艘违规油轮在霍尔木兹海峡东部禁航区触雷爆炸起火；同日格什姆岛等地传出爆炸声，伊朗称遭美军袭击。特朗普宣布针对伊朗的\"铁门\"特遣行动全面展开。海峡通航风险推升原油与航运溢价。",
-      "relatedStocks": [
-        "中国海油",
-        "山东黄金",
-        "航运"
-      ],
-      "bullConcepts": [
-        "石油",
-        "黄金",
-        "油运",
-        "军工"
-      ],
-      "bearConcepts": [
-        "航空",
-        "化工(成本端)"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "航运",
-        "黄金",
-        "军工"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 90,
-      "momentum": 88
     },
     {
       "id": "b9",
