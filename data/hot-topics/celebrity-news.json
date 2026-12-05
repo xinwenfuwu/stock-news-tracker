@@ -1,73 +1,74 @@
 {
-  "generatedAt": "2026-12-05 00:50",
+  "generatedAt": "2026-12-05 08:49",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 3,
-  "autoCount": 6,
+  "autoCount": 5,
   "events": [
     {
-      "id": "ap1ebaqq4",
-      "title": "市场消息：OpenAI 在新闻机构版权诉讼中的胜诉判决被推翻。",
-      "tag": "人物/奥尔特曼",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-05 00:19",
-      "datetime": "2026-12-05 00:19",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkayyxf5025736.d.html",
-      "summary": "市场消息：OpenAI 在新闻机构版权诉讼中的胜诉判决被推翻。",
+      "id": "ap1uyoc7l",
+      "title": "特朗普证实一架F-16战机在霍尔木兹海峡地区坠毁",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-05 08:03",
+      "datetime": "2026-12-05 08:03",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2553733",
+      "summary": "财联社12月5日电，美国总统特朗普当地时间12月4日接受采访时证实，美军一架F-16战机在霍尔木兹海峡地区坠毁，飞行员获救且“状态很好”，战机坠毁原因暂不清楚。稍早前，据《华尔街日报》援引知情人士报道，美军一架F-16战机在霍尔木兹海峡附近坠毁，飞行员被一艘美国无人艇救起。有知情人士称，该飞行员当时正在这一水域附近“执行任务”。目前，美方仍在调查坠机原因。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "美股科技",
+        "黄金"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 69,
-      "momentum": 66,
-      "shockHint": 25,
-      "_auto": true
-    },
-    {
-      "id": "ap1k787lj",
-      "title": "以色列看守政府总理、利库德集团领导人内塔尼亚胡4日发表视频声明，再次呼吁竞争对手与其组建联合政府，并提出同意成立国家调查委员会，并冻结司法改革计划。内塔尼亚胡在声明中呼吁“团结”…",
-      "tag": "人物/内塔尼亚胡",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-05 00:09",
-      "datetime": "2026-12-05 00:09",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkayyxf5021369.d.html",
-      "summary": "以色列看守政府总理、利库德集团领导人内塔尼亚胡4日发表视频声明，再次呼吁竞争对手与其组建联合政府，并提出同意成立国家调查委员会，并冻结司法改革计划。内塔尼亚胡在声明中呼吁“团结”，称他愿意在联合政府中轮流出任总理时后出任总理，是“为了真正保障以色列的安全”作出的让步。他还承诺成立一个由双方选定法官组成的国家调查委员会，并冻结司法改革。（新华社）",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
+        "军工",
+        "黄金",
         "防御板块"
       ],
       "bearConcepts": [
-        "周期股"
+        "高估值成长股"
       ],
       "bullIndustries": [
-        "公用事业"
+        "国防军工",
+        "银行",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
+        "高杠杆地产"
+      ],
+      "heat": 38,
+      "momentum": 36,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ap12jg5rn",
+      "title": "特朗普称手握否决权，民主党立法仍需与其协商",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-05 08:01",
+      "datetime": "2026-12-05 08:01",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazrvm5192989.d.html",
+      "summary": "【特朗普称手握否决权，民主党立法仍需与其协商】特朗普：“我拥有否决权。”特朗普表示，民主党想要法案获得通过，仍然必须和他谈判。特朗普称，已有11位知名民主党人士致电他，表达合作意愿，其中包括参议员、众议员以及州长。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
       ],
       "heat": 24,
       "momentum": 26,
@@ -75,47 +76,54 @@
       "_auto": true
     },
     {
-      "id": "ap1mru3bc",
-      "title": "白宫国家经济委员会主任哈塞特谈美国总统特朗普对黄仁勋的信任：这属于董事会层面的事。",
-      "tag": "人物/黄仁勋",
+      "id": "apg0vb90",
+      "title": "库克、苏姿丰、陈福阳亮相台积电新厂动土典礼",
+      "tag": "人物/库克",
       "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-04 23:55",
-      "datetime": "2026-12-04 23:55",
+      "concept": "aiCapex",
+      "time": "2026-12-05 08:37",
+      "datetime": "2026-12-05 08:37",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayyxk8530879.d.html",
-      "summary": "白宫国家经济委员会主任哈塞特谈美国总统特朗普对黄仁勋的信任：这属于董事会层面的事。",
+      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazrux4884996.d.html",
+      "summary": "【库克、苏姿丰、陈福阳亮相台积电新厂动土典礼】台积电举行美国亚利桑纳州Fab21 P5新厂动土典礼，苹果董事会执行董事长库克、AMD CEO苏姿丰、博通执行长陈福阳及高通执行长Cristiano Amon上台致词祝贺时，希望台积电能提供更多产能。台积电于美国时间4日举行Fab21 P5新厂区动土典礼，库克上台致词祝贺时表示，我们很自豪能成为这座晶圆厂的第一个客户，也是最大的客…",
       "relatedStocks": [
-        "宽基指数"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "防御板块"
+        "半导体",
+        "AI算力",
+        "国产替代"
       ],
       "bearConcepts": [
-        "周期股"
+        "传统软件"
       ],
       "bullIndustries": [
-        "公用事业"
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "顺周期"
+        "传统IT服务"
       ],
-      "heat": 78,
+      "heat": 24,
       "momentum": 36,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "apcg2uri",
-      "title": "OpenAI：加州政府机构可使用ChatGPT企业版，无需支付每用户月度平台费，使用费享五折优惠。",
+      "id": "apma7657",
+      "title": "Anthropic：已就前沿模型发展节奏问题与OpenAI进行了交流",
       "tag": "人物/奥尔特曼",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-05 00:03",
-      "datetime": "2026-12-05 00:03",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkayyxf5019222.d.html",
-      "summary": "OpenAI：加州政府机构可使用ChatGPT企业版，无需支付每用户月度平台费，使用费享五折优惠。",
+      "time": "2026-12-05 03:30",
+      "datetime": "2026-12-05 03:30",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2553693",
+      "summary": "Anthropic表示，已就前沿模型发展节奏问题与OpenAI进行了交流。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -139,53 +147,22 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 51,
-      "momentum": 46,
+      "heat": 29,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ap1s921sd",
-      "title": "市场消息：特朗普表示，有人邀请他介入美国职业棒球大联盟的停摆事宜。",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-05 00:23",
-      "datetime": "2026-12-05 00:23",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkayyxk8541165.d.html",
-      "summary": "市场消息：特朗普表示，有人邀请他介入美国职业棒球大联盟的停摆事宜。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 42,
-      "momentum": 56,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "apa6upy7",
-      "title": "英伟达：黄仁勋正留在圣克拉拉专注工作。",
+      "id": "apauwjs",
+      "title": "黄仁勋下周四出席美国众议院情报委员会闭门听证会",
       "tag": "人物/黄仁勋",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-05 00:16",
-      "datetime": "2026-12-05 00:16",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkayyxq2060201.d.html",
-      "summary": "英伟达：黄仁勋正留在圣克拉拉专注工作。",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-05 06:58",
+      "datetime": "2026-12-05 06:58",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2553725",
+      "summary": "【黄仁勋下周四出席美国众议院情报委员会闭门听证会】财联社12月5日电，英伟达CEO黄仁勋将于12月10日出席美国众议院情报委员会闭门听证会。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -207,8 +184,8 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 38,
-      "momentum": 36,
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },

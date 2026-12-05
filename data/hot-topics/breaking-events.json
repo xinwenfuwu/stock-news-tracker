@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-05 00:50",
+  "generatedAt": "2026-12-05 08:49",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 3,
-  "autoCount": 6,
+  "autoCount": 16,
   "events": [
     {
-      "id": "ab1rif0zc",
-      "title": "据报道，消息人士称，英国央行敦促贷款机构尽快迁移至后量子安全体系。",
+      "id": "ab6jr7ol",
+      "title": "本周量子科技概念和华为昇腾概念个股频频登上龙虎榜",
       "tag": "科技/量子",
       "region": "中国",
       "concept": "quantum",
-      "time": "2026-12-05 00:10",
-      "datetime": "2026-12-05 00:10",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2553663",
-      "summary": "据报道，消息人士称，英国央行敦促贷款机构尽快迁移至后量子安全体系。",
+      "time": "2026-12-05 08:32",
+      "datetime": "2026-12-05 08:32",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazrux4880706.d.html",
+      "summary": "【本周量子科技概念和华为昇腾概念个股频频登上龙虎榜】本周A股主要指数震荡分化，但个股整体热度依旧较高。其中，量子科技概念和华为昇腾概念个股频频登上龙虎榜，受到机构、游资等大资金青睐。本周量子技术、量子密码、后量子密码等相关概念搅动全球资本市场，其影响也直接投射到A股市场，引起A股市场相关股票大幅波动，多只股票登上龙虎榜，不过相关公司多对有关影响予以澄清。整体来看，本周龙虎榜比…",
       "relatedStocks": [
         "国盾量子",
         "光迅科技",
@@ -36,22 +36,22 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 42,
-      "momentum": 46,
+      "heat": 24,
+      "momentum": 36,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "ab7eyrmo",
-      "title": "量子科技概念股掀涨停潮 6家A股上市公司本周回应抗量子密码业务相关情况",
+      "id": "abz41gyl",
+      "title": "Radware重申已做好后量子密码学准备。",
       "tag": "科技/量子",
-      "region": "中国",
+      "region": "全球",
       "concept": "quantum",
-      "time": "2026-12-04 22:33",
-      "datetime": "2026-12-04 22:33",
+      "time": "2026-12-05 03:57",
+      "datetime": "2026-12-05 03:57",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2553625",
-      "summary": "【量子科技概念股掀涨停潮 6家A股上市公司本周回应抗量子密码业务相关情况】财联社12月4日电，Anthropic、谷歌和微软等8家大型科技公司联合呼吁加快采用抗量子密码技术，A股市场掀起量子科技概念股涨停潮。截至今日收盘，格尔软件斩获5天4板，大唐电信3连板，三未信安、电科网安5天3板，神州信息6天3板，成都华微、中国长城涨停。据财联社不完全统计，截至发稿，本周以来6家上市公…",
+      "url": "https://www.cls.cn/detail/2553696",
+      "summary": "Radware重申已做好后量子密码学准备。",
       "relatedStocks": [
         "国盾量子",
         "光迅科技",
@@ -60,7 +60,6 @@
       "bullConcepts": [
         "量子科技",
         "网络安全",
-        "人工智能",
         "国产替代"
       ],
       "bearConcepts": [
@@ -80,16 +79,116 @@
       "_auto": true
     },
     {
-      "id": "abap0ho9",
-      "title": "欧盟外交与安全政策高级代表卡拉斯：对“影子舰队”施压可切断俄罗斯资金的主要来源，即石油收入。没有“影子舰队”，就没有石油收入，也就没有战争。今天，数十个国家齐聚巴黎，讨论对俄罗斯…",
+      "id": "ab1uyoc7l",
+      "title": "特朗普证实一架F-16战机在霍尔木兹海峡地区坠毁",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-05 08:03",
+      "datetime": "2026-12-05 08:03",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2553733",
+      "summary": "财联社12月5日电，美国总统特朗普当地时间12月4日接受采访时证实，美军一架F-16战机在霍尔木兹海峡地区坠毁，飞行员获救且“状态很好”，战机坠毁原因暂不清楚。稍早前，据《华尔街日报》援引知情人士报道，美军一架F-16战机在霍尔木兹海峡附近坠毁，飞行员被一艘美国无人艇救起。有知情人士称，该飞行员当时正在这一水域附近“执行任务”。目前，美方仍在调查坠机原因。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 38,
+      "momentum": 36,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "abv410xf",
+      "title": "美国前总统国家安全事务助理博尔顿获刑6个月",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-05 08:02",
+      "datetime": "2026-12-05 08:02",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2553732",
+      "summary": "【美国前总统国家安全事务助理博尔顿获刑6个月】财联社12月5日电，曾在特朗普首个总统任期内担任总统国家安全事务助理的约翰·博尔顿4日被判处6个月监禁，罪名是非法留存国防信息。去年10月，马里兰州联邦地区法院一个大陪审团决定对博尔顿提起诉讼，罪名包括非法存储和传输机密信息等。今年6月，博尔顿在认罪协议中承认，他在撰写回忆录期间将部分涉密笔记分享给亲属。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "军工",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "abxuzp6m",
+      "title": "斐济南部海域发生6.4级地震",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-05 06:45",
+      "datetime": "2026-12-05 06:45",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2553723",
+      "summary": "财联社12月5日电，据美国地质调查局地震信息网消息，格林尼治时间4日22时15分（北京时间5日6时15分），斐济南部海域发生6.4级地震，震中位于南纬21.93度、西经179.59度，震源深度575.3公里。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "abmgexqv",
+      "title": "美国总统特朗普谈伊朗：美国并未对伊朗发动战争。自1979年以来，伊朗一直在对美国发动战争。",
       "tag": "地缘/政治",
-      "region": "欧洲",
-      "concept": "macro",
-      "time": "2026-12-04 23:35",
-      "datetime": "2026-12-04 23:35",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-05 08:48",
+      "datetime": "2026-12-05 08:48",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayurn8654713.d.html",
-      "summary": "欧盟外交与安全政策高级代表卡拉斯：对“影子舰队”施压可切断俄罗斯资金的主要来源，即石油收入。没有“影子舰队”，就没有石油收入，也就没有战争。今天，数十个国家齐聚巴黎，讨论对俄罗斯“影子舰队”采取更严厉措施。从全面制裁，到登临检查并剥夺油轮船旗，欧盟正不断加大莫斯科运营“影子舰队”的成本。",
+      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazrux4896132.d.html",
+      "summary": "美国总统特朗普谈伊朗：美国并未对伊朗发动战争。自1979年以来，伊朗一直在对美国发动战争。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -109,22 +208,22 @@
         "航空",
         "旅游"
       ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 25,
+      "heat": 83,
+      "momentum": 96,
+      "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab1mru3bc",
-      "title": "白宫国家经济委员会主任哈塞特谈美国总统特朗普对黄仁勋的信任：这属于董事会层面的事。",
+      "id": "ab137em99",
+      "title": "美国总统特朗普谈伊朗：上周开战前我们已运走更多石油。",
       "tag": "宏观/综合",
       "region": "美国",
       "concept": "usMacro",
-      "time": "2026-12-04 23:55",
-      "datetime": "2026-12-04 23:55",
+      "time": "2026-12-05 08:43",
+      "datetime": "2026-12-05 08:43",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayyxk8530879.d.html",
-      "summary": "白宫国家经济委员会主任哈塞特谈美国总统特朗普对黄仁勋的信任：这属于董事会层面的事。",
+      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazrux4890803.d.html",
+      "summary": "美国总统特朗普谈伊朗：上周开战前我们已运走更多石油。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -140,22 +239,84 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 78,
+      "heat": 83,
+      "momentum": 96,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abqgn66p",
+      "title": "美国法院文件：胡德堡枪击案凶手提交人身保护令申请，“质疑定罪和判决的合宪性”。",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-05 07:50",
+      "datetime": "2026-12-05 07:50",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazrux4849662.d.html",
+      "summary": "美国法院文件：胡德堡枪击案凶手提交人身保护令申请，“质疑定罪和判决的合宪性”。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1fg5okk",
+      "title": "驻秘鲁使馆提醒在秘中国公民关注厄尔尼诺现象并注意防范登革热疫情等次生风险",
+      "tag": "宏观/综合",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-05 08:35",
+      "datetime": "2026-12-05 08:35",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazrvm5220154.d.html",
+      "summary": "【驻秘鲁使馆提醒在秘中国公民关注厄尔尼诺现象并注意防范登革热疫情等次生风险】驻秘鲁使馆提醒在秘中国公民避免恶劣天气出行，远离山区、河谷、低洼易涝区和沿海区域，防范暴雨、洪水、滑坡等次生灾害；加强防范，做好个人防护，提高环境卫生意识，积极采取防蚊、灭蚊措施，一旦出现发热、皮疹、出血等疑似症状，请迅速就医。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
       "momentum": 36,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "aba6upy7",
-      "title": "英伟达：黄仁勋正留在圣克拉拉专注工作。",
+      "id": "ab15dv2u5",
+      "title": "预测市场：2028年前离职的概率升至接近‌50%‌",
       "tag": "科技/AI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-05 00:16",
-      "datetime": "2026-12-05 00:16",
+      "time": "2026-12-05 08:08",
+      "datetime": "2026-12-05 08:08",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkayyxq2060201.d.html",
-      "summary": "英伟达：黄仁勋正留在圣克拉拉专注工作。",
+      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazrva8328110.d.html",
+      "summary": "【预测市场：2028年前离职的概率升至接近‌50%‌】在本周多场听证会中，英伟达CEO黄仁勋遭遇了国会议员尖锐的质询。预测市场合约定价显示，黄仁勋此次重返英伟达很可能只是暂时的。他在3月前再度离职的概率为‌三分之一‌，而到2028年前离职的概率升至接近‌50%‌。不过，黄仁勋一直试图平息任何关于公司在没有他领导之下未来的讨论，他在回归后告诉员工，英伟达不需要继任计划。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -177,22 +338,59 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 38,
-      "momentum": 36,
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "abtq3gnz",
-      "title": "甲骨文5年期信用违约互换利差升至历史新高",
+      "id": "ab10zc0p4",
+      "title": "美国议员公布了英伟达首席执行官黄仁勋周二闭门作证的记录。",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-05 07:53",
+      "datetime": "2026-12-05 07:53",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazrvm5188376.d.html",
+      "summary": "美国议员公布了英伟达首席执行官黄仁勋周二闭门作证的记录。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1miyzvi",
+      "title": "胡塞武装称沙特主导联军空袭也门多地 48小时内已致16死58伤",
       "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-04 23:14",
-      "datetime": "2026-12-04 23:14",
+      "time": "2026-12-05 02:22",
+      "datetime": "2026-12-05 02:22",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2553647",
-      "summary": "财联社12月4日电，据Markit数据，甲骨文5年期信用违约互换（CDS）利差扩大21.27个基点，升至384.87个基点，创历史新高。",
+      "url": "https://www.cls.cn/detail/2553685",
+      "summary": "【胡塞武装称沙特主导联军空袭也门多地 48小时内已致16死58伤】财联社12月5日电，也门胡塞武装卫生部门当地时间12月4日晚发表声明说，过去48小时内，沙特主导的多国联军在也门萨达省、萨那省、塔伊兹省和荷台达省等地发动的空袭已造成16人死亡、58人受伤。死者中包括11名儿童和两名妇女，伤者中包括11名儿童和3名妇女。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -208,8 +406,153 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 33,
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abauwjs",
+      "title": "黄仁勋下周四出席美国众议院情报委员会闭门听证会",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-05 06:58",
+      "datetime": "2026-12-05 06:58",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2553725",
+      "summary": "【黄仁勋下周四出席美国众议院情报委员会闭门听证会】财联社12月5日电，英伟达CEO黄仁勋将于12月10日出席美国众议院情报委员会闭门听证会。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
       "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab12qzawu",
+      "title": "伊朗称一油轮在霍尔木兹海峡以东海域转运原油时爆炸",
+      "tag": "能源/资源",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2026-12-05 06:14",
+      "datetime": "2026-12-05 06:14",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2553716",
+      "summary": "【伊朗称一油轮在霍尔木兹海峡以东海域转运原油时爆炸】财联社12月5日电，伊朗伊斯兰革命卫队海军当地时间4日晚称，数小时前，在霍尔木兹海峡以东海域，一艘油轮在进行原油转运作业时发生爆炸。该船此前一直通过“非法航线”运输石油，并企图通过“船对船”转运方式将货物运出该地区，然而，在这一过程中发生了意外。",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "石油",
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油石化",
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1jm4bwv",
+      "title": "乌克兰基辅市内连续响起爆炸声",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-05 03:36",
+      "datetime": "2026-12-05 03:36",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2553695",
+      "summary": "财联社12月5日电，乌克兰首都基辅市内当地时间4日连续响起爆炸声。基辅市市长克利奇科表示，基辅正遭受弹道导弹袭击，市内传出爆炸声。他同时呼吁民众留在避难所内，确保自身安全。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1u5i87r",
+      "title": "沙特首都利雅得传出爆炸声",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-05 06:31",
+      "datetime": "2026-12-05 06:31",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2553720",
+      "summary": "财联社12月5日电，沙特首都利雅得当地时间5日传出爆炸声。此前，当地居民收到经由手机程序发布的防空警报。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
@@ -450,44 +793,6 @@
       ],
       "heat": 95,
       "momentum": 92
-    },
-    {
-      "id": "b8",
-      "title": "霍尔木兹海峡三艘油轮爆炸起火，伊朗多地遭袭",
-      "tag": "地缘/能源",
-      "region": "全球",
-      "concept": "energy",
-      "time": "2026-11-08",
-      "datetime": "2026-11-08 11:20",
-      "source": "央视/塔斯尼姆通讯社",
-      "summary": "伊朗革命卫队称11月8日当天已有三艘违规油轮在霍尔木兹海峡东部禁航区触雷爆炸起火；同日格什姆岛等地传出爆炸声，伊朗称遭美军袭击。特朗普宣布针对伊朗的\"铁门\"特遣行动全面展开。海峡通航风险推升原油与航运溢价。",
-      "relatedStocks": [
-        "中国海油",
-        "山东黄金",
-        "航运"
-      ],
-      "bullConcepts": [
-        "石油",
-        "黄金",
-        "油运",
-        "军工"
-      ],
-      "bearConcepts": [
-        "航空",
-        "化工(成本端)"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "航运",
-        "黄金",
-        "军工"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 90,
-      "momentum": 88
     },
     {
       "id": "b9",
