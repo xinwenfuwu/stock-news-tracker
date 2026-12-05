@@ -2,7 +2,8 @@
  * auth-sync.js — 跨设备免码登录：浏览器 ↔ GitHub 公开注册表 的桥接层
  *
  * 思路（无需 Cloudflare Worker / 任何服务端）：
- *  - 共享账号表存为仓库里的公开文件 data/accounts/registry.json，
+ *  - 共享账号表存为仓库里的公开文件 data/accounts/registry-snt.json（20261205a 起为本项目专属路径，
+ *    与外部系统隔离，详见下方 REGISTRY_PATH 注释），
  *    由 GitHub Pages 直接托管，任何设备「读」都免鉴权（同源 GET）。
  *  - 「写」（新增 / 审核 / 停用）只在管理员设备发生，走 GitHub Contents API，
  *    用管理员在「设置」里填的 GitHub 细粒度令牌（仅本仓库 Contents 读写）。
@@ -23,7 +24,14 @@
   'use strict';
 
   var TOKEN_KEY = 'snt-auth-admin-token';
-  var REGISTRY_PATH = 'data/accounts/registry.json';
+  /* 20261205a：账号注册表改为本项目专属路径 data/accounts/registry-snt.json。
+   * 背景（用户报告）：另一个应用「华旗算力服务商登录系统」复用了本文件且写死同一仓库/同一路径，
+   *   它注册的同名异密码账号会经 /auth/register(selfSet) 覆盖本项目注册表里的同名账号哈希，
+   *   导致本项目原密码失效（两套系统串号）。
+   * 隔离方案：本项目前端/管理员令牌直写一律走 registry-snt.json；旧路径 registry.json 仅
+   *   供外部系统（Worker 按 Origin 分流，非本项目来源写入旧表）继续使用，两边账号互不可见。
+   * 注意：若其他项目再次复制本文件，务必同时改 REPO_OWNER/REPO_NAME/REGISTRY_PATH。 */
+  var REGISTRY_PATH = 'data/accounts/registry-snt.json';
   var REPO_OWNER = 'xinwenfuwu';
   var REPO_NAME = 'stock-news-tracker';
   var REPO_BRANCH = 'main';

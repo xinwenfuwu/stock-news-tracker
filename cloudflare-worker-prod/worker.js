@@ -355,10 +355,30 @@ async function ghWriteJson(path, obj, sha, message) {
 //   · 已存在「管理员」或「付费会员」同名账号 → 拒绝（409）
 //   · 已存在 active 同名账号 → 拒绝（409，请对方直接登录或联系管理员）
 //   · 已存在 pending / rejected 同名账号 → 允许覆盖（真正的主人认领 / 重新申请）
-const REGISTRY_PATH = 'data/accounts/registry.json';
+// 20261205a：注册表按请求来源（Origin）分流，实现本项目与外部系统（如「华旗算力服务商登录系统」）
+// 的账号体系完全隔离。背景：华旗前端复用了本项目 auth-sync.js 且写死同一仓库/同一路径，
+// 它经本 Worker 注册同名账号会覆盖本项目账号的密码哈希（selfSet 通道）→ 串号。
+// 分流规则：
+//   · 本项目可信来源（github.io / localhost / workers.dev / pages.dev / sichina.dpdns.org，
+//     以及无 Origin 的脚本/管理员工具直调）→ 读写本项目专属新表 REGISTRY_PATH；
+//   · 其他来源（如 partner-compute-system.app.workbuddy.host）→ 读写旧表 REGISTRY_PATH_LEGACY，
+//     两边账号互不可见、互不覆盖。
+const REGISTRY_PATH = 'data/accounts/registry-snt.json';
+const REGISTRY_PATH_LEGACY = 'data/accounts/registry.json';
+const TRUSTED_ORIGIN_HOST_RE = /(^|\.)xinwenfuwu\.github\.io$|(^|\.)workers\.dev$|(^|\.)pages\.dev$|(^|\.)localhost$|^localhost$|^127\.0\.0\.1$|^sichina\.dpdns\.org$/;
+function registryPathFor(request) {
+  let h = '';
+  try {
+    const o = String((request && request.headers && request.headers.get('Origin')) || '');
+    if (o) h = new URL(o).hostname.toLowerCase();
+  } catch (e) { h = ''; }
+  if (!h || TRUSTED_ORIGIN_HOST_RE.test(h)) return REGISTRY_PATH;
+  return REGISTRY_PATH_LEGACY;
+}
 const REG_USERNAME_RE = /^[A-Za-z0-9_\u4e00-\u9fa5.-]{2,20}$/;
 async function authRegister(request) {
   let body; try { body = await request.json(); } catch (e) { return json({ error: 'invalid json' }, 400); }
+  const RPATH = registryPathFor(request);
   const username = String(body.username || '').trim();
   const hash = typeof body.hash === 'string' ? body.hash.trim() : '';
   if (!username) return json({ error: '缺少用户名' }, 400);
@@ -378,7 +398,7 @@ async function authRegister(request) {
   try {
     // 并发注册可能撞 409 sha 冲突：失败重读一次再写（与 auth-sync.js writeRegistry 同策略）
     for (let attempt = 0; attempt < 2; attempt++) {
-      const rd = await ghReadJson(REGISTRY_PATH);
+      const rd = await ghReadJson(RPATH);
       const reg = (rd.ok && rd.data && typeof rd.data === 'object') ? rd.data : {};
       reg.version = reg.version || 1;
       reg.accounts = reg.accounts || {};
@@ -402,7 +422,7 @@ async function authRegister(request) {
         if (!Number(exist.paidAmount) && Number(body.paidAmount)) exist.paidAmount = Number(body.paidAmount);
         reg.accounts[username] = exist;
         reg.updatedAt = now;
-        const wm = await ghWriteJson(REGISTRY_PATH, reg, rd.sha, 'chore(auth): merge placeholder grant ' + username);
+        const wm = await ghWriteJson(RPATH, reg, rd.sha, 'chore(auth): merge placeholder grant ' + username);
         if (wm.ok) return json({ ok: true, merged: true, passwordKept: true });
         if (attempt === 0 && wm.status === 409) continue;
         return json({ error: '写入失败：' + wm.error }, 500);
@@ -441,7 +461,7 @@ async function authRegister(request) {
         exist.updatedAt = now;
         reg.accounts[username] = exist;
         reg.updatedAt = now;
-        const ws = await ghWriteJson(REGISTRY_PATH, reg, rd.sha, 'chore(auth): self-set password ' + username);
+        const ws = await ghWriteJson(RPATH, reg, rd.sha, 'chore(auth): self-set password ' + username);
         if (ws.ok) return json({ ok: true, updated: true, passwordSet: true });
         if (attempt === 0 && ws.status === 409) continue;
         return json({ error: '写入失败：' + ws.error }, 500);
@@ -490,7 +510,7 @@ async function authRegister(request) {
         updatedAt: now
       };
       reg.updatedAt = now;
-      const w = await ghWriteJson(REGISTRY_PATH, reg, rd.sha, 'chore(auth): register ' + username);
+      const w = await ghWriteJson(RPATH, reg, rd.sha, 'chore(auth): register ' + username);
       if (w.ok) return json({ ok: true, created: true });
       if (attempt === 0 && w.status === 409) continue;   // sha 冲突：重读重试一次
       return json({ error: '写入失败：' + w.error }, 500);
@@ -514,6 +534,7 @@ async function authAdminReset(request) {
   const key = payEnv('ADMIN_RESET_KEY');
   if (!key) return json({ error: '管理员重置通道未启用（Worker 未配置 ADMIN_RESET_KEY）' }, 503);
   let body; try { body = await request.json(); } catch (e) { return json({ error: 'invalid json' }, 400); }
+  const RPATH = registryPathFor(request);
   const username = String(body.username || '').trim();
   const hash = typeof body.hash === 'string' ? body.hash.trim() : '';
   const resetKey = String(body.resetKey || '');
@@ -523,7 +544,7 @@ async function authAdminReset(request) {
   if (resetKey !== key) return json({ error: '重置密钥不正确' }, 403);
   if (!payEnv('GH_PAT')) return json({ error: '注册表写入通道未配置（请联系管理员）' }, 503);
   try {
-    const rd = await ghReadJson(REGISTRY_PATH);
+    const rd = await ghReadJson(RPATH);
     const reg = (rd.ok && rd.data && typeof rd.data === 'object') ? rd.data : {};
     reg.version = reg.version || 1;
     reg.accounts = reg.accounts || {};
@@ -537,7 +558,7 @@ async function authAdminReset(request) {
     if (typeof body.pwSeal === 'string' && body.pwSeal) exist.pwSeal = body.pwSeal;
     reg.accounts[username] = exist;
     reg.updatedAt = Date.now();
-    const w = await ghWriteJson(REGISTRY_PATH, reg, rd.sha, 'chore(auth): admin reset password ' + username);
+    const w = await ghWriteJson(RPATH, reg, rd.sha, 'chore(auth): admin reset password ' + username);
     if (w.ok) return json({ ok: true, updated: true });
     return json({ error: '写入失败：' + (w.error || 'unknown') }, 500);
   } catch (e) { return json({ error: String(e && e.message ? e.message : e) }, 500); }
@@ -553,6 +574,7 @@ async function authAdminDelete(request) {
   const key = payEnv('ADMIN_RESET_KEY');
   if (!key) return json({ error: '管理员删除通道未启用（Worker 未配置 ADMIN_RESET_KEY）' }, 503);
   let body; try { body = await request.json(); } catch (e) { return json({ error: 'invalid json' }, 400); }
+  const RPATH = registryPathFor(request);
   const username = String(body.username || '').trim();
   const resetKey = String(body.resetKey || '');
   if (!username) return json({ error: '缺少用户名' }, 400);
@@ -560,14 +582,14 @@ async function authAdminDelete(request) {
   if (resetKey !== key) return json({ error: '删除密钥不正确' }, 403);
   if (!payEnv('GH_PAT')) return json({ error: '注册表写入通道未配置（请联系管理员）' }, 503);
   try {
-    const rd = await ghReadJson(REGISTRY_PATH);
+    const rd = await ghReadJson(RPATH);
     const reg = (rd.ok && rd.data && typeof rd.data === 'object') ? rd.data : {};
     reg.version = reg.version || 1;
     reg.accounts = reg.accounts || {};
     if (!reg.accounts[username]) return json({ ok: true, deleted: false }); // 云端本来就没有，幂等成功
     delete reg.accounts[username];
     reg.updatedAt = Date.now();
-    const w = await ghWriteJson(REGISTRY_PATH, reg, rd.sha, 'chore(auth): admin delete account ' + username);
+    const w = await ghWriteJson(RPATH, reg, rd.sha, 'chore(auth): admin delete account ' + username);
     if (w.ok) return json({ ok: true, deleted: true });
     return json({ error: '写入失败：' + (w.error || 'unknown') }, 500);
   } catch (e) { return json({ error: String(e && e.message ? e.message : e) }, 500); }
@@ -575,6 +597,7 @@ async function authAdminDelete(request) {
 
 async function payClaim(request) {
   let body; try { body = await request.json(); } catch (e) { return json({ error: 'invalid json' }, 400); }
+  const RPATH = registryPathFor(request);
   const user = (body.user || '').trim(); const plan = (['6m', '1y', '2y'].indexOf(body.plan) >= 0) ? body.plan : '6m';
   if (!user) return json({ error: '请先登录后再提交' }, 400);
   if (!payEnv('GH_PAT')) return json({ error: '会员收款未配置（管理员尚未启用待开通通道，请直接把用户名发给管理员）' }, 503);
@@ -613,7 +636,7 @@ async function payClaim(request) {
     // 哈希同属「自包含 PBKDF2 串」，不引入新的暴露面。
     if (!acct && user) {
       try {
-        const rdReg = await ghReadJson(REGISTRY_PATH);
+        const rdReg = await ghReadJson(RPATH);
         const accs = (rdReg.ok && rdReg.data && rdReg.data.accounts) || {};
         let acc = accs[user];
         if (!acc) {
