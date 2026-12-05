@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": 1796452660051,
+  "updatedAt": 1796457452661,
   "accounts": {
     "181": {
       "hash": "pbkdf2$150000$KjYyYMWup5jVGwvFBcCcOQ==$3U/UO6mfq2XHtEoimjRCc/0rz4seqfPAhnrte+JrXlw=",
@@ -165,13 +165,13 @@
       "updatedAt": 1792487825511
     },
     "huyun1": {
-      "hash": "pbkdf2$150000$BoF98YThRdxIVJ6pYSGbXw==$SuKECGWo6D1S6HuVeJav0WYyW7tlvFPh0oJSclR6j9U=",
-      "pwSeal": "FysAedHjgL4=",
+      "hash": "pbkdf2$150000$IjdyE5MjGJ5wBZKiqn1r2w==$ogLs1f65Qd8uvEa1k4oqAVwQQWeCtJWGalsc5n6rFJY=",
+      "pwSeal": "HD1IPozjhLA=",
       "role": "user",
       "status": "active",
       "disabled": false,
-      "trialUntil": 0,
-      "trialDays": 0,
+      "trialUntil": 1796543850001,
+      "trialDays": 1,
       "quotaMonths": 24,
       "disableDate": "",
       "registerDate": "",
@@ -185,7 +185,7 @@
       ],
       "placeholder": false,
       "createdAt": 1792489089612,
-      "updatedAt": 1793201130536
+      "updatedAt": 1796457452661
     },
     "cc123456": {
       "hash": "pbkdf2$150000$kYN1UE6xOa3H9eJHoAn3iA==$p+zPsm/qSb5mBV3sHR7/2D20n6M6e0nO7hrAzDgJ8Vc=",
