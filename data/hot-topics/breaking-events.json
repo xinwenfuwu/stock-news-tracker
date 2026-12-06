@@ -1,20 +1,58 @@
 {
-  "generatedAt": "2026-12-06 11:08",
+  "generatedAt": "2026-12-06 21:10",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
     {
-      "id": "ab1ca33lx",
-      "title": "Anthropic、OpenAI：一些加密技术存在弱点 将把后量子密码技术迁移提前至2027年上半年 - 东方财富网",
+      "id": "ab57ppd5",
+      "title": "美国人工智能（AI）企业Anthropic公司和开放人工智能研究中心（OpenAI）5日发表联合声明说，两家公司的研究人员近期在测试尚未发布的AI模型时，分别发现互联网部分加密技…",
+      "tag": "科技/量子",
+      "region": "美国",
+      "concept": "quantum",
+      "time": "2026-12-06 19:54",
+      "datetime": "2026-12-06 19:54",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfapn7148581.d.html",
+      "summary": "美国人工智能（AI）企业Anthropic公司和开放人工智能研究中心（OpenAI）5日发表联合声明说，两家公司的研究人员近期在测试尚未发布的AI模型时，分别发现互联网部分加密技术存在弱点。他们正加快推进自身系统向后量子密码技术迁移，计划在2027年上半年完成迁移。声明说，相关弱点存在于加密技术所依赖的基础数学原理中，且长期以来一直存在。这些发现不会影响美国国家标准与技术研究…",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "人工智能",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 87,
+      "momentum": 26,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "absw5bk7",
+      "title": "AI模型加速破解加密技术！Anthropic与OpenAI将后量子密码迁移提前至2027年上半年 - 财联社",
       "tag": "科技/量子",
       "region": "全球",
       "concept": "quantum",
-      "time": "2026-12-06 07:15",
-      "datetime": "2026-12-06 07:15",
+      "time": "2026-12-06 03:15",
+      "datetime": "2026-12-06 03:15",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51RXA2eDJNLVBEeHBreEllaHdwcHMyQkZuc19wU25rMnRSUGQweWMzaHdibElLNURZbUxWbEI5TlBHeHNYQThjdmc5WjdjZTU4YXpnVGZ2em5KU21nS0lXMmQ2SQ?oc=5",
-      "summary": "Anthropic、OpenAI：一些加密技术存在弱点 将把后量子密码技术迁移提前至2027年上半年 - 东方财富网",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1NWlJrQjE3RG51U2FlVjFNbFQyc3cwcHAtWEhjM1JlTjBJOEV3Z185SGhSenlldXlfRk1rdndBRmY3VnFSTXByOQ?oc=5",
+      "summary": "AI模型加速破解加密技术！Anthropic与OpenAI将后量子密码迁移提前至2027年上半年 - 财联社",
       "relatedStocks": [
         "国盾量子",
         "光迅科技",
@@ -43,54 +81,16 @@
       "_auto": true
     },
     {
-      "id": "abhn1p3k",
-      "title": "OpenAI与Anthropic的内部研究结果触发美国国家安全局密码学安全警报",
-      "tag": "科技/量子",
-      "region": "美国",
-      "concept": "quantum",
-      "time": "2026-12-04 18:27",
-      "datetime": "2026-12-04 18:27",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayizs8758065.shtml",
-      "summary": "据报道，促使美国国家安全局敦促立即切换至后量子加密更新方案的 AI 相关发现，与 Anthropic 本周一对外公布的研究并非同一套成果。",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "人工智能",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 23,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "abmmg36k",
-      "title": "Anthropic 数学家借助 Claude 攻克黎曼猜想，百万美元奖金该给谁成难题",
+      "id": "ab1cqr5bo",
+      "title": "Anthropic数学家借助Claude攻克黎曼猜想，百万美元奖金该给谁成难题 - 新浪网",
       "tag": "科技/科学突破",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-06 09:39",
-      "datetime": "2026-12-06 09:39",
-      "source": "IT之家",
-      "url": "/1/037/599.htm",
-      "summary": "Anthropic 数学家莱文特 · 阿尔珀厄借助 Claude 完成黎曼猜想证明，目前克雷数学研究所暂未发放百万奖金，需待证明提炼为人类可充分理解的知识后再做认定。#AI科研# #黎曼猜想#",
+      "time": "2026-12-06 19:25",
+      "datetime": "2026-12-06 19:25",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50Z0xhcE1lTTVsQV9xcXZ5TWNwbjZYNVk3RkJXNEo2M183TjdFcDZnVlFuUjBiODdYVGUzYmFlV2lkbDhyMmVrZHNfS2NhWFZlZHhKbVk2a1FVZU56cHNOdnBocGRUc3RYRnlLeEJwQnBCVU1ySTQ2QXU0T1pydw?oc=5",
+      "summary": "Anthropic数学家借助Claude攻克黎曼猜想，百万美元奖金该给谁成难题 - 新浪网",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -109,39 +109,6 @@
       "bearIndustries": [],
       "heat": 87,
       "momentum": 26,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab2c95i0",
-      "title": "与中国有关黑客被指利用超级智能工具对FBI、CIA发动网络攻击 - 美国之音",
-      "tag": "科技/科学突破",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-06 05:26",
-      "datetime": "2026-12-06 05:26",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeWhET3ljcEk3WGFZNWdtZ3ByNS1SQllMZm5ReTUyTVhmUkdqZG1QQ25RZ3NoMGpEdGMzS21BMHFCWEhTX2dVVlBNNTZ5bTBVWnp4dnU1MlVUZGtKbjFvZmZSaGxvdy1fdHNVV0NLUkwwUXBDQlR2RkVVOW1QMmQzaFVISmIzRTRRUExsMmYzaEVtTzEwVy1B0gGXAUFVX3lxTFB5aERPeWNwSTdYYVk1Z21ncHI1LVJCWUxmblF5NTJNWGZSR2pkbVBDblFnc2gwakR0YzNLbUEwcUJYSFNfZ1VWUE01NnltMFVaenh2dTUyVVRka0puMW9mZlJobG93LV90c1VXQ0tSTDBRcENCVHZGRVU5bVAyZDNoVUhKYjNFNFFQTGwyZjNoRW1PMTBXLUE?oc=5",
-      "summary": "与中国有关黑客被指利用超级智能工具对FBI、CIA发动网络攻击 - 美国之音",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 29,
-      "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
@@ -184,6 +151,43 @@
       "_auto": true
     },
     {
+      "id": "abkljwhu",
+      "title": "美人工智能企业说将加快向后量子密码迁移 - 新浪财经",
+      "tag": "科技/量子",
+      "region": "全球",
+      "concept": "quantum",
+      "time": "2026-12-06 19:28",
+      "datetime": "2026-12-06 19:28",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Yc2NwLVZabUtWZlVFU2JrV19BeXplM2JORERPeTI2M3h6R2tucm5DalFvMHQ4RTZTdFFOYmFtYW85UTc1bEFWYm5MR2wybHRiZm9vbkdDazJRM29lY01oZDVuYWlrZjhfekhjYUVsTjlpd1k5RThxNQ?oc=5",
+      "summary": "美人工智能企业说将加快向后量子密码迁移 - 新浪财经",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 38,
+      "momentum": 26,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
       "id": "ab1fbccuc",
       "title": "报道：英国央行敦促银行尽快采用后量子密码技术",
       "tag": "科技/量子",
@@ -215,7 +219,7 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 33,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 50,
       "_auto": true
@@ -254,6 +258,68 @@
       "heat": 33,
       "momentum": 18,
       "shockHint": 25,
+      "_auto": true
+    },
+    {
+      "id": "ab1m9f9xn",
+      "title": "美国地质调查局称，新喀里多尼亚塔迪讷东南偏东249公里处发生5.2级地震。",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-06 21:07",
+      "datetime": "2026-12-06 21:07",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfaqf7534622.d.html",
+      "summary": "美国地质调查局称，新喀里多尼亚塔迪讷东南偏东249公里处发生5.2级地震。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 41,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ab1noaw87",
+      "title": "美国地质调查局消息：新几内亚岛恩特卡斯托群岛地区发生5.6级地震。",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-06 20:37",
+      "datetime": "2026-12-06 20:37",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfaqf7518103.d.html",
+      "summary": "美国地质调查局消息：新几内亚岛恩特卡斯托群岛地区发生5.6级地震。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 31,
+      "shockHint": 12,
       "_auto": true
     },
     {
@@ -402,79 +468,34 @@
       "_auto": true
     },
     {
-      "id": "ab1td3hb4",
-      "title": "美国中情局局长称，伊朗到年底将失去全部石油收入",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-06 08:13",
-      "datetime": "2026-12-06 08:13",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkccyzv4149771.d.html",
-      "summary": "【美国中情局局长称，伊朗到年底将失去全部石油收入】美国中央情报局局长约翰・拉特克利夫周六表示，伊朗到今年年底将不再有石油收入，这是 47 年来首次。他指出，经济压力将迫使伊朗领导层顺从美方要求。拉特克利夫呼应了特朗普此前的表态：美国不需要和德黑兰达成协议，来结束这场推高通胀、并令共和党在中期选举中遭遇惨败的对伊战争。拉特克利夫在加州西米谷罗纳德・里根总统图书馆举办的国防论坛上…",
+      "id": "abno9zb5",
+      "title": "纳指ETF嘉实(159501)将于2026年12月07日开市起停牌，自2026年12月07日10:30起复牌，停牌期间赎回业务照常办理。",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-06 18:55",
+      "datetime": "2026-12-06 18:55",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2554116",
+      "summary": "纳指ETF嘉实(159501)将于2026年12月07日开市起停牌，自2026年12月07日10:30起复牌，停牌期间赎回业务照常办理。",
       "relatedStocks": [
-        "美股科技",
-        "黄金"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "军工",
-        "黄金",
         "防御板块"
       ],
       "bearConcepts": [
-        "高估值成长股"
+        "周期股"
       ],
       "bullIndustries": [
-        "国防军工",
-        "银行",
-        "黄金"
+        "公用事业"
       ],
       "bearIndustries": [
-        "高杠杆地产"
+        "顺周期"
       ],
-      "heat": 29,
+      "heat": 100,
       "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abh35egx",
-      "title": "英国军情六处警告：AI越强大就越危险 大规模网络攻击威胁正在逼近",
-      "tag": "科技/AI",
-      "region": "欧洲",
-      "concept": "ai",
-      "time": "2026-12-06 09:33",
-      "datetime": "2026-12-06 09:33",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcczat7814066.d.html",
-      "summary": "【英国军情六处警告：AI越强大就越危险 大规模网络攻击威胁正在逼近】英国秘密情报局(MI6，军情六处)局长布莱斯·梅特雷韦利在卡塔尔多哈论坛发表讲话时警告，AI带来的危险已经真实存在，全球应为一轮广泛而复杂的网络安全扰动做好准备。她强调，没有任何一个国家能够独自确保AI安全，呼吁主要国家加强沟通与合作，避免技术发展超出人类控制范围。梅特雷韦利指出，MI6及其合作伙伴正在追踪一…",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
+      "shockHint": 0,
       "_auto": true
     },
     {
@@ -507,126 +528,22 @@
         "航空",
         "旅游"
       ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab17mzua0",
-      "title": "美国学者：除了内塔尼亚胡 以色列没人想重启战争",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-06 09:42",
-      "datetime": "2026-12-06 09:42",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkccyzv4203175.d.html",
-      "summary": "【美国学者：除了内塔尼亚胡 以色列没人想重启战争】美国著名学者、芝加哥大学教授约翰·米尔斯海默近日在接受美国一档新闻节目采访时表示，美国与伊朗均无意主动升级局势，冲突可能长期维持低烈度摩擦。谈及以色列可能的政府更替对以色列对伊政策的影响，他表示，除了内塔尼亚胡，以色列其他政治力量并不希望重启战争。（央视新闻）",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abxyu0rz",
-      "title": "也门胡塞武装警告各航司：沙特领空“不安全”",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-05 23:25",
-      "datetime": "2026-12-05 23:25",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2553936",
-      "summary": "【也门胡塞武装警告各航司：沙特领空“不安全”】财联社12月5日电，也门胡塞武装军事发言人叶海亚·萨雷亚5日在社交媒体向各航空公司发表警告声明称，由于计划中的军事行动，沙特阿拉伯领空将变得“不安全”，麦加和麦地那两市空域除外。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
       "heat": 24,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab14p22kr",
-      "title": "土耳其国库与财政部长穆罕默德・希姆谢克表示，这场涉及美国、以色列和伊朗的战争对全球能源供应造成的冲击，是俄乌冲突的七倍。如果没有这场战争，土耳其今年的通胀率至少会低 7 个百分点。",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-06 07:41",
-      "datetime": "2026-12-06 07:41",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkccyzv4134546.d.html",
-      "summary": "土耳其国库与财政部长穆罕默德・希姆谢克表示，这场涉及美国、以色列和伊朗的战争对全球能源供应造成的冲击，是俄乌冲突的七倍。如果没有这场战争，土耳其今年的通胀率至少会低 7 个百分点。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abf33uc3",
-      "title": "泄露显示：《GTA 6》本体已内置线上模式警方外貌识别机制",
+      "id": "abvxh0rt",
+      "title": "中国地震台网自动测定：12月06日20时14分在河北秦皇岛市昌黎县附近（北纬39.74度，东经118.78度）发生3.3级左右地震，最终结果以正式速报为准。",
       "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-06 08:50",
-      "datetime": "2026-12-06 08:50",
-      "source": "IT之家",
-      "url": "/1/037/589.htm",
-      "summary": "非官方 PC 移植项目 Darner 从游戏本体中调出了被禁用的线上模式内容，警方调度台词能匹配替换后的角色外貌。Rockstar 尚未公布线上模式上线时间，PC 版也未官宣。#GTA6##Rockstar##游戏泄露#",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-06 20:16",
+      "datetime": "2026-12-06 20:16",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfapi3890719.d.html",
+      "summary": "中国地震台网自动测定：12月06日20时14分在河北秦皇岛市昌黎县附近（北纬39.74度，东经118.78度）发生3.3级左右地震，最终结果以正式速报为准。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -642,7 +559,77 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 33,
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abhl2z6d",
+      "title": "乌克兰总统泽连斯基：昨晚，基辅以及第聂伯罗、哈尔科夫和苏梅地区的发电设施和变电站遭到袭击。",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-06 19:37",
+      "datetime": "2026-12-06 19:37",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfaqf7488123.d.html",
+      "summary": "乌克兰总统泽连斯基：昨晚，基辅以及第聂伯罗、哈尔科夫和苏梅地区的发电设施和变电站遭到袭击。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 60,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abay8r6w",
+      "title": "武装分子袭击巴基斯坦Barrick Mining铜金矿项目并劫持人质",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-05 14:48",
+      "datetime": "2026-12-05 14:48",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcahsr4731333.shtml",
+      "summary": "据官员称，武装分子袭击了Barrick Mining公司在巴基斯坦西南部俾路支省的一个铜金矿项目，并劫持了包括外国公民在内的多人为人质。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 29,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
