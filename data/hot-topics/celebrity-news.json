@@ -1,47 +1,9 @@
 {
-  "generatedAt": "2026-12-06 21:10",
+  "generatedAt": "2026-12-07 05:44",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
-  "autoCount": 23,
+  "autoCount": 24,
   "events": [
-    {
-      "id": "ap57ppd5",
-      "title": "美国人工智能（AI）企业Anthropic公司和开放人工智能研究中心（OpenAI）5日发表联合声明说，两家公司的研究人员近期在测试尚未发布的AI模型时，分别发现互联网部分加密技…",
-      "tag": "人物/OpenAI",
-      "region": "美国",
-      "concept": "quantum",
-      "time": "2026-12-06 19:54",
-      "datetime": "2026-12-06 19:54",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfapn7148581.d.html",
-      "summary": "美国人工智能（AI）企业Anthropic公司和开放人工智能研究中心（OpenAI）5日发表联合声明说，两家公司的研究人员近期在测试尚未发布的AI模型时，分别发现互联网部分加密技术存在弱点。他们正加快推进自身系统向后量子密码技术迁移，计划在2027年上半年完成迁移。声明说，相关弱点存在于加密技术所依赖的基础数学原理中，且长期以来一直存在。这些发现不会影响美国国家标准与技术研究…",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "人工智能",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 26,
-      "shockHint": 50,
-      "_auto": true
-    },
     {
       "id": "ap1cqr5bo",
       "title": "Anthropic数学家借助Claude攻克黎曼猜想，百万美元奖金该给谁成难题 - 新浪网",
@@ -70,21 +32,21 @@
       ],
       "bearIndustries": [],
       "heat": 87,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "ap1707ke3",
-      "title": "Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年",
+      "id": "ap159yxey",
+      "title": "Anthropic、OpenAI再发声明，将提前将系统迁移到后量子加密 - 美国之音",
       "tag": "人物/OpenAI",
       "region": "美国",
       "concept": "quantum",
-      "time": "2026-12-06 01:43",
-      "datetime": "2026-12-06 01:43",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkcckek4543243.shtml",
-      "summary": "Anthropic和OpenAI在一份联合声明中表示，两家公司分别发现了用于保护互联网的一些加密技术存在弱点。两家公司迅速向美国政府报告了这些弱点，此后一直与政府密切合作...",
+      "time": "2026-12-06 03:11",
+      "datetime": "2026-12-06 03:11",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR25HTkdEbnpGWUc2b2J2LU9wYmQzLWY4d0FpNE5QN283RHZ1eGNNbndnZlBwUnFXYWtITTRuNE1TbnZjLWVNS1dOUXYybkpnbXd0aUdlQVduUUhtRkpSblZldDhQT1dMdVRIenNsNDk0M3pab0Z2WVpHWkdlX0xKbmFLdmZPZXFkbW9ZSE50bzVzV1lUUXBtZ0t5WXBiYjQ4amxxcWtKOFVxVGdDcW5lRjlITGJKYVVBZGFSYmc5UWl0dDVwbEdyZl8teDFSeXl5TXRGYnhkQdIB2gFBVV95cUxPRTh2Yko1YVJXSEJmUy1uUGlXUnQySURORTZLZXZzdEVnZnF6SEtZSDdKekZEUEs2c0pmT2Z3TG9xdUhVOXNxQnFKaDEzd0RkZW9SRV9SdjdZYlpHbXdlbkFScEFjOVJ4VU5ZMHU5bkhCZHUxOS1veXpyMmFlbDQ0SmVzOVdVbkdaWmJ6a2JUblVGTUJOY0JGWnhsUWtKVV9xd0Utb21lOFE3MlZWbXcxMVk0Si1xRlF5c0FSbU9SWjYzYjVlUTZsd0FWWmY5MEl0cjJsTUs4X0tZUQ?oc=5",
+      "summary": "Anthropic、OpenAI再发声明，将提前将系统迁移到后量子加密 - 美国之音",
       "relatedStocks": [
         "国盾量子",
         "光迅科技",
@@ -110,6 +72,212 @@
       "heat": 87,
       "momentum": 18,
       "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ap1vpbrc5",
+      "title": "王炸！OpenAI官宣攻克四维庞加莱猜想，难度比肩黎曼猜想 - Sohu",
+      "tag": "人物/OpenAI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-07 00:22",
+      "datetime": "2026-12-07 00:22",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPczZ0OVJVSEFybnpNQm90ZFNQLUFRMGRGZlBjNWlFU2F5cFNxMkJCVkFOczY0NnNNYlZDTTI0b25XcndnbTVwSHlFSmdCU0hUYTkxTVBRRzZpY2pnNVhVSGUwbW5iSks3QmUtMS1yNXZFNG0wd0NTa0FOY3ZhYXVvajJabXZ5cE9PdkY1UQ?oc=5",
+      "summary": "王炸！OpenAI官宣攻克四维庞加莱猜想，难度比肩黎曼猜想 - Sohu",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 87,
+      "momentum": 18,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ap1wrn2om",
+      "title": "沃尔茨驳斥特朗普对俄软弱说法，称特朗普意在结束冲突",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-07 05:35",
+      "datetime": "2026-12-07 05:35",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcfxsx3584732.d.html",
+      "summary": "【沃尔茨驳斥特朗普对俄软弱说法，称特朗普意在结束冲突】即将上任的白宫新闻秘书沃尔茨驳斥了有关特朗普对俄罗斯总统普京态度软弱的说法：“所谓特朗普对俄罗斯不够强硬、同时又试图结束这场战争的说法，实在有些荒谬。”“他带领美国退出了涉及中程弹道导弹的《中导条约》。当俄罗斯在叙利亚针对我们时，他对瓦格纳雇佣兵采取了果断行动。他对俄罗斯石油公司实施了制裁，对卢克石油公司也实施了制裁。现在…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 25,
+      "_auto": true
+    },
+    {
+      "id": "ap7vfte6",
+      "title": "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店",
+      "tag": "人物/苹果",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-06 23:44",
+      "datetime": "2026-12-06 23:44",
+      "source": "IT之家",
+      "url": "/1/037/793.htm",
+      "summary": "苹果仍在内部探索 AI 相关服务，暂未计划颠覆现有 iOS 应用生态，通过该模式既能保留现有 App Store 商业模式，又能初步布局 AI 代理领域，同时兼顾隐私与搜索合作的现有收益。#苹果AI#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 51,
+      "momentum": 18,
+      "shockHint": 25,
+      "_auto": true
+    },
+    {
+      "id": "ap1npntyu",
+      "title": "古尔曼：苹果用蘑菇纤维开发新材料，计划取代 TechWoven 科技织物",
+      "tag": "人物/苹果",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-06 23:28",
+      "datetime": "2026-12-06 23:28",
+      "source": "IT之家",
+      "url": "/1/037/791.htm",
+      "summary": "此前苹果推出的精织斜纹、TechWoven 科技织物市场反响未达预期，苹果博尔德团队正实验室培育蘑菇菌丝基新材料，未来有望大规模量产替代现有材质。#苹果#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 38,
+      "momentum": 18,
+      "shockHint": 25,
+      "_auto": true
+    },
+    {
+      "id": "ap1dahckt",
+      "title": "以色列正直党领导人艾森科特：已组建新政府，准备将内塔尼亚胡赶下台。",
+      "tag": "人物/内塔尼亚胡",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-07 03:15",
+      "datetime": "2026-12-07 03:15",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcftkz3672858.d.html",
+      "summary": "以色列正直党领导人艾森科特：已组建新政府，准备将内塔尼亚胡赶下台。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 87,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "apjsxtmm",
+      "title": "美司法部长布兰奇：没有证据显示黄仁勋和英伟达有犯罪行为",
+      "tag": "人物/英伟达",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-06 22:58",
+      "datetime": "2026-12-06 22:58",
+      "source": "IT之家",
+      "url": "/1/037/788.htm",
+      "summary": "布兰奇在 ABC 节目中表示，司法部对可能违反出口法律的公司展开多项调查，英伟达一直协助调查，但无证据表明黄仁勋或英伟达犯罪。黄仁勋此前因婚外情辞职后复任，并将再赴国会作证。##英伟达##黄仁勋##美国司法部#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 12,
       "_auto": true
     },
     {
@@ -150,16 +318,16 @@
       "_auto": true
     },
     {
-      "id": "ap3zh6ff",
-      "title": "乌克兰总统泽连斯基：我认为美国决定不邀请我，是因为如果同时邀请我和俄罗斯，俄罗斯就不会来。但你看，美国总统特朗普总统没有邀请我。他邀请了俄罗斯领导人，而对方不会来。俄罗斯总统普京…",
+      "id": "ap1bormvg",
+      "title": "美国五角大楼首席发言人帕内尔：五角大楼将停用“友军误击”这一术语，停用该术语一事已征询过特朗普的意见。",
       "tag": "人物/特朗普",
       "region": "美国",
       "concept": "usMacro",
-      "time": "2026-12-06 20:33",
-      "datetime": "2026-12-06 20:33",
+      "time": "2026-12-07 04:45",
+      "datetime": "2026-12-07 04:45",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfaqf7515951.d.html",
-      "summary": "乌克兰总统泽连斯基：我认为美国决定不邀请我，是因为如果同时邀请我和俄罗斯，俄罗斯就不会来。但你看，美国总统特朗普总统没有邀请我。他邀请了俄罗斯领导人，而对方不会来。俄罗斯总统普京正在表明谁在制定政策。",
+      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcfxta6808561.d.html",
+      "summary": "美国五角大楼首席发言人帕内尔：五角大楼将停用“友军误击”这一术语，停用该术语一事已征询过特朗普的意见。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -175,73 +343,70 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 60,
-      "momentum": 46,
+      "heat": 29,
+      "momentum": 31,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "apto2jta",
-      "title": "乌克兰总统泽连斯基：我们才刚刚进入冬季，但防空反导导弹就已经短缺了。",
-      "tag": "人物/泽连斯基",
+      "id": "apj59g7c",
+      "title": "消息人士称，加拿大总理卡尼可能出席12月11日在多伦多举行的印度总理莫迪的集会。",
+      "tag": "人物/莫迪",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-06 20:16",
-      "datetime": "2026-12-06 20:16",
+      "time": "2026-12-07 04:59",
+      "datetime": "2026-12-07 04:59",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfapi3891057.d.html",
-      "summary": "乌克兰总统泽连斯基：我们才刚刚进入冬季，但防空反导导弹就已经短缺了。",
+      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcfxte3589577.d.html",
+      "summary": "消息人士称，加拿大总理卡尼可能出席12月11日在多伦多举行的印度总理莫迪的集会。",
       "relatedStocks": [
-        "军工",
-        "黄金"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "军工",
-        "避险资产"
+        "防御板块"
       ],
       "bearConcepts": [
-        "风险资产"
+        "周期股"
       ],
       "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
+        "公用事业"
       ],
       "bearIndustries": [
-        "航空",
-        "旅游"
+        "顺周期"
       ],
-      "heat": 60,
-      "momentum": 46,
+      "heat": 46,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ap789h08",
-      "title": "美国商务部长卢特尼克：美国总统特朗普上任时，我们在美国使用的芯片中，有不到2%是在美国制造的。而现在，我们50%的需求将就在美国本土得到满足。",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-06 21:01",
-      "datetime": "2026-12-06 21:01",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfaqf7531016.d.html",
-      "summary": "美国商务部长卢特尼克：美国总统特朗普上任时，我们在美国使用的芯片中，有不到2%是在美国制造的。而现在，我们50%的需求将就在美国本土得到满足。",
+      "id": "ap93abd6",
+      "title": "马斯克称大规模高互联GPU租金走高，SpaceX拟外租算力腾出Colossus 2用于训练",
+      "tag": "人物/SpaceX",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-05 23:36",
+      "datetime": "2026-12-05 23:36",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-05/doc-inkcccxc8100260.shtml",
+      "summary": "马斯克表示，SpaceX观察到，搭载高质量网络的大规模GPU集群租金大幅上涨。规模在约5000块以下、对网络速度要求不高的小规模GPU集群，租金则有所下降。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "半导体",
+        "算力",
         "AI算力",
+        "半导体",
         "国产替代"
       ],
       "bearConcepts": [
         "传统软件"
       ],
       "bullIndustries": [
-        "电子",
+        "计算机",
+        "通信",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -249,8 +414,114 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 29,
-      "momentum": 41,
+      "heat": 38,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apw4lrqh",
+      "title": "俄罗斯总统普京6日在克里姆林宫会见统一俄罗斯党（统俄党）主席、俄联邦安全会议副主席梅德韦杰夫时表示，统俄党应继续坚持务实的发展道路，加强自身建设，决不能作出“不切实际的承诺”。普…",
+      "tag": "人物/普京",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-07 02:33",
+      "datetime": "2026-12-07 02:33",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcftme6903603.d.html",
+      "summary": "俄罗斯总统普京6日在克里姆林宫会见统一俄罗斯党（统俄党）主席、俄联邦安全会议副主席梅德韦杰夫时表示，统俄党应继续坚持务实的发展道路，加强自身建设，决不能作出“不切实际的承诺”。普京指出，不切实际的承诺有害无益，最终会损害经济和社会领域发展，也会损害民众利益。他同时表示，将同梅德韦杰夫继续开展合作。（央视新闻）",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 55,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "aprxmdio",
+      "title": "观点：Anthropic IPO对AI交易真正意味着什么",
+      "tag": "人物/Anthropic",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-06 22:22",
+      "datetime": "2026-12-06 22:22",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcfhvk7080446.shtml",
+      "summary": "Anthropic和英伟达正处在同一轮繁荣浪潮之中。但技术的快速突破可能会领先于盈利兑现，让投资组合的风险敞口比投资者意识到的更高。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 100,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apwjxjb8",
+      "title": "特斯拉启动辅助驾驶FSD功能分批OTA推送，符合条件车辆预计2-6周完成开通准备，有望带动数据、地图、车载电子、智能座舱及Robotaxi产业链预期升温；黄金的定价逻辑变了吗",
+      "tag": "人物/特斯拉",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2026-12-06 21:44",
+      "datetime": "2026-12-06 21:44",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2554019",
+      "summary": "①黄金的定价逻辑变了吗；②特斯拉启动辅助驾驶FSD功能分批OTA推送，符合条件车辆预计2-6周完成开通准备，有望带动数据、地图、车载电子、智能座舱及Robotaxi产业链预期升温；③今日全市场机构研报共发布395篇，烽火通信评级得到上调，21家公司获得首度覆盖，其中美的集团等6股获新财富分析师深度覆盖；④在个股机构关注度排行中，松发股份首次上榜，前五名依次为比亚迪>邦泽创科>…",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "贵金属",
+        "油气"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "有色金属",
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 33,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
@@ -292,232 +563,75 @@
         "传统IT服务"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "aphl2z6d",
-      "title": "乌克兰总统泽连斯基：昨晚，基辅以及第聂伯罗、哈尔科夫和苏梅地区的发电设施和变电站遭到袭击。",
-      "tag": "人物/泽连斯基",
-      "region": "全球",
+      "id": "ap1jc1rh8",
+      "title": "拉加德将出任世界经济论坛主席",
+      "tag": "人物/拉加德",
+      "region": "欧洲",
       "concept": "macro",
-      "time": "2026-12-06 19:37",
-      "datetime": "2026-12-06 19:37",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfaqf7488123.d.html",
-      "summary": "乌克兰总统泽连斯基：昨晚，基辅以及第聂伯罗、哈尔科夫和苏梅地区的发电设施和变电站遭到袭击。",
+      "time": "2026-12-05 06:08",
+      "datetime": "2026-12-05 06:08",
+      "source": "环球网",
+      "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkazmph5180299.shtml",
+      "summary": "来源：新华网新华社日内瓦12月4日电（记者焦倩）世界经济论坛4日发布消息说，其理事会当日投票一致决定，由现任欧洲中央银行行长克里斯蒂娜·拉加德出任世界经济论坛主席。...",
       "relatedStocks": [
-        "军工",
-        "黄金"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "军工",
-        "避险资产"
+        "防御板块"
       ],
       "bearConcepts": [
-        "风险资产"
+        "周期股"
       ],
       "bullIndustries": [
-        "军工",
-        "黄金"
+        "公用事业"
       ],
       "bearIndustries": [
-        "航空",
-        "旅游"
+        "顺周期"
       ],
-      "heat": 60,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap93abd6",
-      "title": "马斯克称大规模高互联GPU租金走高，SpaceX拟外租算力腾出Colossus 2用于训练",
-      "tag": "人物/SpaceX",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-05 23:36",
-      "datetime": "2026-12-05 23:36",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/7x24/2026-12-05/doc-inkcccxc8100260.shtml",
-      "summary": "马斯克表示，SpaceX观察到，搭载高质量网络的大规模GPU集群租金大幅上涨。规模在约5000块以下、对网络速度要求不高的小规模GPU集群，租金则有所下降。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "算力",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "通信",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 51,
+      "heat": 47,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "appxywk0",
-      "title": "马斯克回应英伟达GPU租赁价格下跌：大型算力集群供不应求，租赁价格正显著上涨",
-      "tag": "人物/英伟达",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-06 14:31",
-      "datetime": "2026-12-06 14:31",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcerxp3950049.shtml",
-      "summary": "当地时间12月5日，马斯克在社交平台上表示，尽管小型GPU集群的租赁价格正在下降，但配备高性能网络互联设施的大型GPU集群租赁价格仍在显著上涨。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "算力",
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "计算机",
-        "通信",
-        "传统IT服务"
-      ],
-      "heat": 42,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1pwmp05",
-      "title": "比亚迪汽车：中国最北闪充站！ 比亚迪漠河闪充站投运 零下30℃极寒闪充实测 充饱只需12分钟，比常温只多3分钟。",
-      "tag": "人物/比亚迪",
-      "region": "中国",
-      "concept": "nev",
-      "time": "2026-12-06 19:34",
-      "datetime": "2026-12-06 19:34",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfapi3870323.d.html",
-      "summary": "比亚迪汽车：中国最北闪充站！ 比亚迪漠河闪充站投运 零下30℃极寒闪充实测 充饱只需12分钟，比常温只多3分钟。",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
-      ],
-      "bearConcepts": [
-        "传统车企"
-      ],
-      "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
-      ],
-      "bearIndustries": [
-        "传统汽车制造"
-      ],
-      "heat": 38,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "apw030jz",
-      "title": "12月5日收盘：道指跌近400点 纳指重挫逾2% 英伟达跌超7% Anthropic逆势走强",
-      "tag": "人物/Anthropic",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-05 05:30",
-      "datetime": "2026-12-05 05:30",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmnz4904633.shtml",
-      "summary": "美股三大指数周五收盘全线走低。受OpenAI营收增长停滞且低于内部目标约20%的利空冲击，市场对人工智能商业化回报的担忧再度升温，科技与半导体板块遭遇猛烈抛售...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "电子",
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap11w2514",
-      "title": "重大突破！中电信发布基于昇腾超节点训练千亿参数MoE大模型，机构称国产算力产链有望进一步拓展规模化应用空间，这家公司具备大规模昇腾集群组网调优和模型适配能力",
+      "id": "apk6wnq3",
+      "title": "华为昇腾+华为海思+MLCC+存储芯片+人形机器人！公司是华为计算部件含昇腾、鲲鹏总经销商",
       "tag": "人物/华为",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-06 18:26",
-      "datetime": "2026-12-06 18:26",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-06 22:06",
+      "datetime": "2026-12-06 22:06",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2553154",
-      "summary": "①重大突破！中电信发布基于昇腾超节点训练千亿参数MoE大模型Xing4.1-Preview，机构称国产算力产链有望进一步拓展规模化应用空间，这家公司参与算力超节点国标相关标准制定，具备大规模昇腾集群组网调优和模型适配能力； ②高盛预计2028年晶圆制造设备支出或达2810亿美元，刻蚀和沉积设备有望领跑，机构称半导体设备国产化空间依然广阔，这家公司作为国内少有的可提供量产型前道…",
+      "url": "https://www.cls.cn/detail/2554127",
+      "summary": "①华为昇腾+华为海思+MLCC+存储芯片+人形机器人！这家公司是华为计算部件含昇腾、鲲鹏总经销商；②AI PC+华为昇腾+人形机器人+英伟达+液冷！这家公司已推出鲲鹏一体机和昇腾一体机产品；③光芯片+光模块+汽车芯片+英伟达+消费电子！公司拟84亿元切入AI光模块激光器芯片赛道。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
+        "人形机器人",
+        "机器人",
+        "光通信",
         "半导体",
         "人工智能",
-        "算力",
-        "AI算力",
-        "国产替代"
+        "AI算力"
       ],
       "bearConcepts": [
         "传统软件"
       ],
       "bullIndustries": [
+        "机械设备",
+        "通信",
         "电子",
         "计算机",
-        "通信",
         "半导体",
-        "AI应用",
-        "算力基础设施"
+        "AI应用"
       ],
       "bearIndustries": [
         "传统IT服务"
@@ -528,16 +642,47 @@
       "_auto": true
     },
     {
-      "id": "ap15kuf7g",
-      "title": "纯甜爽口，脆甜多汁：京东广西融安“脆蜜金桔”1.5 斤发财桶 29.9 元发车",
+      "id": "ap77iqw4",
+      "title": "尝尝奶油白心芭乐：2.5 斤 19.9 元京东包邮买贵双倍赔，香甜软滑软脆适中",
       "tag": "人物/京东",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-06 19:48",
-      "datetime": "2026-12-06 19:48",
+      "time": "2026-12-06 21:23",
+      "datetime": "2026-12-06 21:23",
       "source": "IT之家",
-      "url": "https://lapin.ithome.com/html/digi/1037761.htm",
-      "summary": "纯甜爽口，脆甜多汁：京东广西融安“脆蜜金桔”1.5 斤发财桶 29.9 元发车",
+      "url": "https://lapin.ithome.com/html/digi/1037772.htm",
+      "summary": "尝尝奶油白心芭乐：2.5 斤 19.9 元京东包邮买贵双倍赔，香甜软滑软脆适中",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1q4m53d",
+      "title": "鸿蒙星光盛典举行，余承东致谢合作伙伴",
+      "tag": "人物/余承东",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-05 19:43",
+      "datetime": "2026-12-05 19:43",
+      "source": "新浪科技",
+      "url": "https://finance.sina.com.cn/china/gncj/2026-12-05/doc-inkcatih1540900.shtml",
+      "summary": "鸿蒙星光盛典于12月5日举行。华为技术有限公司常务董事、终端BG董事长余承东透露，目前，搭载鸿蒙操作系统的智能终端突破一个亿，鸿蒙生态物联网设备突破14亿...",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -554,121 +699,6 @@
         "顺周期"
       ],
       "heat": 29,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1uccvdu",
-      "title": "马斯克：Colossus 2数据中心IT电力容量将在约30天内翻倍",
-      "tag": "人物/马斯克",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-06 17:37",
-      "datetime": "2026-12-06 17:37",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2554087",
-      "summary": "【马斯克：Colossus 2数据中心IT电力容量将在约30天内翻倍】财联社12月6日电，马斯克在社交平台上发文称，旗下Colossus 2数据中心IT电力容量将在约30天内增至目前的两倍。Colossus 2目前是全球最大的AI数据中心，IT电力容量达1246兆瓦，超过亚马逊新卡莱尔园区的1037兆瓦和OpenAI位于阿比林的“星际之门”数据中心的824兆瓦。据此推算，Co…",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "算力",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "通信",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "apzps843",
-      "title": "特斯拉与英特尔磋商AI芯片代工，作为Terafab项目应急方案",
-      "tag": "人物/特斯拉",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-06 05:31",
-      "datetime": "2026-12-06 05:31",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkccuuv7830384.shtml",
-      "summary": "特斯拉已与英特尔就由英特尔代工其AI芯片事宜进行磋商，此举是为Terafab无法满足马斯克的激进时间表而准备的应急方案。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "半导体",
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap12gciys",
-      "title": "拉加德将出任世界经济论坛董事会主席",
-      "tag": "人物/拉加德",
-      "region": "中国",
-      "concept": "bank",
-      "time": "2026-12-05 10:01",
-      "datetime": "2026-12-05 10:01",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/world/gjcj/2026-12-05/doc-inkazwcm1774185.shtml",
-      "summary": "瑞士日内瓦当地时间12月4日，世界经济论坛董事会经全体一致表决，拟聘任现任欧洲央行行长克里斯蒂娜・拉加德（Christine Lagarde）担任论坛主席...",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 38,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
@@ -702,7 +732,7 @@
       "bearIndustries": [
         "高杠杆地产"
       ],
-      "heat": 29,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
@@ -743,30 +773,35 @@
       "_auto": true
     },
     {
-      "id": "ap1q4m53d",
-      "title": "鸿蒙星光盛典举行，余承东致谢合作伙伴",
-      "tag": "人物/余承东",
+      "id": "ap17ym9z",
+      "title": "马斯克预言货币或将消亡，你或许仅有十年时间做好准备",
+      "tag": "人物/马斯克",
       "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-05 19:43",
-      "datetime": "2026-12-05 19:43",
-      "source": "新浪科技",
-      "url": "https://finance.sina.com.cn/china/gncj/2026-12-05/doc-inkcatih1540900.shtml",
-      "summary": "鸿蒙星光盛典于12月5日举行。华为技术有限公司常务董事、终端BG董事长余承东透露，目前，搭载鸿蒙操作系统的智能终端突破一个亿，鸿蒙生态物联网设备突破14亿...",
+      "concept": "crypto",
+      "time": "2026-12-04 22:17",
+      "datetime": "2026-12-04 22:17",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayurs2127849.shtml",
+      "summary": "就在比特币因安全问题遭遇重挫之际，亿万富豪埃隆・马斯克又对货币的未来提出了质疑。 马斯克认为，最终，我们距离回归物物交换的交易模式或许只剩十年。",
       "relatedStocks": [
-        "宽基指数"
+        "Coinbase",
+        "MicroStrategy"
       ],
       "bullConcepts": [
-        "防御板块"
+        "区块链",
+        "稳定币"
       ],
       "bearConcepts": [
-        "周期股"
+        "数字货币",
+        "高杠杆投机"
       ],
       "bullIndustries": [
-        "公用事业"
+        "金融科技",
+        "区块链"
       ],
       "bearIndustries": [
-        "顺周期"
+        "计算机",
+        "传统支付"
       ],
       "heat": 24,
       "momentum": 18,
@@ -805,37 +840,6 @@
       ],
       "bearIndustries": [
         "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "apeo0rv9",
-      "title": "内塔尼亚胡再次呼吁组建联合政府",
-      "tag": "人物/内塔尼亚胡",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-05 06:22",
-      "datetime": "2026-12-05 06:22",
-      "source": "环球网",
-      "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkazmpe8406394.shtml",
-      "summary": "本文转自【新华网】；新华社耶路撒冷12月4日电（记者庞昕熠 王卓伦）以色列看守政府总理、利库德集团领导人内塔尼亚胡4日发表视频声明...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
       ],
       "heat": 24,
       "momentum": 18,

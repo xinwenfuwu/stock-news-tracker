@@ -1,58 +1,20 @@
 {
-  "generatedAt": "2026-12-06 21:10",
+  "generatedAt": "2026-12-07 05:44",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
     {
-      "id": "ab57ppd5",
-      "title": "美国人工智能（AI）企业Anthropic公司和开放人工智能研究中心（OpenAI）5日发表联合声明说，两家公司的研究人员近期在测试尚未发布的AI模型时，分别发现互联网部分加密技…",
-      "tag": "科技/量子",
-      "region": "美国",
-      "concept": "quantum",
-      "time": "2026-12-06 19:54",
-      "datetime": "2026-12-06 19:54",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfapn7148581.d.html",
-      "summary": "美国人工智能（AI）企业Anthropic公司和开放人工智能研究中心（OpenAI）5日发表联合声明说，两家公司的研究人员近期在测试尚未发布的AI模型时，分别发现互联网部分加密技术存在弱点。他们正加快推进自身系统向后量子密码技术迁移，计划在2027年上半年完成迁移。声明说，相关弱点存在于加密技术所依赖的基础数学原理中，且长期以来一直存在。这些发现不会影响美国国家标准与技术研究…",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "人工智能",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 26,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "absw5bk7",
-      "title": "AI模型加速破解加密技术！Anthropic与OpenAI将后量子密码迁移提前至2027年上半年 - 财联社",
+      "id": "abwk056v",
+      "title": "AI模型加速破解加密技术！Anthropic与OpenAI将后量子密码迁移提前至2027年上半年 - 东方财富网",
       "tag": "科技/量子",
       "region": "全球",
       "concept": "quantum",
-      "time": "2026-12-06 03:15",
-      "datetime": "2026-12-06 03:15",
+      "time": "2026-12-06 10:32",
+      "datetime": "2026-12-06 10:32",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1NWlJrQjE3RG51U2FlVjFNbFQyc3cwcHAtWEhjM1JlTjBJOEV3Z185SGhSenlldXlfRk1rdndBRmY3VnFSTXByOQ?oc=5",
-      "summary": "AI模型加速破解加密技术！Anthropic与OpenAI将后量子密码迁移提前至2027年上半年 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51RXA2eDJNLVBEeHBreEllaHdwcHMyQkZuc19wU25rMnRSUGQweWMzaHdibElLNURZbUxWbEI5TlBHeHNYQThjdmc5WjdjZTU4YXpnVGZ2em5KU21nS0lXMmQ2SQ?oc=5",
+      "summary": "AI模型加速破解加密技术！Anthropic与OpenAI将后量子密码迁移提前至2027年上半年 - 东方财富网",
       "relatedStocks": [
         "国盾量子",
         "光迅科技",
@@ -108,7 +70,39 @@
       ],
       "bearIndustries": [],
       "heat": 87,
-      "momentum": 26,
+      "momentum": 18,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab1vpbrc5",
+      "title": "王炸！OpenAI官宣攻克四维庞加莱猜想，难度比肩黎曼猜想 - Sohu",
+      "tag": "科技/科学突破",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-07 00:22",
+      "datetime": "2026-12-07 00:22",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPczZ0OVJVSEFybnpNQm90ZFNQLUFRMGRGZlBjNWlFU2F5cFNxMkJCVkFOczY0NnNNYlZDTTI0b25XcndnbTVwSHlFSmdCU0hUYTkxTVBRRzZpY2pnNVhVSGUwbW5iSks3QmUtMS1yNXZFNG0wd0NTa0FOY3ZhYXVvajJabXZ5cE9PdkY1UQ?oc=5",
+      "summary": "王炸！OpenAI官宣攻克四维庞加莱猜想，难度比肩黎曼猜想 - Sohu",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 87,
+      "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
@@ -151,16 +145,16 @@
       "_auto": true
     },
     {
-      "id": "abkljwhu",
-      "title": "美人工智能企业说将加快向后量子密码迁移 - 新浪财经",
+      "id": "ab1v6yvoy",
+      "title": "美人工智能企业称将加快向后量子密码迁移 - Sohu",
       "tag": "科技/量子",
       "region": "全球",
       "concept": "quantum",
-      "time": "2026-12-06 19:28",
-      "datetime": "2026-12-06 19:28",
+      "time": "2026-12-06 21:01",
+      "datetime": "2026-12-06 21:01",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Yc2NwLVZabUtWZlVFU2JrV19BeXplM2JORERPeTI2M3h6R2tucm5DalFvMHQ4RTZTdFFOYmFtYW85UTc1bEFWYm5MR2wybHRiZm9vbkdDazJRM29lY01oZDVuYWlrZjhfekhjYUVsTjlpd1k5RThxNQ?oc=5",
-      "summary": "美人工智能企业说将加快向后量子密码迁移 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaUNkLURSYm5mb2NUN1ZUNVdTMG9DUFNzenZSeEJpVWdOOG1JSmJLZDdSWjM2U3M2NV94SlhucFUyZ0VBQ1VPSkhFNnQ0UlY5MVpReUo1SnVjcG5RMmwxYTFBelFRYk10TFc0dzlac05qR1pGTGw3YkgzbFlhSTdibXQyNkQwdkJn?oc=5",
+      "summary": "美人工智能企业称将加快向后量子密码迁移 - Sohu",
       "relatedStocks": [
         "国盾量子",
         "光迅科技",
@@ -182,8 +176,8 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 38,
-      "momentum": 26,
+      "heat": 29,
+      "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
@@ -219,9 +213,45 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 29,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab1wrn2om",
+      "title": "沃尔茨驳斥特朗普对俄软弱说法，称特朗普意在结束冲突",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-07 05:35",
+      "datetime": "2026-12-07 05:35",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcfxsx3584732.d.html",
+      "summary": "【沃尔茨驳斥特朗普对俄软弱说法，称特朗普意在结束冲突】即将上任的白宫新闻秘书沃尔茨驳斥了有关特朗普对俄罗斯总统普京态度软弱的说法：“所谓特朗普对俄罗斯不够强硬、同时又试图结束这场战争的说法，实在有些荒谬。”“他带领美国退出了涉及中程弹道导弹的《中导条约》。当俄罗斯在叙利亚针对我们时，他对瓦格纳雇佣兵采取了果断行动。他对俄罗斯石油公司实施了制裁，对卢克石油公司也实施了制裁。现在…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 25,
       "_auto": true
     },
     {
@@ -258,68 +288,6 @@
       "heat": 33,
       "momentum": 18,
       "shockHint": 25,
-      "_auto": true
-    },
-    {
-      "id": "ab1m9f9xn",
-      "title": "美国地质调查局称，新喀里多尼亚塔迪讷东南偏东249公里处发生5.2级地震。",
-      "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-06 21:07",
-      "datetime": "2026-12-06 21:07",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfaqf7534622.d.html",
-      "summary": "美国地质调查局称，新喀里多尼亚塔迪讷东南偏东249公里处发生5.2级地震。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 41,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ab1noaw87",
-      "title": "美国地质调查局消息：新几内亚岛恩特卡斯托群岛地区发生5.6级地震。",
-      "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-06 20:37",
-      "datetime": "2026-12-06 20:37",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfaqf7518103.d.html",
-      "summary": "美国地质调查局消息：新几内亚岛恩特卡斯托群岛地区发生5.6级地震。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 31,
-      "shockHint": 12,
       "_auto": true
     },
     {
@@ -363,6 +331,74 @@
       "_auto": true
     },
     {
+      "id": "ab1dahckt",
+      "title": "以色列正直党领导人艾森科特：已组建新政府，准备将内塔尼亚胡赶下台。",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-07 03:15",
+      "datetime": "2026-12-07 03:15",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcftkz3672858.d.html",
+      "summary": "以色列正直党领导人艾森科特：已组建新政府，准备将内塔尼亚胡赶下台。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 87,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "abjsxtmm",
+      "title": "美司法部长布兰奇：没有证据显示黄仁勋和英伟达有犯罪行为",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-06 22:58",
+      "datetime": "2026-12-06 22:58",
+      "source": "IT之家",
+      "url": "/1/037/788.htm",
+      "summary": "布兰奇在 ABC 节目中表示，司法部对可能违反出口法律的公司展开多项调查，英伟达一直协助调查，但无证据表明黄仁勋或英伟达犯罪。黄仁勋此前因婚外情辞职后复任，并将再赴国会作证。##英伟达##黄仁勋##美国司法部#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
       "id": "ab1feh9za",
       "title": "英伟达推迟提交10-Q季度报告 称内控存在重大缺陷",
       "tag": "科技/AI",
@@ -395,6 +431,43 @@
         "传统IT服务"
       ],
       "heat": 29,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ab1gl0ipd",
+      "title": "美司法部长未排除司法部约谈黄仁勋的可能性",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-07 00:09",
+      "datetime": "2026-12-07 00:09",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-07/doc-inkcfpch6986706.shtml",
+      "summary": "美国司法部长布兰奇表示，司法部正在开展相关调查，是否约谈英伟达首席执行官黄仁勋，决定权在联邦检察官手中。 他说：“身为司法部长，我不会下达这样的指令。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
       "momentum": 18,
       "shockHint": 12,
       "_auto": true
@@ -468,37 +541,6 @@
       "_auto": true
     },
     {
-      "id": "abno9zb5",
-      "title": "纳指ETF嘉实(159501)将于2026年12月07日开市起停牌，自2026年12月07日10:30起复牌，停牌期间赎回业务照常办理。",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-06 18:55",
-      "datetime": "2026-12-06 18:55",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2554116",
-      "summary": "纳指ETF嘉实(159501)将于2026年12月07日开市起停牌，自2026年12月07日10:30起复牌，停牌期间赎回业务照常办理。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 100,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
       "id": "ab17m4ke7",
       "title": "爱沙尼亚警告俄罗斯 称战时可能封锁波罗的海",
       "tag": "地缘/政治",
@@ -534,47 +576,16 @@
       "_auto": true
     },
     {
-      "id": "abvxh0rt",
-      "title": "中国地震台网自动测定：12月06日20时14分在河北秦皇岛市昌黎县附近（北纬39.74度，东经118.78度）发生3.3级左右地震，最终结果以正式速报为准。",
-      "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-06 20:16",
-      "datetime": "2026-12-06 20:16",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfapi3890719.d.html",
-      "summary": "中国地震台网自动测定：12月06日20时14分在河北秦皇岛市昌黎县附近（北纬39.74度，东经118.78度）发生3.3级左右地震，最终结果以正式速报为准。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abhl2z6d",
-      "title": "乌克兰总统泽连斯基：昨晚，基辅以及第聂伯罗、哈尔科夫和苏梅地区的发电设施和变电站遭到袭击。",
+      "id": "ab38afb",
+      "title": "沙特领导的联军称，胡塞武装袭击了法拉桑岛上的一座发电厂，事件未造成人员伤亡。",
       "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-06 19:37",
-      "datetime": "2026-12-06 19:37",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfaqf7488123.d.html",
-      "summary": "乌克兰总统泽连斯基：昨晚，基辅以及第聂伯罗、哈尔科夫和苏梅地区的发电设施和变电站遭到袭击。",
+      "time": "2026-12-07 05:25",
+      "datetime": "2026-12-07 05:25",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2554206",
+      "summary": "沙特领导的联军称，胡塞武装袭击了法拉桑岛上的一座发电厂，事件未造成人员伤亡。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -594,22 +605,22 @@
         "航空",
         "旅游"
       ],
-      "heat": 60,
-      "momentum": 26,
+      "heat": 33,
+      "momentum": 41,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "abay8r6w",
-      "title": "武装分子袭击巴基斯坦Barrick Mining铜金矿项目并劫持人质",
+      "id": "ab1dr0p66",
+      "title": "也门胡塞武装称袭击沙特利雅得地标性建筑",
       "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-05 14:48",
-      "datetime": "2026-12-05 14:48",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcahsr4731333.shtml",
-      "summary": "据官员称，武装分子袭击了Barrick Mining公司在巴基斯坦西南部俾路支省的一个铜金矿项目，并劫持了包括外国公民在内的多人为人质。",
+      "time": "2026-12-07 05:34",
+      "datetime": "2026-12-07 05:34",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2554207",
+      "summary": "财联社12月7日电，也门胡塞武装6日宣布，该组织对沙特阿拉伯首都利雅得的费萨利亚塔发动了袭击，直接命中这一地标性建筑并造成严重损坏。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -630,7 +641,7 @@
         "旅游"
       ],
       "heat": 29,
-      "momentum": 18,
+      "momentum": 36,
       "shockHint": 0,
       "_auto": true
     },

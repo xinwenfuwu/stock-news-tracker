@@ -1,95 +1,11 @@
 {
-  "generatedAt": "2026-12-06 21:10",
+  "generatedAt": "2026-12-07 05:44",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
   "sourceCount": 7,
-  "calendarCount": 64,
-  "seedCount": 18,
-  "autoCount": 31,
+  "calendarCount": 60,
+  "seedCount": 17,
+  "autoCount": 24,
   "events": [
-    {
-      "id": "aurobk1s",
-      "title": "梅德韦杰夫再次当选统一俄罗斯党主席",
-      "tag": "地缘/政治/日程",
-      "date": "2026-12-06",
-      "region": "全球",
-      "scope": "world",
-      "concept": "macro",
-      "source": "财联社",
-      "summary": "当地时间12月6日，统一俄罗斯党第二十四次代表大会当天在莫斯科市举行。大会选举梅德韦杰夫连任统一俄罗斯党主席。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "importance": 84,
-      "_auto": true
-    },
-    {
-      "id": "uc32",
-      "title": "NeurIPS 2026（全球AI顶会）",
-      "tag": "会议/AI",
-      "date": "2026-12-06",
-      "region": "全球",
-      "scope": "world",
-      "location": "悉尼",
-      "concept": "ai",
-      "source": "会议官网",
-      "importance": 78,
-      "summary": "人工智能与机器学习顶级学术会议，前沿模型与智能体研究集中发布。",
-      "relatedStocks": [
-        "AI",
-        "算力",
-        "大模型"
-      ]
-    },
-    {
-      "id": "au1dfi9wf",
-      "title": "第40届神经信息处理系统大会12月6日至12日在澳大利亚悉尼举行",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-06",
-      "region": "全球",
-      "scope": "world",
-      "concept": "macro",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-06 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 69,
-      "_auto": true
-    },
-    {
-      "id": "au1tj8c1q",
-      "title": "泽连斯基怒批乌克兰未获邀参加G20峰会：特朗普和普京究竟谁说了算？",
-      "tag": "地缘/政治/日程",
-      "date": "2026-12-06",
-      "region": "美国",
-      "scope": "us",
-      "concept": "defense",
-      "source": "新浪7×24",
-      "summary": "【泽连斯基怒批乌克兰未获邀参加G20峰会：特朗普和普京究竟谁说了算？】12月6日，乌克兰总统泽连斯基发文表示，美国作为佛罗里达州G20峰会的东道主，邀请了俄罗斯总统普京，却没有邀请乌克兰。他认为，美方可能担心同时邀请俄乌双方会导致俄罗斯拒绝出席，但如今普京仍不会参会。泽连斯基称，这并非特朗普个人的错误，而是G20主要国家共同犯下的错误。G20作为全球主要经…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "importance": 62,
-      "_auto": true
-    },
-    {
-      "id": "au1fsi3kx",
-      "title": "年内51单、上限超200亿元 沪市主板24家公司年内多次回购“托底”",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-06",
-      "region": "全球",
-      "scope": "world",
-      "concept": "macro",
-      "source": "财联社",
-      "summary": "【年内51单、上限超200亿元 沪市主板24家公司年内多次回购“托底”】财联社12月6日电，最新统计显示，年内沪市主板开展多轮回购的公司达到24家，对应合计51单回购，涉及回购金额127.88亿元至216.77亿元，实际已投入123.45亿元，其中31单回购已经实施完毕。从51单回购的时间分布看，多轮回购在行情波动大时更为密集。截至12月4日数据显示，24…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 59,
-      "_auto": true
-    },
     {
       "id": "uc33",
       "title": "第十六届中国国际航空航天博览会（珠海航展）",
@@ -111,37 +27,20 @@
       ]
     },
     {
-      "id": "auz5giya",
-      "title": "中国航发将携跨代装备亮相，第十六届中国航展明日开幕",
-      "tag": "宏观/综合/日程",
+      "id": "auekxv9i",
+      "title": "下周资本市场大事提醒：中美11月CPI出炉；恒生科技指数成份股扩容至50只；美联储年内最后一次决议来袭",
+      "tag": "金融/宏观/日程",
       "date": "2026-12-07",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "broker",
-      "source": "IT之家",
-      "summary": "本次航展中国航发将展出太行、天山系列军用发动机，CJ 系列商用发动机，氢能发动机等多款跨代装备，歼-20A、运-20B 等主战装备也将进行飞行表演。#珠海航展#",
+      "region": "美国",
+      "scope": "us",
+      "concept": "usFinance",
+      "source": "财联社",
+      "summary": "【下周资本市场大事提醒：中美11月CPI出炉；恒生科技指数成份股扩容至50只；美联储年内最后一次决议来袭】 1、中国央行与国家外汇管理局将于12月7日公布11月末官方储备资产。此前10月末黄金储备7830万盎司，为连续第24个月增持。 2、海关总署将于12月8日公布11月进出口数据，国家统计局将于12月9日公布11月的CPI、PPI数据。 3、Wind数据…",
       "relatedStocks": [
-        "宽基指数"
+        "美股科技",
+        "黄金"
       ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "au1qpv11y",
-      "title": "第十六届中国航展明天开幕 太空人工智能系统航展首秀 - 华龙网",
-      "tag": "科技/AI/日程",
-      "date": "2026-12-07",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "llm",
-      "source": "Google News",
-      "summary": "计划于 2026-12-07 举行或公布，来源：Google News。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "importance": 72,
+      "importance": 67,
       "_auto": true
     },
     {
@@ -231,37 +130,21 @@
       "_auto": true
     },
     {
-      "id": "au5vjzim",
-      "title": "猎奇智能公告称上市",
-      "tag": "宏观/综合/日程",
+      "id": "au1qpv11z",
+      "title": "第十六届中国航展明天开幕 太空人工智能系统航展首秀 - 华龙网",
+      "tag": "科技/AI/日程",
       "date": "2026-12-08",
       "region": "中国",
       "scope": "cn",
-      "concept": "broker",
-      "source": "新浪7×24",
-      "summary": "猎奇智能公告称，公司首次公开发行的股票将于2026年12月8日在深圳证券交易所创业板上市。本次发行价格为97.53元/股，发行后总股本为5500.00万股，其中无限售流通股为914.1014万股，占发行后总股本的16.62%。公司所属行业为专用设备制造业，本次发行对应2025年扣非前后孰低归母净利润摊薄后市盈率为31.30倍，低于行业最近一个月静态平均市盈…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 62,
-      "_auto": true
-    },
-    {
-      "id": "aur8t59a",
-      "title": "联想来酷科技品牌升级暨 AIoT 新品发布定档 12 月 8 日",
-      "tag": "科技/AI/日程",
-      "date": "2026-12-08",
-      "region": "全球",
-      "scope": "world",
-      "concept": "ai",
-      "source": "IT之家",
-      "summary": "来酷科技官宣将于 12 月 8 日举办品牌升级暨 AIoT 新品发布会。",
+      "concept": "llm",
+      "source": "Google News",
+      "summary": "计划于 2026-12-08 举行或公布，来源：Google News。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
-      "importance": 59,
+      "importance": 72,
       "_auto": true
     },
     {
@@ -403,75 +286,6 @@
       "_auto": true
     },
     {
-      "id": "au9g5n1s",
-      "title": "环球下周看点：美联储年内最后一次决议来袭 AI交易能否迎来转机？",
-      "tag": "科技/AI/日程",
-      "date": "2026-12-13",
-      "region": "美国",
-      "scope": "us",
-      "concept": "aiCapex",
-      "source": "智通财经APP",
-      "summary": "展望下周，全球金融市场将迎来年内最后一轮重要政策与经济数据考验。美联储将公布2026年最后一次利率决议，美国11月CPI数据也将紧随其后。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "importance": 82,
-      "_auto": true
-    },
-    {
-      "id": "au1kf50ci",
-      "title": "非农就业数据令Yardeni大跌眼镜 放弃美联储下周加息50基点的预测",
-      "tag": "金融/宏观/日程",
-      "date": "2026-12-13",
-      "region": "美国",
-      "scope": "us",
-      "concept": "usFinance",
-      "source": "环球市场播报",
-      "summary": "华尔街策略师Ed Yardeni在美国11月就业报告公布后，放弃了此前对美联储将加息50个基点的预测。他称，这份报告是自己职业生涯中遇到的最大一次低于预判的情况。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "importance": 82,
-      "_auto": true
-    },
-    {
-      "id": "auxg2um8",
-      "title": "11月就业报告表现疲软，但料难以阻止美联储下周加息",
-      "tag": "金融/宏观/日程",
-      "date": "2026-12-13",
-      "region": "美国",
-      "scope": "us",
-      "concept": "usFinance",
-      "source": "环球市场播报",
-      "summary": "11 月就业市场数据表现平淡，就业岗位意外出现缩减，而失业率却有所下降。不过，该数据不太可能阻止美联储于下周加息。 美国劳工统计局公布，上月美国就业岗位出现减少...",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "importance": 82,
-      "_auto": true
-    },
-    {
-      "id": "au1hevtvj",
-      "title": "美国11月就业意外负增长 扰动下周美联储议息",
-      "tag": "金融/宏观/日程",
-      "date": "2026-12-13",
-      "region": "美国",
-      "scope": "us",
-      "concept": "usFinance",
-      "source": "环球市场播报",
-      "summary": "美国劳工统计局周五公布最新数据：就业市场基本面或比此前预期更为脆弱，11月经济意外减少6000个岗位，但失业率回落至4%。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "importance": 62,
-      "_auto": true
-    },
-    {
       "id": "uc41",
       "title": "G20 领导人峰会 2026",
       "tag": "峰会/政治",
@@ -491,6 +305,58 @@
       ]
     },
     {
+      "id": "au9g5n1t",
+      "title": "环球下周看点：美联储年内最后一次决议来袭 AI交易能否迎来转机？",
+      "tag": "科技/AI/日程",
+      "date": "2026-12-14",
+      "region": "美国",
+      "scope": "us",
+      "concept": "aiCapex",
+      "source": "智通财经APP",
+      "summary": "展望下周，全球金融市场将迎来年内最后一轮重要政策与经济数据考验。美联储将公布2026年最后一次利率决议，美国11月CPI数据也将紧随其后。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "importance": 82,
+      "_auto": true
+    },
+    {
+      "id": "au1kf50cj",
+      "title": "非农就业数据令Yardeni大跌眼镜 放弃美联储下周加息50基点的预测",
+      "tag": "金融/宏观/日程",
+      "date": "2026-12-14",
+      "region": "美国",
+      "scope": "us",
+      "concept": "usFinance",
+      "source": "环球市场播报",
+      "summary": "华尔街策略师Ed Yardeni在美国11月就业报告公布后，放弃了此前对美联储将加息50个基点的预测。他称，这份报告是自己职业生涯中遇到的最大一次低于预判的情况。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "importance": 82,
+      "_auto": true
+    },
+    {
+      "id": "auxg2um9",
+      "title": "11月就业报告表现疲软，但料难以阻止美联储下周加息",
+      "tag": "金融/宏观/日程",
+      "date": "2026-12-14",
+      "region": "美国",
+      "scope": "us",
+      "concept": "usFinance",
+      "source": "环球市场播报",
+      "summary": "11 月就业市场数据表现平淡，就业岗位意外出现缩减，而失业率却有所下降。不过，该数据不太可能阻止美联储于下周加息。 美国劳工统计局公布，上月美国就业岗位出现减少...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "importance": 82,
+      "_auto": true
+    },
+    {
       "id": "au1b5k6pz",
       "title": "第三届德中品牌峰会",
       "tag": "地缘/政治/日程",
@@ -504,7 +370,7 @@
         "军工",
         "黄金"
       ],
-      "importance": 65,
+      "importance": 69,
       "_auto": true
     },
     {
@@ -520,7 +386,7 @@
       "relatedStocks": [
         "宽基指数"
       ],
-      "importance": 45,
+      "importance": 49,
       "_auto": true
     },
     {
@@ -745,23 +611,6 @@
       ]
     },
     {
-      "id": "auwyea8j",
-      "title": "特朗普任命驻联合国大使沃尔兹为白宫新闻秘书 将于下月履新",
-      "tag": "地缘/政治/日程",
-      "date": "2027-01-05",
-      "region": "美国",
-      "scope": "us",
-      "concept": "defense",
-      "source": "环球市场播报",
-      "summary": "美国总统唐纳德·特朗普任命其驻联合国大使迈克·沃尔兹为新的白宫新闻秘书，在其所属共和党中期选举惨败后，填补了政府中最受关注的职位之一。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "importance": 83,
-      "_auto": true
-    },
-    {
       "id": "uc45",
       "title": "CES 2027（国际消费电子展）",
       "tag": "展会/科技",
@@ -778,6 +627,23 @@
         "AI终端",
         "机器人"
       ]
+    },
+    {
+      "id": "auwyea8k",
+      "title": "特朗普任命驻联合国大使沃尔兹为白宫新闻秘书 将于下月履新",
+      "tag": "地缘/政治/日程",
+      "date": "2027-01-06",
+      "region": "美国",
+      "scope": "us",
+      "concept": "defense",
+      "source": "环球市场播报",
+      "summary": "美国总统唐纳德·特朗普任命其驻联合国大使迈克·沃尔兹为新的白宫新闻秘书，在其所属共和党中期选举惨败后，填补了政府中最受关注的职位之一。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "importance": 83,
+      "_auto": true
     },
     {
       "id": "uc46",
