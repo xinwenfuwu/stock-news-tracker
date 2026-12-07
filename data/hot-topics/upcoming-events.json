@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07 11:15",
+  "generatedAt": "2026-12-07 22:59",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
   "sourceCount": 7,
   "calendarCount": 60,
   "seedCount": 17,
-  "autoCount": 18,
+  "autoCount": 22,
   "events": [
     {
       "id": "uc33",
@@ -25,6 +25,54 @@
         "航空装备",
         "无人机"
       ]
+    },
+    {
+      "id": "auidhvku",
+      "title": "政治局会议定调明年货币政策，适度宽松基调不变",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-07",
+      "region": "全球",
+      "scope": "world",
+      "concept": "macro",
+      "source": "一财网",
+      "summary": "2027年货币政策将延续“适度宽松”基调。 中共中央政治局12月7日召开会议，分析研究2027年经济工作。其中，货币政策表述为“实施适度宽松的货币政策”，定调与去年保持一致。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 84,
+      "_auto": true
+    },
+    {
+      "id": "aux5oc9e",
+      "title": "“努力稳住房地产”：政治局会议定调托底，重点在落地",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-07",
+      "region": "全球",
+      "scope": "world",
+      "concept": "macro",
+      "source": "界面",
+      "summary": "界面新闻记者 | 李慎 12月7日，中共中央政治局召开会议，分析研究2027年经济工作，为随后召开的中央经济工作会议定调。会议新增“努力”表述，提出“努力稳住房地产市场”...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 69,
+      "_auto": true
+    },
+    {
+      "id": "au16hye7o",
+      "title": "2026年12月7日",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-07",
+      "region": "全球",
+      "scope": "world",
+      "concept": "macro",
+      "source": "新浪7×24",
+      "summary": "2026年12月7日，外交部部长助理刘彬应邀出席泰国驻华使馆举办的国庆招待会，同泰国驻华大使韩灿才就中泰关系等交换意见。刘彬祝贺泰国国庆并表示，今年两国高层保持密切交往，习近平主席两次同阿努廷总理举行会晤，就深化中泰命运共同体建设达成重要共识。李强总理上个月成功访泰，明确下阶段推进两国全面战略合作的具体措施。中方愿同泰方共同落实好两国领导人重要共识，用好中…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 69,
+      "_auto": true
     },
     {
       "id": "au17lzqbt",
@@ -434,6 +482,24 @@
         "黄金"
       ],
       "importance": 58,
+      "_auto": true
+    },
+    {
+      "id": "au103cg2v",
+      "title": "Airtel Money 进入富时 100",
+      "tag": "科技/AI/日程",
+      "date": "2026-12-21",
+      "region": "欧洲",
+      "scope": "world",
+      "concept": "ai",
+      "source": "环球市场播报",
+      "summary": "Airtel Money 将于 12 月 21 日开盘时纳入富时 100 指数，取代 IG 集团。英国金融时报报道称，这家非洲金融科技公司上市不到三个月就进入英国蓝筹指数...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "importance": 55,
       "_auto": true
     },
     {
