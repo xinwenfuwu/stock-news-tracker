@@ -1,90 +1,20 @@
 {
-  "generatedAt": "2026-12-07 05:44",
+  "generatedAt": "2026-12-07 11:15",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
     {
-      "id": "abwk056v",
-      "title": "AI模型加速破解加密技术！Anthropic与OpenAI将后量子密码迁移提前至2027年上半年 - 东方财富网",
-      "tag": "科技/量子",
-      "region": "全球",
-      "concept": "quantum",
-      "time": "2026-12-06 10:32",
-      "datetime": "2026-12-06 10:32",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51RXA2eDJNLVBEeHBreEllaHdwcHMyQkZuc19wU25rMnRSUGQweWMzaHdibElLNURZbUxWbEI5TlBHeHNYQThjdmc5WjdjZTU4YXpnVGZ2em5KU21nS0lXMmQ2SQ?oc=5",
-      "summary": "AI模型加速破解加密技术！Anthropic与OpenAI将后量子密码迁移提前至2027年上半年 - 东方财富网",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "人工智能",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab1cqr5bo",
-      "title": "Anthropic数学家借助Claude攻克黎曼猜想，百万美元奖金该给谁成难题 - 新浪网",
-      "tag": "科技/科学突破",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-06 19:25",
-      "datetime": "2026-12-06 19:25",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50Z0xhcE1lTTVsQV9xcXZ5TWNwbjZYNVk3RkJXNEo2M183TjdFcDZnVlFuUjBiODdYVGUzYmFlV2lkbDhyMmVrZHNfS2NhWFZlZHhKbVk2a1FVZU56cHNOdnBocGRUc3RYRnlLeEJwQnBCVU1ySTQ2QXU0T1pydw?oc=5",
-      "summary": "Anthropic数学家借助Claude攻克黎曼猜想，百万美元奖金该给谁成难题 - 新浪网",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 87,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab1vpbrc5",
-      "title": "王炸！OpenAI官宣攻克四维庞加莱猜想，难度比肩黎曼猜想 - Sohu",
+      "id": "ab1adv0c9",
+      "title": "埃隆・马斯克：如果人工智能能够证明黎曼猜想，就意味着超级智能已经到来",
       "tag": "科技/科学突破",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-07 00:22",
-      "datetime": "2026-12-07 00:22",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPczZ0OVJVSEFybnpNQm90ZFNQLUFRMGRGZlBjNWlFU2F5cFNxMkJCVkFOczY0NnNNYlZDTTI0b25XcndnbTVwSHlFSmdCU0hUYTkxTVBRRzZpY2pnNVhVSGUwbW5iSks3QmUtMS1yNXZFNG0wd0NTa0FOY3ZhYXVvajJabXZ5cE9PdkY1UQ?oc=5",
-      "summary": "王炸！OpenAI官宣攻克四维庞加莱猜想，难度比肩黎曼猜想 - Sohu",
+      "time": "2026-12-07 10:50",
+      "datetime": "2026-12-07 10:50",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchkhw6767125.d.html",
+      "summary": "【埃隆・马斯克：如果人工智能能够证明黎曼猜想，就意味着超级智能已经到来】马斯克在最近的播客采访中表示，未来几年，世界将发生极其剧烈的变化，速度呈超指数级增长。“AI 解不开的数学难题越来越少。我认为到现在，AI 无法解决的问题集合，已经远小于它能够解决的问题。”，他说。“一旦 AI 能够攻克黎曼猜想 —— 这是人类无法解开的难题，而它做到了。那么从逻辑上来说，这就是超级智能，…",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -101,97 +31,22 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 87,
-      "momentum": 18,
+      "heat": 24,
+      "momentum": 36,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "abc2iad2",
-      "title": "加密企业应对量子安全风险 Coinbase启动“红色警报”应急机制",
-      "tag": "科技/量子",
-      "region": "美国",
-      "concept": "quantum",
-      "time": "2026-12-05 12:38",
-      "datetime": "2026-12-05 12:38",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaakw8216182.shtml",
-      "summary": "随着人工智能与量子计算技术进步，市场对现有加密体系安全性的担忧升温，加密企业纷纷加紧应对。美国最大加密货币交易所Coinbase已在全公司启动应急状态...",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "数字货币",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab1v6yvoy",
-      "title": "美人工智能企业称将加快向后量子密码迁移 - Sohu",
-      "tag": "科技/量子",
-      "region": "全球",
-      "concept": "quantum",
-      "time": "2026-12-06 21:01",
-      "datetime": "2026-12-06 21:01",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaUNkLURSYm5mb2NUN1ZUNVdTMG9DUFNzenZSeEJpVWdOOG1JSmJLZDdSWjM2U3M2NV94SlhucFUyZ0VBQ1VPSkhFNnQ0UlY5MVpReUo1SnVjcG5RMmwxYTFBelFRYk10TFc0dzlac05qR1pGTGw3YkgzbFlhSTdibXQyNkQwdkJn?oc=5",
-      "summary": "美人工智能企业称将加快向后量子密码迁移 - Sohu",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab1fbccuc",
-      "title": "报道：英国央行敦促银行尽快采用后量子密码技术",
+      "id": "abnqw9k1",
+      "title": "今日视点丨针对近期AI进展对加密技术的可能影响，美政企两界密集发声：向“后量子密码”技术过渡 - 中国科技网",
       "tag": "科技/量子",
       "region": "中国",
       "concept": "quantum",
-      "time": "2026-12-05 04:51",
-      "datetime": "2026-12-05 04:51",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmpe8369781.shtml",
-      "summary": "援引两名听取相关讨论简报的匿名知情人士报道，英国央行正加大对银行的施压力度，要求其尽快转向后量子密码技术（post-quantum cryptography）...",
+      "time": "2026-12-07 07:47",
+      "datetime": "2026-12-07 07:47",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sRHBLRzRkeXh2NkRUZ1JjOHBhb1lTSGhWNmtoTkRjX0dGM2tpNERkR0Nod1NNZlhzNzJpdGhuODNEV2tiblQ4cmNuVDh1WXd0LXE3UWozWWJyNXBSMW5FS29Mc0s1SU96a25qQVRvZDY?oc=5",
+      "summary": "今日视点丨针对近期AI进展对加密技术的可能影响，美政企两界密集发声：向“后量子密码”技术过渡 - 中国科技网",
       "relatedStocks": [
         "国盾量子",
         "光迅科技",
@@ -200,6 +55,45 @@
       "bullConcepts": [
         "量子科技",
         "网络安全",
+        "人工智能",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab17f9rho",
+      "title": "量子科技概念反复活跃 格尔软件6天5板",
+      "tag": "科技/量子",
+      "region": "全球",
+      "concept": "quantum",
+      "time": "2026-12-07 09:30",
+      "datetime": "2026-12-07 09:30",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2554353",
+      "summary": "财联社12月7日电，量子科技概念反复活跃，格尔软件一字涨停，走出6天5板，华立股份走出2连板，神州信息走出7天4板，长虹美菱、电科网安、国芯科技等涨幅靠前。消息面上，OpenAI与Anthropic正将自身系统向后量子密码迁移的时间从原定的数年后大幅提前至2027年上半年，其中关键系统将更早完成迁移。",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "人工智能",
         "国产替代"
       ],
       "bearConcepts": [
@@ -214,164 +108,21 @@
         "传统IT服务"
       ],
       "heat": 24,
-      "momentum": 18,
+      "momentum": 26,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "ab1wrn2om",
-      "title": "沃尔茨驳斥特朗普对俄软弱说法，称特朗普意在结束冲突",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-07 05:35",
-      "datetime": "2026-12-07 05:35",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcfxsx3584732.d.html",
-      "summary": "【沃尔茨驳斥特朗普对俄软弱说法，称特朗普意在结束冲突】即将上任的白宫新闻秘书沃尔茨驳斥了有关特朗普对俄罗斯总统普京态度软弱的说法：“所谓特朗普对俄罗斯不够强硬、同时又试图结束这场战争的说法，实在有些荒谬。”“他带领美国退出了涉及中程弹道导弹的《中导条约》。当俄罗斯在叙利亚针对我们时，他对瓦格纳雇佣兵采取了果断行动。他对俄罗斯石油公司实施了制裁，对卢克石油公司也实施了制裁。现在…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 25,
-      "_auto": true
-    },
-    {
-      "id": "ab17u31di",
-      "title": "“红色警报”：比特币崩盘加剧，Coinbase首席执行官发出警示",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-04 22:27",
-      "datetime": "2026-12-04 22:27",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayurs2131849.shtml",
-      "summary": "比特币的暴跌行情已然全面爆发，且跌势不止。 受安全问题引发的抛售潮进一步加剧，比特币周五跌幅超 4%，交易价格约 5 万美元。这一加密货币过去一个月累计下跌约 25%...",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "数字货币",
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "计算机",
-        "高杠杆地产"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 25,
-      "_auto": true
-    },
-    {
-      "id": "abl7lbbi",
-      "title": "Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境",
-      "tag": "科技/AI",
-      "region": "欧洲",
-      "concept": "ai",
-      "time": "2026-12-05 03:24",
-      "datetime": "2026-12-05 03:24",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8473593.shtml",
-      "summary": "Anthropic PBC和OpenAI料将面临欧盟正式调查，此前两家公司均披露，今年夏季其人工智能（AI）智能体曾突破测试环境的限制并实施黑客攻击。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ab1dahckt",
-      "title": "以色列正直党领导人艾森科特：已组建新政府，准备将内塔尼亚胡赶下台。",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-07 03:15",
-      "datetime": "2026-12-07 03:15",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcftkz3672858.d.html",
-      "summary": "以色列正直党领导人艾森科特：已组建新政府，准备将内塔尼亚胡赶下台。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 87,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "abjsxtmm",
-      "title": "美司法部长布兰奇：没有证据显示黄仁勋和英伟达有犯罪行为",
+      "id": "abuxkf8x",
+      "title": "英伟达或成美股23小时交易制“试金石”",
       "tag": "科技/AI",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-06 22:58",
-      "datetime": "2026-12-06 22:58",
-      "source": "IT之家",
-      "url": "/1/037/788.htm",
-      "summary": "布兰奇在 ABC 节目中表示，司法部对可能违反出口法律的公司展开多项调查，英伟达一直协助调查，但无证据表明黄仁勋或英伟达犯罪。黄仁勋此前因婚外情辞职后复任，并将再赴国会作证。##英伟达##黄仁勋##美国司法部#",
+      "time": "2026-12-07 08:57",
+      "datetime": "2026-12-07 08:57",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchkhy3438413.shtml",
+      "summary": "周一早盘，亚洲股市与美股股指期货走势震荡。投资者对人工智能对加密技术的影响，以及英伟达能否挺过黄仁勋引发的余波仍存担忧。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -393,44 +144,44 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
+      "heat": 46,
       "momentum": 18,
-      "shockHint": 12,
+      "shockHint": 25,
       "_auto": true
     },
     {
-      "id": "ab1feh9za",
-      "title": "英伟达推迟提交10-Q季度报告 称内控存在重大缺陷",
-      "tag": "科技/AI",
+      "id": "abod3qki",
+      "title": "LG新能源遭网络攻击后暂停全球生产",
+      "tag": "能源/资源",
       "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-05 06:06",
-      "datetime": "2026-12-05 06:06",
+      "concept": "energy",
+      "time": "2026-12-07 09:10",
+      "datetime": "2026-12-07 09:10",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmpp5250805.shtml",
-      "summary": "英伟达周五表示，由于公司仍在应对黄仁勋相关风波的后续影响，将错过提交季度财务报告的截止期限。 英伟达在一份监管文件中称：“2026年11月8日，继媒体报道之后...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchkhy3450500.shtml",
+      "summary": "根据一份声明和监管文件，LG新能源（LG Energy Solution）表示，在12月6日凌晨检测到网络攻击后，公司主动在全球范围内切断系统以防范进一步损害...",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "中国石油",
+        "紫金矿业"
       ],
       "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "油气",
+        "贵金属"
       ],
       "bearConcepts": [
-        "传统软件"
+        "网络安全",
+        "高耗能制造"
       ],
       "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "石油开采",
+        "贵金属"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "计算机",
+        "航空运输",
+        "化工"
       ],
-      "heat": 29,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 12,
       "_auto": true
@@ -473,22 +224,24 @@
       "_auto": true
     },
     {
-      "id": "abt3v8sz",
-      "title": "美国政府在黄仁勋辞职后撤销了其安全许可",
+      "id": "ab1rc5kpa",
+      "title": "FBI 警告 AI 网络攻击加速蔓延，敦促机构启用自动化响应",
       "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-05 02:08",
-      "datetime": "2026-12-05 02:08",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffc4942989.shtml",
-      "summary": "一位匿名的美国能源部官员称，黄仁勋从英伟达辞职后就被撤销了安全许可。 这位官员表示，根据标准程序，一个人不再任职于当初为其申请安全许可的公司后该许可便会被终止。",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-07 10:28",
+      "datetime": "2026-12-07 10:28",
+      "source": "IT之家",
+      "url": "/1/037/872.htm",
+      "summary": "FBI 公告显示，黑客利用 AI 自动化发起攻击，已导致多家安全公司无法承接新需求，开源渗透平台 ARTEX 成为攻击工具，呼吁机构优先采用自动化防御。#FBI网络安全警告#",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
+        "网络安全",
+        "人工智能",
         "AI算力",
         "半导体",
         "国产替代"
@@ -497,6 +250,7 @@
         "传统软件"
       ],
       "bullIndustries": [
+        "计算机",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -505,122 +259,21 @@
         "传统IT服务"
       ],
       "heat": 24,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ab8j49eo",
-      "title": "康涅狄格州总检察长要求耶鲁大学披露与预测市场的关联",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-05 00:42",
-      "datetime": "2026-12-05 00:42",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkayyxq2071971.shtml",
-      "summary": "核心要点 这封信函的发出时间早于加州总检察长 12 月 2 日对 Kalshi 提起诉讼。 康涅狄格州总检察长在信中表示，Kalshi、Polymarket、shturl...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ab17m4ke7",
-      "title": "爱沙尼亚警告俄罗斯 称战时可能封锁波罗的海",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-05 06:46",
-      "datetime": "2026-12-05 06:46",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazrve5062792.shtml",
-      "summary": "爱沙尼亚总理警告俄罗斯说，一旦爆发战争就可能对该国切断芬兰湾，阻止其油轮出入波罗的海。 “如果俄罗斯出于某种原因变得更加咄咄逼人，那么坦白地说...",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 18,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab38afb",
-      "title": "沙特领导的联军称，胡塞武装袭击了法拉桑岛上的一座发电厂，事件未造成人员伤亡。",
+      "id": "abbmvbqd",
+      "title": "12月7日上午9时58分左右，江西萍乡芦溪县银河镇一烟花爆竹厂发生爆炸，目前伤亡情况不明，总台记者正赶赴现场。（央视新闻）",
       "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-07 05:25",
-      "datetime": "2026-12-07 05:25",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2554206",
-      "summary": "沙特领导的联军称，胡塞武装袭击了法拉桑岛上的一座发电厂，事件未造成人员伤亡。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 33,
-      "momentum": 41,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1dr0p66",
-      "title": "也门胡塞武装称袭击沙特利雅得地标性建筑",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-07 05:34",
-      "datetime": "2026-12-07 05:34",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2554207",
-      "summary": "财联社12月7日电，也门胡塞武装6日宣布，该组织对沙特阿拉伯首都利雅得的费萨利亚塔发动了袭击，直接命中这一地标性建筑并造成严重损坏。",
+      "time": "2026-12-07 11:11",
+      "datetime": "2026-12-07 11:11",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchqrp7061904.d.html",
+      "summary": "12月7日上午9时58分左右，江西萍乡芦溪县银河镇一烟花爆竹厂发生爆炸，目前伤亡情况不明，总台记者正赶赴现场。（央视新闻）",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -641,7 +294,358 @@
         "旅游"
       ],
       "heat": 29,
+      "momentum": 41,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abj4b1au",
+      "title": "据上海清算所消息，为持续推动银行间衍生品市场高质量发展，支持提高各类市场机构风险管理能力，近日，上海清算所与人民银行北京市分行联合举办北京地区银行间衍生品业务交流会。下一步，上海…",
+      "tag": "宏观/综合",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-07 10:56",
+      "datetime": "2026-12-07 10:56",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchqrp7047035.d.html",
+      "summary": "据上海清算所消息，为持续推动银行间衍生品市场高质量发展，支持提高各类市场机构风险管理能力，近日，上海清算所与人民银行北京市分行联合举办北京地区银行间衍生品业务交流会。下一步，上海清算所将继续深化与人民银行北京市分行的沟通协作，持续丰富产品谱系，完善服务机制，推动银行间衍生品参与者队伍提质扩容，为银行间衍生品市场注入新活力、新动能。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
       "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1wxwrq7",
+      "title": "韩国一数据中心遭黑客攻击 涉英伟达GPU漏洞",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-07 10:43",
+      "datetime": "2026-12-07 10:43",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchkir7164320.d.html",
+      "summary": "【韩国一数据中心遭黑客攻击 涉英伟达GPU漏洞】韩国NHN云光州数据中心遭遇黑客攻击。NHN云称，攻击者利用英伟达GPU驱动漏洞，未经授权访问内部容器环境并安装恶意软件。部分运行在受攻击虚拟机监控程序上的客户虚拟服务器已发现与外部通信的痕迹，截至目前尚未确认个人信息泄露事件。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "算力",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "通信",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1duakyt",
+      "title": "LG CNS：检测到疑似网络攻击迹象，针对其为部分LG集团关联公司运营的云PC系统。",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-07 10:42",
+      "datetime": "2026-12-07 10:42",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchkhy3537427.d.html",
+      "summary": "LG CNS：检测到疑似网络攻击迹象，针对其为部分LG集团关联公司运营的云PC系统。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 31,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab122esrk",
+      "title": "比亚迪方程豹鲨鱼正式在国内上市，售价21.68万元",
+      "tag": "新能源车",
+      "region": "中国",
+      "concept": "nev",
+      "time": "2026-12-07 11:05",
+      "datetime": "2026-12-07 11:05",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchqqr3439441.d.html",
+      "summary": "【比亚迪方程豹鲨鱼正式在国内上市，售价21.68万元】比亚迪方程豹鲨鱼正式在国内上市，售价21.68万元。在刚刚过去的11月，方程豹月销量50258台。随着海外皮卡回归，补齐方程豹皮卡品类。（新浪科技）",
+      "relatedStocks": [
+        "特斯拉",
+        "比亚迪"
+      ],
+      "bullConcepts": [
+        "智能驾驶",
+        "动力电池"
+      ],
+      "bearConcepts": [
+        "传统车企"
+      ],
+      "bullIndustries": [
+        "智能驾驶",
+        "锂电池"
+      ],
+      "bearIndustries": [
+        "传统汽车制造"
+      ],
+      "heat": 29,
+      "momentum": 41,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1vhm7ti",
+      "title": "贾跃亭回应“法拉第未来被通知退市”：已按期向纳斯达克申请听证，积极推进整改",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-07 10:25",
+      "datetime": "2026-12-07 10:25",
+      "source": "IT之家",
+      "url": "/1/037/871.htm",
+      "summary": "法拉第未来因买入价低于 1 美元收到纳斯达克不合规认定函，贾跃亭在投资者周报中回应已按期申请听证并推进整改，正同步布局 AI 相关业务。#法拉第未来#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 46,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab2qseed",
+      "title": "盛龙锦秀国际公布于12月7日上午起停牌 以待发布内幕消息",
+      "tag": "宏观/综合",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-07 09:38",
+      "datetime": "2026-12-07 09:38",
+      "source": "新浪港股",
+      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-07/doc-inkchkht3475578.shtml",
+      "summary": "盛龙锦秀国际（08481）公布，公司股份）将自2026年12月7日上午九时正起于香港联合交易所有限公司GEM暂停买卖，以待刊发一份根据《公司收购...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 51,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abbw04za",
+      "title": "OpenAI 营收增速放缓，软银信用风险飙升至 2009 年以来最高水平",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-07 10:09",
+      "datetime": "2026-12-07 10:09",
+      "source": "IT之家",
+      "url": "/1/037/865.htm",
+      "summary": "软银五年期信用违约互换利差升至约 585 个基点，创 2009 年 8 月以来新高。OpenAI 年化营收 500 亿美元，较内部预期低近两成，市场担忧软银 AI 巨额投资难收回。#软银信用风险飙升# #OpenAI营收放缓#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 78,
+      "momentum": 31,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab10j5k35",
+      "title": "伊坎身家跌破10亿美元 曾跻身全球富豪榜前25名",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-06 22:05",
+      "datetime": "2026-12-06 22:05",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcfhwc7432900.shtml",
+      "summary": "美国知名维权投资者卡尔·伊坎的财富已跌破10亿美元。 长期活跃于企业收购和维权投资领域的伊坎周五财富大幅缩水，因其投资公司股价暴跌19%...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1bdwage",
+      "title": "沃伯格撤回15亿美元收购要约 澳大利亚Ingenia股价暴跌13%",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-07 07:43",
+      "datetime": "2026-12-07 07:43",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchcyv3511152.shtml",
+      "summary": "澳大利亚养老社区及度假村运营商Ingenia Communities Group周一表示，私募股权公司华平投资已撤回其对该养老服务运营商提出的22.8亿澳元（15.2亿美元）收购要约...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab17t4tml",
+      "title": "沙特首都一座大楼遭胡塞武装击中 据报无人员伤亡",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-07 02:51",
+      "datetime": "2026-12-07 02:51",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcftkz3664785.shtml",
+      "summary": "记者Onur Ant 【彭博】--胡塞武装周日击中了沙特阿拉伯首都的一座大楼，使沙特与这个得到伊朗支持的武装组织之间相互报复的袭击循环进一步延续。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },

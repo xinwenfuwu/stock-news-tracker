@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07 05:44",
+  "generatedAt": "2026-12-07 11:15",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
   "sourceCount": 7,
   "calendarCount": 60,
   "seedCount": 17,
-  "autoCount": 24,
+  "autoCount": 18,
   "events": [
     {
       "id": "uc33",
@@ -25,23 +25,6 @@
         "航空装备",
         "无人机"
       ]
-    },
-    {
-      "id": "auekxv9i",
-      "title": "下周资本市场大事提醒：中美11月CPI出炉；恒生科技指数成份股扩容至50只；美联储年内最后一次决议来袭",
-      "tag": "金融/宏观/日程",
-      "date": "2026-12-07",
-      "region": "美国",
-      "scope": "us",
-      "concept": "usFinance",
-      "source": "财联社",
-      "summary": "【下周资本市场大事提醒：中美11月CPI出炉；恒生科技指数成份股扩容至50只；美联储年内最后一次决议来袭】 1、中国央行与国家外汇管理局将于12月7日公布11月末官方储备资产。此前10月末黄金储备7830万盎司，为连续第24个月增持。 2、海关总署将于12月8日公布11月进出口数据，国家统计局将于12月9日公布11月的CPI、PPI数据。 3、Wind数据…",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "importance": 67,
-      "_auto": true
     },
     {
       "id": "au17lzqbt",
@@ -125,24 +108,6 @@
       "summary": "计划于 2026-12-08 举行或公布，来源：每日经济新闻·财经日历。",
       "relatedStocks": [
         "宽基指数"
-      ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "au1qpv11z",
-      "title": "第十六届中国航展明天开幕 太空人工智能系统航展首秀 - 华龙网",
-      "tag": "科技/AI/日程",
-      "date": "2026-12-08",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "llm",
-      "source": "Google News",
-      "summary": "计划于 2026-12-08 举行或公布，来源：Google News。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
       ],
       "importance": 72,
       "_auto": true
@@ -303,58 +268,6 @@
         "能源",
         "美股"
       ]
-    },
-    {
-      "id": "au9g5n1t",
-      "title": "环球下周看点：美联储年内最后一次决议来袭 AI交易能否迎来转机？",
-      "tag": "科技/AI/日程",
-      "date": "2026-12-14",
-      "region": "美国",
-      "scope": "us",
-      "concept": "aiCapex",
-      "source": "智通财经APP",
-      "summary": "展望下周，全球金融市场将迎来年内最后一轮重要政策与经济数据考验。美联储将公布2026年最后一次利率决议，美国11月CPI数据也将紧随其后。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "importance": 82,
-      "_auto": true
-    },
-    {
-      "id": "au1kf50cj",
-      "title": "非农就业数据令Yardeni大跌眼镜 放弃美联储下周加息50基点的预测",
-      "tag": "金融/宏观/日程",
-      "date": "2026-12-14",
-      "region": "美国",
-      "scope": "us",
-      "concept": "usFinance",
-      "source": "环球市场播报",
-      "summary": "华尔街策略师Ed Yardeni在美国11月就业报告公布后，放弃了此前对美联储将加息50个基点的预测。他称，这份报告是自己职业生涯中遇到的最大一次低于预判的情况。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "importance": 82,
-      "_auto": true
-    },
-    {
-      "id": "auxg2um9",
-      "title": "11月就业报告表现疲软，但料难以阻止美联储下周加息",
-      "tag": "金融/宏观/日程",
-      "date": "2026-12-14",
-      "region": "美国",
-      "scope": "us",
-      "concept": "usFinance",
-      "source": "环球市场播报",
-      "summary": "11 月就业市场数据表现平淡，就业岗位意外出现缩减，而失业率却有所下降。不过，该数据不太可能阻止美联储于下周加息。 美国劳工统计局公布，上月美国就业岗位出现减少...",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "importance": 82,
-      "_auto": true
     },
     {
       "id": "au1b5k6pz",
@@ -627,23 +540,6 @@
         "AI终端",
         "机器人"
       ]
-    },
-    {
-      "id": "auwyea8k",
-      "title": "特朗普任命驻联合国大使沃尔兹为白宫新闻秘书 将于下月履新",
-      "tag": "地缘/政治/日程",
-      "date": "2027-01-06",
-      "region": "美国",
-      "scope": "us",
-      "concept": "defense",
-      "source": "环球市场播报",
-      "summary": "美国总统唐纳德·特朗普任命其驻联合国大使迈克·沃尔兹为新的白宫新闻秘书，在其所属共和党中期选举惨败后，填补了政府中最受关注的职位之一。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "importance": 83,
-      "_auto": true
     },
     {
       "id": "uc46",
