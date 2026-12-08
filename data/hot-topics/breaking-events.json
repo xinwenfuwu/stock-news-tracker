@@ -1,174 +1,20 @@
 {
-  "generatedAt": "2026-12-07 22:59",
+  "generatedAt": "2026-12-08 12:55",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
-  "autoCount": 18,
+  "autoCount": 14,
   "events": [
     {
-      "id": "abfo9nh6",
-      "title": "AI或将攻破加密体系？美国安局拟出台限制新规 多家巨头叫停研究！ - 新浪网",
+      "id": "abykha29",
+      "title": "独家|盛邦安全王瑞 ：依托高速链路加密产品体系 已开展抗量子密码应用相关技术研究",
       "tag": "科技/量子",
-      "region": "美国",
-      "concept": "quantum",
-      "time": "2026-12-07 19:21",
-      "datetime": "2026-12-07 19:21",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoTUpkSkZrWGhYUEpoaFRFcW43ckRUeTJHTjR3YUlBbWtvNmRCU2Q1Y0NfU1I2UUx0U3phZkdHS25fOXZ4SkxFeGdDUHZjQkRSV0YySHQxRXhvbzVLTG1ZQjR2LVVBQlJtNWR5azJ4SWEwQm5XdjM0RVh4U095dw?oc=5",
-      "summary": "AI或将攻破加密体系？美国安局拟出台限制新规 多家巨头叫停研究！ - 新浪网",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "人工智能",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 51,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab1itqmc9",
-      "title": "Anthropic与OpenAI就密码学发布罕见联合声明",
-      "tag": "科技/量子",
-      "region": "全球",
-      "concept": "quantum",
-      "time": "2026-12-07 16:34",
-      "datetime": "2026-12-07 16:34",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchzeq6620257.shtml",
-      "summary": "这两家 AI 企业试图消除外界对于 AI 会立刻冲击加密体系的恐慌，同时呼吁加快现有系统升级。 Anthropic 与 OpenAI 于周六发布一份罕见联合声明...",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "量子科技",
-        "网络安全",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "电子",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 74,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab1f4b8da",
-      "title": "视频生成模型 MAGI-2 API 上线：1080P 每秒 0.5 元，Batch API 每秒 0.3 元",
-      "tag": "科技/AI",
       "region": "中国",
-      "concept": "llm",
-      "time": "2026-12-07 21:24",
-      "datetime": "2026-12-07 21:24",
-      "source": "IT之家",
-      "url": "/1/038/287.htm",
-      "summary": "Sand.ai 宣布面向国内开发者、AI 创作平台及企业客户开放 MAGI-2 标准 API 和 Batch API。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab12d1nnl",
-      "title": "汇顶科技推出新一代安全芯片 GSE30，具备经典密码和后量子密码能力",
-      "tag": "科技/量子",
-      "region": "全球",
       "concept": "quantum",
-      "time": "2026-12-07 20:44",
-      "datetime": "2026-12-07 20:44",
-      "source": "IT之家",
-      "url": "/1/038/279.htm",
-      "summary": "汇顶科技今日宣布，在 AI 应用加速落地、后量子迁移提速的背景下，推出新一代安全芯片 GSE30。",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "半导体",
-        "人工智能",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "abe1b016",
-      "title": "IBM 将举办系列活动，加速企业后量子密码迁移",
-      "tag": "科技/量子",
-      "region": "全球",
-      "concept": "quantum",
-      "time": "2026-12-07 21:10",
-      "datetime": "2026-12-07 21:10",
-      "source": "IT之家",
-      "url": "/1/038/286.htm",
-      "summary": "IBM 启动系列活动，响应美英网络安全机构指令，帮助企业和政府加快向后量子密码学迁移，提醒行业防范 AI 驱动的加密攻击风险，相关产品已集成后量子防护功能。#IBM#",
+      "time": "2026-12-08 11:13",
+      "datetime": "2026-12-08 11:13",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2555764",
+      "summary": "【独家|盛邦安全王瑞 ：依托高速链路加密产品体系，已开展抗量子密码应用相关技术研究】财联社12月8日电，针对亚马逊、OpenAI、甲骨文等八家科技公司发布向后量子密码学（PQC）过渡的联合声明，国内网络安全企业盛邦安全星网安全产品线副总经理王瑞对财联社记者表示，国内外的节奏差，更值得关注。NIST 三项标准 2024 年落地，2026 年给出迁移路线，2030 年后弃用 RS…",
       "relatedStocks": [
         "国盾量子",
         "光迅科技",
@@ -197,135 +43,99 @@
       "_auto": true
     },
     {
-      "id": "abue2lrz",
-      "title": "当地时间12月7日，英国警方表示，英国反恐警察部门正牵头调查6日在英格兰南部一处军事基地发现可疑包裹的事件。事发军事基地位于英国牛津郡迪德科特。当地警方6日接报后派遣爆炸物处置人…",
-      "tag": "地缘/政治",
-      "region": "欧洲",
-      "concept": "macro",
-      "time": "2026-12-07 22:35",
-      "datetime": "2026-12-07 22:35",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcisaz6933172.d.html",
-      "summary": "当地时间12月7日，英国警方表示，英国反恐警察部门正牵头调查6日在英格兰南部一处军事基地发现可疑包裹的事件。事发军事基地位于英国牛津郡迪德科特。当地警方6日接报后派遣爆炸物处置人员前往现场，并出于安全考虑疏散附近居民。目前，现场警戒已解除，居民已获准返回住所。英国国防部表示，事发区域目前已恢复安全，警方正在调查可疑包裹的来源。目前，警方尚未公布此次事件的具体性质，也未确认该事…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ab19tkn6x",
-      "title": "遭遇网络攻击后，LG新能源部分恢复生产",
-      "tag": "能源/资源",
+      "id": "abmgfebn",
+      "title": "12月8日午间涨停分析",
+      "tag": "科技/量子",
       "region": "全球",
-      "concept": "energy",
-      "time": "2026-12-07 17:56",
-      "datetime": "2026-12-07 17:56",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcifnq3322568.shtml",
-      "summary": "该企业为全球多家汽车厂商供应动力电池LG 新能源表示已在全系统部署安全防护措施，针对疑似系统入侵事件的调查仍在进行。 内容摘要 因遭遇疑似网络攻击...",
+      "concept": "quantum",
+      "time": "2026-12-08 11:52",
+      "datetime": "2026-12-08 11:52",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2555809",
+      "summary": "财联社12月8日电，今日午盘全市场共85股涨停，连板股总数11只，13股封板未遂，封板率为88%（不含ST股、退市股）。焦点股方面，大消费板块东方海洋13天7板，机器人概念股新疆火炬8天5板，量子科技概念股长虹美菱3连板、华立股份3连板，华为产业链的捷荣技术3连板。",
       "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
       ],
       "bullConcepts": [
+        "量子科技",
         "网络安全",
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ab1kjh9d4",
-      "title": "国际清算银行警告：AI举债热潮或加剧高负债国家的融资压力",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-07 20:45",
-      "datetime": "2026-12-07 20:45",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcimuf3377651.shtml",
-      "summary": "国际清算银行（BIS）表示，随着快速扩张的人工智能企业与各国政府争夺融资，全球部分主要经济体将面临数十年来最高的债务偿付成本。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
         "国产替代"
       ],
       "bearConcepts": [
-        "传统软件"
+        "传统加密体系"
       ],
       "bullIndustries": [
+        "电子",
         "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "通信"
       ],
       "bearIndustries": [
         "传统IT服务"
       ],
       "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
+      "momentum": 26,
+      "shockHint": 25,
       "_auto": true
     },
     {
-      "id": "ab7eqa3o",
-      "title": "哈佛研究：美国仅 2.9% 消费者为 AI 付费，OpenAI ChatGPT、谷歌 Gemini 等一年留存率暴跌超 5 成",
+      "id": "ab1ruia7n",
+      "title": "12月8日外盘头条：特朗普威胁政府停摆将撤军 英伟达股东起诉董事会 万斯为黄仁勋辩护 SpaceX数据中心遭调查",
       "tag": "科技/AI",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-07 22:45",
-      "datetime": "2026-12-07 22:45",
-      "source": "IT之家",
-      "url": "/1/038/300.htm",
-      "summary": "一项新研究用 1.74 亿美国消费者的真实信用卡与借记卡流水、共 1140 亿笔交易数据，算出了 AI 订阅真实的付费与退订情况。",
+      "time": "2026-12-08 05:30",
+      "datetime": "2026-12-08 05:30",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhxy6215366.shtml",
+      "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、特朗普警告：若民主党造成政府停摆，将撤出多地区驻军并暂停对外援助 2、万斯为推动黄仁勋复职辩护...",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "算力",
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "计算机",
+        "通信",
+        "传统IT服务"
+      ],
+      "heat": 46,
+      "momentum": 18,
+      "shockHint": 18,
+      "_auto": true
+    },
+    {
+      "id": "abk6jli",
+      "title": "12月8日美股成交额前20：特斯拉暴跌10% 与SpaceX合并案谈崩",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-08 06:00",
+      "datetime": "2026-12-08 06:00",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhya3003950.shtml",
+      "summary": "周一美股成交额第1名英伟达跌5.72%，成交426.49亿。 一名英伟达投资者起诉该公司董事会，称他们在有消息披露黄仁勋事件后仍恢复其首席执行官职务，违反了董事职责。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
         "AI算力",
         "半导体",
         "国产替代"
@@ -334,7 +144,6 @@
         "传统软件"
       ],
       "bullIndustries": [
-        "计算机",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -342,56 +151,22 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 69,
-      "momentum": 41,
-      "shockHint": 0,
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "ab1dt28r",
-      "title": "欧洲央行候任行长誓言捍卫物价稳定 称必要时将果断采取行动",
-      "tag": "金融/宏观",
-      "region": "中国",
-      "concept": "bank",
-      "time": "2026-12-07 22:47",
-      "datetime": "2026-12-07 22:47",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcisac3327933.d.html",
-      "summary": "【欧洲央行候任行长誓言捍卫物价稳定 称必要时将果断采取行动】定于明年初接掌欧洲央行的巴勃罗·埃尔南德斯·德科斯表示，他已准备好在必要时采取果断行动，将通胀率恢复至2%。这位欧洲央行行长提名人周一在布鲁塞尔出席欧洲议会议员举行的听证会时表示，未来一段时期“将充满挑战”，他对接任这一职务所面临的挑战有充分认识。目前担任国际清算银行总经理的德科斯表示：“当形势需要时，我将准备果断采…",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab15en7cu",
-      "title": "BKV CORP股价暴跌24%，创历史新低。",
+      "id": "abhyhhg8",
+      "title": "尼姆鲁兹当局称，巴基斯坦空袭阿富汗尼姆鲁兹省后，至少三名安全人员丧生。",
       "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-07 22:34",
-      "datetime": "2026-12-07 22:34",
+      "time": "2026-12-08 12:20",
+      "datetime": "2026-12-08 12:20",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcisaz6931510.d.html",
-      "summary": "BKV CORP股价暴跌24%，创历史新低。",
+      "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckxvp3072270.d.html",
+      "summary": "尼姆鲁兹当局称，巴基斯坦空袭阿富汗尼姆鲁兹省后，至少三名安全人员丧生。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -407,28 +182,27 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 29,
-      "momentum": 41,
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab3jybk5",
-      "title": "昔日10倍牛股，603778，将被ST！明起停牌",
+      "id": "ab168jy77",
+      "title": "马来西亚首都变电站起火导致大面积停电",
       "tag": "能源/资源",
       "region": "全球",
       "concept": "energy",
-      "time": "2026-12-07 22:05",
-      "datetime": "2026-12-07 22:05",
-      "source": "证券时报",
-      "url": "https://finance.sina.com.cn/wm/2026-12-07/doc-inkcimun3342914.shtml",
-      "summary": "因公司光伏业务板块迟迟未能复产，国晟科技将被实施其他风险警示。 12月7日晚间，国晟科技（603778）公告，因公司光伏业务板块的主要子公司自9月8日起停产...",
+      "time": "2026-12-08 12:03",
+      "datetime": "2026-12-08 12:03",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckxvu2872674.shtml",
+      "summary": "周二上午，马来西亚国家能源公司（Tenaga Nasional Bhd．）位于吉隆坡的一座变电站发生火灾，导致马来西亚首都部分地区的电力供应中断，波及多家商场和一所当地大学。",
       "relatedStocks": [
         "中国石油",
         "紫金矿业"
       ],
       "bullConcepts": [
-        "光伏",
         "油气",
         "贵金属"
       ],
@@ -436,7 +210,6 @@
         "高耗能制造"
       ],
       "bullIndustries": [
-        "电力设备",
         "石油开采",
         "贵金属"
       ],
@@ -450,16 +223,91 @@
       "_auto": true
     },
     {
-      "id": "ab1l3vhr3",
-      "title": "突发利空！603359连续跌停，股价跌至0.83元，市值仅剩3.7亿元，多重退市警报拉响",
+      "id": "abchqrd5",
+      "title": "12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美银预计联储将连续加息三次",
+      "tag": "科技/AI",
+      "region": "中国",
+      "concept": "llm",
+      "time": "2026-12-08 06:30",
+      "datetime": "2026-12-08 06:30",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhyt6761391.shtml",
+      "summary": "市场 12月8日收盘：美股三大股指收低 道指跌300点 纳指跌1% 英伟达和特斯拉遭抛售 12月8日美股成交额前20：特斯拉暴跌10% 与SpaceX合并案谈崩 12月8日热门中概股多数上涨 ...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "石油",
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "石油石化",
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abvpvu7z",
+      "title": "原油：油价下跌 中东供应回升盖过油轮遇袭担忧",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-08 05:21",
+      "datetime": "2026-12-08 05:21",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhyt6720035.shtml",
+      "summary": "油价下跌，中东地区供应持续恢复的影响盖过了近期多艘油轮遇袭引发的担忧。 WTI下跌1.9%，收于每桶82美元下方，连续第三个交易日下跌。 全球基准布伦特原油下跌1.9%。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "石油",
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "石油石化",
+        "高杠杆地产"
+      ],
+      "heat": 38,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1kol5jr",
+      "title": "雅生活服务于12月8日上午起短暂停牌 以待发布内幕消息",
       "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-07 20:41",
-      "datetime": "2026-12-07 20:41",
-      "source": "每日经济新闻",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-07/doc-inkcimvc6997745.shtml",
-      "summary": "记者|张益铭 编辑|程鹏黄博文易启江校对|段炼 12月7日盘后，*ST东珠（SH603359，股价0.83元）披露《东珠生态环保股份有限公司股票交易异常波动暨风险提示的公告》。",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-08 09:46",
+      "datetime": "2026-12-08 09:46",
+      "source": "新浪港股",
+      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-08/doc-inkcktpu6110794.shtml",
+      "summary": "雅生活服务（03319）公布，公司股份已自2026年12月8日（星期二）上午九时正起于香港联合交易所有限公司短暂停止买卖，以待刊发根据《公司收购及合并守则》而作出的公告...",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -481,16 +329,91 @@
       "_auto": true
     },
     {
-      "id": "abezesze",
-      "title": "退市不免责！长药控股（300391）投资者索赔案收到胜诉判决",
+      "id": "abesi92m",
+      "title": "芝商所推出美国国债现券清算服务 挑战FICC长期主导地位",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-08 06:10",
+      "datetime": "2026-12-08 06:10",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhya3010009.shtml",
+      "summary": "芝商所正在推出美国国债清算所，希望凭借其在期货交易领域的主导地位，为投资者提高交易效率，同时在长期由固定收益清算公司（FICC）主导的市场中争取业务。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab16lmb32",
+      "title": "大宗商品综述：油价下跌 铜价下挫 金价止步三连涨",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-08 06:03",
+      "datetime": "2026-12-08 06:03",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhxy6228462.shtml",
+      "summary": "油价下跌，中东地区供应持续恢复的影响盖过了近期多艘油轮遇袭引发的担忧。人工智能相关担忧拖累铜价下跌。金价走低，投资者评估美联储利率路径。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "贵金属",
+        "石油",
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "有色金属",
+        "石油石化",
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab14g0vj2",
+      "title": "特朗普：中国公民在美遇袭身亡案13岁嫌疑人应受到更严厉惩罚",
       "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-07 19:31",
-      "datetime": "2026-12-07 19:31",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-07/doc-inkcifpf7072881.shtml",
-      "summary": "26年11月底，上海久诚律师事务所股票索赔许峰律师代理的长药控股（300391）虚假陈述引发的投资者索赔案收到部分投资者胜诉判决。",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-08 10:59",
+      "datetime": "2026-12-08 10:59",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2555749",
+      "summary": "【特朗普：中国公民在美遇袭身亡案13岁嫌疑人应受到更严厉惩罚】当地时间12月7日，美国总统特朗普就中国公民梁杰财在美遇袭身亡案发表评论，对被控谋杀罪的13岁嫌疑人可能仅面临较短时间的监禁表示不满。特朗普称，仅仅因为嫌疑人年龄小，就让其服刑很短时间，“这是荒谬的，其暴力行为必须受到惩罚”。据了解，该案共涉及三名未成年嫌疑人，年龄分别为13岁、15岁和17岁。纽约市法律事务局7日…",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -506,127 +429,55 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 47,
-      "momentum": 18,
+      "heat": 51,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab1p1en36",
-      "title": "WHI因数据泄露取消日本2026年规模最大IPO",
-      "tag": "金融/宏观",
+      "id": "ab2smi1q",
+      "title": "消息称美国国务院支付工具“SHIFTS”遭黑客攻击后被迫关闭",
+      "tag": "宏观/综合",
       "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-07 16:46",
-      "datetime": "2026-12-07 16:46",
+      "concept": "usMacro",
+      "time": "2026-12-08 07:19",
+      "datetime": "2026-12-08 07:19",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchzeq6627272.shtml",
-      "summary": "WHI Holdings宣布推迟原定为本年度日本规模最大的首次公开发行，称数据泄露事件导致这笔规模1050亿日元（折合6.52亿美元）的IPO搁浅。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhxv3174098.shtml",
+      "summary": "据知情人士称，美国国务院的一款用于向全球各地汇款的支付工具在两周前遭到入侵。 消息人士称，在入侵事件发生后，美国国务院被迫关闭了名为“安全HTTP互联网文件传输系统”...",
       "relatedStocks": [
-        "美股科技",
-        "黄金"
+        "宽基指数"
       ],
       "bullConcepts": [
         "网络安全",
-        "黄金",
         "防御板块"
       ],
       "bearConcepts": [
-        "高估值成长股"
+        "周期股"
       ],
       "bullIndustries": [
         "计算机",
-        "银行",
-        "黄金"
+        "公用事业"
       ],
       "bearIndustries": [
-        "高杠杆地产"
+        "顺周期"
       ],
-      "heat": 29,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab1rq45zz",
-      "title": "欧洲央行管委内格尔：下周加息不足为奇",
-      "tag": "金融/宏观",
-      "region": "中国",
-      "concept": "bank",
-      "time": "2026-12-07 21:32",
-      "datetime": "2026-12-07 21:32",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/world/2026-12-07/doc-inkcimuk6544429.shtml",
-      "summary": "欧洲央行管理委员会委员、德国央行行长Joachim Nagel表示，考虑到物价上涨压力可能持续固化的风险，欧洲央行下周加息不应令人感到意外。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab17qzm4o",
-      "title": "中情局局长表示，普京今年冬季不太可能结束乌克兰战争",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-07 21:00",
-      "datetime": "2026-12-07 21:00",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcimuf3386062.shtml",
-      "summary": "核心要点美国中央情报局局长约翰・拉特克利夫称，弗拉基米尔・普京在明年春季之前不太可能考虑乌克兰和平协议，因为他押注冬季带来的压力会削弱基辅方面。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab17dwp5",
-      "title": "LG新能源：全球15座工厂中已有7座恢复生产",
+      "id": "ab1y0l77e",
+      "title": "LG新能源遭网络攻击后恢复旗下13家工厂运营",
       "tag": "能源/资源",
       "region": "全球",
       "concept": "energy",
-      "time": "2026-12-07 16:47",
-      "datetime": "2026-12-07 16:47",
+      "time": "2026-12-08 08:23",
+      "datetime": "2026-12-08 08:23",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchzem3458857.shtml",
-      "summary": "LG新能源在声明中表示，遭遇网络攻击后，公司完成系统排查，旗下全球15家生产基地里已有7座恢复生产。 上述7座工厂已于韩国时间周一下午3点恢复运转。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckpft3089364.shtml",
+      "summary": "韩国领先的电池制造商LG新能源（LG Energy Solution）周二表示，在遭遇针对其计算机系统的网络攻击后，该公司已恢复了其全球15家工厂中13家的运营。",
       "relatedStocks": [
         "中国石油",
         "紫金矿业"
