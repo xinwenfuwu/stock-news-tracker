@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-08 12:55",
+  "generatedAt": "2026-12-09 02:02",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
-  "autoCount": 14,
+  "autoCount": 18,
   "events": [
     {
-      "id": "abykha29",
-      "title": "独家|盛邦安全王瑞 ：依托高速链路加密产品体系 已开展抗量子密码应用相关技术研究",
+      "id": "ab15inhl3",
+      "title": "Anthropic正式禁止用户利用Claude开发或改进密码破解方法",
       "tag": "科技/量子",
-      "region": "中国",
+      "region": "全球",
       "concept": "quantum",
-      "time": "2026-12-08 11:13",
-      "datetime": "2026-12-08 11:13",
+      "time": "2026-12-09 01:47",
+      "datetime": "2026-12-09 01:47",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2555764",
-      "summary": "【独家|盛邦安全王瑞 ：依托高速链路加密产品体系，已开展抗量子密码应用相关技术研究】财联社12月8日电，针对亚马逊、OpenAI、甲骨文等八家科技公司发布向后量子密码学（PQC）过渡的联合声明，国内网络安全企业盛邦安全星网安全产品线副总经理王瑞对财联社记者表示，国内外的节奏差，更值得关注。NIST 三项标准 2024 年落地，2026 年给出迁移路线，2030 年后弃用 RS…",
+      "url": "https://www.cls.cn/detail/2556739",
+      "summary": "【Anthropic正式禁止用户利用Claude开发或改进密码破解方法】财联社12月9日电，Anthropic在官网宣布，鉴于先进AI模型的数学能力正在加速提升，公司正式更新使用政策，即日起禁止用户利用Claude开发新的或改进现有的密码破解方法，以及求解广泛使用的密码技术赖以保障安全的数学问题。相关限制涵盖现行标准加密算法、后量子加密算法及安全通信协议，适用于所有客户，包括…",
       "relatedStocks": [
         "国盾量子",
         "光迅科技",
@@ -37,22 +37,22 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 29,
-      "momentum": 26,
+      "heat": 38,
+      "momentum": 46,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "abmgfebn",
-      "title": "12月8日午间涨停分析",
+      "id": "ab5yqugt",
+      "title": "今日比特币：反弹势头减弱，比特币核心开发者提出抗量子计算攻击升级方案",
       "tag": "科技/量子",
-      "region": "全球",
+      "region": "美国",
       "concept": "quantum",
-      "time": "2026-12-08 11:52",
-      "datetime": "2026-12-08 11:52",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2555809",
-      "summary": "财联社12月8日电，今日午盘全市场共85股涨停，连板股总数11只，13股封板未遂，封板率为88%（不含ST股、退市股）。焦点股方面，大消费板块东方海洋13天7板，机器人概念股新疆火炬8天5板，量子科技概念股长虹美菱3连板、华立股份3连板，华为产业链的捷荣技术3连板。",
+      "time": "2026-12-08 14:50",
+      "datetime": "2026-12-08 14:50",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmecm3051766.shtml",
+      "summary": "12月8日周二，比特币及以太坊在亚洲交易时段探底回升，但过去24小时仍录得跌幅。截至发稿，比特币报47553美元，过去24小时下跌0.67%；以太坊报1449.30美元...",
       "relatedStocks": [
         "国盾量子",
         "光迅科技",
@@ -61,6 +61,7 @@
       "bullConcepts": [
         "量子科技",
         "网络安全",
+        "数字货币",
         "国产替代"
       ],
       "bearConcepts": [
@@ -75,108 +76,325 @@
         "传统IT服务"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab1lvzbua",
+      "title": "韩国投资者抄底比特币 \"泡菜溢价\"达年内高点",
+      "tag": "科技/量子",
+      "region": "全球",
+      "concept": "quantum",
+      "time": "2026-12-08 17:29",
+      "datetime": "2026-12-08 17:29",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmkmi3065771.shtml",
+      "summary": "市场担忧人工智能与量子计算未来有能力攻破比特币的加密体系，这一情绪令这一全球最大加密货币上周大幅下挫，但不少韩国投资者将这次暴跌视作买入机会。",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "数字货币",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab1qhgpsw",
+      "title": "AI 挖出加密致命缺陷：BTC 暴跌 21% 至 4.1 万美元",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-08 16:01",
+      "datetime": "2026-12-08 16:01",
+      "source": "智通财经APP",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-08/doc-inkcmecq6147423.shtml",
+      "summary": "据 Woofun AI 消息，人工智能模型对基础加密架构的渗透能力已引发全球金融市场的剧烈震荡，比特币价格因椭圆曲线密码学潜在缺陷的曝光而重挫至约 41，000 美元。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "数字货币",
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 25,
       "_auto": true
     },
     {
-      "id": "ab1ruia7n",
-      "title": "12月8日外盘头条：特朗普威胁政府停摆将撤军 英伟达股东起诉董事会 万斯为黄仁勋辩护 SpaceX数据中心遭调查",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-08 05:30",
-      "datetime": "2026-12-08 05:30",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhxy6215366.shtml",
-      "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、特朗普警告：若民主党造成政府停摆，将撤出多地区驻军并暂停对外援助 2、万斯为推动黄仁勋复职辩护...",
+      "id": "ab2ho45v",
+      "title": "法国总理绕过议会表决程序，推动社会保障预算案通过，此举使其面临政府不信任动议及下台风险。",
+      "tag": "宏观/综合",
+      "region": "欧洲",
+      "concept": "macro",
+      "time": "2026-12-08 23:46",
+      "datetime": "2026-12-08 23:46",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2556708",
+      "summary": "法国总理绕过议会表决程序，推动社会保障预算案通过，此举使其面临政府不信任动议及下台风险。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "防御板块"
       ],
       "bearConcepts": [
-        "算力",
-        "传统软件"
+        "周期股"
       ],
       "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "公用事业"
       ],
       "bearIndustries": [
-        "计算机",
-        "通信",
-        "传统IT服务"
+        "顺周期"
       ],
-      "heat": 46,
-      "momentum": 18,
-      "shockHint": 18,
-      "_auto": true
-    },
-    {
-      "id": "abk6jli",
-      "title": "12月8日美股成交额前20：特斯拉暴跌10% 与SpaceX合并案谈崩",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-08 06:00",
-      "datetime": "2026-12-08 06:00",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhya3003950.shtml",
-      "summary": "周一美股成交额第1名英伟达跌5.72%，成交426.49亿。 一名英伟达投资者起诉该公司董事会，称他们在有消息披露黄仁勋事件后仍恢复其首席执行官职务，违反了董事职责。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 29,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "abhyhhg8",
-      "title": "尼姆鲁兹当局称，巴基斯坦空袭阿富汗尼姆鲁兹省后，至少三名安全人员丧生。",
+      "id": "ab969eg",
+      "title": "微软总裁称人工智能正“逐步脱离人类掌控”，呼吁出台安全监管法规",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-08 21:42",
+      "datetime": "2026-12-08 21:42",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmuzc3007356.shtml",
+      "summary": "核心要点微软总裁兼副董事长布拉德・史密斯提议，国会应当在 2027 年上半年出台人工智能安全立法。网络攻击愈发频繁，AI 实验室取得多项研究发现...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ab12bck43",
+      "title": "伊朗伊斯兰革命卫队海军当地时间12月8日晚表示，在过去几个小时内，两艘油轮在霍尔木兹海峡以东海域触雷并发生爆炸和起火。这两艘油轮在美军战机的空中掩护和保护下，试图经由霍尔木兹海峡…",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-09 01:53",
+      "datetime": "2026-12-09 01:53",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcnfrv6503404.d.html",
+      "summary": "伊朗伊斯兰革命卫队海军当地时间12月8日晚表示，在过去几个小时内，两艘油轮在霍尔木兹海峡以东海域触雷并发生爆炸和起火。这两艘油轮在美军战机的空中掩护和保护下，试图经由霍尔木兹海峡内一条未经授权的南部航线航行，途中触碰了水雷。目前船只被迫停航，滞留在该海域。伊朗伊斯兰革命卫队海军警告称，即便有外国军队提供保护，也不意味着船只可以无视伊朗警告。无论是军事护航，还是美军提供的任何保…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abk7o5q8",
+      "title": "液化天然气运输船在霍尔木兹海峡遭袭，万斯称美国无意对伊朗展开“大规模作战行动”",
+      "tag": "能源/资源",
+      "region": "美国",
+      "concept": "shale",
+      "time": "2026-12-08 16:05",
+      "datetime": "2026-12-08 16:05",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmecm3127156.shtml",
+      "summary": "周一，一艘驶离波斯湾的液化天然气（LNG）运输船在霍尔木兹海峡遭到“不明投射物”袭击后起火，这一能源运输关键通道的敌对行动进一步升级。",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abcv3sdq",
+      "title": "供应充足盖过油轮遇袭影响 油价延续三日跌势",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-08 16:50",
+      "datetime": "2026-12-08 16:50",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/world/2026-12-08/doc-inkcmkmn6040596.shtml",
+      "summary": "波斯湾原油出口韧性较强，抵消油轮袭击事件升级冲击，油价延续三日跌势。 布伦特原油价格跌破每桶90美元，过去三个交易日累计下跌近6%；西德克萨斯中质油接近每桶81美元。...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "石油",
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "石油石化",
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1vpm890",
+      "title": "沙特主导的联军称，也门胡塞武装向吉赞地区发射导弹发动袭击，目前尚无人员伤亡报告。",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-09 01:48",
+      "datetime": "2026-12-09 01:48",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcnfre2615593.d.html",
+      "summary": "沙特主导的联军称，也门胡塞武装向吉赞地区发射导弹发动袭击，目前尚无人员伤亡报告。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 29,
+      "momentum": 41,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab168dygh",
+      "title": "摩根大通称，已注意到有关数据泄露的说法，但目前尚无证据证实。",
       "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-08 12:20",
-      "datetime": "2026-12-08 12:20",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckxvp3072270.d.html",
-      "summary": "尼姆鲁兹当局称，巴基斯坦空袭阿富汗尼姆鲁兹省后，至少三名安全人员丧生。",
+      "time": "2026-12-09 01:14",
+      "datetime": "2026-12-09 01:14",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2556735",
+      "summary": "摩根大通称，已注意到有关数据泄露的说法，但目前尚无证据证实。",
       "relatedStocks": [
         "宽基指数"
       ],
       "bullConcepts": [
+        "网络安全",
         "防御板块"
       ],
       "bearConcepts": [
         "周期股"
       ],
       "bullIndustries": [
+        "计算机",
         "公用事业"
       ],
       "bearIndustries": [
@@ -188,16 +406,52 @@
       "_auto": true
     },
     {
-      "id": "ab168jy77",
-      "title": "马来西亚首都变电站起火导致大面积停电",
+      "id": "ab1qb29cv",
+      "title": "摩根大通大跌 公司称无证据表明数据泄露传闻属实",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-09 02:00",
+      "datetime": "2026-12-09 02:00",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfra5844442.shtml",
+      "summary": "摩根大通股价周二午盘迅速跌至盘中低点，带动美国大型银行股走低。 摩根大通股价在纽约一度下跌3%，触及305.38美元的低点。该股今年以来累计下跌4.6%...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abnkqkjw",
+      "title": "乌克兰能源企业DTEK表示，俄罗斯发动袭击后，乌克兰第聂伯罗市及周边地区部分区域断电。",
       "tag": "能源/资源",
       "region": "全球",
       "concept": "energy",
-      "time": "2026-12-08 12:03",
-      "datetime": "2026-12-08 12:03",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckxvu2872674.shtml",
-      "summary": "周二上午，马来西亚国家能源公司（Tenaga Nasional Bhd．）位于吉隆坡的一座变电站发生火灾，导致马来西亚首都部分地区的电力供应中断，波及多家商场和一所当地大学。",
+      "time": "2026-12-08 23:19",
+      "datetime": "2026-12-08 23:19",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2556700",
+      "summary": "乌克兰能源企业DTEK表示，俄罗斯发动袭击后，乌克兰第聂伯罗市及周边地区部分区域断电。",
       "relatedStocks": [
         "中国石油",
         "紫金矿业"
@@ -217,97 +471,22 @@
         "航空运输",
         "化工"
       ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abchqrd5",
-      "title": "12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美银预计联储将连续加息三次",
-      "tag": "科技/AI",
-      "region": "中国",
-      "concept": "llm",
-      "time": "2026-12-08 06:30",
-      "datetime": "2026-12-08 06:30",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhyt6761391.shtml",
-      "summary": "市场 12月8日收盘：美股三大股指收低 道指跌300点 纳指跌1% 英伟达和特斯拉遭抛售 12月8日美股成交额前20：特斯拉暴跌10% 与SpaceX合并案谈崩 12月8日热门中概股多数上涨 ...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "石油",
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "石油石化",
-        "传统IT服务"
-      ],
-      "heat": 33,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "abvpvu7z",
-      "title": "原油：油价下跌 中东供应回升盖过油轮遇袭担忧",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-08 05:21",
-      "datetime": "2026-12-08 05:21",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhyt6720035.shtml",
-      "summary": "油价下跌，中东地区供应持续恢复的影响盖过了近期多艘油轮遇袭引发的担忧。 WTI下跌1.9%，收于每桶82美元下方，连续第三个交易日下跌。 全球基准布伦特原油下跌1.9%。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "石油",
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "石油石化",
-        "高杠杆地产"
-      ],
-      "heat": 38,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1kol5jr",
-      "title": "雅生活服务于12月8日上午起短暂停牌 以待发布内幕消息",
+      "id": "ab1am7lf8",
+      "title": "澳警方称逮捕一名男子，外交部：反对以间谍活动为由抹黑中国",
       "tag": "宏观/综合",
       "region": "中国",
       "concept": "broker",
-      "time": "2026-12-08 09:46",
-      "datetime": "2026-12-08 09:46",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-08/doc-inkcktpu6110794.shtml",
-      "summary": "雅生活服务（03319）公布，公司股份已自2026年12月8日（星期二）上午九时正起于香港联合交易所有限公司短暂停止买卖，以待刊发根据《公司收购及合并守则》而作出的公告...",
+      "time": "2026-12-08 15:31",
+      "datetime": "2026-12-08 15:31",
+      "source": "澎湃新闻",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcmecq6109297.shtml",
+      "summary": "12月8日，外交部发言人毛宁主持例行记者会。 据外媒报道，澳大利亚警方周二称逮捕了一名涉嫌为中国从事间谍活动的男子。有外媒记者在会上就此事提问，中方对此有何回应？",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -322,6 +501,41 @@
       ],
       "bearIndustries": [
         "顺周期"
+      ],
+      "heat": 42,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abnso7wx",
+      "title": "美国海军披露伊朗战争爆发以来，航母部队服役人员出现14起自杀死亡事件",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-08 17:19",
+      "datetime": "2026-12-08 17:19",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmkmq2837320.shtml",
+      "summary": "核心要点美国海军表示，自伊朗战争爆发以来，隶属于航母部队的美军服役人员已有 14 人自杀身亡。海军航母部队同时记录到 124 起自杀未遂事件。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
       ],
       "heat": 33,
       "momentum": 18,
@@ -329,91 +543,16 @@
       "_auto": true
     },
     {
-      "id": "abesi92m",
-      "title": "芝商所推出美国国债现券清算服务 挑战FICC长期主导地位",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-08 06:10",
-      "datetime": "2026-12-08 06:10",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhya3010009.shtml",
-      "summary": "芝商所正在推出美国国债清算所，希望凭借其在期货交易领域的主导地位，为投资者提高交易效率，同时在长期由固定收益清算公司（FICC）主导的市场中争取业务。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab16lmb32",
-      "title": "大宗商品综述：油价下跌 铜价下挫 金价止步三连涨",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-08 06:03",
-      "datetime": "2026-12-08 06:03",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhxy6228462.shtml",
-      "summary": "油价下跌，中东地区供应持续恢复的影响盖过了近期多艘油轮遇袭引发的担忧。人工智能相关担忧拖累铜价下跌。金价走低，投资者评估美联储利率路径。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "贵金属",
-        "石油",
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "有色金属",
-        "石油石化",
-        "传统IT服务"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab14g0vj2",
-      "title": "特朗普：中国公民在美遇袭身亡案13岁嫌疑人应受到更严厉惩罚",
+      "id": "ab1y5hec6",
+      "title": "A股IPO月报|中银证券连撤两单储备项目归0 大昌科技信披质量待考",
       "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-08 10:59",
-      "datetime": "2026-12-08 10:59",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2555749",
-      "summary": "【特朗普：中国公民在美遇袭身亡案13岁嫌疑人应受到更严厉惩罚】当地时间12月7日，美国总统特朗普就中国公民梁杰财在美遇袭身亡案发表评论，对被控谋杀罪的13岁嫌疑人可能仅面临较短时间的监禁表示不满。特朗普称，仅仅因为嫌疑人年龄小，就让其服刑很短时间，“这是荒谬的，其暴力行为必须受到惩罚”。据了解，该案共涉及三名未成年嫌疑人，年龄分别为13岁、15岁和17岁。纽约市法律事务局7日…",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-08 23:02",
+      "datetime": "2026-12-08 23:02",
+      "source": "新浪证券",
+      "url": "https://finance.sina.com.cn/stock/observe/2026-12-08/doc-inkcmuzz6684058.shtml",
+      "summary": "出品：新浪财经上市公司研究院 作者：扈深北 在刚刚过去的11月，全月仅3家A股企业获受理；6家上会且全部过会；5只新股上市，首发募资合计30.04亿元；与此同时...",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -429,75 +568,71 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 51,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab2smi1q",
-      "title": "消息称美国国务院支付工具“SHIFTS”遭黑客攻击后被迫关闭",
-      "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-08 07:19",
-      "datetime": "2026-12-08 07:19",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhxv3174098.shtml",
-      "summary": "据知情人士称，美国国务院的一款用于向全球各地汇款的支付工具在两周前遭到入侵。 消息人士称，在入侵事件发生后，美国国务院被迫关闭了名为“安全HTTP互联网文件传输系统”...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab1y0l77e",
-      "title": "LG新能源遭网络攻击后恢复旗下13家工厂运营",
-      "tag": "能源/资源",
+      "id": "ab1r9ooiq",
+      "title": "Steam 周销榜：《战锤 40K：战争黎明 4》登顶，《GTA 5》依然在榜",
+      "tag": "地缘/政治",
       "region": "全球",
-      "concept": "energy",
-      "time": "2026-12-08 08:23",
-      "datetime": "2026-12-08 08:23",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckpft3089364.shtml",
-      "summary": "韩国领先的电池制造商LG新能源（LG Energy Solution）周二表示，在遭遇针对其计算机系统的网络攻击后，该公司已恢复了其全球15家工厂中13家的运营。",
+      "concept": "macro",
+      "time": "2026-12-08 22:33",
+      "datetime": "2026-12-08 22:33",
+      "source": "IT之家",
+      "url": "/1/038/924.htm",
+      "summary": "本期 Steam 周销量榜（剔除免费游戏）显示，《战锤 40K：战争黎明 4》从上周第 3 名攀升至全球榜首，PvPvE 射击新游《HUNGER》首周上榜，国区榜首易主为《战锤 40K：战争黎明 4》。",
       "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "网络安全",
-        "油气",
-        "贵金属"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "高耗能制造"
+        "风险资产"
       ],
       "bullIndustries": [
-        "计算机",
-        "石油开采",
-        "贵金属"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "航空运输",
-        "化工"
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab18mdvq1",
+      "title": "澳大利亚网络服务商Megaport遭遇网络安全事件，股价暴跌14%后停牌",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-08 14:25",
+      "datetime": "2026-12-08 14:25",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmeei6647215.shtml",
+      "summary": "12月8日，澳大利亚网络服务提供商Megaport宣布暂停股票交易，此前其旗下云服务部门Latitude披露发生网络安全事件。停牌前，Megaport股价已下跌约14%。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
       ],
       "heat": 24,
       "momentum": 18,
@@ -741,44 +876,6 @@
       ],
       "heat": 95,
       "momentum": 92
-    },
-    {
-      "id": "b8",
-      "title": "霍尔木兹海峡三艘油轮爆炸起火，伊朗多地遭袭",
-      "tag": "地缘/能源",
-      "region": "全球",
-      "concept": "energy",
-      "time": "2026-11-08",
-      "datetime": "2026-11-08 11:20",
-      "source": "央视/塔斯尼姆通讯社",
-      "summary": "伊朗革命卫队称11月8日当天已有三艘违规油轮在霍尔木兹海峡东部禁航区触雷爆炸起火；同日格什姆岛等地传出爆炸声，伊朗称遭美军袭击。特朗普宣布针对伊朗的\"铁门\"特遣行动全面展开。海峡通航风险推升原油与航运溢价。",
-      "relatedStocks": [
-        "中国海油",
-        "山东黄金",
-        "航运"
-      ],
-      "bullConcepts": [
-        "石油",
-        "黄金",
-        "油运",
-        "军工"
-      ],
-      "bearConcepts": [
-        "航空",
-        "化工(成本端)"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "航运",
-        "黄金",
-        "军工"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 90,
-      "momentum": 88
     },
     {
       "id": "b9",

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08 12:55",
+  "generatedAt": "2026-12-09 02:02",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
   "sourceCount": 7,
-  "calendarCount": 50,
+  "calendarCount": 46,
   "seedCount": 15,
-  "autoCount": 19,
+  "autoCount": 16,
   "events": [
     {
       "id": "uc33",
@@ -45,72 +45,6 @@
         "黄金",
         "美元"
       ]
-    },
-    {
-      "id": "au87kb4x",
-      "title": "2026数据要素发展大会12月8日在杭州高新区（滨江）召开",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-08",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "broker",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-08 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "aumexynk",
-      "title": "北约秘书长：俄要求北约撤出东欧“绝对不可接受”",
-      "tag": "地缘/政治/日程",
-      "date": "2026-12-08",
-      "region": "美国",
-      "scope": "us",
-      "concept": "defense",
-      "source": "财联社",
-      "summary": "【北约秘书长：俄要求北约撤出东欧“绝对不可接受”】财联社12月8日电，据多家媒体报道，北约秘书长吕特7日接受采访时称，俄乌和平谈判不会涉及北约在其东部成员国的军事部署问题，俄罗斯要求北约撤出东欧“绝对不可接受”。《政治报·欧洲版》报道说，吕特称，俄方这一诉求“不会被提上议程”，北约在东翼前沿地区的军队和武器部署情况“不在谈判范围内”。今年以来，俄罗斯、美国…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "importance": 62,
-      "_auto": true
-    },
-    {
-      "id": "au2b7jrp",
-      "title": "金徽酒在12月8日举行的2026年第三季度业绩说明会上表示",
-      "tag": "消费/零售/日程",
-      "date": "2026-12-08",
-      "region": "全球",
-      "scope": "world",
-      "concept": "luxury",
-      "source": "新浪7×24",
-      "summary": "金徽酒在12月8日举行的2026年第三季度业绩说明会上表示，公司省外经销商数量减少，主要系公司在行业调整期主动优化渠道结构，聚焦核心区域深耕市场导致，未来将优先在已有区域与经销商合作提升销量、服务消费者。",
-      "relatedStocks": [
-        "消费龙头"
-      ],
-      "importance": 59,
-      "_auto": true
-    },
-    {
-      "id": "au1ko8p49",
-      "title": "中国11月进出口数据公布",
-      "tag": "贸易/供应链/日程",
-      "date": "2026-12-08",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "crossEcom",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-08 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "跨境电商",
-        "航运"
-      ],
-      "importance": 57,
-      "_auto": true
     },
     {
       "id": "auh0fk38",
@@ -303,6 +237,22 @@
       ]
     },
     {
+      "id": "au16uk2qg",
+      "title": "辉瑞活动",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-15",
+      "region": "美国",
+      "scope": "us",
+      "concept": "usMacro",
+      "source": "财联社",
+      "summary": "【辉瑞将于12月15日召开分析师会议 提供2027财年业绩指引】财联社12月8日电，辉瑞宣布，将于美国东部时间12月15日8时30分召开分析师电话会议，并向投资者及公众开放网络直播，会议将提供公司2027财年全年财务指引。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 62,
+      "_auto": true
+    },
+    {
       "id": "au1u8yl8g",
       "title": "CMIS 2026第九届中国医药数智峰会",
       "tag": "地缘/政治/日程",
@@ -316,7 +266,7 @@
         "军工",
         "黄金"
       ],
-      "importance": 68,
+      "importance": 72,
       "_auto": true
     },
     {
@@ -333,7 +283,7 @@
         "中国石油",
         "紫金矿业"
       ],
-      "importance": 68,
+      "importance": 72,
       "_auto": true
     },
     {
