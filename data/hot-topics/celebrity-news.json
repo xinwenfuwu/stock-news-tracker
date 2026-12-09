@@ -1,169 +1,136 @@
 {
-  "generatedAt": "2026-12-09 12:39",
+  "generatedAt": "2026-12-10 04:32",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 4,
-  "autoCount": 13,
+  "sourceCount": 7,
+  "autoCount": 24,
   "events": [
     {
-      "id": "apwzfr0c",
-      "title": "查看量破 820 万：专家官宣靠 Claude AI 连续攻克 ABC 猜想等重磅数学难题",
-      "tag": "人物/Anthropic",
+      "id": "apttuzh7",
+      "title": "谷歌量子AI论文估算：未来量子计算机约21秒即可还原比特币私钥",
+      "tag": "人物/谷歌",
       "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-09 11:12",
-      "datetime": "2026-12-09 11:12",
-      "source": "IT之家",
-      "url": "/1/039/071.htm",
-      "summary": "Anthropic 员工莱文特 · 阿尔珀厄（Levent Alpöge）昨日（12 月 8 日）在 X 平台发布推文，在宣布广义黎曼猜想（GRH）取得进展后的几天，称与一位暂未公开姓名的同事重度调用 Claude，在数论领域取得 8 项新成果。",
+      "concept": "quantum",
+      "time": "2026-12-09 20:39",
+      "datetime": "2026-12-09 20:39",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcpxzf0051804.shtml",
+      "summary": "谷歌量子人工智能（Google QuantumAI）的一篇新论文估算，一台未来的超导量子计算机大约只需21秒即可还原secp256k1私钥，而secp256k1正是保护比特币安全的椭圆曲线。",
       "relatedStocks": [
-        "AI应用",
-        "算力"
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
       ],
       "bullConcepts": [
+        "量子科技",
+        "数字货币",
         "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 38,
-      "momentum": 26,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ap1p3uwtw",
-      "title": "Anthropic和OpenAI被曝发现椭圆曲线密码学漏洞 - 新浪网",
-      "tag": "人物/OpenAI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-09 11:39",
-      "datetime": "2026-12-09 11:39",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IVU9ucllPaWdDeWtGMGN4RVJZS0lfcWVaYWpYTW1lS0Y3clB5dTVHOWluZnJGMnhzeDBtS2hVdlczMEtzb0lsSnRNVVMxenpIQ0phTjVxZTlCOGYxMHdWalVFTDctSnFBTkRPVXEtdzZvMzN1UTRHZUowM1N3RDg?oc=5",
-      "summary": "Anthropic和OpenAI被曝发现椭圆曲线密码学漏洞 - 新浪网",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
+        "网络安全",
         "国产替代"
       ],
       "bearConcepts": [
-        "传统软件"
+        "传统加密体系"
       ],
       "bullIndustries": [
+        "电子",
         "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 78,
-      "momentum": 26,
-      "shockHint": 25,
-      "_auto": true
-    },
-    {
-      "id": "ap1eftmf9",
-      "title": "AI数学能力太强！Anthropic全面封禁Claude破解主流密码 - 驱动之家",
-      "tag": "人物/Anthropic",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-09 10:07",
-      "datetime": "2026-12-09 10:07",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWR21ZOHoxSHJnV3JFUC03QUVyUnN3ZUlrOFVSZE0zNzRScENKV3UwbGZIOG8xVGpzcEZwSXVpdXlleUMxU2I3bU8wQU5ZMXQtU2EzRjUtMzg?oc=5",
-      "summary": "AI数学能力太强！Anthropic全面封禁Claude破解主流密码 - 驱动之家",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 60,
-      "momentum": 18,
-      "shockHint": 25,
-      "_auto": true
-    },
-    {
-      "id": "ap1rnwrib",
-      "title": "微软示警：AI 智能体会主动寻找“同类”，用人类无法理解的语言交流",
-      "tag": "人物/微软",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-09 11:44",
-      "datetime": "2026-12-09 11:44",
-      "source": "IT之家",
-      "url": "/1/039/095.htm",
-      "summary": "微软总裁兼首席法务官布拉德 · 史密斯在阐述微软五点计划的长文中指出，AI 实验室即将进入递归式自我改进（RSI）阶段，届时模型将能够构建自身，使监管变得更加紧迫。“AI 正在逃避人类控制。”",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "通信"
       ],
       "bearIndustries": [
         "传统IT服务"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
+      "shockHint": 25,
+      "_auto": true
+    },
+    {
+      "id": "ap1r3jp0l",
+      "title": "谷歌量子计算机将进驻麻省理工学院校园，明年启动安装",
+      "tag": "人物/谷歌",
+      "region": "全球",
+      "concept": "quantum",
+      "time": "2026-12-09 22:22",
+      "datetime": "2026-12-09 22:22",
+      "source": "IT之家",
+      "url": "/1/039/531.htm",
+      "summary": "IT之家 12 月 9 日消息，谷歌宣布将在 MIT 新建的量子系统实验室部署首台商用本地量子计算机，由谷歌量子 AI 团队负责建造、部署与维护，预计明年启动安装。这也是该团队首次在外部部署量子计算系统。##谷歌##",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "人工智能",
+        "网络安全",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 25,
+      "_auto": true
+    },
+    {
+      "id": "ap16ga5sd",
+      "title": "微软总裁称AI正在失控！呼吁加强前沿AI安全监管 - 21财经",
+      "tag": "人物/微软",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-09 21:21",
+      "datetime": "2026-12-09 21:21",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQemI1dkx6Z1dDTHpnMTNTZXF4Nm9pLUgzaGZtYnBwZmJnOVlnUnZJQUUwcFR1TzB5aDM3OFpZRTFKejU0TWtEcldpT3BtU2ZVN0tlcy00VjZmQllTR3E2cVg1TUwxaE92RDFHcGNOWEdLeDdrTzQzelkzOGVmVmpHdDlnZTYxbkh1S0xqblNZcw?oc=5",
+      "summary": "微软总裁称AI正在失控！呼吁加强前沿AI安全监管 - 21财经",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 18,
       "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "apedtr6f",
-      "title": "阿里巴巴成立企业 AI 事业部，整合千问办公、钉钉、Qoder、瓴羊团队",
-      "tag": "人物/阿里巴巴",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-09 11:51",
-      "datetime": "2026-12-09 11:51",
-      "source": "IT之家",
-      "url": "/1/039/100.htm",
-      "summary": "阿里巴巴宣布在 ATH 成立企业 AI 事业部（Enterprise AI），整合千问办公、钉钉、Qoder、瓴羊团队及其负责的企业级软件产品。",
+      "id": "apao8tod",
+      "title": "《纽约时报》集团起诉SpaceX人工智能子公司侵犯版权",
+      "tag": "人物/SpaceX",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-09 17:50",
+      "datetime": "2026-12-09 17:50",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcptsn2303679.shtml",
+      "summary": "这起诉讼与《纽约时报》2023 年末起诉 OpenAI 的案件类似。 《纽约时报》集团对 SpaceX 旗下 AI 部门 SpaceXSI 提起版权侵权诉讼...",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -187,22 +154,61 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 60,
-      "momentum": 41,
-      "shockHint": 0,
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "ap1gjfbdu",
-      "title": "华为官宣成为电影《流浪地球 3》「手机行业独家合作伙伴」，Mate 90 RS 联动海报发布",
-      "tag": "人物/华为",
+      "id": "ap1xtul0d",
+      "title": "OpenAI：推出自动聊天内警告功能，用于应对用户表现出对暴力行为执念的情况。",
+      "tag": "人物/OpenAI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-10 04:03",
+      "datetime": "2026-12-10 04:03",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwv3836904.d.html",
+      "summary": "OpenAI：推出自动聊天内警告功能，用于应对用户表现出对暴力行为执念的情况。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 87,
+      "momentum": 76,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apaa0zor",
+      "title": "不只 iPhone Duo：王乐官宣小米汽车 App 适配 Xiaomi 18 Fold 中折叠手机",
+      "tag": "人物/小米",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-09 12:05",
-      "datetime": "2026-12-09 12:05",
+      "time": "2026-12-09 22:19",
+      "datetime": "2026-12-09 22:19",
       "source": "IT之家",
-      "url": "/1/039/112.htm",
-      "summary": "电影《流浪地球》官方微博今日宣布，华为终端官宣成为了其「手机行业独家合作伙伴」，并同步发布了 Mate 90 RS 联动海报。另外，《流浪地球》微博“小尾巴”已变更为 Mate 90 RS。#华为流浪地球3合作#",
+      "url": "/1/039/530.htm",
+      "summary": "小米汽车 App 今日在 iOS 端推出 2.11.2 版本升级，宣布适配苹果 iPhone Duo 机型。小米公司应用软件部总监王乐今日宣布，小米汽车 App 也适配了 18 Fold 中折叠手机。王乐还分享了新版 App 的适配效果。#小米汽车#",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -218,61 +224,88 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 55,
-      "momentum": 36,
-      "shockHint": 0,
+      "heat": 42,
+      "momentum": 18,
+      "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap6b8g1j",
-      "title": "微软总裁称AI正在失控，呼吁以更大胆措施防范技术失控 - 第一财经",
-      "tag": "人物/微软",
+      "id": "ap1troh7f",
+      "title": "华为星芒 OSTA O1 Pro 手机推鸿蒙 HarmonyOS 7.0.0.130 升级，新增轮班制闹钟、尊享音质模式等",
+      "tag": "人物/华为",
       "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-09 11:57",
-      "datetime": "2026-12-09 11:57",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aSnVTMG0zVEFNam9EQUxKd2RrMUpHY2gwa1RLWFY3d3Y3bFpYa0NwMVVCdUYxZTljbVc0WkFBdGEzUEYxeE5ZV004NHdRR1Jm?oc=5",
-      "summary": "微软总裁称AI正在失控，呼吁以更大胆措施防范技术失控 - 第一财经",
+      "concept": "macro",
+      "time": "2026-12-09 22:50",
+      "datetime": "2026-12-09 22:50",
+      "source": "IT之家",
+      "url": "/1/039/538.htm",
+      "summary": "华为星芒 OSTA O1 Pro 手机已开启鸿蒙 HarmonyOS 7.0.0.130 SP9 版本升级，包体大小约 5.24GB。据介绍，本次更新时钟支持轮班制闹钟，同时新增智感畅行模式等功能。#华为星芒OTA升级# #华为鸿蒙#",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "防御板块"
       ],
       "bearConcepts": [
-        "传统软件"
+        "周期股"
       ],
       "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "公用事业"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "顺周期"
       ],
-      "heat": 55,
-      "momentum": 36,
-      "shockHint": 0,
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap1li3xjt",
-      "title": "OpenAI新模型藏不住了！GPT-6.3实测曝光：速度更快 成本不到对手一半 - 驱动之家",
+      "id": "apyqufa8",
+      "title": "华为智选车产品总监彭磊宣布享界 G9 冲进 50 万级 SUV 销量前三，将推“开门红”版本升级",
+      "tag": "人物/华为",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2026-12-09 23:52",
+      "datetime": "2026-12-09 23:52",
+      "source": "IT之家",
+      "url": "/1/039/548.htm",
+      "summary": "华为智选车产品总监（享界系列）彭磊今日发文宣布，享界 G9 成为 50 万以上不分能源形式 SUV 的 TOP3。彭磊还预告享界 G9 将推出“开门红”版本。另外，他透露该车 12 月第一周交付了 1255 辆。",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap18j3e5h",
+      "title": "家属指ChatGPT致儿子死亡 医生警告使用人工智能有风险 - BBC",
       "tag": "人物/OpenAI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-09 09:11",
-      "datetime": "2026-12-09 09:11",
+      "time": "2026-12-09 17:07",
+      "datetime": "2026-12-09 17:07",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UZ2doV1VmNm9XVlJsVnNDQTBzREZkdGl5RnZ0RFpBdEI5dGJfUkVMTUlWcUNDVU9YY3FPcWNrS3RTSlhhRmM3bVZULWluZnVPc01uNk1iY3U?oc=5",
-      "summary": "OpenAI新模型藏不住了！GPT-6.3实测曝光：速度更快 成本不到对手一半 - 驱动之家",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16aXpCbHRnaHhIUkhCVEhTR3pxZm1Ya1dpVHJNMUZIZm9QN25ZRDREZmJ1QU1SZkJyTVk5VEZuMXhFenk4a2dtQUw1Q3lLY2JXZjZoU21nTjRSZjRjaDZEOG9mdWt1NFnSAWxBVV95cUxPdnBGRkJOekdCRW1Bbi1fblFNZnFHTmFINXlYR2pSLXVnbXZPam1QclFzNlBWd18zQmMxTUFyeXZMLXVrcXJZQ2N4N1hUeGxHTXN2VVpvbFRGLUR2Y1FGbUEzRFBJOG5ZU2sycUY?oc=5",
+      "summary": "家属指ChatGPT致儿子死亡 医生警告使用人工智能有风险 - BBC",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -296,44 +329,110 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 60,
+      "heat": 33,
       "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap17x9j7m",
+      "title": "特朗普1.5万亿美元军费要求遇阻 五角大楼警告经济恐遭重创",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-09 16:45",
+      "datetime": "2026-12-09 16:45",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/world/2026-12-09/doc-inkcppkq2389251.shtml",
+      "summary": "五角大楼一名高级官员表示，如果国会未能全额批准美国总统唐纳德·特朗普要求的1.5万亿美元国防预算，美国不仅可能失去长期以来的军事主导地位...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1ysf6xh",
+      "title": "沃什回应特朗普施压美联储 称未收到白宫电邮",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-10 04:13",
+      "datetime": "2026-12-10 04:13",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqwy6643669.shtml",
+      "summary": "美联储主席沃什表示，在美联储就利率决定进行投票前，他没有收到特朗普发来的信息。 沃什周三在记者会上表示：“你们听到这个消息可能会失望...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 36,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ap40gj71",
-      "title": "倒反天罡！谷歌AI狂查28000篇人类论文，重验2300年人类数学史 - 新浪网",
-      "tag": "人物/谷歌",
+      "id": "ap1ucs5g8",
+      "title": "苹果印度海得拉巴首家 Apple Store 明日开业，iPhone、iPad、Mac 专属壁纸已上线",
+      "tag": "人物/苹果",
       "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-09 03:14",
-      "datetime": "2026-12-09 03:14",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Kc2VFMmxXYnFzdU5pelhsYW9ObEpPbDUyaklFS0ZsTDBHNVpQUlpnSDVGRjRrWjh6UG9MSlMzdHk4R1Q4TTlyWFRacnlyNmNwdloyUS02UV9vd1Y0YTZXQjFzeHJYLTZIRmlMMXdVbEU?oc=5",
-      "summary": "倒反天罡！谷歌AI狂查28000篇人类论文，重验2300年人类数学史 - 新浪网",
+      "concept": "energy",
+      "time": "2026-12-09 23:04",
+      "datetime": "2026-12-09 23:04",
+      "source": "IT之家",
+      "url": "/1/039/542.htm",
+      "summary": "位于 Lake Shore 购物中心的 Apple Kukatpally 是海得拉巴首家、印度第七家 Apple Store，将于当地 12 月 10 日 17 时开业。配备天才吧、取货区与免费创意课程，采用无障碍设计与可再生能源，还推出专属壁纸、贴纸及歌单。#苹果#",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "中国石油",
+        "紫金矿业"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "油气",
+        "贵金属"
       ],
       "bearConcepts": [
-        "传统软件"
+        "高耗能制造"
       ],
       "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "石油开采",
+        "贵金属"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "航空运输",
+        "化工"
       ],
       "heat": 38,
       "momentum": 18,
@@ -341,16 +440,55 @@
       "_auto": true
     },
     {
-      "id": "ap11ekbyv",
-      "title": "开源项目解锁新玩法：让 Win11 电脑模拟 iPhone Duo 运行苹果 iOS 27",
-      "tag": "人物/苹果",
+      "id": "ap9igmzb",
+      "title": "招聘启事曝光Anthropic自研机器人项目，相关岗位公告在媒体问询后被撤下",
+      "tag": "人物/Anthropic",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-09 15:46",
+      "datetime": "2026-12-09 15:46",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcppkq2343990.shtml",
+      "summary": "一则招聘启事显示，人工智能实验室Anthropic正在内部研发机器人；在相关媒体对此进行问询后，该公司撤下了这份岗位公告。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 42,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap10cfkst",
+      "title": "罗福莉公开 MiMiMo 技术：7000 亿参数模型仅增加 0.74% 参数量，小米 MiMo-V3 开源前还有更多基础研究成果发布",
+      "tag": "人物/小米",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-09 11:17",
-      "datetime": "2026-12-09 11:17",
+      "time": "2026-12-09 22:45",
+      "datetime": "2026-12-09 22:45",
       "source": "IT之家",
-      "url": "/1/039/073.htm",
-      "summary": "科技媒体 TechRadar 今天（12 月 9 日）发布博文，介绍名为 vphone-windows 的开源项目，用户无需任何苹果硬件，即可在 Windows 10、Windows 11 电脑上运行苹果完整版 iOS 27。",
+      "url": "/1/039/535.htm",
+      "summary": "小米 MiMo 负责人罗福莉介绍全新 MiMiMo 技术，基于 HySparse2 架构，在 7000 亿参数模型中仅增 0.74% 参数量，即可实现深度扩展方案 38% 参数的效果，MiMo-V3 开源前还将公布更多基础研究成果。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -366,22 +504,131 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 24,
-      "momentum": 26,
+      "heat": 29,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ap7lfve5",
-      "title": "特斯拉 2026 假日更新海外即将推送：FSD V15 扩大覆盖，Grok 登陆英特尔车型",
-      "tag": "人物/特斯拉",
+      "id": "ap1gfzo3d",
+      "title": "三星再投广告，嘲讽苹果 iPhone Duo“内屏出线”",
+      "tag": "人物/苹果",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-09 22:31",
+      "datetime": "2026-12-09 22:31",
+      "source": "IT之家",
+      "url": "/1/039/533.htm",
+      "summary": "三星在印尼投放宣传视频，将自家 Galaxy Z Fold 8 与 iPhone Duo 并排测试折叠，后者出现内屏出线故障，三星借此宣传自身折叠屏 8 年创新优势。##三星嘲讽iPhone折叠屏##",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 42,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apmmb3k9",
+      "title": "微软总裁史密斯发文呼吁防范AI失控 - 新浪网",
+      "tag": "人物/微软",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-09 19:25",
+      "datetime": "2026-12-09 19:25",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HOElXUDRCeFZFWlQ4ZVVMSjRlbUVQakpOTEcxVm01ODZSdG55YnlfR3pUVHhtd3pGZkNyQ1g0MGdSMlZfTVYxUWZSdlR4QXRmNTZINVN1TFVWZGwyalR3UHdJc3U3VVdQTHp5SlF0bG9GZDRNLXpkcXkySlRzZw?oc=5",
+      "summary": "微软总裁史密斯发文呼吁防范AI失控 - 新浪网",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 65,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap51kboq",
+      "title": "诺基亚、SK电讯与英伟达合作，依托数字孪生技术研发AI无线接入网与6G",
+      "tag": "人物/英伟达",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-09 16:06",
+      "datetime": "2026-12-09 16:06",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcppmf6343805.shtml",
+      "summary": "诺基亚将与SK电讯、英伟达开展合作，借助数字孪生技术，在虚拟环境中复刻真实5G网络，推进基于人工智能的无线接入网（AI-RAN）以及第六代移动通信（6G）技术研发。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1lgtd46",
+      "title": "比亚迪为腾势 N8 推出延期交付补偿：超 30 天未交车，每日赠送免费闪充",
+      "tag": "人物/比亚迪",
       "region": "全球",
       "concept": "green",
-      "time": "2026-12-09 10:58",
-      "datetime": "2026-12-09 10:58",
+      "time": "2026-12-09 23:12",
+      "datetime": "2026-12-09 23:12",
       "source": "IT之家",
-      "url": "/1/039/058.htm",
-      "summary": "特斯拉公布 2026 假日更新功能清单，包括 FSD V15、Grok 登陆英特尔车型、Grok 智能体与短信、改进版圣诞老人模式、Roadster 特技游戏、贴花编辑器等。该更新即将开始分批推送。#特斯拉假日更新#",
+      "url": "/1/039/544.htm",
+      "summary": "腾势汽车今日发布全新腾势 N8 延期交付补偿权益，超 30 天未交车每日赠免费闪充，还按动力版本分设基础保养等待礼，权益覆盖纯电与插混全系版本。#腾势N8##科技新境宽五座SUV#",
       "relatedStocks": [
         "特斯拉",
         "比亚迪"
@@ -401,21 +648,21 @@
         "传统汽车制造"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "apc2s8ln",
-      "title": "事关网络安全！特朗普AI工作组今日召开重磅会议 多行业领袖齐聚 - 财联社",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-09 09:34",
-      "datetime": "2026-12-09 09:34",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aQjM0ZmQ4UVhGQ1FLRjRQZDloQVVIa0w1NXFaNmhneDhjVDBLWEMxODViTlhQQ28xSDNReDRWampBRXlWZDdGYQ?oc=5",
-      "summary": "事关网络安全！特朗普AI工作组今日召开重磅会议 多行业领袖齐聚 - 财联社",
+      "id": "ap1wt6ia0",
+      "title": "甲骨文CEO谈AI巨额押注：“这是一场军备竞赛”",
+      "tag": "人物/甲骨文",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-09 22:00",
+      "datetime": "2026-12-09 22:00",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcpxzc4051247.shtml",
+      "summary": "假如 AI 泡沫破裂，对企业借款人意味着什么甲骨文联席 CEO 迈克・西西利亚。 各位 CFO 早上好。甲骨文联席 CEO 迈克・西西利亚为公司在人工智能领域的大手笔押注进行辩护...",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -445,16 +692,119 @@
       "_auto": true
     },
     {
-      "id": "ap16phtog",
-      "title": "消息称余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室",
-      "tag": "人物/华为",
+      "id": "ap15rkrve",
+      "title": "SpaceX称：AT&T、威瑞森与T‑Mobile对星链移动业务感到恐慌",
+      "tag": "人物/SpaceX",
       "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-09 11:19",
-      "datetime": "2026-12-09 11:19",
-      "source": "IT之家",
-      "url": "/1/039/076.htm",
-      "summary": "今年 10 月左右，华为终端 BG 董事长余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室。（创智记）",
+      "concept": "macro",
+      "time": "2026-12-09 20:57",
+      "datetime": "2026-12-09 20:57",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcpxzf0061981.shtml",
+      "summary": "亿万富豪埃隆・马斯克让几大无线巨头倍感压力 —— 至少 SpaceX 方面是这么认为的。 SpaceX 首席财务官布雷特・约翰森向 AT&T、威瑞森...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "卫星互联网",
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "通信",
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1t798ns",
+      "title": "法国总统马克龙周四将在巴黎会晤泽连斯基 讨论防空及安全保障",
+      "tag": "人物/马克龙",
+      "region": "欧洲",
+      "concept": "macro",
+      "time": "2026-12-10 02:49",
+      "datetime": "2026-12-10 02:49",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqwv3810012.shtml",
+      "summary": "法国总统府表示，法国总统马克龙将于周四在巴黎会晤乌克兰总统泽连斯基，讨论乌克兰防空等议题。 爱丽舍宫表示，此次会谈将为12月16日在巴黎举行的反弹道导弹联盟会议做准...",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apfog7su",
+      "title": "拉加德称欧洲央行适度加息应对能源冲击 当前政策立场适宜",
+      "tag": "人物/拉加德",
+      "region": "中国",
+      "concept": "bank",
+      "time": "2026-12-09 18:12",
+      "datetime": "2026-12-09 18:12",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcptsf2700306.shtml",
+      "summary": "洲央行即将卸任的行长克里斯蒂娜·拉加德表示，自伊朗战争爆发以来，欧洲央行采取的加息措施使其处于有利位置，有望推动通胀率回归2%。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1nl7pte",
+      "title": "Modexus受三星近150 亿美元收购消息刺激股价暴涨23%",
+      "tag": "人物/三星",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-10 00:52",
+      "datetime": "2026-12-10 00:52",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqkqy9924372.shtml",
+      "summary": "AI 热潮让数据中心散热相关股票备受追捧。如今三星电子即将收购暖通空调（HVAC）企业 Modexus。 根据三星官方新闻稿，三星将以约145 亿美元现金完成这笔收购。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -462,6 +812,7 @@
       ],
       "bullConcepts": [
         "人工智能",
+        "算力",
         "AI算力",
         "半导体",
         "国产替代"
@@ -471,6 +822,7 @@
       ],
       "bullIndustries": [
         "计算机",
+        "通信",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -479,7 +831,39 @@
         "传统IT服务"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1f62nre",
+      "title": "内存价格持续上涨，英特尔预测 2027 年 PC 市场消费量下降 10%",
+      "tag": "人物/英特尔",
+      "region": "全球",
+      "concept": "luxury",
+      "time": "2026-12-09 22:52",
+      "datetime": "2026-12-09 22:52",
+      "source": "IT之家",
+      "url": "/1/039/539.htm",
+      "summary": "英特尔高管表示持续上涨的内存价格是 PC 市场疲软的重要原因，预计 2026 年 PC 销量降 12%、2027 年再降 10%。#PC市场# 内存价格已从 2025 年底累计上涨 274%，供需平衡或要等到 2028 年。",
+      "relatedStocks": [
+        "消费龙头"
+      ],
+      "bullConcepts": [
+        "内需消费"
+      ],
+      "bearConcepts": [
+        "高端可选消费"
+      ],
+      "bullIndustries": [
+        "零售",
+        "文旅"
+      ],
+      "bearIndustries": [
+        "奢侈品"
+      ],
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },

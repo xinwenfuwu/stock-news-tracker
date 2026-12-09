@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-09 12:39",
+  "generatedAt": "2026-12-10 04:32",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
-  "sourceCount": 4,
-  "calendarCount": 46,
-  "seedCount": 15,
-  "autoCount": 15,
+  "sourceCount": 7,
+  "calendarCount": 42,
+  "seedCount": 13,
+  "autoCount": 20,
   "events": [
     {
       "id": "uc33",
@@ -24,60 +24,6 @@
         "商业航天",
         "航空装备",
         "无人机"
-      ]
-    },
-    {
-      "id": "uc36",
-      "title": "美联储FOMC 12月议息会议（含SEP与点阵图）",
-      "tag": "会议/利率",
-      "date": "2026-12-08",
-      "endDate": "2026-12-09",
-      "region": "美国",
-      "scope": "us",
-      "location": "华盛顿",
-      "concept": "usFinance",
-      "source": "美联储官方日历",
-      "importance": 98,
-      "summary": "12月8-9日两天会议，9日公布利率决议、经济预测与点阵图并举行主席发布会；为2026年最后一次议息，决定全球流动性年末基调。",
-      "relatedStocks": [
-        "美债",
-        "美股",
-        "黄金",
-        "美元"
-      ]
-    },
-    {
-      "id": "auh0fk38",
-      "title": "2026光伏行业年度大会",
-      "tag": "能源/资源/日程",
-      "date": "2026-12-09",
-      "region": "全球",
-      "scope": "world",
-      "concept": "energy",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-09 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "importance": 69,
-      "_auto": true
-    },
-    {
-      "id": "uc37",
-      "title": "The AI Summit New York 2026",
-      "tag": "会议/AI",
-      "date": "2026-12-09",
-      "region": "美国",
-      "scope": "us",
-      "location": "纽约",
-      "concept": "aiCapex",
-      "source": "会议官网",
-      "importance": 60,
-      "summary": "北美AI产业峰会，企业级AI落地与治理议题。",
-      "relatedStocks": [
-        "AI",
-        "企业软件"
       ]
     },
     {
@@ -119,6 +65,40 @@
       ]
     },
     {
+      "id": "au1w58lj1",
+      "title": "摩根资产管理Michele：美联储的通胀预测“相当糟糕”",
+      "tag": "金融/宏观/日程",
+      "date": "2026-12-10",
+      "region": "美国",
+      "scope": "us",
+      "concept": "usFinance",
+      "source": "财联社",
+      "summary": "【摩根资产管理Michele：美联储的通胀预测“相当糟糕”】财联社12月10日电，美联储公布利率决议后，摩根资产管理的Bob Michele在接受采访时表示，美联储预计明年核心个人消费支出(PCE)通胀率为2.7%，这一预测“相当糟糕”，目前争论的焦点是明年还会再加息两次还是三次。Michele表示，令人欣慰的是，美联储认为没有必要将联邦基金利率提高到5%…",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "importance": 82,
+      "_auto": true
+    },
+    {
+      "id": "au98v0nq",
+      "title": "沃什：将在明年各工作组公布研究结果后 考虑采取更多改革措施改善货币政策的实施",
+      "tag": "金融/宏观/日程",
+      "date": "2026-12-10",
+      "region": "美国",
+      "scope": "us",
+      "concept": "usFinance",
+      "source": "财联社",
+      "summary": "【美联储主席沃什：将在明年各工作组公布研究结果后 考虑采取更多改革措施改善货币政策的实施】财联社12月10日电，美联储主席沃什表示，通胀并非美国独有的问题，因此预计各国央行将同步收紧货币政策。已准备好采取必要措施应对通胀。美联储并未落后于形势。美联储将在明年各工作组公布研究结果后，考虑采取更多改革措施，以改善货币政策的实施 。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "importance": 77,
+      "_auto": true
+    },
+    {
       "id": "uc38",
       "title": "G20 第四次协调人（Sherpa）会议",
       "tag": "政治/经济",
@@ -134,6 +114,57 @@
       "relatedStocks": [
         "全球宏观"
       ]
+    },
+    {
+      "id": "auqr85w",
+      "title": "俄外交部：俄外长将率团出席二十国集团峰会",
+      "tag": "地缘/政治/日程",
+      "date": "2026-12-10",
+      "region": "美国",
+      "scope": "us",
+      "concept": "defense",
+      "source": "财联社",
+      "summary": "俄罗斯外交部发言人扎哈罗娃12月9日在例行记者会上表示，根据俄总统普京委托，俄外长拉夫罗夫将率俄代表团出席12月14日至15日在美国迈阿密举行的二十国集团领导人峰会。代表团成员包括总统办公厅领导层及相关专家、俄外交部及经济部门官员。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "importance": 72,
+      "_auto": true
+    },
+    {
+      "id": "au1gzey50",
+      "title": "马斯克或将参与即将到来的电信并购潮",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-10",
+      "region": "全球",
+      "scope": "world",
+      "concept": "macro",
+      "source": "环球市场播报",
+      "summary": "每到年末，各路人士（大多是记者）就开始对来年做出各种预测。AT&T 首席执行官约翰・斯坦基今天给出了一个耐人寻味的判断，他在瑞银电信行业大会上表示...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 69,
+      "_auto": true
+    },
+    {
+      "id": "auavf6pe",
+      "title": "开盘：三大股指小幅下挫，交易员为美联储加息做准备",
+      "tag": "科技/AI/日程",
+      "date": "2026-12-10",
+      "region": "美国",
+      "scope": "us",
+      "concept": "aiCapex",
+      "source": "环球市场播报",
+      "summary": "周三，三大股指走低，市场静待美联储于今日晚些时候公布 2026 年度最后一份利率决议。市场再度出现资金流出科技股的轮动行情。半导体 ETF（SOXX）下跌近 2%...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "importance": 62,
+      "_auto": true
     },
     {
       "id": "au13vhc49",
@@ -271,6 +302,23 @@
       "_auto": true
     },
     {
+      "id": "au1imblia",
+      "title": "日本央行行长称加息有助于实现通胀目标",
+      "tag": "金融/宏观/日程",
+      "date": "2026-12-17",
+      "region": "中国",
+      "scope": "cn",
+      "concept": "bank",
+      "source": "环球市场播报",
+      "summary": "日本银行行长植田和男周三表示，上调利率将有助于稳健地实现央行2%的通胀目标，并强调有必要对物价上行风险保持警惕。 这些言论进一步强化了日本央行在下周政策会议上实施...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "importance": 77,
+      "_auto": true
+    },
+    {
       "id": "ausk987e",
       "title": "2026兆易创新GD32 MCU生态开发者大会",
       "tag": "宏观/综合/日程",
@@ -283,7 +331,7 @@
       "relatedStocks": [
         "宽基指数"
       ],
-      "importance": 68,
+      "importance": 72,
       "_auto": true
     },
     {
@@ -300,7 +348,7 @@
         "军工",
         "黄金"
       ],
-      "importance": 68,
+      "importance": 72,
       "_auto": true
     },
     {
