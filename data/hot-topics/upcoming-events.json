@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-09 02:02",
+  "generatedAt": "2026-12-09 12:39",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
-  "sourceCount": 7,
+  "sourceCount": 4,
   "calendarCount": 46,
   "seedCount": 15,
-  "autoCount": 16,
+  "autoCount": 15,
   "events": [
     {
       "id": "uc33",
@@ -235,22 +235,6 @@
         "美股",
         "美债"
       ]
-    },
-    {
-      "id": "au16uk2qg",
-      "title": "辉瑞活动",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-15",
-      "region": "美国",
-      "scope": "us",
-      "concept": "usMacro",
-      "source": "财联社",
-      "summary": "【辉瑞将于12月15日召开分析师会议 提供2027财年业绩指引】财联社12月8日电，辉瑞宣布，将于美国东部时间12月15日8时30分召开分析师电话会议，并向投资者及公众开放网络直播，会议将提供公司2027财年全年财务指引。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 62,
-      "_auto": true
     },
     {
       "id": "au1u8yl8g",
