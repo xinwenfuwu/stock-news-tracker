@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-11 13:43",
+  "generatedAt": "2026-12-12 07:13",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 5,
-  "autoCount": 15,
+  "sourceCount": 7,
+  "autoCount": 18,
   "events": [
     {
-      "id": "ab1s5jyxs",
-      "title": "黎曼猜想被AI证明 丘成桐：最兴奋也是最危险的时 代！ - 驱动之家",
+      "id": "ab1p42x28",
+      "title": "AI“破解”黎曼猜想引热议 丘成桐：数学进入新纪元 - 中国新闻网",
       "tag": "科技/科学突破",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-11 12:21",
-      "datetime": "2026-12-11 12:21",
+      "region": "中国",
+      "concept": "llm",
+      "time": "2026-12-11 23:35",
+      "datetime": "2026-12-11 23:35",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DZlZCdUJzUjBiQmhFR2F1T05VOENGdDVZTGxqa3g4VkNDUUt6ZkVjT1EtYm5pLXUxbVI1cUFMSFlSX3JLT3BnQ1hJVGRjMW5JeEdJQ3h0cGs?oc=5",
-      "summary": "黎曼猜想被AI证明 丘成桐：最兴奋也是最危险的时 代！ - 驱动之家",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nZGZGVUQxOTBjN3RlSHlUMVNLZnhvc1Boa0Y2OTROb0w4OUdrUTgwRFdxemE1VXBrQV9lV3RKejkxUkNfbFBmb1RfWXNwclQ0MGVfWFM5VDBKM0Y3Vk9rakp0WEdOSUFJckE?oc=5",
+      "summary": "AI“破解”黎曼猜想引热议 丘成桐：数学进入新纪元 - 中国新闻网",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -31,129 +31,130 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 29,
-      "momentum": 26,
+      "heat": 38,
+      "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "ab1it0y53",
-      "title": "利空来了！昨夜今晨，全线杀跌！以色列突发：内塔尼亚胡政府下台，埃森科特出任总理！特朗普最新发声",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-11 07:35",
-      "datetime": "2026-12-11 07:35",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-11/doc-inkctemr3446895.shtml",
-      "summary": "来源：期货日报 早上好，先来关注下国际市场。 昨夜今晨，美股低开低走，三大指数均大幅收跌3%左右。道指跌3.13%，纳指跌3.03%，标普500指数跌2.91%。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 46,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ablmkfuj",
-      "title": "乌克兰央行行长辞职",
-      "tag": "金融/宏观",
-      "region": "中国",
-      "concept": "bank",
-      "time": "2026-12-11 07:23",
-      "datetime": "2026-12-11 07:23",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctemr3433936.shtml",
-      "summary": "乌克兰央行行长安德里·皮什内（Andriy Pyshnyi）周四表示，他已提交辞呈，理由是国家机构之间缺乏信任，且有必要维护央行的独立性。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "abckyque",
-      "title": "微软总裁警告：未来60天内可能发生针对关键基础设施的网络攻击事件",
-      "tag": "科技/AI",
+      "id": "abx7gu1h",
+      "title": "谷歌推出安卓后量子安全体系：Pixel 11率先实现开机阶段抗量子校验",
+      "tag": "科技/量子",
       "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-11 07:41",
-      "datetime": "2026-12-11 07:41",
+      "concept": "quantum",
+      "time": "2026-12-11 17:30",
+      "datetime": "2026-12-11 17:30",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctemr3444139.shtml",
-      "summary": "微软总裁布拉德·史密斯（Brad Smith）近日警告称，人工智能正带来迫在眉睫的风险，未来两个月内可能会发生针对关键基础设施的事故。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcufxh5870098.shtml",
+      "summary": "谷歌自 2016 年起就开展后量子密码（PQC）相关研究，并将迁移完成时间提前至 2029 年，同时持续为谷歌云、Chrome 提供迁移指引。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
       ],
       "bullConcepts": [
+        "量子科技",
         "网络安全",
-        "AI算力",
-        "半导体",
         "国产替代"
       ],
       "bearConcepts": [
-        "传统软件"
+        "传统加密体系"
       ],
       "bullIndustries": [
+        "电子",
         "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "通信"
       ],
       "bearIndustries": [
         "传统IT服务"
       ],
       "heat": 24,
       "momentum": 18,
-      "shockHint": 6,
+      "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "abz0ofdp",
-      "title": "Anthropic CEO 阿莫迪百度经历曝光：简历险被筛，与吴恩达产生分歧最终离职",
-      "tag": "科技/AI",
+      "id": "abwnks0r",
+      "title": "内塔尼亚胡已在筹划东山再起 誓言要推翻以色列新政府",
+      "tag": "地缘/政治",
       "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-11 13:23",
-      "datetime": "2026-12-11 13:23",
-      "source": "IT之家",
-      "url": "/1/040/414.htm",
-      "summary": "当地时间 12 月 10 日，美国《时代》杂志公布了 2026 年度人物，Anthropic 联合创始人兼 CEO 达里奥 · 阿莫迪当选。",
+      "concept": "defense",
+      "time": "2026-12-12 01:48",
+      "datetime": "2026-12-12 01:48",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwuv3258456.shtml",
+      "summary": "本雅明·内塔尼亚胡的外交政策目标——推动伊朗政权更迭、击败伊朗在地区内的代理势力、深化与美国军方的融合——仍未实现。他在海外被斥为战争罪犯，现年77岁...",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 46,
+      "momentum": 18,
+      "shockHint": 25,
+      "_auto": true
+    },
+    {
+      "id": "ab1tkwjgs",
+      "title": "加拿大就韦恩赖特军事基地火灾事故成立调查委员会",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-12 06:20",
+      "datetime": "2026-12-12 06:20",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2560356",
+      "summary": "【加拿大就韦恩赖特军事基地火灾事故成立调查委员会】财联社12月12日电，加拿大国防部长戴维·麦金蒂11日宣布成立一个公共调查委员会，对今年10月造成5名军人死亡及多人受伤的韦恩赖特军事基地火灾事故展开调查。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ab1xxnbtj",
+      "title": "谷歌14年老工程师公开辞职：担忧AI安全 公司违背禁止武器AI研发承诺",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-11 17:05",
+      "datetime": "2026-12-11 17:05",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctzrp4995748.shtml",
+      "summary": "在谷歌任职14年的工程师杰夫·克林纳（Jeff Klingner）于当地时间周四公开辞职，理由是对人工智能安全问题深感担忧。克林纳明确表示，他离职是“因为谷歌违背承诺...",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -178,168 +179,21 @@
         "传统IT服务"
       ],
       "heat": 33,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab10t7qpu",
-      "title": "英伟达股价承压：黄仁勋回归行情落幕，近 1 万亿美元市值涨幅已回吐",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-11 13:36",
-      "datetime": "2026-12-11 13:36",
-      "source": "IT之家",
-      "url": "/1/040/418.htm",
-      "summary": "科技媒体 TechCrunch 今天（12 月 11 日）发布博文，报道称英伟达股价周四收于 125.57 美元，单日下跌 5.5%，已吐出黄仁勋复职后的近 1 万亿美元市值红利。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1tzq22t",
-      "title": "AI融资警报叠加鹰派美联储，美股现“无处可躲”式暴跌！华尔街怎么看这一轮抛售？",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-11 07:51",
-      "datetime": "2026-12-11 07:51",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-11/doc-inkctemz6408583.shtml",
-      "summary": "来源：智通财经网 美国股市周四大幅下挫。通胀粘性超预期，强化了市场对美联储将继续加息的预期；与此同时，人工智能（AI）领域融资端的担忧情绪...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
       "momentum": 18,
-      "shockHint": 0,
+      "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "ab1jhbxiv",
-      "title": "美国共和党议员：黄仁勋不宜担任CEO 美国民众应该“感到担忧”",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-11 06:47",
-      "datetime": "2026-12-11 06:47",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctemu6031477.shtml",
-      "summary": "美国共和党众议员Pat Fallon在英伟达首席执行官黄仁勋出席众议院情报委员会的闭门会后对记者表示，他不确定黄仁勋的行为是犯罪，还是仅仅是极其严重的疏忽。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1j4eqhq",
-      "title": "澳总理阿尔巴尼斯：澳大利亚每六分钟就遭遇一次网络攻击尝试",
-      "tag": "消费/零售",
-      "region": "全球",
-      "concept": "luxury",
-      "time": "2026-12-11 11:54",
-      "datetime": "2026-12-11 11:54",
-      "source": "IT之家",
-      "url": "/1/040/362.htm",
-      "summary": "澳大利亚政府认为，这些事件反映出一种由新兴技术助长的全球性趋势。零售、银行及服务行业遭受的网络攻击或将对经济造成冲击。",
-      "relatedStocks": [
-        "消费龙头"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "内需消费"
-      ],
-      "bearConcepts": [
-        "高端可选消费"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "零售",
-        "文旅"
-      ],
-      "bearIndustries": [
-        "奢侈品"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abb687sl",
-      "title": "新西兰储备银行提醒民众：应对网络攻击，最好多开一个银行账户",
+      "id": "ab13kxlz6",
+      "title": "政府机构遭网络攻击 美国马里兰州进入紧急状态",
       "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-11 11:42",
-      "datetime": "2026-12-11 11:42",
-      "source": "IT之家",
-      "url": "/1/040/359.htm",
-      "summary": "当地时间 11 日，新西兰储备银行提醒民众，最好在另一家银行或存款机构也开设账户。这样一来，即使网络攻击或其他故障导致主要开户机构停止服务，用户仍可动用资金并完成支付。",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-12 05:38",
+      "datetime": "2026-12-12 05:38",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2560348",
+      "summary": "【政府机构遭网络攻击 美国马里兰州进入紧急状态】财联社12月12日电，美国马里兰州州长韦斯·摩尔当地时间12月11日宣布该州进入紧急状态，以应对近期政府机构遭到的网络攻击。马里兰州也成为美国首个因政府机构遭受网络攻击而进入紧急状态的州。目前，美国已有十多个州的失业救济系统或支付系统受到影响。马里兰州的失业保险门户网站已被关闭。据悉，有关部门已对此事展开调查。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -357,22 +211,137 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 24,
-      "momentum": 18,
+      "heat": 38,
+      "momentum": 26,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ab1hf0deg",
+      "title": "乌克兰总统泽连斯基：这次圣诞和新年停火的机会再次表明，只要美国愿意，就能办成很多事。尤其是考虑到美国总统特朗普总统明白这个战时冬天有多么艰难。他谈到过这一点。",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-12 06:25",
+      "datetime": "2026-12-12 06:25",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvikx4643574.d.html",
+      "summary": "乌克兰总统泽连斯基：这次圣诞和新年停火的机会再次表明，只要美国愿意，就能办成很多事。尤其是考虑到美国总统特朗普总统明白这个战时冬天有多么艰难。他谈到过这一点。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 42,
+      "momentum": 46,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab5fdm1p",
-      "title": "AI辅助网络攻击呈现井喷态势，近数月已达数千起远超公开披露",
+      "id": "ab1857x2x",
+      "title": "12月12日外盘头条：俄乌支持节日停火提议 OpenAI发布GPT-6.3 Astra模型 盖茨批评特朗普推动黄仁勋复职",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-12 06:11",
+      "datetime": "2026-12-12 06:11",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikx4635495.shtml",
+      "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、普京和泽连斯基支持节日停火提议 同意进行开战以来最大规模换俘 2、法国总理绕过国民议会推进部分预算案...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 100,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1ke5x2n",
+      "title": "周六你需要知道的隔夜全球要闻：多位美联储官员呼吁继续加息，交易员基本撤销对美联储2027年加息超过两次的押注，OpenAI或于2027年初进行IPO，国际原油期货大跌约6%",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-12 06:15",
+      "datetime": "2026-12-12 06:15",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2560354",
+      "summary": "【周六你需要知道的隔夜全球要闻：多位美联储官员呼吁继续加息，交易员基本撤销对美联储2027年加息超过两次的押注，OpenAI着眼2027年初进行IPO，国际原油期货大跌约6%】 1、美联储理事库克表示，迄今为止的美联储加息幅度仍不够，至少还应加息两到三次。 2、美联储理事沃勒表示，12月加息25个基点、明年1月再加息25个基点，相当于12月一次更大幅度的加息。 3、美联储古尔…",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "石油",
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "石油石化",
+        "传统IT服务"
+      ],
+      "heat": 46,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abiqxtiw",
+      "title": "微软紧急修复 2 大高危漏洞，示警黑客攻击进入 AI 自动化时代",
       "tag": "科技/AI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-11 08:33",
-      "datetime": "2026-12-11 08:33",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctktv4977083.shtml",
-      "summary": "据报道，来自多家网络安全公司、网络保险机构及网络服务提供商的内部数据显示，近几个月来全球发生的 AI 辅助网络攻击事件已高达数千起...",
+      "time": "2026-12-12 07:10",
+      "datetime": "2026-12-12 07:10",
+      "source": "IT之家",
+      "url": "/1/040/791.htm",
+      "summary": "微软安全响应中心昨日（12 月 11 日周五）发布安全公告，宣布正在追踪 2 个高危安全漏洞，且现有证据表明已经有黑客利用漏洞攻击用户。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -398,21 +367,21 @@
         "传统IT服务"
       ],
       "heat": 24,
-      "momentum": 18,
+      "momentum": 36,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab12o8tmm",
-      "title": "宏观风暴冲击，金融资产再次全线暴跌，油价反弹再次无功而返",
+      "id": "ab11h06zr",
+      "title": "美联储理事沃勒：12月加息25个基点、明年1月再加息25个基点 相当于12月一次更大幅度的加息",
       "tag": "金融/宏观",
       "region": "美国",
       "concept": "usFinance",
-      "time": "2026-12-11 06:36",
-      "datetime": "2026-12-11 06:36",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-11/doc-inkctemx5044729.shtml",
-      "summary": "来源：能源研发中心 后市观点 周四油价涨跌互现。WTI 主力收跌0.10美元、跌幅0.12%，报81.91美元/桶；布伦特收涨0.48美元、涨幅0.54%，报90.18美元/桶...",
+      "time": "2026-12-12 03:15",
+      "datetime": "2026-12-12 03:15",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2560323",
+      "summary": "【美联储理事沃勒：12月加息25个基点、明年1月再加息25个基点 相当于12月一次更大幅度的加息】财联社12月12日电，美联储理事沃勒称，由于点阵图释放了适当的鹰派信号，因此支持加息25个基点，且没有提出异议。12月加息25个基点、明年1月再加息25个基点，相当于12月一次更大幅度的加息。不会透露是否预计2027年会有两次或三次加息。并表示，需要看到通胀持续下降才能降息。刚刚…",
       "relatedStocks": [
         "美股科技",
         "黄金"
@@ -422,7 +391,6 @@
         "防御板块"
       ],
       "bearConcepts": [
-        "石油",
         "高估值成长股"
       ],
       "bullIndustries": [
@@ -430,114 +398,77 @@
         "黄金"
       ],
       "bearIndustries": [
-        "石油石化",
         "高杠杆地产"
       ],
-      "heat": 24,
+      "heat": 42,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab1fe5ooq",
-      "title": "新西兰央行敦促民众开立第二银行账户，以防范网络攻击",
-      "tag": "金融/宏观",
-      "region": "中国",
-      "concept": "bank",
-      "time": "2026-12-11 07:45",
-      "datetime": "2026-12-11 07:45",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctemr3446403.shtml",
-      "summary": "新西兰央行周五表示，民众应考虑在第二家银行或其他存款机构开立账户；这样，一旦遭遇网络攻击或其他故障导致其主要金融服务提供方无法正常运作...",
+      "id": "ab14bvrk4",
+      "title": "当地时间11日晚，沙特阿拉伯首都利雅得传出爆炸声。随后，沙特主导的多国联军发言人图尔基·马利基在社交媒体发文称，联军防空部队拦截并摧毁了胡塞武装向利雅得发射的两枚弹道导弹。也门胡…",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-12 05:56",
+      "datetime": "2026-12-12 05:56",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvikr3098939.d.html",
+      "summary": "当地时间11日晚，沙特阿拉伯首都利雅得传出爆炸声。随后，沙特主导的多国联军发言人图尔基·马利基在社交媒体发文称，联军防空部队拦截并摧毁了胡塞武装向利雅得发射的两枚弹道导弹。也门胡塞武装当天稍早时称，该组织或将对沙特吉达港和利雅得阿卜杜拉国王金融区的多座大楼发动袭击，并要求上述地区的人员撤离。（央视新闻）",
       "relatedStocks": [
-        "美股科技",
+        "军工",
         "黄金"
       ],
       "bullConcepts": [
-        "网络安全",
-        "黄金",
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "高估值成长股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "计算机",
-        "银行",
+        "国防军工",
+        "军工",
         "黄金"
       ],
       "bearIndustries": [
-        "高杠杆地产"
+        "航空",
+        "旅游"
       ],
-      "heat": 24,
-      "momentum": 18,
+      "heat": 29,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "abr6um4y",
-      "title": "大宗商品综述：油价震荡 铜价下跌 金价重挫",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-11 06:58",
-      "datetime": "2026-12-11 06:58",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctemr3413325.shtml",
-      "summary": "原油价格周四在清淡交易中震荡，美元走强以及供应过剩预期抵消了中东袭击不断的影响。铜价下跌，美联储利率前景令金属需求面临更多不确定性。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "贵金属",
-        "石油",
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "有色金属",
-        "石油石化",
-        "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1p74jzo",
-      "title": "股海导航_2026年12月11日_沪深股市公告与交易提示",
+      "id": "ab1rmxvsy",
+      "title": "比尔·盖茨：随着AI普及，网络攻击将“每周发生”",
       "tag": "科技/AI",
-      "region": "中国",
-      "concept": "llm",
-      "time": "2026-12-11 07:14",
-      "datetime": "2026-12-11 07:14",
-      "source": "股市直击",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-11/doc-inkctemz6383449.shtml",
-      "summary": "珂玛科技：筹划购买沈阳晶润半导体材料有限公司控制权 股票停牌 宝利国际：拟3.14亿元取得创凯智能60.42%股权 *ST明德：子公司拟不超2850万元收购新疆明德49%...",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-11 19:48",
+      "datetime": "2026-12-11 19:48",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcunfm6251109.shtml",
+      "summary": "微软联合创始人比尔·盖茨在接受采访时表示，随着黑客利用日益先进的人工智能模型，预计未来一年网络攻击将频繁发生，甚至达到每周一次的程度。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "半导体",
+        "网络安全",
+        "人工智能",
         "AI算力",
+        "半导体",
         "国产替代"
       ],
       "bearConcepts": [
         "传统软件"
       ],
       "bullIndustries": [
-        "电子",
+        "计算机",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -545,8 +476,180 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
+      "heat": 38,
       "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab13k5al8",
+      "title": "马杜罗被捕后 美国向委内瑞拉空运现金逾5亿美元",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-11 22:47",
+      "datetime": "2026-12-11 22:47",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcuspi6255276.shtml",
+      "summary": "马杜罗被捕之后，美方接管委内瑞拉石油收入的财务管理；在2026年7至9月，美国政府向委内瑞拉央行运送了超过5亿美元现金。一名熟悉该行动的人士透露，现金码放在货板上...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 47,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1ddqpv3",
+      "title": "多国边境网络安全漏洞致使萨姆・奥尔特曼、比尔・盖茨的护照数据遭到泄露",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-11 21:13",
+      "datetime": "2026-12-11 21:13",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcunfm6316304.shtml",
+      "summary": "核心要点研究员伊顿・兹维尔周四称，发现尼日利亚、埃塞俄比亚、斐济、斯里兰卡、赞比亚、加纳六国边境管控系统存在安全漏洞。他表示...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abstps52",
+      "title": "据报道，特朗普正与泽连斯基讨论节日期间停火事宜。",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-12 03:12",
+      "datetime": "2026-12-12 03:12",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2560322",
+      "summary": "据报道，特朗普正与泽连斯基讨论节日期间停火事宜。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 38,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1frsum0",
+      "title": "油轮遇袭威胁供应复苏，IEA下调2027年石油供应回升预期",
+      "tag": "能源/资源",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2026-12-11 21:01",
+      "datetime": "2026-12-11 21:01",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcunfm6306376.shtml",
+      "summary": "核心要点国际能源署（IEA）将 2027 年全球石油供应预测下调 130 万桶 / 日，理由是安全风险上升、OPEC + 缺少明确增产目标。受霍尔木兹海峡油轮...",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "石油",
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油石化",
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 51,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abr7qho5",
+      "title": "普京和泽连斯基支持节日停火提议 同意进行开战以来最大规模换俘",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-12 05:56",
+      "datetime": "2026-12-12 05:56",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcviku5614463.shtml",
+      "summary": "在与美国总统特朗普通话后，俄罗斯总统普京和乌克兰总统泽连斯基均对即将到来的节日期间实施短暂停火表示支持，并同意进行开战以来最大规模的被俘人员交换。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },

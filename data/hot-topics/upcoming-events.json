@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-11 13:43",
+  "generatedAt": "2026-12-12 07:13",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
-  "sourceCount": 5,
-  "calendarCount": 62,
+  "sourceCount": 7,
+  "calendarCount": 50,
   "seedCount": 12,
-  "autoCount": 23,
+  "autoCount": 24,
   "events": [
     {
       "id": "uc33",
@@ -64,83 +64,37 @@
       ]
     },
     {
-      "id": "au13vhc49",
-      "title": "第二十二届中国（国际）调味品及食品配料博览会",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-11",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "broker",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-11 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "aut45qqk",
-      "title": "中国智算产业大会算电协同年会",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-11",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "broker",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-11 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "au1larsd8",
-      "title": "2026传感器大会",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-11",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "broker",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-11 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "au1p9auiy",
-      "title": "2026大湾区农产品交易会暨土特产精品博览会",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-11",
+      "id": "au1o23x3m",
+      "title": "塞尔维亚确定总统选举候选人名单",
+      "tag": "地缘/政治/日程",
+      "date": "2026-12-12",
       "region": "全球",
       "scope": "world",
       "concept": "macro",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-11 举行或公布，来源：每日经济新闻·财经日历。",
+      "source": "财联社",
+      "summary": "塞尔维亚选举委员会11日确定总统选举最终候选人名单，共有3名候选人将参加27日举行的总统选举。3名候选人分别为“学生再次获胜”公民团体推举的贝尔格莱德大学化学教授拉多米尔·萨伊契奇、塞尔维亚社会党主席伊维察·达契奇和塞尔维亚力量运动领导人博戈柳布·卡里奇。",
       "relatedStocks": [
-        "宽基指数"
+        "军工",
+        "黄金"
       ],
-      "importance": 69,
+      "importance": 84,
       "_auto": true
     },
     {
-      "id": "auo7jd1u",
-      "title": "中证指数公司发布指数样本定期调整方案",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-11",
-      "region": "全球",
-      "scope": "world",
-      "concept": "macro",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-11 举行或公布，来源：每日经济新闻·财经日历。",
+      "id": "au1e1yq5q",
+      "title": "普京提议新年停火",
+      "tag": "地缘/政治/日程",
+      "date": "2026-12-12",
+      "region": "美国",
+      "scope": "us",
+      "concept": "defense",
+      "source": "财联社",
+      "summary": "据俄罗斯克里姆林宫方面证实，当地时间12月11日，俄罗斯总统普京与美国总统特朗普通电话。通话由俄方发起，持续了大约45分钟。普京“提议在俄乌冲突前线实施新年停火”，时间为今年12月31日至明年1月2日，以及1月6日至1月8日。克宫方面称，此次通话“具有建设性且真诚”，两国领导人讨论了俄方与美国总统特使威特科夫的接触，以及军方和特勤部门的沟通情况。普京重申…",
       "relatedStocks": [
-        "宽基指数"
+        "军工",
+        "黄金"
       ],
-      "importance": 59,
+      "importance": 77,
       "_auto": true
     },
     {
@@ -179,6 +133,23 @@
       ]
     },
     {
+      "id": "aux0a297",
+      "title": "美联储理事库克的律师对白宫听证会表达新的担忧",
+      "tag": "金融/宏观/日程",
+      "date": "2026-12-14",
+      "region": "美国",
+      "scope": "us",
+      "concept": "usFinance",
+      "source": "环球市场播报",
+      "summary": "美联储理事丽莎·库克的律师Abbe D． Lowell致函白宫官员，对定于12月14日就抵押贷款欺诈指控举行的听证会提出新的关切和疑问。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "importance": 72,
+      "_auto": true
+    },
+    {
       "id": "au1b5k6pz",
       "title": "第三届德中品牌峰会",
       "tag": "地缘/政治/日程",
@@ -193,23 +164,6 @@
         "黄金"
       ],
       "importance": 69,
-      "_auto": true
-    },
-    {
-      "id": "au19xk04s",
-      "title": "vivo S70 旗舰版手机官宣搭载第四代骁龙 8s、8000mAh 超薄蓝海电池、超声波指纹 2.0",
-      "tag": "新能源车/日程",
-      "date": "2026-12-14",
-      "region": "全球",
-      "scope": "world",
-      "concept": "green",
-      "source": "IT之家",
-      "summary": "vivo S70 系列新品发布会将于 12 月 14 日 19:00 举行。",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "importance": 59,
       "_auto": true
     },
     {
@@ -349,6 +303,24 @@
       "_auto": true
     },
     {
+      "id": "au1ri2oa4",
+      "title": "美国参议院拨款委员会将于12月17日举行人工智能听证会",
+      "tag": "科技/AI/日程",
+      "date": "2026-12-17",
+      "region": "美国",
+      "scope": "us",
+      "concept": "aiCapex",
+      "source": "财联社",
+      "summary": "计划于 2026-12-17 举行或公布，来源：财联社。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "importance": 72,
+      "_auto": true
+    },
+    {
       "id": "au1kpp3kq",
       "title": "第九届全球人工智能与机器人大会（GAIR）在深圳举行",
       "tag": "科技/AI/日程",
@@ -382,6 +354,24 @@
         "台积电"
       ],
       "importance": 72,
+      "_auto": true
+    },
+    {
+      "id": "auruwssr",
+      "title": "Anthropic承销行下周将发布研报 华尔街看涨情绪面临考验",
+      "tag": "科技/AI/日程",
+      "date": "2026-12-19",
+      "region": "美国",
+      "scope": "us",
+      "concept": "aiCapex",
+      "source": "环球市场播报",
+      "summary": "Anthropic PBC首次公开募股（IPO）承销银行的分析师将于下周一发布投资建议，考验此前推动该公司创纪录上市的投资者热情。该股此前曾短暂受到AI股抛售潮波及。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "importance": 62,
       "_auto": true
     },
     {
@@ -522,6 +512,22 @@
       ]
     },
     {
+      "id": "au1ot8m5x",
+      "title": "技嘉预热 Z990 Mini-ITX 主板：垂直 M.2 扩展子板",
+      "tag": "宏观/综合/日程",
+      "date": "2027-01-05",
+      "region": "全球",
+      "scope": "world",
+      "concept": "macro",
+      "source": "IT之家",
+      "summary": "技嘉公布面向英特尔 Nova Lake-S 平台的 AORUS Z990I Pro 主板，配备垂直 M.2 扩展子板，完整参数将于 2027 年 1 月 5 日 CES 2027 期间公布。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 65,
+      "_auto": true
+    },
+    {
       "id": "uc45",
       "title": "CES 2027（国际消费电子展）",
       "tag": "展会/科技",
@@ -610,6 +616,22 @@
         "科技",
         "创投"
       ]
+    },
+    {
+      "id": "audvhmhs",
+      "title": "距离政府停摆截止仅剩数小时，参议院即将审议拨款法案",
+      "tag": "宏观/综合/日程",
+      "date": "2027-03-19",
+      "region": "全球",
+      "scope": "world",
+      "concept": "macro",
+      "source": "环球市场播报",
+      "summary": "核心要点 参议院将于周五就众议院提交的政府拨款议案举行程序性投票，该议案将把政府资金维持至 3 月 19 日，有望避免政府关门。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 51,
+      "_auto": true
     }
   ]
 }
