@@ -1,20 +1,54 @@
 {
-  "generatedAt": "2026-12-10 18:17",
+  "generatedAt": "2026-12-11 13:43",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 5,
-  "autoCount": 12,
+  "autoCount": 13,
   "events": [
     {
-      "id": "ap1y3cyun",
-      "title": "Anthropic和OpenAI称发现互联网加密技术漏洞 - 纽约时报中文网",
-      "tag": "人物/OpenAI",
+      "id": "ap1it0y53",
+      "title": "利空来了！昨夜今晨，全线杀跌！以色列突发：内塔尼亚胡政府下台，埃森科特出任总理！特朗普最新发声",
+      "tag": "人物/特朗普",
       "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-10 01:53",
-      "datetime": "2026-12-10 01:53",
+      "concept": "usFinance",
+      "time": "2026-12-11 07:35",
+      "datetime": "2026-12-11 07:35",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-11/doc-inkctemr3446895.shtml",
+      "summary": "来源：期货日报 早上好，先来关注下国际市场。 昨夜今晨，美股低开低走，三大指数均大幅收跌3%左右。道指跌3.13%，纳指跌3.03%，标普500指数跌2.91%。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 46,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ap3bg1p2",
+      "title": "OpenAI在ChatGPT中上线新的干预机制，可自动发出警告并终止有害对话 - 新浪网",
+      "tag": "人物/OpenAI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-11 07:48",
+      "datetime": "2026-12-11 07:48",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRm9ET1A0Rkhsb2dMd0FveEZDQ0NFNXRQb2cxdklLTE5aZURrcHBmeEpqbGtCbjFfVDQ2YzhEcnQ1LTdtYXFRVnB0Y2VNVWpNNFFMbHRabHRYd1VIa0xFb0lQdnFFa21EVEw1N1M0Ml9IaUtTZWJLU0d5aXNhSHRzVUhqY2VuTG1sZk1SRGFn?oc=5",
-      "summary": "Anthropic和OpenAI称发现互联网加密技术漏洞 - 纽约时报中文网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByMHNxZElDSkRlalJHVWtqVG43M25mbWo0STJpYTdid0ZXU0w4ZVJXUFFWMEFJMzZKczlWcV9GZlhDNHVkVV95UkRMbWxlMGhpanJTTVMxRXY1NnptZWRuYm56ejhwUHpuR0xqNkFldW5KZ2llS0o2NlNyaTdMNkU?oc=5",
+      "summary": "OpenAI在ChatGPT中上线新的干预机制，可自动发出警告并终止有害对话 - 新浪网",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -38,22 +72,207 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 65,
+      "heat": 74,
       "momentum": 18,
-      "shockHint": 25,
+      "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap1re2gul",
-      "title": "OpenAI日前公布ChatGPT安全机制及多项技术进展 - 三易生活",
+      "id": "ap1ejeoh1",
+      "title": "马斯克警告AI融资窗口收紧：连“现金牛”Meta(META.US)都借不到钱，中小玩家“希望渺茫”",
+      "tag": "人物/Meta",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-11 07:50",
+      "datetime": "2026-12-11 07:50",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-11/doc-inkctemr3452619.shtml",
+      "summary": "来源：智通财经网 特斯拉与SpaceX首席执行官埃隆·马斯克当地时间周四在社交平台X上发出警告：如果连广告业务坐拥“尼亚加拉大瀑布级别自由现金流”的Meta（META...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apckyque",
+      "title": "微软总裁警告：未来60天内可能发生针对关键基础设施的网络攻击事件",
+      "tag": "人物/微软",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-11 07:41",
+      "datetime": "2026-12-11 07:41",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctemr3444139.shtml",
+      "summary": "微软总裁布拉德·史密斯（Brad Smith）近日警告称，人工智能正带来迫在眉睫的风险，未来两个月内可能会发生针对关键基础设施的事故。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apz0ofdp",
+      "title": "Anthropic CEO 阿莫迪百度经历曝光：简历险被筛，与吴恩达产生分歧最终离职",
+      "tag": "人物/Anthropic",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-11 13:23",
+      "datetime": "2026-12-11 13:23",
+      "source": "IT之家",
+      "url": "/1/040/414.htm",
+      "summary": "当地时间 12 月 10 日，美国《时代》杂志公布了 2026 年度人物，Anthropic 联合创始人兼 CEO 达里奥 · 阿莫迪当选。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap4htg66",
+      "title": "Kimi Work 接入超 30 款办公插件：含飞书、钉钉、企业微信、腾讯会议、WPS 云文档、百度网盘等",
+      "tag": "人物/腾讯",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-11 13:34",
+      "datetime": "2026-12-11 13:34",
+      "source": "IT之家",
+      "url": "/1/040/417.htm",
+      "summary": "连接并授权相关插件后，Kimi 就可以在授权范围内调用这些办公工具，协助用户完成跨软件的工作。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap10t7qpu",
+      "title": "英伟达股价承压：黄仁勋回归行情落幕，近 1 万亿美元市值涨幅已回吐",
+      "tag": "人物/英伟达",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-11 13:36",
+      "datetime": "2026-12-11 13:36",
+      "source": "IT之家",
+      "url": "/1/040/418.htm",
+      "summary": "科技媒体 TechCrunch 今天（12 月 11 日）发布博文，报道称英伟达股价周四收于 125.57 美元，单日下跌 5.5%，已吐出黄仁勋复职后的近 1 万亿美元市值红利。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apxumf2",
+      "title": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？ - InfoQ.cn",
       "tag": "人物/OpenAI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-10 18:08",
-      "datetime": "2026-12-10 18:08",
+      "time": "2026-12-11 11:03",
+      "datetime": "2026-12-11 11:03",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BV25waFdUc0dzdm1SRERncmwzVDd5Y0JoTGJnRHVGX05PSG5DbTJ6YXY5bGkxYnA3MG5QeE1XWnNtZnJZQWIzSHl2aEk4NF83Rnd1YWJHU2FRR0UxYzdDelp5Z1Fnb3d6?oc=5",
-      "summary": "OpenAI日前公布ChatGPT安全机制及多项技术进展 - 三易生活",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RMUpNcU92U0NfREVwUlIwRXo5U3Q1TzkzUGRMX1FIWHhiU3pWcUFfQkRpdmlLRk5iVUdva0VJdUtxMFJIOEZsMzZyQUZHMElOZW1hUVlWTk05ZllDcEE?oc=5",
+      "summary": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？ - InfoQ.cn",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -78,113 +297,38 @@
         "传统IT服务"
       ],
       "heat": 60,
-      "momentum": 51,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ap1yqlbro",
-      "title": "雷军晒小米 AI 眼镜 Pro 智能识别能力：提供金融级虹膜支付，支付宝确认支持 AI 付功能",
-      "tag": "人物/小米",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-10 17:33",
-      "datetime": "2026-12-10 17:33",
+      "id": "ap11zb7dj",
+      "title": "中国纯电超跑“开进东京”！比亚迪仰望 U9 将加入《极限竞速：地平线 6》",
+      "tag": "人物/比亚迪",
+      "region": "中国",
+      "concept": "nev",
+      "time": "2026-12-11 12:32",
+      "datetime": "2026-12-11 12:32",
       "source": "IT之家",
-      "url": "/1/040/023.htm",
-      "summary": "小米创办人、董事长兼 CEO 雷军今日发布视频，介绍了小米 AI 眼镜 Pro 智能识别功能。据雷军介绍，小米 AI 眼镜 Pro 可识别翻译菜单，并提供金融级虹膜支付能力。支付宝官方今日转发了雷军的视频，并强调小米 AI 眼镜 Pro 支持支付宝 AI 付功能。",
+      "url": "/1/040/374.htm",
+      "summary": "今天（11 日）午间，比亚迪仰望汽车官微宣布：仰望 U9，确认加入《极限竞速：地平线 6》。这是该作首次亮相的中国纯电超跑。2027 年年初，全球玩家就能在游戏里开上这台中国纯电超跑。更多信息敬请期待。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "特斯拉",
+        "比亚迪"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "智能驾驶",
+        "动力电池"
       ],
       "bearConcepts": [
-        "传统软件"
+        "传统车企"
       ],
       "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "智能驾驶",
+        "锂电池"
       ],
       "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 29,
-      "momentum": 31,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1jct924",
-      "title": "Sensor Tower：苹果 App Store 商店 2027 年预计将迎来近 300 万款新应用",
-      "tag": "人物/苹果",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-10 17:42",
-      "datetime": "2026-12-10 17:42",
-      "source": "IT之家",
-      "url": "/1/040/036.htm",
-      "summary": "Sensor Tower 发布 2027 年预测报告显示，受 AI 降低开发门槛推动，苹果 App Store 新应用发布量持续回升，预计明年将上架 290 万款新应用及游戏，非游戏类占比达 85%。#Sensor Tower#",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "apwwtp6n",
-      "title": "小米米家全效空气净化器 2 Ultra 开售：升降顶部出风口，首发 5799 元",
-      "tag": "人物/小米",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-10 17:28",
-      "datetime": "2026-12-10 17:28",
-      "source": "IT之家",
-      "url": "/1/040/015.htm",
-      "summary": "该净化器搭载醛能解 2.0 催化分解技术，可净化 147 种空气污染，支持双风机三向出风、人感送风，接入小米澎湃智联，实现远程智能操控。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
+        "传统汽车制造"
       ],
       "heat": 33,
       "momentum": 26,
@@ -192,16 +336,16 @@
       "_auto": true
     },
     {
-      "id": "ap11o53oz",
-      "title": "华为智能门锁 2 Pro 尊享版开售：AI 3D 人脸识别 3.0 + 掌静脉解锁，到手价 2720 元",
-      "tag": "人物/华为",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-10 17:23",
-      "datetime": "2026-12-10 17:23",
-      "source": "IT之家",
-      "url": "/1/040/009.htm",
-      "summary": "华为智能门锁 2 Pro 尊享版今日正式开售，新品支持 AI 3D 人脸识别 3.0 + 掌静脉解锁等功能，建议零售价 3199 元，当前享 479 元优惠，到手价 2720 元。#华为智能门锁#",
+      "id": "aplxqueq",
+      "title": "12月11日隔夜要闻：道指重挫近1600点 英伟达逼近年内新低 美国11月CPI小幅回落",
+      "tag": "人物/英伟达",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-11 06:22",
+      "datetime": "2026-12-11 06:22",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctemr3395915.shtml",
+      "summary": "市场 12月11日收盘：道指重挫近1600点创逾一个月最大单日跌幅，AI融资担忧加剧，英伟达逼近年内新低 12月11日美股成交额前20：英伟达跌超5%...",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -226,21 +370,21 @@
         "传统IT服务"
       ],
       "heat": 29,
-      "momentum": 31,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ap1mb36ku",
-      "title": "毛肚 / 牛肉 / 虾滑等：海底捞火锅食材 9.9 元 / 袋久违发车（京东 14 元）",
+      "id": "ap1a8d3r1",
+      "title": "无氟防泼水防沾污：网易严选小胖子系列羽绒服 215 元新低（京东 369 元）",
       "tag": "人物/京东",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-10 18:10",
-      "datetime": "2026-12-10 18:10",
+      "time": "2026-12-10 11:14",
+      "datetime": "2026-12-10 11:14",
       "source": "IT之家",
-      "url": "https://lapin.ithome.com/html/digi/1040062.htm",
-      "summary": "毛肚 / 牛肉 / 虾滑等：海底捞火锅食材 9.9 元 / 袋久违发车（京东 14 元）",
+      "url": "https://lapin.ithome.com/html/digi/1039672.htm",
+      "summary": "无氟防泼水防沾污：网易严选小胖子系列羽绒服 215 元新低（京东 369 元）",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -257,70 +401,43 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 36,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ap2qx7cl",
-      "title": "俄罗斯总统普京12月10日表示，俄罗斯将加强在加里宁格勒的军事部署。",
-      "tag": "人物/普京",
+      "id": "aptw67sv",
+      "title": "微软总裁预警AI带来现实威胁，可能中断电网、供水 - 第一财经",
+      "tag": "人物/微软",
       "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-10 18:01",
-      "datetime": "2026-12-10 18:01",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2558777",
-      "summary": "俄罗斯总统普京12月10日表示，俄罗斯将加强在加里宁格勒的军事部署。",
+      "concept": "ai",
+      "time": "2026-12-11 12:38",
+      "datetime": "2026-12-11 12:38",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yYldCTjBDT1MwdURNcU9zZGpfdW5UczBTM0Y3MW5VV0ZxNlJkcmZ1TENvbFUteEZFcmZBNklTVnh2aWMwRFNzaXllNUFMSl9E?oc=5",
+      "summary": "微软总裁预警AI带来现实威胁，可能中断电网、供水 - 第一财经",
       "relatedStocks": [
-        "军工",
-        "黄金"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "军工",
-        "避险资产"
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "风险资产"
+        "传统软件"
       ],
       "bullIndustries": [
-        "军工",
-        "黄金"
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "aphunxe7",
-      "title": "普京：俄军正加强前线攻势 主要目标仍是夺取顿涅茨克",
-      "tag": "人物/普京",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-10 17:20",
-      "datetime": "2026-12-10 17:20",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2558715",
-      "summary": "【普京：俄军正加强前线攻势 主要目标仍是夺取顿涅茨克】财联社12月10日电，俄罗斯总统普京表示，俄军正在加强前线的攻势，主要目标仍是夺取顿涅茨克地区，战略主动权完全掌握在俄罗斯手中。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
+        "传统IT服务"
       ],
       "heat": 24,
       "momentum": 26,
@@ -328,16 +445,16 @@
       "_auto": true
     },
     {
-      "id": "apb4lx46",
-      "title": "摩根士丹利将博通的目标价从505美元下调至470美元。",
-      "tag": "人物/博通",
+      "id": "ap99w30q",
+      "title": "特朗普：美联储正在扼杀市场",
+      "tag": "人物/特朗普",
       "region": "美国",
       "concept": "usFinance",
-      "time": "2026-12-10 18:16",
-      "datetime": "2026-12-10 18:16",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2558809",
-      "summary": "摩根士丹利将博通的目标价从505美元下调至470美元。",
+      "time": "2026-12-11 08:34",
+      "datetime": "2026-12-11 08:34",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctktv4978045.shtml",
+      "summary": "特朗普在社交媒体帖子中再次批评美联储：美联储正在扼杀市场。",
       "relatedStocks": [
         "美股科技",
         "黄金"
@@ -357,84 +474,6 @@
         "高杠杆地产"
       ],
       "heat": 24,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "apyv76dp",
-      "title": "事关网络安全！特朗普AI工作组周三召开重磅会议 多行业领袖齐聚 - 财联社",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-10 14:06",
-      "datetime": "2026-12-10 14:06",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aQjM0ZmQ4UVhGQ1FLRjRQZDloQVVIa0w1NXFaNmhneDhjVDBLWEMxODViTlhQQ28xSDNReDRWampBRXlWZDdGYQ?oc=5",
-      "summary": "事关网络安全！特朗普AI工作组周三召开重磅会议 多行业领袖齐聚 - 财联社",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 47,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1p8b77u",
-      "title": "AI网络风险升温？特朗普牵头行业领袖开会，呼吁合力保护关键基础设施！ - 财联社",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-10 12:24",
-      "datetime": "2026-12-10 12:24",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBXMFlGbXpLZElhMFdqODB6THM3TXhOOWN2VmY0X1BwZ2RLVVlmeHN3OU9uNFd4c1gwSjczR1NyVGpwNmtMcE43dA?oc=5",
-      "summary": "AI网络风险升温？特朗普牵头行业领袖开会，呼吁合力保护关键基础设施！ - 财联社",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 47,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true

@@ -1,20 +1,198 @@
 {
-  "generatedAt": "2026-12-10 18:17",
+  "generatedAt": "2026-12-11 13:43",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 5,
-  "autoCount": 1,
+  "autoCount": 15,
   "events": [
     {
-      "id": "abbo1m6w",
-      "title": "每小时入账 7.7 万美元，英伟达 CFO 克雷斯代班黄仁勋 11 天获价值 2025 万美元奖励",
+      "id": "ab1s5jyxs",
+      "title": "黎曼猜想被AI证明 丘成桐：最兴奋也是最危险的时 代！ - 驱动之家",
+      "tag": "科技/科学突破",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-11 12:21",
+      "datetime": "2026-12-11 12:21",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DZlZCdUJzUjBiQmhFR2F1T05VOENGdDVZTGxqa3g4VkNDUUt6ZkVjT1EtYm5pLXUxbVI1cUFMSFlSX3JLT3BnQ1hJVGRjMW5JeEdJQ3h0cGs?oc=5",
+      "summary": "黎曼猜想被AI证明 丘成桐：最兴奋也是最危险的时 代！ - 驱动之家",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 29,
+      "momentum": 26,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab1it0y53",
+      "title": "利空来了！昨夜今晨，全线杀跌！以色列突发：内塔尼亚胡政府下台，埃森科特出任总理！特朗普最新发声",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-11 07:35",
+      "datetime": "2026-12-11 07:35",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-11/doc-inkctemr3446895.shtml",
+      "summary": "来源：期货日报 早上好，先来关注下国际市场。 昨夜今晨，美股低开低走，三大指数均大幅收跌3%左右。道指跌3.13%，纳指跌3.03%，标普500指数跌2.91%。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 46,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ablmkfuj",
+      "title": "乌克兰央行行长辞职",
+      "tag": "金融/宏观",
+      "region": "中国",
+      "concept": "bank",
+      "time": "2026-12-11 07:23",
+      "datetime": "2026-12-11 07:23",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctemr3433936.shtml",
+      "summary": "乌克兰央行行长安德里·皮什内（Andriy Pyshnyi）周四表示，他已提交辞呈，理由是国家机构之间缺乏信任，且有必要维护央行的独立性。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "abckyque",
+      "title": "微软总裁警告：未来60天内可能发生针对关键基础设施的网络攻击事件",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-11 07:41",
+      "datetime": "2026-12-11 07:41",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctemr3444139.shtml",
+      "summary": "微软总裁布拉德·史密斯（Brad Smith）近日警告称，人工智能正带来迫在眉睫的风险，未来两个月内可能会发生针对关键基础设施的事故。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abz0ofdp",
+      "title": "Anthropic CEO 阿莫迪百度经历曝光：简历险被筛，与吴恩达产生分歧最终离职",
       "tag": "科技/AI",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-10 17:13",
-      "datetime": "2026-12-10 17:13",
+      "time": "2026-12-11 13:23",
+      "datetime": "2026-12-11 13:23",
       "source": "IT之家",
-      "url": "/1/040/005.htm",
-      "summary": "英伟达向美国证券交易委员会提交的最新文件显示，为表彰英伟达首席财务官（CFO）科莱特・克雷斯（Colette Kress）在担任临时 CEO 的 11 天里承担的额外职责，公司将向其发放价值 2,025 万美元（IT之家注：现汇率约合 1.35 亿元人民币）的奖励。",
+      "url": "/1/040/414.htm",
+      "summary": "当地时间 12 月 10 日，美国《时代》杂志公布了 2026 年度人物，Anthropic 联合创始人兼 CEO 达里奥 · 阿莫迪当选。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab10t7qpu",
+      "title": "英伟达股价承压：黄仁勋回归行情落幕，近 1 万亿美元市值涨幅已回吐",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-11 13:36",
+      "datetime": "2026-12-11 13:36",
+      "source": "IT之家",
+      "url": "/1/040/418.htm",
+      "summary": "科技媒体 TechCrunch 今天（12 月 11 日）发布博文，报道称英伟达股价周四收于 125.57 美元，单日下跌 5.5%，已吐出黄仁勋复职后的近 1 万亿美元市值红利。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -36,8 +214,339 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 55,
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1tzq22t",
+      "title": "AI融资警报叠加鹰派美联储，美股现“无处可躲”式暴跌！华尔街怎么看这一轮抛售？",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-11 07:51",
+      "datetime": "2026-12-11 07:51",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-11/doc-inkctemz6408583.shtml",
+      "summary": "来源：智通财经网 美国股市周四大幅下挫。通胀粘性超预期，强化了市场对美联储将继续加息的预期；与此同时，人工智能（AI）领域融资端的担忧情绪...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1jhbxiv",
+      "title": "美国共和党议员：黄仁勋不宜担任CEO 美国民众应该“感到担忧”",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-11 06:47",
+      "datetime": "2026-12-11 06:47",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctemu6031477.shtml",
+      "summary": "美国共和党众议员Pat Fallon在英伟达首席执行官黄仁勋出席众议院情报委员会的闭门会后对记者表示，他不确定黄仁勋的行为是犯罪，还是仅仅是极其严重的疏忽。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1j4eqhq",
+      "title": "澳总理阿尔巴尼斯：澳大利亚每六分钟就遭遇一次网络攻击尝试",
+      "tag": "消费/零售",
+      "region": "全球",
+      "concept": "luxury",
+      "time": "2026-12-11 11:54",
+      "datetime": "2026-12-11 11:54",
+      "source": "IT之家",
+      "url": "/1/040/362.htm",
+      "summary": "澳大利亚政府认为，这些事件反映出一种由新兴技术助长的全球性趋势。零售、银行及服务行业遭受的网络攻击或将对经济造成冲击。",
+      "relatedStocks": [
+        "消费龙头"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "内需消费"
+      ],
+      "bearConcepts": [
+        "高端可选消费"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "零售",
+        "文旅"
+      ],
+      "bearIndustries": [
+        "奢侈品"
+      ],
+      "heat": 24,
       "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abb687sl",
+      "title": "新西兰储备银行提醒民众：应对网络攻击，最好多开一个银行账户",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-11 11:42",
+      "datetime": "2026-12-11 11:42",
+      "source": "IT之家",
+      "url": "/1/040/359.htm",
+      "summary": "当地时间 11 日，新西兰储备银行提醒民众，最好在另一家银行或存款机构也开设账户。这样一来，即使网络攻击或其他故障导致主要开户机构停止服务，用户仍可动用资金并完成支付。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab5fdm1p",
+      "title": "AI辅助网络攻击呈现井喷态势，近数月已达数千起远超公开披露",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-11 08:33",
+      "datetime": "2026-12-11 08:33",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctktv4977083.shtml",
+      "summary": "据报道，来自多家网络安全公司、网络保险机构及网络服务提供商的内部数据显示，近几个月来全球发生的 AI 辅助网络攻击事件已高达数千起...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab12o8tmm",
+      "title": "宏观风暴冲击，金融资产再次全线暴跌，油价反弹再次无功而返",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-11 06:36",
+      "datetime": "2026-12-11 06:36",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-11/doc-inkctemx5044729.shtml",
+      "summary": "来源：能源研发中心 后市观点 周四油价涨跌互现。WTI 主力收跌0.10美元、跌幅0.12%，报81.91美元/桶；布伦特收涨0.48美元、涨幅0.54%，报90.18美元/桶...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "石油",
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "石油石化",
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1fe5ooq",
+      "title": "新西兰央行敦促民众开立第二银行账户，以防范网络攻击",
+      "tag": "金融/宏观",
+      "region": "中国",
+      "concept": "bank",
+      "time": "2026-12-11 07:45",
+      "datetime": "2026-12-11 07:45",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctemr3446403.shtml",
+      "summary": "新西兰央行周五表示，民众应考虑在第二家银行或其他存款机构开立账户；这样，一旦遭遇网络攻击或其他故障导致其主要金融服务提供方无法正常运作...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abr6um4y",
+      "title": "大宗商品综述：油价震荡 铜价下跌 金价重挫",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-11 06:58",
+      "datetime": "2026-12-11 06:58",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctemr3413325.shtml",
+      "summary": "原油价格周四在清淡交易中震荡，美元走强以及供应过剩预期抵消了中东袭击不断的影响。铜价下跌，美联储利率前景令金属需求面临更多不确定性。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "贵金属",
+        "石油",
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "有色金属",
+        "石油石化",
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1p74jzo",
+      "title": "股海导航_2026年12月11日_沪深股市公告与交易提示",
+      "tag": "科技/AI",
+      "region": "中国",
+      "concept": "llm",
+      "time": "2026-12-11 07:14",
+      "datetime": "2026-12-11 07:14",
+      "source": "股市直击",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-11/doc-inkctemz6383449.shtml",
+      "summary": "珂玛科技：筹划购买沈阳晶润半导体材料有限公司控制权 股票停牌 宝利国际：拟3.14亿元取得创凯智能60.42%股权 *ST明德：子公司拟不超2850万元收购新疆明德49%...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },

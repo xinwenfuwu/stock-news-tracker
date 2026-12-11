@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-10 18:17",
+  "generatedAt": "2026-12-11 13:43",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
   "sourceCount": 5,
-  "calendarCount": 64,
-  "seedCount": 13,
-  "autoCount": 26,
+  "calendarCount": 62,
+  "seedCount": 12,
+  "autoCount": 23,
   "events": [
     {
       "id": "uc33",
@@ -47,24 +47,6 @@
       ]
     },
     {
-      "id": "uc40",
-      "title": "美国11月CPI数据发布",
-      "tag": "数据/通胀",
-      "date": "2026-12-10",
-      "region": "美国",
-      "scope": "us",
-      "location": "华盛顿",
-      "concept": "usMacro",
-      "source": "美国劳工统计局(BLS)",
-      "importance": 84,
-      "summary": "12月FOMC决议次日公布，属于决议后的新增信息，可能引发利率预期再定价。",
-      "relatedStocks": [
-        "美股",
-        "美债",
-        "黄金"
-      ]
-    },
-    {
       "id": "uc38",
       "title": "G20 第四次协调人（Sherpa）会议",
       "tag": "政治/经济",
@@ -80,40 +62,6 @@
       "relatedStocks": [
         "全球宏观"
       ]
-    },
-    {
-      "id": "au19h08y5",
-      "title": "国家矿山安全监察局对湖南能源集团等单位开展安全生产约谈",
-      "tag": "能源/资源/日程",
-      "date": "2026-12-10",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "elec",
-      "source": "财联社",
-      "summary": "【国家矿山安全监察局对湖南能源集团等单位开展安全生产约谈】财联社12月10日电，据国家矿山安全监察局消息，12月9日，根据《国务院安委会安全生产约谈实施办法（试行）》相关规定，国家矿山安全监察局对湖南能源集团、郴州市人民政府、娄底市人民政府、湖南省应急管理厅、国家矿山安全监察局湖南局等单位开展安全生产约谈，要求深刻吸取事故教训，采取果断措施，压实安全责任，…",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "importance": 62,
-      "_auto": true
-    },
-    {
-      "id": "au1dmy18a",
-      "title": "雷军确认不会出席小米 18 发布会，将在线观看",
-      "tag": "新能源车/日程",
-      "date": "2026-12-10",
-      "region": "全球",
-      "scope": "world",
-      "concept": "green",
-      "source": "IT之家",
-      "summary": "雷军因在小米汽车工厂开会无法赶到发布会现场，将在线观看。此次发布会将于今日 19:00 举行，小米 18 配置已曝光，搭载第六代骁龙 8 至尊版处理器，配备 7250mAh 电池与 100W 有线充电。",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "importance": 59,
-      "_auto": true
     },
     {
       "id": "au13vhc49",
@@ -245,6 +193,23 @@
         "黄金"
       ],
       "importance": 69,
+      "_auto": true
+    },
+    {
+      "id": "au19xk04s",
+      "title": "vivo S70 旗舰版手机官宣搭载第四代骁龙 8s、8000mAh 超薄蓝海电池、超声波指纹 2.0",
+      "tag": "新能源车/日程",
+      "date": "2026-12-14",
+      "region": "全球",
+      "scope": "world",
+      "concept": "green",
+      "source": "IT之家",
+      "summary": "vivo S70 系列新品发布会将于 12 月 14 日 19:00 举行。",
+      "relatedStocks": [
+        "特斯拉",
+        "比亚迪"
+      ],
+      "importance": 59,
       "_auto": true
     },
     {
@@ -398,7 +363,7 @@
         "微软",
         "台积电"
       ],
-      "importance": 68,
+      "importance": 72,
       "_auto": true
     },
     {
@@ -416,7 +381,7 @@
         "微软",
         "台积电"
       ],
-      "importance": 68,
+      "importance": 72,
       "_auto": true
     },
     {
@@ -575,22 +540,6 @@
       ]
     },
     {
-      "id": "au2y4orm",
-      "title": "雷神科技确认参展 CES 2027",
-      "tag": "消费/零售/日程",
-      "date": "2027-01-06",
-      "region": "美国",
-      "scope": "us",
-      "concept": "retail",
-      "source": "IT之家",
-      "summary": "雷神科技官方宣布，将参加于 2027 年 1 月 6 日至 9 日在美国拉斯维加斯举行的 2027 年国际消费电子展（CES 2027）",
-      "relatedStocks": [
-        "消费龙头"
-      ],
-      "importance": 68,
-      "_auto": true
-    },
-    {
       "id": "uc46",
       "title": "世界经济论坛年会 2027（达沃斯）",
       "tag": "经济/政治",
@@ -661,22 +610,6 @@
         "科技",
         "创投"
       ]
-    },
-    {
-      "id": "aulzpj0y",
-      "title": "《GTA6》入围 BAFTA 2027 游戏奖 12 项长名单",
-      "tag": "宏观/综合/日程",
-      "date": "2027-04-14",
-      "region": "全球",
-      "scope": "world",
-      "concept": "macro",
-      "source": "IT之家",
-      "summary": "BAFTA2027 游戏奖长名单揭晓，R 星《GTA6》入围最佳游戏等 12 个类别，正式提名将于 2027 年 3 月公布，颁奖典礼定于 4 月 14 日举办。#游戏奖项#",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 51,
-      "_auto": true
     }
   ]
 }
