@@ -1,57 +1,20 @@
 {
-  "generatedAt": "2026-12-12 22:34",
+  "generatedAt": "2026-12-13 14:20",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 4,
-  "autoCount": 2,
+  "sourceCount": 7,
+  "autoCount": 18,
   "events": [
     {
-      "id": "ab14u6u1d",
-      "title": "现有密码体系还能保护隐私吗",
-      "tag": "科技/量子",
-      "region": "全球",
-      "concept": "quantum",
-      "time": "2026-12-12 22:34",
-      "datetime": "2026-12-12 22:34",
-      "source": "今日头条热榜",
-      "url": "https://www.toutiao.com/trending/7718415119499136566/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718415119499136566%22%2C%22hot_board_impr_id%22%3A%22202612122234013C16D5A022C7FD30E494%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%8E%B0%E6%9C%89%E5%AF%86%E7%A0%81%E4%BD%93%E7%B3%BB%E8%BF%98%E8%83%BD%E4%BF%9D%E6%8A%A4%E9%9A%90%E7%A7%81%E5%90%97%22%7D&rank=&style_id=40132&topic_id=7718415119499136566",
-      "summary": "现有密码体系还能保护隐私吗",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 46,
-      "momentum": 36,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab1eomcyp",
-      "title": "大卫・罗：谈人工智能、数学证明与共享数学基础设施 - ThePaper.cn",
+      "id": "ab73uwid",
+      "title": "OpenAI连发12篇数学研究手稿 涉及黎曼猜想新证法、abc猜想等",
       "tag": "科技/科学突破",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-12 17:18",
-      "datetime": "2026-12-12 17:18",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56Y21FTm1EekFFbzlseW5WUkxwVFkzWGc3QzVxSUw0d29Rc0VvSUFMbHhmZVJXWms3MFlSbFRSZ2JZWkRUYXUya3FuM3dXV2diaV95Q3ZIOUg2ajE4WEZMdg?oc=5",
-      "summary": "大卫・罗：谈人工智能、数学证明与共享数学基础设施 - ThePaper.cn",
+      "time": "2026-12-13 13:46",
+      "datetime": "2026-12-13 13:46",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2560643",
+      "summary": "【OpenAI连发12篇数学研究手稿 涉及黎曼猜想新证法、abc猜想等】财联社12月13日电，AI再次挑战数学界百年难题。当地时间12月12日，人工智能巨头OpenAI一口气在代码托管平台GitHub上公开了12篇数学研究手稿，涉及扩展黎曼猜想、abc猜想、Schanuel猜想等多项数学难题。OpenAI称，这些手稿及配套的证明材料均出自一款尚未公开的内部模型。",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -68,9 +31,586 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 29,
+      "heat": 87,
+      "momentum": 31,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab1800agc",
+      "title": "OpenAI内部模型再秀实力：攻克十多个数学难题 涉及广义黎曼猜想 - 驱动之家",
+      "tag": "科技/科学突破",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-13 13:44",
+      "datetime": "2026-12-13 13:44",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KWU1icGdiamF0YUJqM0E5b3dza3p3eUZNQWNxWlNMN1ZIQ1NiWnh5Q29WZkNLcWdaNy1BNW9vcVVneXpqNnN5Zm93djR2M19KbjZEYUljcGI?oc=5",
+      "summary": "OpenAI内部模型再秀实力：攻克十多个数学难题 涉及广义黎曼猜想 - 驱动之家",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 87,
+      "momentum": 31,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab1enjz38",
+      "title": "刚刚，OpenAI 截胡 Claude！深夜证明 ABC 猜想，顺手拿下加强版黎曼 - CSDN博客",
+      "tag": "科技/科学突破",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-13 10:10",
+      "datetime": "2026-12-13 10:10",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zS0xHcGJMTE1zcll6QXBINDhYaWlPcFAzZnJrUWtjcDMwM2hQOG5BLS1pQnVEbWNLOG56VU5zMW5GdjJ6aG14OXBUaXhOTVlOdkFkU2lYU2NPOHFZUjNYR1ZTekJxbWFEZnFUaFhJZTc?oc=5",
+      "summary": "刚刚，OpenAI 截胡 Claude！深夜证明 ABC 猜想，顺手拿下加强版黎曼 - CSDN博客",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 87,
       "momentum": 18,
       "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab1was494",
+      "title": "刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜 - 爱范儿",
+      "tag": "科技/科学突破",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-13 11:00",
+      "datetime": "2026-12-13 11:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBWNGpWdzhPUENBelQxZkszc014YVlDckpfTkFubFZaNkJ3blphOVJySjhaUUtWc3pncVlTZEItQl9tczg?oc=5",
+      "summary": "刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜 - 爱范儿",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 87,
+      "momentum": 18,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab1r9md2l",
+      "title": "升级版黎曼猜想被AI证明！OpenAI连甩12篇论文攻向数学圣杯，MIT数学家火速核验 - 智东西",
+      "tag": "科技/科学突破",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-13 08:44",
+      "datetime": "2026-12-13 08:44",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE55TTBtZm1oemFPTW9HcjVENDZJV1FkN0ZpZHVqa3RJdmpqajNqcHVPYU5obUEzcVpNY0xzQ2NtV2o3cUhyaEFOdw?oc=5",
+      "summary": "升级版黎曼猜想被AI证明！OpenAI连甩12篇论文攻向数学圣杯，MIT数学家火速核验 - 智东西",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 87,
+      "momentum": 18,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab175eza9",
+      "title": "Reuters 综述：AI 数月攻克平面单位距离、纳维–斯托克斯与黎曼猜想，数学家称「几个月的变化超过一百年」 - 智源社区",
+      "tag": "科技/科学突破",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-13 02:30",
+      "datetime": "2026-12-13 02:30",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1DMUkzMDdodGVTZGpUdHFvbUtJODgzX0swWlN4WFRjRkdCUW5nOW9hWlFBMFVBaGFfbXpWYzY3aTNwdnJIQ2NSVQ?oc=5",
+      "summary": "Reuters 综述：AI 数月攻克平面单位距离、纳维–斯托克斯与黎曼猜想，数学家称「几个月的变化超过一百年」 - 智源社区",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab8jdofi",
+      "title": "法官叫停特朗普对华盛顿一高尔夫球场的翻新计划",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-13 13:03",
+      "datetime": "2026-12-13 13:03",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipr5190239.d.html",
+      "summary": "【法官叫停特朗普对华盛顿一高尔夫球场的翻新计划】一名联邦地区法院法官周六下达初步禁令，叫停总统唐纳德・特朗普对华盛顿一处历史公共高尔夫球场的翻新计划。这是特朗普改造首都构想遭遇的又一次法律挫折。美国地区法官安娜・雷耶斯在裁定中写道：“初步禁令的目的，只是在实体审理开庭前维持各方现状。”特朗普本人深度参与规划，希望把东波托马克公园高尔夫球场改造为世界级专业球场。起诉联邦政府的原…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 37,
+      "_auto": true
+    },
+    {
+      "id": "abhpr38a",
+      "title": "比尔盖茨：黄仁勋并非无可替代",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-12 14:31",
+      "datetime": "2026-12-12 14:31",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcweqr5836777.shtml",
+      "summary": "微软创始人、前首席执行官比尔·盖茨于当地时间周五与媒体记者安德鲁·罗斯·索尔金展开了最新访谈，探讨人工智能监管、技术进展与安全风险、他和沃伦·巴菲特的交情...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ab1jz8v55",
+      "title": "耶希埃尔·莱特辞职",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-12 14:35",
+      "datetime": "2026-12-12 14:35",
+      "source": "滚动播报",
+      "url": "https://finance.sina.com.cn/world/gjcj/2026-12-12/doc-inkcweqk5369973.shtml",
+      "summary": "来源：参考消息 据法新社12月11日报道，以色列驻美国大使耶希埃尔·莱特11日在以色列新政府上台后宣布辞职。他是以色列前总理内塔尼亚胡的长期盟友。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ablo8gf0",
+      "title": "美国参议院通过法案避免政府停摆 伊朗战争相关博弈延后",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-12 10:02",
+      "datetime": "2026-12-12 10:02",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/tob/2026-12-12/doc-inkcvtyq5481829.shtml",
+      "summary": "在午夜政府停摆截止时间到来前数小时，美国参议院通过临时拨款法案，维持美国政府运转，民主党与白宫之间围绕不受民众支持的伊朗战争的冲突得以延后。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1ts4r9n",
+      "title": "特朗普：必须尽快修改有关未成年人犯罪的法律规定",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-13 06:42",
+      "datetime": "2026-12-13 06:42",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2560576",
+      "summary": "【特朗普：必须尽快修改有关未成年人犯罪的法律规定】财联社12月13日电，当地时间12月12日，美国总统特朗普在社交媒体“真实社交”上发文，就中国公民梁杰财遇袭身亡案再次表态。 特朗普称，涉案未成年嫌疑人可能面临的一年半拘禁期限过轻，必须尽快修改有关未成年人犯罪的法律规定。特朗普还称，这名嫌疑人未来仍可能对社会构成威胁，呼吁立即解决这一问题，而非等到类似事件再次发生。 此外，特…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab2k6apr",
+      "title": "据央视新闻，当地时间13日凌晨，也门胡塞武装方面称，沙特主导的联军对也门荷台达省巴杰尔水泥厂发动了4次空袭。胡塞武装方面称，初步统计结果显示，空袭已造成2人死亡、2人受伤。",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-13 13:48",
+      "datetime": "2026-12-13 13:48",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipk4657965.d.html",
+      "summary": "据央视新闻，当地时间13日凌晨，也门胡塞武装方面称，沙特主导的联军对也门荷台达省巴杰尔水泥厂发动了4次空袭。胡塞武装方面称，初步统计结果显示，空袭已造成2人死亡、2人受伤。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 42,
+      "momentum": 31,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1j7teb5",
+      "title": "据中国电建消息，近日，中国电建设计的国内首个抗台型海上风光同场光伏项目临高海上风光同场固定式光伏科技示范项目成功并网，为南海台风海域海上新能源规模化开发，提供了可复制的实践样本。…",
+      "tag": "能源/资源",
+      "region": "中国",
+      "concept": "elec",
+      "time": "2026-12-13 14:13",
+      "datetime": "2026-12-13 14:13",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipk4667886.d.html",
+      "summary": "据中国电建消息，近日，中国电建设计的国内首个抗台型海上风光同场光伏项目临高海上风光同场固定式光伏科技示范项目成功并网，为南海台风海域海上新能源规模化开发，提供了可复制的实践样本。项目按抵御15级台风标准设计及建设，主体结构使用寿命不低于25年。",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "光伏",
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "电力设备",
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1857x2x",
+      "title": "12月12日外盘头条：俄乌支持节日停火提议 OpenAI发布GPT-6.3 Astra模型 盖茨批评特朗普推动黄仁勋复职",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-12 06:11",
+      "datetime": "2026-12-12 06:11",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikx4635495.shtml",
+      "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、普京和泽连斯基支持节日停火提议 同意进行开战以来最大规模换俘 2、法国总理绕过国民议会推进部分预算案...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 100,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1961xmv",
+      "title": "三星、海力士在KOSPI市值占比跌破50% 创5月来最低水平",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-13 13:38",
+      "datetime": "2026-12-13 13:38",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-13/doc-inkcyipf2250480.shtml",
+      "summary": "随着近期三星电子与SK海力士股价暴跌，两家公司在韩国综合指数（KOSPI）中的合计市值占比跌破50%，创下7个月以来最低水平。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1ucfpjt",
+      "title": "比亚迪腾势汽车发布声明，提醒车主防范不法分子冒名发送的虚假召回短信",
+      "tag": "能源/资源",
+      "region": "中国",
+      "concept": "elec",
+      "time": "2026-12-13 13:56",
+      "datetime": "2026-12-13 13:56",
+      "source": "IT之家",
+      "url": "/1/041/156.htm",
+      "summary": "比亚迪腾势汽车官方今日发布《关于防范不法分子冒用“腾势汽车召回”名义实施诈骗的郑重声明》，称近期发现有不法分子冒用“深圳腾势新能源汽车有限公司”名义，向多地车主发送诈骗信息。该类诈骗手段隐蔽性强，一旦用户点击陌生链接、扫描陌生二维码或泄露个人车辆、身份、银行卡信息，极易造成个人信息泄露、账户被盗、财产损失等风险，严重侵害车主合法权益。",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1f3sv8y",
+      "title": "明年国补继续，OpenAI在华首家子公司落地，奥迪全新纯电轿跑路测，微软IIS零日漏洞遭黑客利用，这是今天的其他大新闻！ - 新浪网",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-13 02:22",
+      "datetime": "2026-12-13 02:22",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xSl8tRm10OVV4VVFnNjhmdnVQN3dZeXc2ME5rNlF4LUhkdVZReVBOUVIteHVhWVZaZVVIZkRuV1ZFRE9Ldjd2T19sb0J0N09JN1BMTXQ1bjhSWk5KNWFZWnc2WXM2Nk1KaE92eklDb094dw?oc=5",
+      "summary": "明年国补继续，OpenAI在华首家子公司落地，奥迪全新纯电轿跑路测，微软IIS零日漏洞遭黑客利用，这是今天的其他大新闻！ - 新浪网",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 87,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abnd367j",
+      "title": "三星电子、SK海力士合计市值占韩国综指比重跌破45% 创7个月新低",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-13 10:39",
+      "datetime": "2026-12-13 10:39",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2560608",
+      "summary": "【三星电子、SK海力士合计市值占韩国综指比重跌破45% 创7个月新低】财联社12月13日电，据报道，随着近期三星电子与SK海力士股价暴跌，两家公司在韩国综合指数（KOSPI）中的合计市值占比跌破50%，创下7个月以来最低水平。数据显示，截至12月11日，“半导体双雄”三星电子与SK海力士合计市值达1851.7813万亿韩元，在KOSPI总市值中，两家企业合计占比为44.596…",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 47,
+      "momentum": 18,
+      "shockHint": 0,
       "_auto": true
     },
     {

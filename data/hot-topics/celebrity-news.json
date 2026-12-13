@@ -1,20 +1,115 @@
 {
-  "generatedAt": "2026-12-12 22:34",
+  "generatedAt": "2026-12-13 14:20",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 4,
-  "autoCount": 9,
+  "sourceCount": 7,
+  "autoCount": 24,
   "events": [
     {
-      "id": "apxr3zbk",
-      "title": "Anthropic创始人：一边警告灭绝风险，一边加速AI竞赛 - 新浪网",
-      "tag": "人物/Anthropic",
+      "id": "ap73uwid",
+      "title": "OpenAI连发12篇数学研究手稿 涉及黎曼猜想新证法、abc猜想等",
+      "tag": "人物/OpenAI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-12 14:48",
-      "datetime": "2026-12-12 14:48",
+      "time": "2026-12-13 13:46",
+      "datetime": "2026-12-13 13:46",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2560643",
+      "summary": "【OpenAI连发12篇数学研究手稿 涉及黎曼猜想新证法、abc猜想等】财联社12月13日电，AI再次挑战数学界百年难题。当地时间12月12日，人工智能巨头OpenAI一口气在代码托管平台GitHub上公开了12篇数学研究手稿，涉及扩展黎曼猜想、abc猜想、Schanuel猜想等多项数学难题。OpenAI称，这些手稿及配套的证明材料均出自一款尚未公开的内部模型。",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 87,
+      "momentum": 31,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ap1800agc",
+      "title": "OpenAI内部模型再秀实力：攻克十多个数学难题 涉及广义黎曼猜想 - 驱动之家",
+      "tag": "人物/OpenAI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-13 13:44",
+      "datetime": "2026-12-13 13:44",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BQ2plYXRPT2NuQTdBd2lOenNZQVNXUWxtYlZRRHVFUjBqcU9fQW5WTThkY2VzaVMxNGJXUzVEa1AycEF1M1lwNE51TS1hZms5aHp6cEsxUTM3cS05Ymh3QU5QeDJodjR1LUc2WnVkcDA0ZGlKVjF2OE5xRXJ4dkU?oc=5",
-      "summary": "Anthropic创始人：一边警告灭绝风险，一边加速AI竞赛 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KWU1icGdiamF0YUJqM0E5b3dza3p3eUZNQWNxWlNMN1ZIQ1NiWnh5Q29WZkNLcWdaNy1BNW9vcVVneXpqNnN5Zm93djR2M19KbjZEYUljcGI?oc=5",
+      "summary": "OpenAI内部模型再秀实力：攻克十多个数学难题 涉及广义黎曼猜想 - 驱动之家",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 87,
+      "momentum": 31,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ap8jdofi",
+      "title": "法官叫停特朗普对华盛顿一高尔夫球场的翻新计划",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-13 13:03",
+      "datetime": "2026-12-13 13:03",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipr5190239.d.html",
+      "summary": "【法官叫停特朗普对华盛顿一高尔夫球场的翻新计划】一名联邦地区法院法官周六下达初步禁令，叫停总统唐纳德・特朗普对华盛顿一处历史公共高尔夫球场的翻新计划。这是特朗普改造首都构想遭遇的又一次法律挫折。美国地区法官安娜・雷耶斯在裁定中写道：“初步禁令的目的，只是在实体审理开庭前维持各方现状。”特朗普本人深度参与规划，希望把东波托马克公园高尔夫球场改造为世界级专业球场。起诉联邦政府的原…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 37,
+      "_auto": true
+    },
+    {
+      "id": "apkib7ir",
+      "title": "纳斯达克100指数调整：Anthropic进，CoreWeave出",
+      "tag": "人物/Anthropic",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-12 09:09",
+      "datetime": "2026-12-12 09:09",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvpsx6041258.shtml",
+      "summary": "纳斯达克今日公布纳斯达克100指数（NDX）年度成分股调整结果，调整将于2026年12月21日周一开盘前正式生效。 以下五家公司将被纳入该指数：Anthropic（ANT）...",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -40,20 +135,166 @@
       ],
       "heat": 60,
       "momentum": 18,
-      "shockHint": 6,
+      "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "ap34ieyf",
-      "title": "据悉OpenAI着眼2027年初进行IPO - 新浪网",
-      "tag": "人物/OpenAI",
+      "id": "ap8tpd8h",
+      "title": "全文|比尔盖茨最新访谈：除了父母，从巴菲特身上学的东西最多",
+      "tag": "人物/伯克希尔",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-12 21:45",
-      "datetime": "2026-12-12 21:45",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52Yjl2b2M3azliUWIzWmRFOHdxckJ4ZktPMFVkd1dVczZ4anhwcWppM0t5QmxOSEpFQ0RqTmxRUmd2NktmR0JkQU5SY0tUeVVaZzRYMGwtbWRjblNZUHlNdnRGaVhiaTR5R1FyUE9TNDFLQQ?oc=5",
-      "summary": "据悉OpenAI着眼2027年初进行IPO - 新浪网",
+      "time": "2026-12-12 14:30",
+      "datetime": "2026-12-12 14:30",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcweqf2880036.shtml",
+      "summary": "微软创始人、前首席执行官比尔·盖茨于当地时间周五与媒体记者安德鲁·罗斯·索尔金展开了最新访谈，探讨人工智能监管、技术进展与安全风险、他和沃伦·巴菲特的交情...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "aplftdoa",
+      "title": "比尔盖茨：没有和马斯克不和",
+      "tag": "人物/马斯克",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-12 14:33",
+      "datetime": "2026-12-12 14:33",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcweqf2882386.shtml",
+      "summary": "微软创始人、前首席执行官比尔·盖茨于当地时间周五与媒体记者安德鲁·罗斯·索尔金展开了最新访谈，探讨人工智能监管、技术进展与安全风险、他和沃伦·巴菲特的交情...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "aphpr38a",
+      "title": "比尔盖茨：黄仁勋并非无可替代",
+      "tag": "人物/英伟达",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-12 14:31",
+      "datetime": "2026-12-12 14:31",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcweqr5836777.shtml",
+      "summary": "微软创始人、前首席执行官比尔·盖茨于当地时间周五与媒体记者安德鲁·罗斯·索尔金展开了最新访谈，探讨人工智能监管、技术进展与安全风险、他和沃伦·巴菲特的交情...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ap37ut6e",
+      "title": "特朗普签署短期拨款法案 避免美国政府停摆",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-13 02:52",
+      "datetime": "2026-12-13 02:52",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2560570",
+      "summary": "财联社12月13日电，当地时间12月12日，美国总统特朗普签署短期拨款法案，避免联邦政府停摆，并为大部分联邦政府机构提供资金至2027年3月19日。 美国国会参议院11日晚在午夜拨款截止期限前数小时通过该法案。随着民主党在11月中期选举中赢得国会两院多数席位，新一轮政府拨款谈判将在民主党掌控国会后展开。 根据该法案，美国退伍军人事务部、军事建设项目及国会立法部门将获得本财年全…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ap10227hf",
+      "title": "花旗：小米集团-W给予“买入”评级 目标价33.20港元",
+      "tag": "人物/小米",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-13 08:50",
+      "datetime": "2026-12-13 08:50",
+      "source": "新浪港股",
+      "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-13/doc-inkcxwxt3797112.shtml",
+      "summary": "花旗发布研报称，小米集团-W（01810）12月发布会结合定价更高的标准旗舰手机、升级的AI穿戴装置，以及更广泛的互联家居产品组合。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -78,21 +319,21 @@
         "传统IT服务"
       ],
       "heat": 87,
-      "momentum": 31,
-      "shockHint": 0,
+      "momentum": 18,
+      "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "apqx92pw",
-      "title": "消息称三星 Galaxy S27 Ultra 开启防窥后，亮度比上代提高 40%",
-      "tag": "人物/三星",
+      "id": "ap16ku5fy",
+      "title": "微软有望为 Win11 任务管理器带来 WinUI 升级，进程列表更现代化",
+      "tag": "人物/微软",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-12 21:07",
-      "datetime": "2026-12-12 21:07",
+      "time": "2026-12-13 12:51",
+      "datetime": "2026-12-13 12:51",
       "source": "IT之家",
-      "url": "/1/041/042.htm",
-      "summary": "据博主 @i冰宇宙 今日爆料，三星 Galaxy S27 Ultra 的防窥屏 2.0 将带来改善：开启防窥后，亮度比上代提高 40%。消息源 Lanzuk 此前爆料称三星 Galaxy S27 Ultra 有望搭载升级版“隐私屏幕 2.0”，而 Galaxy S27 Pro 或将仅配备小幅改进的“隐私屏幕 1.0+”。#三星GalaxyS27Ultra#",
+      "url": "/1/041/128.htm",
+      "summary": "微软正推进 Windows 11 界面现代化改造，为 WinUI 新增表格列拖拽功能，需求来自任务管理器团队。该功能未来将应用于 Win11 任务管理器，支持跨会话保存自定义列序，还可扩展至启动、服务等页面。#Windows11#",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -108,22 +349,22 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 24,
+      "heat": 29,
       "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "apz67lxm",
-      "title": "OpenAI发布GPT 6.3 Astra - 新浪财经",
-      "tag": "人物/OpenAI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-12 11:30",
-      "datetime": "2026-12-12 11:30",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbUJEbmwtVWdwc0Z4T1dZbzVlQ1FGV3Z4cUxUeWQyc0NTMVE5aHFPOS1tdDZOcWFTTGpZdUFRVmtyR1VOMjFIYlZFVGF0cGZVa2dtTVo4WTdlNi1SQXNjZUltWHI5N2dUUVlwVUdhdWhaZ1pwNG5SWVNpUVZJR1czSA?oc=5",
-      "summary": "OpenAI发布GPT 6.3 Astra - 新浪财经",
+      "id": "apm5s8zt",
+      "title": "美联储理事库克称5月将举行金融稳定会议 聚焦AI及其他潜在风险",
+      "tag": "人物/苹果",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-12 05:07",
+      "datetime": "2026-12-12 05:07",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikr3069559.shtml",
+      "summary": "美联储理事丽莎·库克宣布，美联储将于5月21日举行一场会议，旨在探讨金融稳定相关问题。 此次会议将重点关注家庭参与金融市场的结构性变化及风险偏好上升...",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -146,6 +387,130 @@
       ],
       "bearIndustries": [
         "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1pg15sd",
+      "title": "机构：三星与SK海力士的全球HBM市场份额差距进一步缩小",
+      "tag": "人物/三星",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-13 13:39",
+      "datetime": "2026-12-13 13:39",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-13/doc-inkcyipr5206908.shtml",
+      "summary": "数据于周日公布，按营收统计，三星电子在全球高带宽内存（HBM）市场上与SK海力士的差距在第三季度有所缩小。 市场调研机构Counterpoint Research的数据显示，7至9月...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 42,
+      "momentum": 46,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap6desj",
+      "title": "据报道，三星正考虑对Rebellion进行3000亿韩元的股权投资。",
+      "tag": "人物/三星",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-13 13:42",
+      "datetime": "2026-12-13 13:42",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2560641",
+      "summary": "据报道，三星正考虑对Rebellion进行3000亿韩元的股权投资。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 38,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1owbinc",
+      "title": "微软承认 12 月 Win11 更新存在任务管理器显示问题：CPU 频率不准确",
+      "tag": "人物/微软",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-13 13:46",
+      "datetime": "2026-12-13 13:46",
+      "source": "IT之家",
+      "url": "/1/041/153.htm",
+      "summary": "部分 Windows 11 用户安装 KB5132057 及更高版本累积更新后，任务管理器 CPU 频率显示异常，实际性能不受影响，微软正开发修复方案将在后续更新中推出。#微软#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apdtb01q",
+      "title": "花旗：腾讯控股维持“买入”评级 续予目标价629港元",
+      "tag": "人物/腾讯",
+      "region": "欧洲",
+      "concept": "macro",
+      "time": "2026-12-13 08:47",
+      "datetime": "2026-12-13 08:47",
+      "source": "新浪港股",
+      "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-13/doc-inkcxwxv5308770.shtml",
+      "summary": "花旗发布研报称，腾讯控股（00700）将会向法国游戏制作公司育碧（Ubisoft）旗下Vantage Studios追加4.48亿欧元具约束力投资。该行视之为对育碧IP组合及开发质素有信心的讯...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
       ],
       "heat": 87,
       "momentum": 18,
@@ -153,170 +518,53 @@
       "_auto": true
     },
     {
-      "id": "apibjcn",
-      "title": "消息称特斯拉 20 万美元年薪挖角三星工程师，底薪高出近 70%",
-      "tag": "人物/特斯拉",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-12 21:38",
-      "datetime": "2026-12-12 21:38",
-      "source": "IT之家",
-      "url": "/1/041/045.htm",
-      "summary": "特斯拉以 20 万美元年薪挖角三星资深工程师，底薪较三星高出近 70%，台积电及多家 AI 数据中心运营商也在高薪挖角，三星泰勒工厂 2nm 芯片量产面临工程师流失挑战。#特斯拉# #三星电子#",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "半导体",
-        "人工智能",
-        "算力",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap14twnrb",
-      "title": "华为张熙伟：明年国内大模型加速迈向 10T 级规模，昇腾会进一步提升软件生态易用性、支撑下一代模型预训练",
-      "tag": "人物/华为",
-      "region": "中国",
-      "concept": "llm",
-      "time": "2026-12-12 20:51",
-      "datetime": "2026-12-12 20:51",
-      "source": "IT之家",
-      "url": "/1/041/040.htm",
-      "summary": "以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，今日在北京中关村国际创新中心举办。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap3cpeqc",
-      "title": "惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存",
-      "tag": "人物/AMD",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-12 20:15",
-      "datetime": "2026-12-12 20:15",
-      "source": "IT之家",
-      "url": "/1/041/033.htm",
-      "summary": "惠普推出 Z2 Mini G3a 迷你工作站，体积仅 2.87L，最高搭载 AMD 锐龙 AI Max+ PRO 495 处理器、192GB 内存，支持最高 8TB 存储与四屏 4K 输出，2027 年 2 月开售，售价暂未公布。#惠普#",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "apkr4w9d",
-      "title": "英特尔马来西亚槟城先进封装厂 PG18 计划 2027 年 1 月开业：计划投资 27 亿美元，EMIB-T 量产同步启动",
-      "tag": "人物/英特尔",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-12 19:22",
-      "datetime": "2026-12-12 19:22",
-      "source": "IT之家",
-      "url": "/1/041/027.htm",
-      "summary": "英特尔在线上先进封装圆桌会议上披露多项进展：槟城首座工厂 PG18 将于 2027 年 1 月开业，计划投入约 27 亿美元。同时，新一代 EMIB-T 封装已完成首个外部客户流片，预计 2027 年量产爬坡。#英特尔先进封装# #EMIB-T#",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1heh0t5",
-      "title": "比亚迪方程豹钛 6 谍照曝光：延续方盒子设计，预计明年上半年推出",
+      "id": "ap1ucfpjt",
+      "title": "比亚迪腾势汽车发布声明，提醒车主防范不法分子冒名发送的虚假召回短信",
       "tag": "人物/比亚迪",
+      "region": "中国",
+      "concept": "elec",
+      "time": "2026-12-13 13:56",
+      "datetime": "2026-12-13 13:56",
+      "source": "IT之家",
+      "url": "/1/041/156.htm",
+      "summary": "比亚迪腾势汽车官方今日发布《关于防范不法分子冒用“腾势汽车召回”名义实施诈骗的郑重声明》，称近期发现有不法分子冒用“深圳腾势新能源汽车有限公司”名义，向多地车主发送诈骗信息。该类诈骗手段隐蔽性强，一旦用户点击陌生链接、扫描陌生二维码或泄露个人车辆、身份、银行卡信息，极易造成个人信息泄露、账户被盗、财产损失等风险，严重侵害车主合法权益。",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap9e034v",
+      "title": "马斯克：手动驾驶燃油车就像骑马时用翻盖手机",
+      "tag": "人物/马斯克",
       "region": "全球",
       "concept": "green",
-      "time": "2026-12-12 19:55",
-      "datetime": "2026-12-12 19:55",
-      "source": "IT之家",
-      "url": "/1/041/030.htm",
-      "summary": "比亚迪方程豹钛 6 路试谍照曝光，新车延续方盒子造型，车顶配备激光雷达。据熊甜波透露，钛 6 定位介于钛 3 与钛 7 之间，主打城市轻越野，计划 2027 年上半年推出。#比亚迪方程豹# #钛6谍照曝光#",
+      "time": "2026-12-13 13:46",
+      "datetime": "2026-12-13 13:46",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipf2254310.d.html",
+      "summary": "【马斯克：手动驾驶燃油车就像骑马时用翻盖手机】有博主表示，“大多数人都不知道即将发生什么，而且来得很快。Cybercab将让拥有私家车这件事显得很不划算。无需车贷，不用保险，不用加油，不用找车位，无需维保。你每天花在开车上的一小时，将变成自由时间。安全性大约是人类驾驶员的十倍。”马斯克回应称，“正如我多年前所说，手动驾驶燃油车就像骑马时用翻盖手机。完全自动驾驶的电动汽车将承担…",
       "relatedStocks": [
         "特斯拉",
         "比亚迪"
@@ -335,8 +583,271 @@
       "bearIndustries": [
         "传统汽车制造"
       ],
+      "heat": 29,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1aaje8x",
+      "title": "美银：到2032年台积电亚利桑那五厂将拉动美国2纳米及以下制程产能占比升至15%",
+      "tag": "人物/台积电",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-13 13:56",
+      "datetime": "2026-12-13 13:56",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipr5214625.d.html",
+      "summary": "【美银：到2032年台积电亚利桑那五厂将拉动美国2纳米及以下制程产能占比升至15%】美国银行预计，到2032年，台积电在亚利桑那州的五座晶圆厂可能将其在美国的已安装产能提升至每月12万至13万片晶圆，使美国在2纳米及以下制程产能中的占比从目前的0%升至15%。美国银行估计，美国在5纳米及以下节点的占比将达到14%，而目前为6%。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
       "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap16i6kl8",
+      "title": "AMD 新增 6 款锐龙 PRO 8000 系列 Refresh 处理器，技嘉、华擎主板已支持",
+      "tag": "人物/AMD",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-13 13:06",
+      "datetime": "2026-12-13 13:06",
+      "source": "IT之家",
+      "url": "/1/041/129.htm",
+      "summary": "华擎将 13 款锐龙 & 锐龙 PRO 8x95 处理器统称为 Ryzen 8000G/F Refresh。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1wltakc",
+      "title": "据报道，三星电子会长李在镕之女李沅珠于本周初入职，在加州山景城的谷歌总部担任数据科学家。 报道称，她今年夏天从芝加哥大学数据科学专业毕业，此前曾在美国芯片企业高通实习。 谷歌既是…",
+      "tag": "人物/谷歌",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-13 13:00",
+      "datetime": "2026-12-13 13:00",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipf2233123.d.html",
+      "summary": "据报道，三星电子会长李在镕之女李沅珠于本周初入职，在加州山景城的谷歌总部担任数据科学家。 报道称，她今年夏天从芝加哥大学数据科学专业毕业，此前曾在美国芯片企业高通实习。 谷歌既是三星电子重要的商业伙伴，同时也是竞争对手。三星Galaxy手机搭载谷歌安卓系统，而两家企业分别凭借Galaxy和Pixel系列，在全球智能手机市场展开竞争。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apuuv22j",
+      "title": "Anthropic遭早期投资者指责：将利润置于安全之上",
+      "tag": "人物/Anthropic",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-12 14:12",
+      "datetime": "2026-12-12 14:12",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcweqr5826544.shtml",
+      "summary": "Anthropic的首位主要投资者指责这家估值达万亿的企业以及其他头部人工智能实验室，任由市场压力凌驾于安全考量之上，同时呼吁暂停训练新模型。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 51,
       "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apn56akg",
+      "title": "华为举办 2026 昇腾开源软件大会，MiniMax、Kimi 等公布合作成果",
+      "tag": "人物/华为",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-13 12:38",
+      "datetime": "2026-12-13 12:38",
+      "source": "IT之家",
+      "url": "/1/041/126.htm",
+      "summary": "大会以“AI 新时代共建新生态”为主题，华为公布昇腾生态最新进展，MiniMax、Kimi 等企业分享技术适配成果，还发布了《开放智算生态发展报告》。#华为昇腾#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "算力",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "通信",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apiym1w0",
+      "title": "消息称苹果 iPhone Duo 销量突破 57 万台，国行定价 15,999 元起",
+      "tag": "人物/苹果",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-13 13:20",
+      "datetime": "2026-12-13 13:20",
+      "source": "IT之家",
+      "url": "/1/041/151.htm",
+      "summary": "长期关注国内手机市场份额的数码博主 @RD观测 今日发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据，截至 2026 年第 48 周（11 月 23 日-11 月 29 日）约 57.07 万台。#苹果# #iPhoneDuo#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1my9437",
+      "title": "湾区XAIR大会：粤港澳携手，AI向实而生 - Sohu",
+      "tag": "人物/xAI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-13 13:17",
+      "datetime": "2026-12-13 13:17",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZE9Sd1M2VXBqZERJSjZEOEtHaG9XQk1QeUhfbnlSMUc2Umwyekt5azMtVXluajJORnRMdVBmUWszdW1paUJ3SDNsQkEwZHlvRWpGOXV4V1BBdGJHUnVjNVJ5VkprUHF5WEprYjB6WWpPU290ajRWYnJkTy01YUVQamFvQWVDRUEtN0VuRw?oc=5",
+      "summary": "湾区XAIR大会：粤港澳携手，AI向实而生 - Sohu",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
