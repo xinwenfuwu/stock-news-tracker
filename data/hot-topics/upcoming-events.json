@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-14 07:40",
+  "generatedAt": "2026-12-14 21:42",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
-  "sourceCount": 7,
-  "calendarCount": 46,
+  "sourceCount": 5,
+  "calendarCount": 62,
   "seedCount": 9,
-  "autoCount": 20,
+  "autoCount": 25,
   "events": [
     {
       "id": "uc41",
@@ -26,20 +26,37 @@
       ]
     },
     {
-      "id": "au195fge6",
-      "title": "美联储卡什卡利重申通胀过高 央行将履行遏制通胀的职责",
-      "tag": "金融/宏观/日程",
+      "id": "au1tiwu9j",
+      "title": "首届2026上市公司AI 进化大会在长宁举行2026-12-14 - 上海市人民政府",
+      "tag": "科技/AI/日程",
       "date": "2026-12-14",
-      "region": "美国",
-      "scope": "us",
-      "concept": "usFinance",
-      "source": "财联社",
-      "summary": "【美联储卡什卡利重申通胀过高 央行将履行遏制通胀的职责】财联社12月14日电，美联储卡什卡利表示，美联储致力于降低通胀。“归根结底，通胀仍然过高，”卡什卡利周日表示。“美国民众不喜欢通胀，他们正在为此付出代价。我们有自己的职责，也将履行这些职责。”美联储官员周三实施了今年第二次加息，力图遏制近六年来一直高于2%目标水平的通胀。大多数决策者预计，明年至少还需…",
+      "region": "中国",
+      "scope": "cn",
+      "concept": "llm",
+      "source": "Google News",
+      "summary": "计划于 2026-12-14 举行或公布，来源：Google News。",
       "relatedStocks": [
-        "美股科技",
-        "黄金"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
-      "importance": 77,
+      "importance": 87,
+      "_auto": true
+    },
+    {
+      "id": "aubi52ub",
+      "title": "外汇局：维护外汇市场稳健运行 保持人民币汇率在合理均衡水平上基本稳定",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-14",
+      "region": "中国",
+      "scope": "cn",
+      "concept": "broker",
+      "source": "财联社",
+      "summary": "【外汇局：维护外汇市场稳健运行 保持人民币汇率在合理均衡水平上基本稳定】财联社12月14日电，国家外汇管理局党组书记、局长朱鹤新近日主持召开党组（扩大）会议，传达学习贯彻中央经济工作会议精神。会议强调，统筹发展和安全，筑牢金融外汇领域安全屏障。加强跨境资金流动监测，不断完善外汇市场宏观审慎管理，维护外汇市场稳健运行，维护国际收支基本平衡，保持人民币汇率在合…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 72,
       "_auto": true
     },
     {
@@ -60,52 +77,53 @@
       "_auto": true
     },
     {
-      "id": "au3n36ft",
-      "title": "日方争取欧盟市场对日本电动车保持开放 预估损失3.1万亿日元",
-      "tag": "地缘/政治/日程",
+      "id": "auqdxpic",
+      "title": "美股盘前要闻一览：苹果拟于2027年推出史上最大规模新品潮；英伟达海外芯片“只租不卖”模式或使其下财年营收减少约250亿美元；Meta、微软云服务大面积宕机",
+      "tag": "科技/AI/日程",
       "date": "2026-12-14",
-      "region": "欧洲",
-      "scope": "world",
-      "concept": "macro",
-      "source": "环球市场播报",
-      "summary": "据报道援引多名日本匿名官员消息称，日本与欧盟将启动磋商，争取维持欧洲市场对日本电动汽车开放。 日本首相高市早苗将于12月14日在佛罗里达举行的二十国集团峰会间隙...",
+      "region": "美国",
+      "scope": "us",
+      "concept": "aiCapex",
+      "source": "财联社",
+      "summary": "【美股盘前要闻一览：苹果拟于2027年推出史上最大规模新品潮；英伟达海外芯片“只租不卖”模式或使其下财年营收减少约250亿美元；Meta、微软云服务大面积宕机】财联社12月14日电，投资者需重点关注的美股市场财经要闻如下： 1、美三大股指期货小幅上行。道琼斯指数期货涨0.25%，标普500指数期货涨0.22%，纳斯达克100指数期货涨0.14%。 2、国际…",
       "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "importance": 69,
-      "_auto": true
-    },
-    {
-      "id": "au1nljes7",
-      "title": "A股重要调整，明起实施（附名单）",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-14",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "broker",
-      "source": "中国证券报",
-      "summary": "12月14日，A股多个指数将调样。此外，多个指数编制方案将迎修订，修订将于12月14日起实施。 深圳证券交易所和深圳证券信息有限公司决定于12月14日对深证成指、创业板指...",
-      "relatedStocks": [
-        "宽基指数"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "importance": 62,
       "_auto": true
     },
     {
-      "id": "au1rm4qqr",
-      "title": "港交所取消恒大汽车上市地位",
+      "id": "au8wkiqy",
+      "title": "会宁5.8级地震灾区已妥善安置受灾群众2180户7525人",
       "tag": "宏观/综合/日程",
       "date": "2026-12-14",
       "region": "全球",
       "scope": "world",
       "concept": "macro",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-14 举行或公布，来源：每日经济新闻·财经日历。",
+      "source": "财联社",
+      "summary": "【会宁5.8级地震灾区已妥善安置受灾群众2180户7525人】财联社12月14日电，甘肃省举行新闻发布会，介绍会宁5.8级地震人员搜救和群众安置工作。记者从新闻发布会上了解到，目前已妥善安置受灾群众2180户、7525人，全力以赴确保灾区群众基本生活得到保障。",
       "relatedStocks": [
         "宽基指数"
       ],
-      "importance": 49,
+      "importance": 59,
+      "_auto": true
+    },
+    {
+      "id": "au6ayyam",
+      "title": "第十届数据资产管理大会暨首届本体与知识管理大会",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-15",
+      "region": "中国",
+      "scope": "cn",
+      "concept": "broker",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-15 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 72,
       "_auto": true
     },
     {
@@ -141,6 +159,39 @@
         "台积电"
       ],
       "importance": 69,
+      "_auto": true
+    },
+    {
+      "id": "au19s8gyn",
+      "title": "2026亚马逊全球开店跨境峰会",
+      "tag": "地缘/政治/日程",
+      "date": "2026-12-15",
+      "region": "全球",
+      "scope": "world",
+      "concept": "macro",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-15 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "importance": 69,
+      "_auto": true
+    },
+    {
+      "id": "aui3i2gd",
+      "title": "国新办就11月国民经济运行情况举行发布会",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-15",
+      "region": "中国",
+      "scope": "cn",
+      "concept": "broker",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-15 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 62,
       "_auto": true
     },
     {
@@ -193,6 +244,42 @@
         "紫金矿业"
       ],
       "importance": 72,
+      "_auto": true
+    },
+    {
+      "id": "auko5gcj",
+      "title": "埃安 Ray7 新品发布会 12 月 16 日开启",
+      "tag": "科技/AI/日程",
+      "date": "2026-12-16",
+      "region": "全球",
+      "scope": "world",
+      "concept": "ai",
+      "source": "IT之家",
+      "summary": "埃安 Ray7 将于 12 月 16 日发布全新惊喜。现款车型限时 11.47 万起，配高通 8295P 芯片、华为电驱及 192 线激光雷达，纯电续航超 700km。#埃安Ray7发布会#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "importance": 59,
+      "_auto": true
+    },
+    {
+      "id": "auq7zn67",
+      "title": "明德论坛第182期",
+      "tag": "科技/AI/日程",
+      "date": "2026-12-16",
+      "region": "全球",
+      "scope": "world",
+      "concept": "ai",
+      "source": "Google News",
+      "summary": "计划于 2026-12-16 举行或公布，来源：Google News。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "importance": 59,
       "_auto": true
     },
     {
@@ -265,6 +352,22 @@
       "_auto": true
     },
     {
+      "id": "auixs7l6",
+      "title": "瓦楞原纸期货及期权上市",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-18",
+      "region": "全球",
+      "scope": "world",
+      "concept": "macro",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-18 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 49,
+      "_auto": true
+    },
+    {
       "id": "au1imstc4",
       "title": "2026第五届热塑性复合材料产业大会",
       "tag": "宏观/综合/日程",
@@ -310,24 +413,6 @@
       "relatedStocks": [
         "美股科技",
         "黄金"
-      ],
-      "importance": 62,
-      "_auto": true
-    },
-    {
-      "id": "audl1lk3",
-      "title": "Anthropic将于12月21日加入纳斯达克100指数 CoreWeave将被移除",
-      "tag": "科技/AI/日程",
-      "date": "2026-12-21",
-      "region": "美国",
-      "scope": "us",
-      "concept": "aiCapex",
-      "source": "环球市场播报",
-      "summary": "交易所运营商纳斯达克周五表示，美国人工智能公司Anthropic将被纳入纳斯达克100指数，自2026年12月21日开盘前生效。 除了上市后经历坎坷的Anthropic之外...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
       ],
       "importance": 62,
       "_auto": true

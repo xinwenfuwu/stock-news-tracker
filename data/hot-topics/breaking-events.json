@@ -1,504 +1,125 @@
 {
-  "generatedAt": "2026-12-14 07:40",
+  "generatedAt": "2026-12-14 21:42",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 7,
-  "autoCount": 18,
+  "sourceCount": 5,
+  "autoCount": 9,
   "events": [
     {
-      "id": "abb7x85p",
-      "title": "OpenAI称用内部模型解决了多个数学难题，含广义黎曼猜想新证明 - 新浪网",
-      "tag": "科技/科学突破",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-14 07:36",
-      "datetime": "2026-12-14 07:36",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JOFRVN3o3UjFBLVdBMDdlSzE5ODA4dEtoTWIzNlVSRFRpNnZTdGJnNkxSbEdHeVU5NjNETVpPTVNSSnY2SmhSWWpLeUN0V1BiVG1mN2Z0RkRkWDVNcmNjMHBITXhJcV9qajhGR29WNFBabHRKX2dqYzU4OGtiZFE?oc=5",
-      "summary": "OpenAI称用内部模型解决了多个数学难题，含广义黎曼猜想新证明 - 新浪网",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 87,
-      "momentum": 56,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "abprgh5y",
-      "title": "AI再次挑战百年数学难题！OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等 - ThePaper.cn",
-      "tag": "科技/科学突破",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-13 11:31",
-      "datetime": "2026-12-13 11:31",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HeU9KTlRsOVlPSmpMVzdNOUZGTkJzVzVDSXVSdDNjbnZ4SUd0ME9aNjlYQXVBcFl2SjVDRUZmeV9zdFZzSzFGNEtnOWRnUGlJYllsRG9QMFFIWDNmemVudA?oc=5",
-      "summary": "AI再次挑战百年数学难题！OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等 - ThePaper.cn",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 74,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab1was494",
-      "title": "刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜 - 爱范儿",
-      "tag": "科技/科学突破",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-13 11:00",
-      "datetime": "2026-12-13 11:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBWNGpWdzhPUENBelQxZkszc014YVlDckpfTkFubFZaNkJ3blphOVJySjhaUUtWc3pncVlTZEItQl9tczg?oc=5",
-      "summary": "刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜 - 爱范儿",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 74,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab7gj41u",
-      "title": "AI攻克数学难题后，哈佛最聪明的一群学生开始迷茫了 - QQ News",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-14 06:29",
-      "datetime": "2026-12-14 06:29",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TZVM5MnoxcU1DUTIwOFdTQ0ViYjF1ZG5EbEI1alM0ZmJUa2E4OS1TTXJJMmR4TTdzVzR0bnNPbWpYS2VzZzJoZnYycjVxTVNtRE13THZ3?oc=5",
-      "summary": "AI攻克数学难题后，哈佛最聪明的一群学生开始迷茫了 - QQ News",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 33,
-      "momentum": 26,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab1d4zdqx",
-      "title": "不到一个月，两家AI巨头相继宣布证明黎曼猜想 - Sohu",
-      "tag": "科技/科学突破",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-13 21:32",
-      "datetime": "2026-12-13 21:32",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNFZKQ2dRX1hMcndMQkNjUTRadWh0VzJSTDlvWWpuUXdEZDlnZ3FqbWJTbVR2VFRGZ3A4UjhGcGpuZGNUckJBQmlWQ1RhR2VrWDBqanZPQU9hdVQ4eFVxeFNkUUhvM2puYjBZb3U4TGdNcXhrUFJjQUJPM2ZncTZPVEdJRXlxdEFG?oc=5",
-      "summary": "不到一个月，两家AI巨头相继宣布证明黎曼猜想 - Sohu",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "abyqliwc",
-      "title": "微软总裁史密斯呼吁美国国会加快人工智能监管步伐",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-14 07:26",
-      "datetime": "2026-12-14 07:26",
+      "id": "ab1tebm4v",
+      "title": "荣耀 Magic 9 Lite 手机海外通过多项认证，有望近期发布",
+      "tag": "新能源车",
+      "region": "欧洲",
+      "concept": "green",
+      "time": "2026-12-14 18:41",
+      "datetime": "2026-12-14 18:41",
       "source": "IT之家",
-      "url": "/1/041/278.htm",
-      "summary": "微软总裁布拉德 · 史密斯警告称，网络攻击激增让机构难以应对，AI 发展速度已超出公众安全保障能力。他呼吁新一届国会尽快建立法律护栏，赋予政府执法权力，在事故与灾难发生前采取行动。#微软# #AI监管#",
+      "url": "/1/041/743.htm",
+      "summary": "荣耀 Magic 9 Lite 已通过 GCF 和 TÜV 认证，型号 ODN-NX1M，支持 44W 快充。作为对比，Magic 9 Lite+ 配备 6.8 英寸 OLED 曲面屏、120Hz 刷新率，欧洲版 9530mAh 电池，其他市场 11000mAh 电池。#荣耀新机#",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "特斯拉",
+        "比亚迪"
       ],
       "bullConcepts": [
-        "网络安全",
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "智能驾驶",
+        "动力电池"
       ],
       "bearConcepts": [
-        "传统软件"
+        "传统车企"
       ],
       "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "智能驾驶",
+        "锂电池"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "传统汽车制造"
       ],
       "heat": 24,
-      "momentum": 36,
-      "shockHint": 18,
+      "momentum": 18,
+      "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "abhpr38a",
-      "title": "比尔盖茨：黄仁勋并非无可替代",
-      "tag": "科技/AI",
-      "region": "全球",
+      "id": "ab1ci9169",
+      "title": "为卷轴屏手机铺路？三星多地申请“Z Flex”商标",
+      "tag": "科技/科学突破",
+      "region": "欧洲",
       "concept": "ai",
-      "time": "2026-12-12 14:31",
-      "datetime": "2026-12-12 14:31",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcweqr5836777.shtml",
-      "summary": "微软创始人、前首席执行官比尔·盖茨于当地时间周五与媒体记者安德鲁·罗斯·索尔金展开了最新访谈，探讨人工智能监管、技术进展与安全风险、他和沃伦·巴菲特的交情...",
+      "time": "2026-12-14 18:55",
+      "datetime": "2026-12-14 18:55",
+      "source": "IT之家",
+      "url": "/1/041/746.htm",
+      "summary": "三星近日在韩国、英国、欧盟和澳大利亚提交“Z Flex”商标申请，申请日期集中在 12 月 10 日前后。澳大利亚申请中明确将智能手机列入类别，引发外界对卷轴屏手机的猜想。但商标还覆盖 U 盘、电视等产品，具体用途尚不明确。#三星卷轴屏# #ZFlex商标#",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
         "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ab1jz8v55",
-      "title": "耶希埃尔·莱特辞职",
-      "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-12 14:35",
-      "datetime": "2026-12-12 14:35",
-      "source": "滚动播报",
-      "url": "https://finance.sina.com.cn/world/gjcj/2026-12-12/doc-inkcweqk5369973.shtml",
-      "summary": "来源：参考消息 据法新社12月11日报道，以色列驻美国大使耶希埃尔·莱特11日在以色列新政府上台后宣布辞职。他是以色列前总理内塔尼亚胡的长期盟友。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ab7hc1sz",
-      "title": "美国国债的前景正日益与投资者对人工智能(AI)投资热潮可持续性的担忧交织在一起。尽管交易员目前普遍押注美联储将在上周加息后于1月再次加息，但如果年底前股市出现显著下跌，可能会让美…",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-14 07:40",
-      "datetime": "2026-12-14 07:40",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczzwt3108148.d.html",
-      "summary": "美国国债的前景正日益与投资者对人工智能(AI)投资热潮可持续性的担忧交织在一起。尽管交易员目前普遍押注美联储将在上周加息后于1月再次加息，但如果年底前股市出现显著下跌，可能会让美联储官员三思。这种变化使得美国国债与标普500指数之间的反向走势关系再度显现 —— 即美股上涨时美债价格下跌，反之亦然。这种负相关关系目前已达到自美国与伊朗开战以来的最高水平。鉴于AI在美国经济近期强…",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "算力"
       ],
       "bullConcepts": [
         "人工智能",
         "AI算力",
-        "半导体",
         "国产替代"
       ],
-      "bearConcepts": [
-        "传统软件"
-      ],
+      "bearConcepts": [],
       "bullIndustries": [
-        "计算机",
-        "半导体",
         "AI应用",
-        "算力基础设施"
+        "算力基础设施",
+        "计算机"
       ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abk4uirr",
-      "title": "澳大利亚网络攻击升级：Origin Energy遭黑客入侵，更多数据泄露",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-14 07:28",
-      "datetime": "2026-12-14 07:28",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkczzwq4084845.shtml",
-      "summary": "周一，席卷澳大利亚的网络攻击浪潮进一步加剧。Woolworths集团表示无法提供线上购物服务恢复的时间表，Monash IVF（莫纳什试管婴儿）诊所患者的隐私信息在网上被曝光...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1oaxcxr",
-      "title": "民主党众议员将索取鲁比奥有关黄仁勋的机密备忘录 必要时将发传票",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-14 00:20",
-      "datetime": "2026-12-14 00:20",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/7x24/2026-12-14/doc-inkczkzc4899406.shtml",
-      "summary": "美国民主党众议员Jim Himes表示，他将要求获取国务卿鲁比奥此前传阅的一份机密情报备忘录，该备忘录曾就英伟达首席执行官黄仁勋发出警告。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
+      "bearIndustries": [],
       "heat": 24,
       "momentum": 18,
-      "shockHint": 6,
+      "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "ab1xlphay",
-      "title": "甘肃白银市会宁县发生5.8级地震 中国地震局启动三级应急响应",
-      "tag": "宏观/综合",
+      "id": "abcff0e4",
+      "title": "《物理世界》2026年度十大科学突破揭晓 - 中国科技网",
+      "tag": "科技/科学突破",
       "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-14 07:11",
-      "datetime": "2026-12-14 07:11",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2560799",
-      "summary": "【甘肃白银市会宁县发生5.8级地震 中国地震局启动三级应急响应】财联社12月14日电，据中国地震台网正式测定，2026年12月14日5时13分，在甘肃白银市会宁县（北纬35.79度，东经105.38度）发生5.8级地震，震源深度10公里。中国地震局启动三级应急响应。",
+      "concept": "llm",
+      "time": "2026-12-14 17:37",
+      "datetime": "2026-12-14 17:37",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEZkV1aEdYZVlJRTVyd3BERm9HYlNJeUhoSnpuMTNIaGd4eEx5SktMWGF2eTczUm41RGgtU1J4eWhNZFlSOUZfSWNNZkIyaEhYRFVfdi1INmd3WjlHaUNZelBpTWdRTmNMOUNINmxBRG8?oc=5",
+      "summary": "《物理世界》2026年度十大科学突破揭晓 - 中国科技网",
       "relatedStocks": [
-        "宽基指数"
+        "AI应用",
+        "算力"
       ],
       "bullConcepts": [
-        "防御板块"
+        "人工智能",
+        "AI算力",
+        "国产替代"
       ],
-      "bearConcepts": [
-        "周期股"
-      ],
+      "bearConcepts": [],
       "bullIndustries": [
-        "公用事业"
+        "计算机",
+        "AI应用",
+        "算力基础设施"
       ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 82,
-      "momentum": 56,
-      "shockHint": 0,
+      "bearIndustries": [],
+      "heat": 46,
+      "momentum": 18,
+      "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "ab103sati",
-      "title": "《GTA 6》动态天气未达预期，玩家找到触发风暴天气的特殊办法",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-14 06:55",
-      "datetime": "2026-12-14 06:55",
-      "source": "IT之家",
-      "url": "/1/041/267.htm",
-      "summary": "《GTA 6》动态天气系统在部分玩家体验中异常平静，多次更新未彻底解决。有玩家发现进出克罗斯敦以南特定建筑可增加天气多变性，YouTube 评论区多人反馈有效。清除主机缓存或重开战役也是备选方案，但 R 星尚未根治问题。#GTA6# #Rockstar#",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 33,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abv0mlff",
-      "title": "澳大利亚证券交易所：部分清算与结算系统 Austraclea用户遇到登录问题。",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-14 07:37",
-      "datetime": "2026-12-14 07:37",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczzwt3106636.d.html",
-      "summary": "澳大利亚证券交易所：部分清算与结算系统 Austraclea用户遇到登录问题。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abwbmfr9",
-      "title": "澳大利亚总理：网络攻击潮中须由人类掌控人工智能",
+      "id": "abqke3b7",
+      "title": "苹果 CEO 特努斯称每天多次使用 Siri AI，否认苹果在 AI 领域被动",
       "tag": "科技/AI",
-      "region": "全球",
+      "region": "欧洲",
       "concept": "ai",
-      "time": "2026-12-14 07:30",
-      "datetime": "2026-12-14 07:30",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkczzwt3100745.shtml",
-      "summary": "澳大利亚总理安东尼·阿尔巴尼斯周日表示，在与人工智能领域高管会谈时，他强调了必须确保人类对人工智能保持控制权，此前一波网络攻击针对澳大利亚多家大型企业展开。",
+      "time": "2026-12-14 21:04",
+      "datetime": "2026-12-14 21:04",
+      "source": "IT之家",
+      "url": "/1/041/773.htm",
+      "summary": "特努斯在柏林受访时透露，自己每天多次用 Siri AI 查找手机内容，还靠它解决了酒店咖啡机操作难题。他强调苹果并非 AI 被动者，作为产品公司更聚焦 AI 应用与体验，同时坦言 AI 可被用于查找软件漏洞，因此高度重视用户隐私安全。##苹果AI## ##Siri AI##",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "网络安全",
+        "人工智能",
         "AI算力",
         "半导体",
         "国产替代"
@@ -516,21 +137,98 @@
         "传统IT服务"
       ],
       "heat": 29,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1nen7m5",
+      "title": "慧宇科技：信息系统及数据曾发生安全事件 包括AI助长的攻击",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-14 21:28",
+      "datetime": "2026-12-14 21:28",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2561913",
+      "summary": "【慧宇科技：信息系统及数据曾发生安全事件 包括AI助长的攻击】财联社12月14日电，慧宇科技（HPE）在最新文件中披露，公司信息系统、基础设施及数据曾发生安全事件和数据泄露，其中包括由人工智能助长的攻击。HPE表示，相关事件尚未对公司造成重大负面影响，但公司无法保证能够彻底修复所有安全事件，也无法排除攻击者通过其他途径再次入侵或利用已获取信息的风险。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
       "momentum": 36,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "abfuyxpx",
-      "title": "联合国特使呼吁苏丹冲突方尽快达成人道主义停火",
+      "id": "ab9yof7r",
+      "title": "沙特告知OPEC：上月原油产量下降12%",
+      "tag": "能源/资源",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2026-12-14 21:04",
+      "datetime": "2026-12-14 21:04",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2561893",
+      "summary": "财联社12月14日电，OPEC月报显示，沙特阿拉伯向OPEC通报，由于伊朗对波斯湾油轮的袭击卷土重来，该国上月原油产量较10月达到的战时峰值下降12%。沙特表示11月日产量为930万桶，低于前一个月的1056.3万桶。10月的产量水平是2022年以来第二高。",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "石油",
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油石化",
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abtxwoa1",
+      "title": "俄国防部宣布将在节日期间停火3次",
       "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-14 07:32",
-      "datetime": "2026-12-14 07:32",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczzwm1735102.d.html",
-      "summary": "【联合国特使呼吁苏丹冲突方尽快达成人道主义停火】喀土穆消息：正在苏丹访问的联合国秘书长苏丹问题特使佩卡·哈维斯托13日表示，苏丹冲突无法通过军事手段解决，冲突各方应尽快达成人道主义停火、通过谈判实现持久和平。根据苏丹主权委员会发表的声明，苏丹主权委员会主席兼武装部队总司令布尔汉当天在首都喀土穆总统府会见哈维斯托，双方就苏丹局势及促和努力交换意见。哈维斯托在会见后举行的新闻发布…",
+      "time": "2026-12-14 21:27",
+      "datetime": "2026-12-14 21:27",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2561912",
+      "summary": "财联社12月14日电，俄罗斯国防部14日通过社交媒体宣布，自12月24日至2027年1月8日将在特别军事行动交火线上停火3次，每次持续2天。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -543,6 +241,7 @@
         "风险资产"
       ],
       "bullIndustries": [
+        "国防军工",
         "军工",
         "黄金"
       ],
@@ -556,16 +255,49 @@
       "_auto": true
     },
     {
-      "id": "ab603ra1",
-      "title": "甘肃省交通运输厅启动公路交通抗震抢险救灾三级应急响应",
+      "id": "ab1x0utsh",
+      "title": "Meta表示，今日早前的技术问题并非网络攻击。",
       "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-14 07:12",
-      "datetime": "2026-12-14 07:12",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-14 20:36",
+      "datetime": "2026-12-14 20:36",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2560800",
-      "summary": "【甘肃省交通运输厅启动公路交通抗震抢险救灾三级应急响应】财联社12月14日电，据中国地震台网正式测定，12月14日5时13分在甘肃省白银市会宁县发生5.8级地震，震源深度10公里，震中位于北纬35.79度，东经105.38度。 甘肃省交通运输厅于14日5时40分启动公路交通抗震抢险救灾三级应急响应，要求各单位做好相关应急工作。全省交通运输系统各有关单位迅速组织专业技术人员，重…",
+      "url": "https://www.cls.cn/detail/2561868",
+      "summary": "Meta表示，今日早前的技术问题并非网络攻击。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abjcr0ci",
+      "title": "会宁5.8级地震灾区已妥善安置受灾群众2180户7525人",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-14 20:40",
+      "datetime": "2026-12-14 20:40",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2561874",
+      "summary": "【会宁5.8级地震灾区已妥善安置受灾群众2180户7525人】财联社12月14日电，甘肃省举行新闻发布会，介绍会宁5.8级地震人员搜救和群众安置工作。记者从新闻发布会上了解到，目前已妥善安置受灾群众2180户、7525人，全力以赴确保灾区群众基本生活得到保障。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -581,45 +313,8 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1pmnj9n",
-      "title": "人工智能介入核武器决策：人类能否守住核战争的最后防线？ - UN News",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-13 09:46",
-      "datetime": "2026-12-13 09:46",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93V24tcGdWOWhpWTNXV0JMZGJmZExVaXdPTmk3UlllQU5sMVZyRDVDN3ROWERldnkzYlVLa09oc01fenlSU0pwRWFXZFNhNnN6d2Q3UHp1Zw?oc=5",
-      "summary": "人工智能介入核武器决策：人类能否守住核战争的最后防线？ - UN News",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 33,
-      "momentum": 18,
+      "heat": 51,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
