@@ -5,6 +5,10 @@
 const CloudSync = {
   API: 'https://api.github.com',
   GIST_FILENAME: 'stock-news-data.json',
+  // 20261215a：AI 配置云端偏好（用户要求：保存设置后存到云端，换设备可一键填入）。
+  //   存在同一个数据 Gist 的第二个文件里（不影响主数据文件）；无主 Gist 时自动创建独立 Gist。
+  //   密钥存在用户自己的私有 Gist，不经过任何第三方。
+  AI_CFG_FILENAME: 'snt-ai-config.json',
   // 云同步凭据也按账号隔离：否则同一浏览器上换成普通账号登录，
   // 会直接继承管理员的 GitHub Token，能读写管理员的私有 Gist 备份。
   CREDS_KEY: 'cloud-creds-v1',        // 兼容保留：升级前所有账号共用这一个键
@@ -139,5 +143,56 @@ const CloudSync = {
       try { cloudData = await this.loadGist(token, gistId); } catch (e) { cloudData = null; }
     }
     return { user, gistId, cloudData };
+  },
+
+  /** 20261215a：保存 AI 配置云端偏好（四项快照）。返回 gistId（可能是新建的独立 Gist）。 */
+  async saveAiConfig(token, gistId, cfg) {
+    const files = { [this.AI_CFG_FILENAME]: { content: JSON.stringify(cfg) } };
+    if (gistId) {
+      const resp = await fetch(`${this.API}/gists/${gistId}`, {
+        method: 'PATCH',
+        headers: { Authorization: `token ${token}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ files })
+      });
+      if (!resp.ok) throw new Error('保存 AI 云端偏好失败: ' + resp.status);
+      return gistId;
+    }
+    const resp = await fetch(`${this.API}/gists`, {
+      method: 'POST',
+      headers: { Authorization: `token ${token}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        description: '股市信息分析系统 - AI 配置偏好（自动生成，请勿手动修改）',
+        public: false,
+        files
+      })
+    });
+    if (!resp.ok) throw new Error('创建 AI 云端偏好失败: ' + resp.status);
+    return (await resp.json()).id;
+  },
+
+  /** 20261215a：读取 AI 配置云端偏好；云端没有时返回 null。先试主 Gist，再扫描独立 Gist。 */
+  async loadAiConfig(token, gistId) {
+    if (gistId) {
+      try {
+        const resp = await fetch(`${this.API}/gists/${gistId}`, { headers: { Authorization: `token ${token}` } });
+        if (resp.ok) {
+          const gist = await resp.json();
+          const file = gist.files && gist.files[this.AI_CFG_FILENAME];
+          if (file && file.content) return JSON.parse(file.content);
+        }
+      } catch (e) { /* 落到扫描 */ }
+    }
+    try {
+      const resp = await fetch(`${this.API}/gists?per_page=100`, { headers: { Authorization: `token ${token}` } });
+      if (resp.ok) {
+        const gists = await resp.json();
+        const found = gists.find(g => g.files && g.files[this.AI_CFG_FILENAME]);
+        if (found) {
+          const file = found.files[this.AI_CFG_FILENAME];
+          if (file && file.content) return JSON.parse(file.content);
+        }
+      }
+    } catch (e) { /* ignore */ }
+    return null;
   }
 };

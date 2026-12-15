@@ -17876,11 +17876,88 @@ const app = createApp({
       // 保存后马上刷新/浏览器异常退出都有丢数据的窗口），并写一份独立备份。
       try { Store.saveNow(); } catch (e) { /* ignore */ }
       writePrefsMirror();
+      // 20261215a：已登录云同步时，AI 配置自动同步到云端偏好（静默 best-effort，
+      // 不阻塞弹窗关闭；失败不影响本机保存）。换设备登录后点「📥 一键填入」即可。
+      if (cloud.token) {
+        Promise.resolve().then(() => syncAiCloudPref(true)).catch(() => {});
+      }
       showToast('设置已保存：API 地址 / 模型名 / 密钥已写入本机，刷新页面不会丢失', 'success');
       // 两个弹窗共用 saveSettings，必须都关掉（原来只关 showSettings，
       // 在「偏好设置」里点保存后弹窗一直不关，容易被误以为没保存成功）
       showSettings.value = false;
       showPrefs.value = false;
+    }
+
+    /* 20261215a：AI 配置云端偏好（用户要求「保存设置后存到偏好设置，方便一键填写」）。
+     *  · saveAiCloudPref：把 AI 四项快照存到用户自己的 GitHub 私有 Gist（独立文件
+     *    snt-ai-config.json，不污染主数据文件）；saveSettings 已自动静默同步，
+     *    此按钮用于手动补存/更新。
+     *  · fillAiFromCloudPref：换设备/换浏览器登录后一键拉取并填入表单，
+     *    核对后点「保存设置」落本机。云端无数据时回退读本机独立备份。 */
+    const aiCloudPref = reactive({ saving: false, loading: false, note: '' });
+    function aiCfgSnapshot() {
+      return {
+        aiEndpoint: (D.settings.aiEndpoint || '').trim(),
+        aiKey: (D.settings.aiKey || '').trim(),
+        aiModel: (D.settings.aiModel || '').trim(),
+        aiProxy: (D.settings.aiProxy || '').trim(),
+        savedAt: new Date().toLocaleString('zh-CN', { hour12: false })
+      };
+    }
+    async function saveAiCloudPref() {
+      if (!cloud.token) { showToast('请先登录「云端同步」（GitHub Token），AI 配置才能存到云端偏好', 'info'); return; }
+      // 表单里有未保存改动时先落本机，保证存的是最新四项
+      if (prefsDirty.value) { saveSettings(); return; }
+      aiCloudPref.saving = true;
+      try {
+        const newId = await CloudSync.saveAiConfig(cloud.token, cloud.gistId, aiCfgSnapshot());
+        if (newId && newId !== cloud.gistId) {
+          cloud.gistId = newId;
+          CloudSync.setCreds({ token: cloud.token, gistId: cloud.gistId, autoSync: cloud.autoSync, lastSync: cloud.lastSync });
+        }
+        aiCloudPref.note = '已存云端 ' + new Date().toLocaleTimeString('zh-CN', { hour12: false });
+        showToast('AI 配置已存到云端偏好 ✓ 换设备登录后点「📥 一键填入」即可', 'success');
+      } catch (e) {
+        aiCloudPref.note = '';
+        showToast('云端保存失败：' + e.message, 'error');
+      } finally {
+        aiCloudPref.saving = false;
+      }
+    }
+    async function fillAiFromCloudPref() {
+      if (!cloud.token) { showToast('请先登录「云端同步」（GitHub Token），才能读取云端 AI 偏好', 'info'); return; }
+      aiCloudPref.loading = true;
+      try {
+        const cfg = await CloudSync.loadAiConfig(cloud.token, cloud.gistId);
+        if (!cfg) { showToast('云端还没有 AI 配置偏好：先在已配置的设备上点「☁️ 存到云端」', 'info'); return; }
+        // 只填表单，不直接写存储 —— 用户核对后点「保存设置」落本机
+        aiEndpoint.value = String(cfg.aiEndpoint || '');
+        aiKey.value = String(cfg.aiKey || '');
+        aiModel.value = String(cfg.aiModel || '');
+        aiProxy.value = String(cfg.aiProxy || '');
+        aiCloudPref.note = '已填入云端偏好（' + (cfg.savedAt || '') + '），核对后请点「保存设置」';
+        showToast('已一键填入云端 AI 配置（' + (cfg.savedAt || '') + '），核对后请点「保存设置」', 'success');
+      } catch (e) {
+        showToast('读取云端 AI 配置失败：' + e.message, 'error');
+      } finally {
+        aiCloudPref.loading = false;
+      }
+    }
+    // saveSettings 里静默同步用的别名（保持单一实现）
+    function syncAiCloudPref(silent) {
+      if (silent) {
+        return CloudSync.saveAiConfig(cloud.token, cloud.gistId, aiCfgSnapshot())
+          .then(newId => {
+            if (newId && newId !== cloud.gistId) {
+              cloud.gistId = newId;
+              CloudSync.setCreds({ token: cloud.token, gistId: cloud.gistId, autoSync: cloud.autoSync, lastSync: cloud.lastSync });
+            }
+            aiCloudPref.note = '已存云端 ' + new Date().toLocaleTimeString('zh-CN', { hour12: false });
+            return true;
+          })
+          .catch(() => false);
+      }
+      return saveAiCloudPref();
     }
     function clearAllData() {
       if (!confirm('确认清空全部数据？此操作不可恢复！建议先导出备份。')) return;
@@ -20690,6 +20767,7 @@ const app = createApp({
       showSettings, showPrefs, settingsText, proxyUrl, accelBase, prefsDirty, saveSettings, clearAllData, dataStats,
       aiEndpoint, aiKey, aiModel, aiProxy, aiConfigured, aiGenerating, callOpenAICompat, generateNewsInterpretation,
       AI_PRESETS, applyAiPreset, aiTesting, aiTestResult, aiTestConnection,
+      aiCloudPref, saveAiCloudPref, fillAiFromCloudPref,
       exportData, importData,
       // 云端同步
       cloud, cloudModal, openCloudModal, cloudLogin, syncToCloud, syncFromCloud, loadCloudData, cloudLogout, toggleAutoSync,
