@@ -10586,20 +10586,45 @@ const app = createApp({
       return idx;
     })();
     function conceptOf(e) { return CONCEPT_INDEX[e.concept] || null; }
+    /* ===== 20261215c：个股专属新闻的人群基数降权 =====
+     * 用户口径：普通个股新闻（单一公司的公告/董事会/募资理财/股权激励等）影响的是该公司自身，
+     * 不应套用整个概念板块的人群基数（如安乃达公告被算成「银行/流动性」→ 6.34 亿人 / 1.70 亿股民）。
+     * 改为按个股自身量级估算；行业头部上市公司不降权（大模型判断为准，白名单仅无 Key 兜底）。 */
+    const NAT_STOCK_AFFAIR_RE = /公告|董事会|监事会|股东大会|募集资金|闲置.*(资金|理财)|股权激励|回购|减持|增持|质押|业绩预告|业绩快报|季报|半年报|年报|分红|派息|诉讼|仲裁|担保|更正|澄清/;
+    const NAT_MACRO_RE = /国常会|国务院常务|中央经济工作会议|政治局|五年规划|全会|习近平|李强|国务院|中共中央|发改委|工信部|财政部|央行|人民银行|证监会|国资委|科技部|商务部|部委|立法|法案|条例|规划|改革|试点|部署|指导意见|美联储|全球|全世界|G20|WTO|IMF|关税|贸易战|中东|俄乌|原油|OPEC/;
+    const NAT_HEAD_COMPANY_RE = /宁德时代|贵州茅台|比亚迪|华为|中芯国际|寒武纪|工业富联|立讯精密|招商银行|中国平安|中国石油|中国移动|美的|格力|隆基|通威|紫金矿业|万华化学|海康威视|中兴通讯|京东方|TCL|三一重工|迈瑞医疗|药明康德|恒瑞医药|台积电|三星|英伟达|苹果|特斯拉|微软|谷歌|亚马逊|Meta|OpenAI|Anthropic|阿里巴巴|腾讯|京东|美团|小米/;
+    /** 是否个股专属新闻（本地规则；大模型 isStockOnly 优先在 natImp 层判断） */
+    function isIndividualStockNews(e) {
+      const ev = e || {};
+      const t = [ev.title, ev.originTitle, ev.summary].filter(Boolean).join(' ');
+      if (NAT_MACRO_RE.test(t)) return false;              // 宏观/政策/全球事件不降权
+      if (!NAT_STOCK_AFFAIR_RE.test(t)) return false;      // 无公司事务特征不降权
+      if (NAT_HEAD_COMPANY_RE.test(t)) return false;       // 行业头部公司不降权
+      return true;
+    }
+    // 个股自身量级估算：A 股普通上市公司股民约 3~20 万；影响人群含员工/上下游/家属约 50~200 万
+    const INDIV_STOCK_S = 80000;    // 影响股民数：8 万
+    const INDIV_STOCK_A = 800000;   // 影响人数：80 万
     // 归一双指标：affected=影响股民数 S，affectedPeople=影响人数 A(含 S)，investorShare=股民占比(%)
     // ⚠️ 本函数不得读取 e.region：cn/us/world 只是分类，不是影响人数的计算依据。
     function resolveInfluence(e) {
       const c = conceptOf(e);
-      const S = c ? c.n : 0;
-      const base = c ? (SCOPE_POP[c.scope] || 0) : 0;
-      const A = Math.max(S, Math.round(base * (c ? c.r : 0)));   // A = max(概念影响范围人口 × r, S)，保证 S ⊆ A
+      let S = c ? c.n : 0;
+      let base = c ? (SCOPE_POP[c.scope] || 0) : 0;
+      let A = Math.max(S, Math.round(base * (c ? c.r : 0)));   // A = max(概念影响范围人口 × r, S)，保证 S ⊆ A
+      let indivDowngraded = false;
+      // 20261215c：个股专属新闻（非行业头部）按个股自身量级降权，不套概念板块基数
+      if (isIndividualStockNews(e)) {
+        S = INDIV_STOCK_S; A = INDIV_STOCK_A; indivDowngraded = true;
+      }
       return {
         ...e,
         affected: S,                                                  // 影响股民数（默认排序口径）
         affectedPeople: A,                                           // 影响人数（生产生活全部相关人数，含股民）
         investorShare: A > 0 ? Math.round(S / A * 1000) / 10 : 0,   // 股民占影响人数的比例
         conceptName: c ? c.name : '综合',
-        impactScope: c ? c.scope : 'global'                           // 便于界面/排查说明口径
+        impactScope: c ? c.scope : 'global',                          // 便于界面/排查说明口径
+        _indivDowngraded: indivDowngraded                             // 20261215c：供悬停说明来源
       };
     }
     const INFLUENCE_EVENTS_SEED = [
@@ -12538,8 +12563,112 @@ const app = createApp({
         scope, scopeLabel: scope === 'cn' ? '中国境内' : '世界境内'
       } };
     }
-    /** 在 resolve 之后给事件挂上 cnImp（重要程度 + 方向），供排序与卡片展示 */
+    /** 在 resolve 之后给事件挂上 cnImp（对中国比例 + 方向），供排序与卡片展示 */
     function withCnImp(e) { e.cnImp = computeChinaImpact(e); return e; }
+
+    /* ===== 20261215c：重要程度改为「新闻对全国的重要程度」，由大模型判断 =====
+     * 用户口径：重要程度的计算对象是「全国」——普通个股新闻（单一公司公告/董事会/募资理财等）
+     * 重要程度很低；只有全国性政策/产业事件，或「行业头部上市公司」的新闻才高。
+     * 实现：
+     *   · 本地规则兜底（无 Key 也能用）：识别个股专属新闻 → 低分；全国性政策/产业事件 → 高分；
+     *   · 配置了大模型时异步精修（一次调用同时判断 importance + 是否行业头部），按事件 id 缓存进
+     *     D.inflNatImpAi（随 Store 落盘/云同步），完成后重算列表；
+     *   · 只作用于「影响力事件」面板的「重要程度」字段 natImp 与排序；
+     *     未来事件的「对中国 %」沿用 cnImp（20261204c 冻结口径）不变。 */
+    const NAT_LOCAL_HEAD_RE = /国常会|国务院常务|中央经济工作会议|政治局|五年规划|全会|习近平|李强/;
+    const NAT_LOCAL_POLICY_RE = /国务院|中共中央|发改委|工信部|财政部|央行|人民银行|证监会|国资委|科技部|商务部|部委|立法|法案|条例|规划|改革|试点|部署|指导意见/;
+    const NAT_LOCAL_GLOBAL_RE = /美联储|全球|全世界|G20|WTO|IMF|关税|贸易战|中东|俄乌|原油|OPEC/;
+    const NAT_LOCAL_INDUSTRY_RE = /产业|行业|板块|量产|中标|订单|签约|投产|突破|首次|供需|涨价|减产|标准/;
+    // 个股专属新闻特征：公司公告 / 董事会 / 监事会 / 募集资金 / 股权激励 / 单一公司财报等
+    const NAT_STOCK_ONLY_RE = /公告|董事会|监事会|股东大会|募集资金|闲置.*(资金|理财)|股权激励|回购|减持|增持|质押|业绩预告|业绩快报|季报|半年报|年报|分红|派息|诉讼|仲裁|担保|更正|澄清/;
+    // 行业头部上市公司（本地兜底白名单；大模型判断为准，白名单仅作无 Key 兜底）
+    const NAT_LOCAL_LEADER_RE = /宁德时代|贵州茅台|比亚迪|华为|中芯国际|寒武纪|工业富联|立讯精密|招商银行|中国平安|中国石油|中国移动|美的|格力|隆基|通威|紫金矿业|万华化学|海康威视|中兴通讯|京东方|TCL|三一重工|迈瑞医疗|药明康德|恒瑞医药|台积电|三星|英伟达|苹果|特斯拉|微软|谷歌|亚马逊|Meta|OpenAI|Anthropic|阿里巴巴|腾讯|京东|美团|小米/;
+    /** 本地兜底：新闻对全国的重要程度 0~100（纯函数、可解释、无外部依赖） */
+    function localNationalImportance(e) {
+      const ev = e || {};
+      const t = [ev.title, ev.originTitle, ev.summary, ev.conceptName]
+        .concat(ev.bullIndustries || [], ev.bearIndustries || []).filter(Boolean).join(' ');
+      const isStockOnly = NAT_STOCK_ONLY_RE.test(t) && !NAT_LOCAL_HEAD_RE.test(t);
+      const isLeader = NAT_LOCAL_LEADER_RE.test(t);
+      let score, why;
+      if (isStockOnly && !isLeader) {
+        score = 8; why = '本地规则｜个股专属新闻（非行业头部）→ 全国重要程度很低';
+      } else if (NAT_LOCAL_HEAD_RE.test(t)) {
+        score = 92; why = '本地规则｜国家最高层决策 → 全国性重大事件';
+      } else if (NAT_LOCAL_POLICY_RE.test(t)) {
+        score = 76; why = '本地规则｜中央部委/政策法规 → 全国性事件';
+      } else if (NAT_LOCAL_GLOBAL_RE.test(t)) {
+        score = 70; why = '本地规则｜全球宏观/贸易事件 → 全国影响大';
+      } else if (isLeader) {
+        score = 64; why = '本地规则｜行业头部上市公司 → 全国重要程度较高';
+      } else if (NAT_LOCAL_INDUSTRY_RE.test(t)) {
+        score = 42; why = '本地规则｜产业/行业事件 → 中等';
+      } else {
+        score = 18; why = '本地规则｜一般新闻 → 较低';
+      }
+      return { score, isStockOnly, isLeader, source: 'local', why };
+    }
+    /** 取全国重要程度信息：优先大模型缓存，回退本地规则 */
+    function natImportanceInfoOf(e) {
+      const ev = e || {};
+      const cached = (D.inflNatImpAi || {})[inflImpactKey(ev)];
+      if (cached && Number(cached.importance) >= 0 && Number(cached.importance) <= 100) {
+        return {
+          score: Math.round(Number(cached.importance)),
+          isStockOnly: !!cached.isStockOnly, isLeader: !!cached.isLeader, source: 'ai',
+          why: '大模型推理｜对全国重要程度 ' + cached.importance + '/100'
+            + (cached.isLeader ? '（行业头部上市公司）' : cached.isStockOnly ? '（个股专属新闻）' : '')
+            + (cached.reason ? ' · ' + String(cached.reason).slice(0, 60) : '')
+        };
+      }
+      return localNationalImportance(ev);
+    }
+    const natImpBusy = new Set();
+    /** 异步：大模型一次调用同时判断「对全国的重要程度」与「是否行业头部」（3 并发 + 缓存） */
+    async function inferOneNatImportance(ev) {
+      const key = inflImpactKey(ev);
+      if (!key || !aiConfigured.value || natImpBusy.has(key)) return false;
+      natImpBusy.add(key);
+      try {
+        const t = [ev.title, ev.originTitle, ev.summary, ev.conceptName]
+          .concat(ev.bullIndustries || [], ev.bearIndustries || []).filter(Boolean).join(' ').slice(0, 600);
+        const sys = '你是资深 A 股宏观策略分析师。判断这条新闻对「全国」的重要程度。'
+          + '口径：普通个股新闻（单一公司的公告、董事会决议、募集资金理财、股权激励、日常经营）重要程度必须很低（0~20）；'
+          + '只有全国性政策/产业重大事件，或行业头部上市公司（如宁德时代、比亚迪、华为、中芯国际、英伟达、OpenAI 等）的重大新闻才给高分。'
+          + '只输出 JSON，不要 Markdown 代码块、不要解释。';
+        const user = '新闻：' + t + '\n'
+          + '请输出 JSON：{"importance":整数(0~100),"isStockOnly":true或false,"isLeader":true或false,"reason":"一句话理由(30字内)"}\n'
+          + '说明：importance=对全国的重要程度；isStockOnly=是否个股专属新闻；isLeader=新闻主体是否行业头部上市公司。';
+        const res = await callOpenAICompat([{ role: 'system', content: sys }, { role: 'user', content: user }],
+          { maxTokens: 160, timeoutMs: 60000 });
+        if (!res.ok) return false;
+        const mm = res.content.match(/\{[\s\S]*\}/);
+        if (!mm) return false;
+        let j = null; try { j = JSON.parse(mm[0]); } catch (err) { return false; }
+        const importance = Number(j.importance);
+        if (!isFinite(importance) || importance < 0 || importance > 100) return false;
+        if (!D.inflNatImpAi || typeof D.inflNatImpAi !== 'object') D.inflNatImpAi = {};
+        D.inflNatImpAi[key] = {
+          importance: Math.round(importance), isStockOnly: !!j.isStockOnly, isLeader: !!j.isLeader,
+          reason: String(j.reason || '').slice(0, 80), at: Date.now(),
+          model: D.settings.aiModel || 'AI'
+        };
+        natImpAiVer++;
+        return true;
+      } catch (err) { return false; }
+      finally { natImpBusy.delete(key); }
+    }
+    let natImpAiVer = 0;
+    async function scheduleInferNatImportance(list) {
+      if (!aiConfigured.value || !(list || []).length) return;
+      const todo = (list || []).filter(e => !(D.inflNatImpAi || {})[inflImpactKey(e)]);
+      if (!todo.length) return;
+      let i = 0;
+      const worker = async () => { while (i < todo.length) { await inferOneNatImportance(todo[i++]); } };
+      await Promise.all([0, 1, 2].map(worker));
+      if (natImpAiVer > 0) loadInfluence();
+    }
+    function natImpAiVersion() { return natImpAiVer; }
 
     /** 20261128e：影响天数 = DeepSeek 式量化多因子预测的「该新闻驱动的相关概念预计上涨交易日数」。
      *  量化假设（事件 alpha 衰减模型）：题材持续天数 = 催化层级 × 叙事想象空间 × 板块接力容量 × 市场热度
@@ -12858,7 +12987,8 @@ const app = createApp({
         // 按时间：以「全网最早报道时间」为准，新的在前（降序）；无全网报道者回退到整理日期
         return [...(list || [])].sort((a, b) => String(b._timeKey || b.date).localeCompare(String(a._timeKey || a.date)));
       }
-      if (by === 'cnimp') return [...(list || [])].sort((a, b) => (Number(b.cnImp && b.cnImp.score) || 0) - (Number(a.cnImp && a.cnImp.score) || 0));
+      // 20261215c：影响力事件「重要程度」= natImp（对全国的重要程度，大模型判断），未来事件的 sortFuture 仍用 cnImp（对中国）
+      if (by === 'cnimp') return [...(list || [])].sort((a, b) => (Number(b.natImp && b.natImp.score) || 0) - (Number(a.natImp && a.natImp.score) || 0));
       if (by === 'impactDays') return [...(list || [])].sort((a, b) => (Number(b.impactDays) || 0) - (Number(a.impactDays) || 0));
       const key = by === 'people' ? 'affectedPeople' : 'affected';
       return [...(list || [])].sort((a, b) => (Number(b[key]) || 0) - (Number(a[key]) || 0));
@@ -13879,6 +14009,7 @@ const app = createApp({
       const filtered = [...seedFiltered, ...autoForReg]
         .map(e => {
           const x = inflWithBullBear(withCnImp(resolveInfluence(e)));
+          x.natImp = natImportanceInfoOf(x);          // 20261215c：重要程度（对全国，大模型判断）
           const _id = computeImpactDaysDetailed(x);   // 20261128e：量化多因子六因子明细（已冻结，保留供解释）
           x.impactDaysInfo = _id;
           // 20261202c：影响对象 + 长周期影响天数（对该对象涨跌持续交易日，1~250）
@@ -13890,6 +14021,8 @@ const app = createApp({
           return x;
         });
       inflEvents.value = sortInfluence(filtered);
+      // 20261215c：配置了大模型时异步精修「对全国的重要程度 + 是否行业头部」（不阻塞列表；缓存后自动重算一次）
+      scheduleInferNatImportance(filtered);
       // 20261202c：配置了大模型时异步精修影响对象/天数（不阻塞列表；结果缓存后自动重算一次）
       scheduleInferImpactTargets(filtered);
       const _repN = filtered.filter(e => e.dateSource === 'report').length;
@@ -20922,6 +21055,8 @@ const app = createApp({
       inflAutoRegionOf, inflStrictRegionOf, computeChinaImpact, computeImpactDays, computeImpactDaysDetailed, inflImportanceScopeOf,
       // 20261202c：影响对象 + 长周期影响天数（本地量化 + 大模型精修）
       computeImpactTargetDetailed, computeImpactTarget, impactTargetInfoOf, inferOneImpactTarget, scheduleInferImpactTargets, inflAiVersion,
+      // 20261215c：重要程度（对全国，大模型判断）+ 个股新闻降权
+      localNationalImportance, natImportanceInfoOf, inferOneNatImportance, scheduleInferNatImportance, natImpAiVersion, isIndividualStockNews,
       inflSubjectTags, inflApplySubject, inflWithBullBear,
       // 20261109i：影响力事件只统计距今 10 日内（含今天），窗口标签用于面板展示
       INFL_WINDOW_DAYS, inflWindowLabel, inflWindowDays,

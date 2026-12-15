@@ -10,12 +10,12 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <title>股市信息分析系统</title>
-  <link rel="stylesheet" href="css/style.css?v=20261215b">
+  <link rel="stylesheet" href="css/style.css?v=20261215c">
   <!-- Vue 3 全局构建版（v3.4.21 · 自托管）
        原先走 unpkg.com CDN：国内网络对 unpkg 的连通性不稳定，一旦该请求长时间挂起，
        <head> 里的阻塞脚本会让整页停在白屏、后续 auth-boot.js 根本不会执行。
        改为同源托管后，启动链路不再依赖任何第三方 CDN。 -->
-  <script src="js/vue.global.prod.js?v=20261215b"></script>
+  <script src="js/vue.global.prod.js?v=20261215c"></script>
 </head>
 <body class="auth-locked">
   <!-- ===== 登录关卡：登录通过前业务脚本不会被加载 ===== -->
@@ -101,7 +101,7 @@
         <input class="auth-input" type="text" id="auth-renew-user" placeholder="用户名（你注册时用的）" maxlength="20" autocomplete="off">
         <div class="auth-renew-plans" id="auth-renew-plans"></div>
         <div class="auth-renew-qr" id="auth-renew-qr">
-          <div class="auth-renew-qrbox"><img id="auth-renew-wx" src="assets/wechat-pay-qr.jpg?v=20261215b" alt="微信支付收款码"><span>微信支付（扫码支付）</span></div>
+          <div class="auth-renew-qrbox"><img id="auth-renew-wx" src="assets/wechat-pay-qr.jpg?v=20261215c" alt="微信支付收款码"><span>微信支付（扫码支付）</span></div>
           <div class="muted small" style="margin-top:6px;color:#c2410c;font-weight:600">支付时请添加会员备注，付款成功截图保存</div>
         </div>
         <input class="auth-input" type="text" id="auth-renew-amount" inputmode="decimal" placeholder="支付金额（必填，如 1000）" autocomplete="off">
@@ -1715,7 +1715,7 @@
                   <div class="qr-row">
                     <div class="qr-box">
                       <div class="qr-cap">推荐使用微信支付</div>
-                      <img src="assets/wechat-pay-qr.jpg?v=20261215b" alt="微信支付收款码" class="qr-pay-img">
+                      <img src="assets/wechat-pay-qr.jpg?v=20261215c" alt="微信支付收款码" class="qr-pay-img">
                       <div class="qr-cap" style="margin-top:6px;color:#c2410c;font-weight:600">支付时请添加会员备注，付款成功截图保存</div>
                       <div class="qr-cap muted small">火柴盒网络服务</div>
                     </div>
@@ -4103,7 +4103,7 @@
                 <button class="infl-sort-btn" :class="{active: inflSortBy==='investors'}" @click="setInflSort('investors')">按影响股民数</button>
                 <button class="infl-sort-btn" :class="{active: inflSortBy==='people'}" @click="setInflSort('people')">按影响人数</button>
                 <button class="infl-sort-btn" :class="{active: inflSortBy==='time'}" @click="setInflSort('time')">按时间</button>
-                <button class="infl-sort-btn" :class="{active: inflSortBy==='cnimp'}" @click="setInflSort('cnimp')" title="重要程度：中国新闻按中国境内范围、美国新闻与世界新闻按世界境内范围，按新闻池中的新闻计算影响程度（满分100），利好影响得分红色、利空影响得分绿色">按重要程度</button>
+                <button class="infl-sort-btn" :class="{active: inflSortBy==='cnimp'}" @click="setInflSort('cnimp')" title="重要程度：新闻对全国的重要程度（满分100），由大模型判断——普通个股新闻很低，全国性政策/产业事件或行业头部上市公司才高；利好红色、利空绿色">按重要程度</button>
                 <button class="infl-sort-btn" :class="{active: inflSortBy==='impactDays'}" @click="setInflSort('impactDays')" title="影响天数：此条新闻对影响对象产生的上涨或下跌持续交易日数（1~250，国常会级别可达180），从大到小；悬停数值可查看影响对象与推理明细">按影响天数</button>
                 <span class="muted small infl-sort-hint">当前：{{ sortLabel() }}<template v-if="inflSortBy!=='time'"> 从大到小</template><template v-else> 新→旧</template></span>
               </div>
@@ -4126,9 +4126,9 @@
                     🧭 <b>交易日口径（20261128b）：</b>一个交易日 = <b>上一交易日 15:00 收盘 → 本交易日 15:00 收盘</b>，15:00 之后算新的一天（周末跳过）。"近 1 交易日"即 11/24 15:00 → 11/25 15:00，"近 2 交易日"从 11/23 15:00 起算。<b>刷新数据会把窗口内中国发生的全部大新闻都纳入</b>——包括晚间发布会（如华为 Mate X8 售价 / 鸿蒙设备破亿）这类措辞各异的单点重大事件，按主体主题聚合成一条，不再因语义簇门槛漏掉；这些真实新鲜事件会同步喂给合肥模式，作为盘前利好概念的精准依据。<br/>
                     🗺️ <b>三子版块地域归属（20261128b 严格互斥）：</b>每条新闻<b>只进入唯一一个</b>子版块，按<b>新闻主体的所属国家 / 地区</b>判定，绝不串版块——<b>🇨🇳 中国新闻</b>只收<b>中国境内</b>主体 / 政策 / 市场的新闻（如国务院部署、央行降准、A股政策、国内企业动作），<b>其他国家的新闻不计入</b>；<b>🇺🇸 美国新闻</b>只收<b>美国境内</b>主体的新闻（如美联储、白宫、美国财政部、美股与美企动作），<b>其他国家的新闻不计入</b>；<b>🌍 世界新闻</b>只收<b>中美之外其他国家</b>（日本 / 欧洲 / 韩国 / 中东等）及<b>中美混合的全球性</b>新闻。判定对每条进入列表的真实新闻按「标题 + 摘要 + 来源」文本复核，主体为美国政府机构的（如美国财政部 / 商务部 / 美联储）即便带裸「财政部 / 央行」等词也只归美国板块，不串入中国；主体为日本央行 / 欧洲央行 / SK海力士 / 台积电等境外主体的只归全世界，不串入中美。<br/>
                     <b>双指标（同时存在）：</b>「<b>影响人数</b>」= 该事件影响到<b>生产 + 生活</b>的全部相关人数（从业者 / 上下游、使用该产品服务的消费者与用户、泛受影响公众，<b>并包含股民</b>）；「<b>影响股民数</b>」= 其中<b>投资该事件所涉概念相关股票</b>的股民人数，是影响人数的子集。<br/>
-                    ⭐ <b>重要程度（20261129a，满分 100）：</b>按<b>新闻池中的新闻</b>在<b>本子版块范围内</b>的影响程度计算——<b>🇨🇳 中国新闻</b>的新闻池只含<b>中国境内</b>新闻，重要程度 = <b>中国境内范围</b>的影响程度（中国产业 + A股等中国市场）；<b>🇺🇸 美国新闻</b>的新闻池只含<b>美国境内</b>新闻，重要程度 = <b>世界境内范围</b>的影响程度（全球产业 + 全球市场）；<b>🌍 世界新闻</b>的新闻池是<b>世界境内</b>新闻，重要程度 = <b>世界境内范围</b>的影响程度。分值 = 基础分 20 + 产业命中（≤24）+ 市场命中 / 相关股票 / 股民强度（≤14）+ 影响人数强度（≤14）+ 新闻池同题报道佐证（≤20）+ 中国事件加权（8，仅中国新闻）。行为分值<b>红色代表利好影响、绿色代表利空影响</b>；可按「按重要程度」排序。<br/>
+                    ⭐ <b>重要程度（20261215c，满分 100）：</b>衡量这条新闻<b>对全国</b>的重要程度，<b>由大模型判断</b>（一次调用同时判断是否行业头部上市公司），按事件缓存复用；未配置大模型时用本地规则兜底。<b>普通个股新闻</b>（单一公司公告 / 董事会 / 募集资金理财 / 股权激励 / 日常经营）<b>重要程度很低</b>；只有<b>全国性政策 / 产业重大事件</b>或<b>行业头部上市公司</b>的重大新闻才高分。分值<b>红色代表利好、绿色代表利空</b>；可按「按重要程度」排序。<br/>
                     🎯 <b>影响对象（20261202c）：</b>此条新闻<b>影响到的市场对象</b>（如国常会 → 整个A股、AI 政策 → AI/算力板块、美联储 → 全球市场）。由本地量化按标题/概念/区域推理；在「设置 → AI 解读」配置大模型（DeepSeek 等）后，异步调用大模型按新闻独立精修，结果缓存复用，未配置或失败时自动保留本地结果。<br/>
-                    ⏳ <b>影响天数（20261202c，长周期）：</b>此条新闻对<b>其影响对象</b>产生的<b>上涨或下跌持续交易日数</b>（1~250；如国常会级别对 A 股可达 180 交易日）。影响对象越宏观、催化越强、叙事空间越大 → 持续越久；<b>数值悬停可查看影响对象、方向、推理来源与六因子明细</b>。按「按影响天数」降序排列。<br/>
+                    ⏳ <b>影响天数（20261215c，长周期）：</b>由<b>大模型判断</b>这条新闻对<b>其影响对象</b>产生的<b>上涨或下跌持续交易日数</b>（1~250；如国常会级别对 A 股可达 180 交易日）；未配置大模型 / 调用失败时回退本地量化兜底。悬停数值可查看影响对象、方向与推理来源。<b>不再显示本地量化的 A/B/C 等级</b>——该等级是兜底模型的内部参考，不代表大模型结论。按「按影响天数」降序排列。<br/>
                     <b>计算公式（20261112a 修正）：</b><b>A = max(该概念「影响范围」人群基数 × 触达率 r, 影响股民数 S)</b>，max 保证 S ⊆ A；股民占比 = S / A。<b>🇨🇳 中国新闻 / 🇺🇸 美国新闻 / 🌍 世界新闻只是分类</b>，只决定事件归到哪个页签、配色与文案，<b>不参与影响人数计算</b>——同一条事件放到哪个页签，影响人数完全相同。<br/>
                     <b>影响范围由「概念性质」决定：</b>全球传导型（美债 / 通胀 / 降息预期 / 芯片出口 / 原油 / 中概股 / 跨境电商 / 短剧出海等）按<b>全球 82 亿</b>人口基数估算；境内民生型（医保 / 房贷 / 零售 / 短剧监管 / 电力等）按该概念真实覆盖的<b>境内人群</b>估算。r 为该范围内的生产生活触达率，已分别按全球 / 境内口径标定。<br/>
                     <b>例：</b>「美国通胀反弹，降息预期落空」属全球传导型 → r = 0.44 → <b>影响人数 36.08 亿</b>（不再是旧版按美国人口算出的 2.72 亿），投资利率敏感股的股民 <b>8000 万</b>（占 2.2%）；🇨🇳「AI 短剧审核监管」属境内民生型 → r = 0.70 → <b>影响人数 9.87 亿</b>，股民仅 3500 万（占 3.5%）。数值为本地整理估算样例，可在数据源处调整。
@@ -4150,14 +4150,14 @@
                     <div class="infl-meta muted small">
                       <span class="infl-region" :class="'r-' + e.region">{{ regionLabel(e.region) }}</span>
                       <span class="infl-concept" v-if="e.conceptName">涉及概念：{{ e.conceptName }}</span>
-                      <span class="infl-affected infl-people">影响人数 <b>{{ fmtAffected(e.affectedPeople) }}</b>人</span>
-                      <span class="infl-affected">影响股民数 <b>{{ fmtAffected(e.affected) }}</b>人<span class="infl-share" v-if="e.investorShare">（占 {{ e.investorShare }}%）</span></span>
-                      <!-- 20261129a：重要程度（满分100）= 新闻池在本子版块范围内的影响程度；利好红 / 利空绿 -->
+                      <span class="infl-affected infl-people" :title="e._indivDowngraded ? '20261215c：个股专属新闻（非行业头部），影响人数按个股自身量级估算，不套整个概念板块基数' : '该事件影响到生产+生活的全部相关人数（含股民），按概念影响范围×触达率估算'">影响人数 <b>{{ fmtAffected(e.affectedPeople) }}</b>人</span>
+                      <span class="infl-affected" :title="e._indivDowngraded ? '20261215c：个股专属新闻，股民数按个股自身量级（约 8 万）估算' : '投资该事件所涉概念股票的股民人数，是影响人数的子集'">影响股民数 <b>{{ fmtAffected(e.affected) }}</b>人<span class="infl-share" v-if="e.investorShare">（占 {{ e.investorShare }}%）</span></span>
+                      <!-- 20261215c：重要程度（满分100）= 新闻对全国的重要程度；个股专属新闻很低，行业头部/全国性事件才高；利好红 / 利空绿 -->
                       <span class="infl-cnimp" :class="(e.cnImp && e.cnImp.dir==='bear') ? 'bear' : 'bull'"
-                            :title="'重要程度（' + ((e.cnImp && e.cnImp.detail && e.cnImp.detail.scopeLabel) || '中国境内') + '范围）：新闻池中的新闻在本子版块范围内的影响程度（满分100）· 产业 ' + ((e.cnImp && e.cnImp.detail && e.cnImp.detail.industry) || 0) + ' · 市场 ' + ((e.cnImp && e.cnImp.detail && e.cnImp.detail.market) || 0) + ' · 新闻池同题 ' + ((e.cnImp && e.cnImp.detail && e.cnImp.detail.reports) || 0) + ' 条 · ' + ((e.cnImp && e.cnImp.dir==='bear') ? '利空影响（得分绿色）' : '利好影响（得分红色）')">重要程度 <b>{{ e.cnImp ? e.cnImp.score : '—' }}</b></span>
+                            :title="'重要程度（对全国，满分100）：' + (e.natImp ? e.natImp.why : '—') + ' · ' + ((e.cnImp && e.cnImp.dir==='bear') ? '利空（绿色）' : '利好（红色）')">重要程度 <b>{{ e.natImp ? e.natImp.score : '—' }}</b></span>
                       <!-- 20261202c：影响对象（这条新闻影响到谁）+ 长周期影响天数（对该对象涨跌持续交易日） -->
                       <span class="infl-impact-target" :title="e.impactTargetInfo ? (e.impactTargetInfo.why + '\n' + (e.impactTargetInfo.source==='ai' ? '来源：大模型推理' : '来源：本地量化推理（设置→AI解读配置大模型后可精修）')) : '影响对象：这条新闻影响到的市场对象'">🎯 影响对象 <b>{{ e.impactTarget || '—' }}</b></span>
-                      <span class="infl-impact-days" :title="e.impactTargetInfo ? (e.impactTargetInfo.why + (e.impactDaysInfo ? '\n量化六因子：催化 ' + e.impactDaysInfo.f.catalyst + ' · 叙事 ' + e.impactDaysInfo.f.narrative + ' · 容量 ' + e.impactDaysInfo.f.breadth + ' · 热度 ' + e.impactDaysInfo.f.heat + ' · 新鲜度 ' + e.impactDaysInfo.f.freshness + ' · 确定性×' + e.impactDaysInfo.f.certainty + '（' + e.impactDaysInfo.level + '级 · 综合 ' + e.impactDaysInfo.score + '/100）' : '')) : '影响天数：此条新闻对影响对象产生的上涨或下跌持续交易日数'">⏳ 影响天数 <b>{{ e.impactDays != null ? e.impactDays : '—' }}</b> 交易日<span v-if="e.impactTargetInfo && e.impactTargetInfo.dir==='bear'" class="infl-days-dir bear">跌</span><span v-if="e.impactDaysInfo" class="infl-days-level" :class="'lv-' + e.impactDaysInfo.level">{{ e.impactDaysInfo.level }}</span></span>
+                      <span class="infl-impact-days" :title="e.impactTargetInfo ? (e.impactTargetInfo.why + (e.impactTargetInfo.source === 'local' && e.impactDaysInfo ? '\n本地兜底量化参考：催化 ' + e.impactDaysInfo.f.catalyst + ' · 叙事 ' + e.impactDaysInfo.f.narrative + ' · 容量 ' + e.impactDaysInfo.f.breadth + ' · 热度 ' + e.impactDaysInfo.f.heat + ' · 新鲜度 ' + e.impactDaysInfo.f.freshness + ' · 确定性×' + e.impactDaysInfo.f.certainty : '')) : '影响天数：大模型判断这条新闻对其影响对象产生的上涨或下跌持续交易日数（未配置大模型时本地量化兜底）'">⏳ 影响天数 <b>{{ e.impactDays != null ? e.impactDays : '—' }}</b> 交易日<span v-if="e.impactTargetInfo && e.impactTargetInfo.dir==='bear'" class="infl-days-dir bear">跌</span></span>
                       <span v-if="e.reportTime && e.dateSource === 'report'" class="infl-report-time" :title="'最近一个月内语义首报时间：' + e.reportTime + '（按含义相同即为同一新闻的口径，在最近一个月「11 平台快照 + 同花顺快讯 + 今日头条新闻」中匹配到的最早一条，作为该新闻首次出现时间，用于本面板窗口筛选与时间排序）'">· 🕐 全网首报 {{ e.reportTime }}</span>
                       <span v-else-if="e.date" class="infl-report-fallback" :title="'最近一个月内语义未匹配到更早报道，使用事件真实首次出现日期（seed 原始日期），用于窗口筛选与时间排序'">· {{ e.date }}（首次出现）</span>
                       <span v-if="e.source">· {{ e.source }}</span>
@@ -4282,8 +4282,8 @@
                             :title="'影响人数按「' + impactScopeLabel(e.impactScope) + '」口径估算（由概念性质决定）；CN 中国 / US 美国 / 全世界 只是分类，不参与计算'">
                         影响范围：{{ impactScopeLabel(e.impactScope) }}
                       </span>
-                      <span class="infl-affected infl-people">影响人数 <b>{{ fmtAffected(e.affectedPeople) }}</b>人</span>
-                      <span class="infl-affected">影响股民数 <b>{{ fmtAffected(e.affected) }}</b>人<span class="infl-share" v-if="e.investorShare">（占 {{ e.investorShare }}%）</span></span>
+                      <span class="infl-affected infl-people" :title="e._indivDowngraded ? '20261215c：个股专属新闻（非行业头部），影响人数按个股自身量级估算，不套整个概念板块基数' : '该事件影响到生产+生活的全部相关人数（含股民），按概念影响范围×触达率估算'">影响人数 <b>{{ fmtAffected(e.affectedPeople) }}</b>人</span>
+                      <span class="infl-affected" :title="e._indivDowngraded ? '20261215c：个股专属新闻，股民数按个股自身量级（约 8 万）估算' : '投资该事件所涉概念股票的股民人数，是影响人数的子集'">影响股民数 <b>{{ fmtAffected(e.affected) }}</b>人<span class="infl-share" v-if="e.investorShare">（占 {{ e.investorShare }}%）</span></span>
                       <span v-if="e.shock != null && futureRegion!=='future'" class="infl-surge" :class="shockClass(e.shock)" :title="'冲击度（0~100）：制度冲击(50，抗量子/后量子等制度级主题取满) + 全球新闻池同题报道密度(30，含今日头条前50热榜) + 社会反应(20)，不按时间衰减'">🔥冲击度 {{ e.shock }}</span>
                       <!-- 20261204d：对中国比例（%）——利好红色 / 利空绿色 -->
                       <span class="infl-cnimp" :class="(e.cnImp && e.cnImp.dir==='bear') ? 'bear' : 'bull'"
@@ -6013,7 +6013,7 @@
             <input v-model="aiProxy" placeholder="https://ai-proxy.你的子域.workers.dev（留空=浏览器直连，大概率被 CORS 拦截）">
           </div>
           <div class="form-row">
-            <label><b>AI 配置云端偏好（跨设备一键填写，20261215b）：</b>已登录「云端同步」时，点右下角「保存设置」会<b>自动</b>把本组配置（API 地址 / 模型名 / 密钥 / 代理地址）同步到您自己的 GitHub <b>私有</b> Gist 独立文件（<code>snt-ai-config.json</code>，不污染主数据备份）；换浏览器或换设备登录后，点「📥 一键填入」即可自动填好四项，核对无误后点「保存设置」落本机。密钥存在您自己的私有 Gist，不经过任何第三方。</label>
+            <label><b>AI 配置云端偏好（跨设备一键填写，20261215c）：</b>已登录「云端同步」时，点右下角「保存设置」会<b>自动</b>把本组配置（API 地址 / 模型名 / 密钥 / 代理地址）同步到您自己的 GitHub <b>私有</b> Gist 独立文件（<code>snt-ai-config.json</code>，不污染主数据备份）；换浏览器或换设备登录后，点「📥 一键填入」即可自动填好四项，核对无误后点「保存设置」落本机。密钥存在您自己的私有 Gist，不经过任何第三方。</label>
             <div class="ai-test-row">
               <button type="button" class="btn btn-sm" :disabled="aiCloudPref.saving || !cloud.loggedIn"
                 :title="cloud.loggedIn ? '把当前已保存的 AI 四项存到云端偏好' : '需先登录云端同步（GitHub Token）'"
@@ -6756,14 +6756,14 @@
     </transition>
   </div>
 
-  <script src="js/auth.js?v=20261215b"></script>
-  <script src="js/auth-sync.js?v=20261215b"></script>
+  <script src="js/auth.js?v=20261215c"></script>
+  <script src="js/auth-sync.js?v=20261215c"></script>
   <!-- 边缘加速默认站点（batch37 治本：Cloudflare Worker 代理东财/腾讯，缓解 JSONP 限流误报）。
        若你所在地区 workers.dev 访问慢，可在「设置 → 行情加速地址」清空即恢复纯直连。 -->
   <script>window.__SNT_ACCEL__ = 'https://sichina.dpdns.org';</script>
   <!-- 扫码支付二维码渲染库（第三方 qrcodejs，本地托管避免外链失效）。renderQr 会先检测全局 QRCode 是否存在。 -->
-  <script src="assets/qrcode.min.js?v=20261215b"></script>
-  <script src="js/auth-boot.js?v=20261215b"></script>
+  <script src="assets/qrcode.min.js?v=20261215c"></script>
+  <script src="js/auth-boot.js?v=20261215c"></script>
   <!-- store / stock-api / hot-topics / app 由 auth-boot.js 在登录通过后动态装载，
        未登录时它们不会被下载，业务数据也不会进入内存 -->
 </body>
