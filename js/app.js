@@ -12974,14 +12974,42 @@ const app = createApp({
             return r.ok ? await r.json() : null;
           } catch (e) { return null; }
         }));
+        // 20261215b：新闻池四源补齐 —— 同花顺要闻 / 东方财富 24h / 格隆汇电报各自独立全量落盘（保留 30 天）。
+        // 头条(briefs-今日头条-日期.json) 上面已加载；格隆汇沿用历史文件名 briefs-日期.json。
+        // 三源均随定时任务落盘、随 Pages 发布；失败不影响其余源与原有口径。
+        const sourceBriefPromise = (name) => Promise.all(dates.map(async d => {
+          try {
+            const file = (name === '格隆汇')
+              ? './data/hot-topics/briefs-' + d + '.json'
+              : './data/hot-topics/briefs-' + encodeURIComponent(name) + '-' + d + '.json';
+            const r = await fetch(file, { cache: d === todayKey ? 'no-store' : 'default' });
+            return r.ok ? await r.json() : null;
+          } catch (e) { return null; }
+        }));
+        const thsBriefPromise = sourceBriefPromise('同花顺');
+        const emBriefPromise = sourceBriefPromise('东方财富');
+        const ghBriefPromise = sourceBriefPromise('格隆汇');
         const thsPromise = (typeof StockAPI !== 'undefined' && StockAPI && StockAPI.fetchThsLiveBriefs)
           ? StockAPI.fetchThsLiveBriefs({ maxPages: 12, untilTime: fromMs, endTime: toMs }).catch(() => [])
+          : Promise.resolve([]);
+        // 20261215b：点「刷新数据」时实时抓四源最新快讯并入新闻池（落盘快照每 2h 才更新，实时抓取补齐新鲜度）。
+        // 同花顺(thsPromise)/头条热榜(hotBoardPromise,no-store) 已有；这里补东方财富 24h + 格隆汇电报实时。
+        // 浏览器直连：东财走 JSONP、格隆汇 v4 接口 CORS 已放开；任一失败静默跳过，不影响其余源。
+        const liveProxy = String((D.settings && D.settings.proxyUrl) || '').split(/[\s,;]+/).map(s => s.trim()).filter(Boolean)[0] || '';
+        const emLivePromise = (typeof StockAPI !== 'undefined' && StockAPI && StockAPI.fetchEmLiveBriefs)
+          ? StockAPI.fetchEmLiveBriefs({ maxPages: 12, untilTime: fromMs, endTime: toMs, proxyUrl: liveProxy }).catch(() => [])
+          : Promise.resolve([]);
+        const ghLivePromise = (typeof StockAPI !== 'undefined' && StockAPI && StockAPI.fetchGelonghuiLiveBriefsDirect)
+          ? StockAPI.fetchGelonghuiLiveBriefsDirect(20, 50, { untilMs: fromMs, endMs: toMs }).catch(() => [])
           : Promise.resolve([]);
         // 20261203c：今日头条前 50 热榜（榜位 + HotValue）并入新闻池，参与冲击度同题报道密度。
         // 快照由 scripts/fetch-breaking-events.mjs 落盘，随 GitHub Pages 一起发布；失败不影响原新闻池。
         const hotBoardPromise = fetch('./data/hot-topics/toutiao-hotboard.json', { cache: 'no-store' })
           .then(r => r.ok ? r.json() : null).catch(() => null);
-        const [snaps, toutiaoSnaps, thsLive, hotBoard] = await Promise.all([dailyPromise, toutiaoPromise, thsPromise, hotBoardPromise]);
+        const [snaps, toutiaoSnaps, thsLive, hotBoard, thsSnaps, emSnaps, ghSnaps, emLive, ghLive] = await Promise.all([
+          dailyPromise, toutiaoPromise, thsPromise, hotBoardPromise, thsBriefPromise, emBriefPromise, ghBriefPromise,
+          emLivePromise, ghLivePromise
+        ]);
         snaps.forEach(s => {
           if (!s || !s.sources) return;
           // 20261119b：带上来源平台名（src.name），供自动聚合事件展示「来源」用
@@ -13002,6 +13030,26 @@ const app = createApp({
         // 同花顺快讯：实时滚动缓冲补充最新快讯（失败不影响原快照口径）
         (thsLive || []).forEach(it => {
           if (it && it.text && it.time) flat.push({ text: String(it.text), time: String(it.time), src: '同花顺快讯' });
+        });
+        // 20261215b：四源独立全量落盘并入新闻池（同花顺要闻 / 东方财富 24h / 格隆汇电报）。
+        // 头条全量在上面已并入；这里补齐另外三源，确保新闻池覆盖完整四源、且可回溯 30 天。
+        const pushSourceSnaps = (snaps, fallbackName) => {
+          (snaps || []).forEach(j => {
+            const srcName = String((j && j.sourceName) || fallbackName);
+            ((j && j.items) || []).forEach(it => {
+              if (it && it.text && it.time) flat.push({ text: String(it.text), time: String(it.time), src: srcName });
+            });
+          });
+        };
+        pushSourceSnaps(thsSnaps, '同花顺');
+        pushSourceSnaps(emSnaps, '东方财富');
+        pushSourceSnaps(ghSnaps, '格隆汇');
+        // 20261215b：实时抓取的东财 / 格隆汇最新快讯并入（同花顺实时已在上面 thsLive 并入）
+        (emLive || []).forEach(it => {
+          if (it && it.text && it.time) flat.push({ text: String(it.text), time: String(it.time), src: '东方财富' });
+        });
+        (ghLive || []).forEach(it => {
+          if (it && it.text && it.time) flat.push({ text: String(it.text), time: String(it.time), src: '格隆汇' });
         });
         // 今日头条前 50 热榜：榜位与热度值单独留档供冲击度计算；文本并入新闻池。
         _inflHotBoard = (Array.isArray(hotBoard && hotBoard.items) ? hotBoard.items : [])

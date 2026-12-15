@@ -620,6 +620,124 @@ async function fetchSinaBriefs() {
   return out;
 }
 
+/* ============================================================
+ * 20261215b：同花顺要闻头条 / 东方财富 24h 全量快讯落盘
+ * 需求：影响力事件 / 未来事件两个板块共用的「新闻池」来源固定为四源
+ *   —— 今日头条热点实时快讯、同花顺要闻头条、东方财富 24h、格隆汇电报。
+ * 现状：头条(briefs-今日头条-日期.json)/格隆汇(briefs-日期.json) 早已有独立全量落盘；
+ *   同花顺、东财此前只有每日 Top50 快照，没有独立全量快讯文件，新闻池拿不到完整数据。
+ * 这里补齐二者：与新浪同款「当天多页翻页 + 真实时间戳 + 按北京日过滤」，
+ *   输出 briefs-同花顺-日期.json / briefs-东方财富-日期.json，统一纳入 BRIEF_KEEP_DAYS=30 保留。
+ * 二者接口都是实时滚动缓冲（同花顺约 2~3 周、东财约 9 天），故只当天落盘、不回溯历史日。
+ * ============================================================ */
+const THS_BRIEF_BASE = 'https://news.10jqka.com.cn/tapp/news/push/stock/?page=1&tag=&track=website&pagesize=200';
+const THS_SOURCE_NAME = '同花顺';
+async function fetchThsFullBriefs(date) {
+  const dayStart = Math.floor(Date.parse(`${date}T00:00:00+08:00`) / 1000);
+  const dayEnd = dayStart + 86400;
+  const out = [];
+  const seen = new Set();
+  for (let page = 1; page <= 40; page++) {
+    const url = THS_BRIEF_BASE.replace('page=1', 'page=' + page);
+    let txt;
+    try {
+      txt = await fetchText(url, {
+        timeout: 10000,
+        headers: { Referer: 'https://news.10jqka.com.cn/realtimenews.html' }
+      });
+    } catch (e) { console.warn(`  [同花顺快讯] 第 ${page} 页失败: ${e.message}`); break; }
+    const j = toPayload(txt, 'json_ths_push');
+    const arr = (j && j.data && Array.isArray(j.data.list)) ? j.data.list : (j && Array.isArray(j.list) ? j.list : []);
+    if (!arr.length) break;
+    let oldest = Infinity;
+    for (let idx = 0; idx < arr.length; idx++) {
+      const it = arr[idx];
+      const ts = Number(it.ctime || it.rtime || 0);
+      if (ts) oldest = Math.min(oldest, ts);
+      if (!ts || ts < dayStart || ts >= dayEnd) continue;   // 只保留目标日
+      const title = ht.cleanTitle(String(it.title || it.digest || '').replace(/<[^>]+>/g, ''));
+      if (!title) continue;
+      const id = 'ths-' + (it.id || it.seq || (ts + '-' + idx));
+      if (seen.has(id)) continue;
+      seen.add(id);
+      const u = String(it.url || it.shareUrl || '').trim();
+      out.push({
+        id,
+        time: bjStr(ts),
+        text: title.slice(0, BRIEF_TEXT_MAX),
+        url: /^https?:/i.test(u) ? u : '',
+        stocks: [], subjects: [], cat: (ht.classify ? ht.classify(title) : '')
+      });
+    }
+    if (oldest < dayStart) break;   // 已翻到目标日之前
+    await new Promise(r => setTimeout(r, 120));
+  }
+  return out;
+}
+
+const EM_BRIEF_BASE = 'https://newsapi.eastmoney.com/kuaixun/v1/getlist_102_ajaxResult_50_PAGENUM_.html';
+const EM_SOURCE_NAME = '东方财富';
+async function fetchEmFullBriefs(date) {
+  const out = [];
+  const seen = new Set();
+  for (let page = 1; page <= 30; page++) {
+    const url = EM_BRIEF_BASE.replace('PAGENUM', String(page));
+    let txt;
+    try { txt = await fetchText(url, { timeout: 10000 }); }
+    catch (e) { console.warn(`  [东财快讯] 第 ${page} 页失败: ${e.message}`); break; }
+    const j = toPayload(txt, 'jsonp_eastmoney');
+    const arr = (j && Array.isArray(j.LivesList)) ? j.LivesList : (j && j.data && Array.isArray(j.data.list) ? j.data.list : []);
+    if (!arr.length) break;
+    let oldest = '';
+    for (let idx = 0; idx < arr.length; idx++) {
+      const it = arr[idx];
+      const time = normTime(it.showtime || it.showTime || it.ordertime || '');
+      if (!time) continue;
+      if (time.slice(0, 10) !== date) continue;   // 只保留目标日
+      if (!oldest || time < oldest) oldest = time;
+      const title = ht.cleanTitle([it.title, it.digest].filter(Boolean).join('：'));
+      if (!title) continue;
+      const id = 'em-' + (it.id || it.infoCode || (time + '-' + idx));
+      if (seen.has(id)) continue;
+      seen.add(id);
+      const u = String(it.url_unique || it.url_w || it.url || '').trim();
+      out.push({
+        id,
+        time,
+        text: title.slice(0, BRIEF_TEXT_MAX),
+        url: /^https?:/i.test(u) ? u : '',
+        stocks: [], subjects: [], cat: (ht.classify ? ht.classify(title) : '')
+      });
+    }
+    if (oldest && oldest.slice(0, 10) < date) break;   // 已翻到目标日之前
+    await new Promise(r => setTimeout(r, 120));
+  }
+  return out;
+}
+
+/** 写单源全量快讯文件（当日累积去重，格式与格隆汇 briefs 一致）；返回落盘条数 */
+function writeSourceBriefs(dir, name, source, date, fetched) {
+  const file = join(dir, `briefs-${name}-${date}.json`);
+  let prev = [];
+  try {
+    const p = JSON.parse(readFileSync(file, 'utf8'));
+    if (p && Array.isArray(p.items)) prev = p.items;
+  } catch (e) { /* 首次生成 */ }
+  const map = new Map();
+  for (const b of [...fetched, ...prev]) {
+    const k = b && b.id ? 'i:' + b.id : 't:' + String(b && b.text || '') + '|' + String(b && b.time || '');
+    if (b && !map.has(k)) map.set(k, b);
+  }
+  const items = [...map.values()].sort((a, b) => String(b.time).localeCompare(String(a.time)));
+  writeFileSync(file, JSON.stringify({
+    date, source, sourceName: name,
+    generatedAt: new Date().toISOString(),
+    total: items.length, items
+  }), 'utf8');
+  console.log(`已写入 ${file}（本次 ${fetched.length} 条，累计 ${items.length} 条）`);
+  return items.length;
+}
+
 async function main() {
   const isToday = DATE === todayStr();
   const dir = join(ROOT, 'data', 'hot-topics');
@@ -784,6 +902,39 @@ async function main() {
     console.log(`跳过「新浪财经快讯」：目标日 ${DATE} 不是今天��`);
   }
 
+  // ===== 20261215b：同花顺要闻头条 / 东方财富 24h 全量快讯（新闻池四源补齐）=====
+  // 与新浪同款：接口是实时滚动缓冲，只有「当天」有意义；落盘文件纳入 30 天保留。
+  let thsCount = 0, emCount = 0;
+  if (isToday) {
+    const thsFile = join(dir, `briefs-${THS_SOURCE_NAME}-${DATE}.json`);
+    let prevThs = [];
+    try {
+      const p = JSON.parse(readFileSync(thsFile, 'utf8'));
+      if (p && Array.isArray(p.items)) prevThs = p.items;
+    } catch (e) { /* 首次生成 */ }
+    console.log(`抓取同花顺要闻快讯（目标日 ${DATE}，已存 ${prevThs.length} 条）...`);
+    let thsItems = [];
+    try { thsItems = await fetchThsFullBriefs(DATE); }
+    catch (e) { console.warn(`  [同花顺快讯] 抓取失败: ${e.message}`); }
+    if (!thsItems.length && prevThs.length) console.log(`  本次未取到新快讯，保留已存 ${prevThs.length} 条`);
+    thsCount = writeSourceBriefs(dir, THS_SOURCE_NAME, 'ths', DATE, thsItems);
+
+    const emFile = join(dir, `briefs-${EM_SOURCE_NAME}-${DATE}.json`);
+    let prevEm = [];
+    try {
+      const p = JSON.parse(readFileSync(emFile, 'utf8'));
+      if (p && Array.isArray(p.items)) prevEm = p.items;
+    } catch (e) { /* 首次生成 */ }
+    console.log(`抓取东方财富 24h 快讯（目标日 ${DATE}，已存 ${prevEm.length} 条）...`);
+    let emItems = [];
+    try { emItems = await fetchEmFullBriefs(DATE); }
+    catch (e) { console.warn(`  [东财快讯] 抓取失败: ${e.message}`); }
+    if (!emItems.length && prevEm.length) console.log(`  本次未取到新快讯，保留已存 ${prevEm.length} 条`);
+    emCount = writeSourceBriefs(dir, EM_SOURCE_NAME, 'eastmoney', DATE, emItems);
+  } else {
+    console.log(`跳过「同花顺 / 东方财富快讯」：目标日 ${DATE} 不是今天（实时缓冲无历史回溯）。`);
+  }
+
   // 维护日期清单 index.json：供前端在没有代理时定位「最近可用快照」
   const idxPath = join(dir, 'index.json');
   let dates = [], briefsDates = [];
@@ -826,6 +977,11 @@ async function main() {
     if (existsSync(tf)) { try { unlinkSync(tf); console.log(`  清理过期快讯 briefs-${TT_SOURCE_NAME}-${d}.json`); } catch (e) { /* ignore */ } }
     const sf = join(dir, `briefs-${SINA_SOURCE_NAME}-${d}.json`);
     if (existsSync(sf)) { try { unlinkSync(sf); console.log(`  清理过期快讯 briefs-${SINA_SOURCE_NAME}-${d}.json`); } catch (e) { /* ignore */ } }
+    // 20261215b：四源新闻池 —— 同花顺 / 东财全量快讯同样按 30 天清理
+    const thsf = join(dir, `briefs-${THS_SOURCE_NAME}-${d}.json`);
+    if (existsSync(thsf)) { try { unlinkSync(thsf); console.log(`  清理过期快讯 briefs-${THS_SOURCE_NAME}-${d}.json`); } catch (e) { /* ignore */ } }
+    const emf = join(dir, `briefs-${EM_SOURCE_NAME}-${d}.json`);
+    if (existsSync(emf)) { try { unlinkSync(emf); console.log(`  清理过期快讯 briefs-${EM_SOURCE_NAME}-${d}.json`); } catch (e) { /* ignore */ } }
   }
 
   // 20261109d：顺带生成「突发 / 人物」实时数据。输出落在 data/hot-topics/ 下，
