@@ -1,37 +1,70 @@
 {
-  "generatedAt": "2026-12-17 01:01",
+  "generatedAt": "2026-12-17 07:58",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 24,
   "events": [
     {
-      "id": "ap1qbwxwu",
-      "title": "鸿蒙也有安卓模拟器：Ohdroid 登陆华为应用市场，microG 和 Magisk 开箱即用",
-      "tag": "人物/华为",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-16 22:23",
-      "datetime": "2026-12-16 22:23",
-      "source": "IT之家",
-      "url": "/1/043/156.htm",
-      "summary": "今年 11 月，一款名为“Andarium”软件上架苹果 App Store 平台，支持在 iPhone 和 iPad 上运行 Android 应用。不过开发者随后发文，表示 Andarium 已被苹果从 App Store 下架。在 iOS 端玩法受限的同时，一款名为“Ohdroid”的应用登陆了鸿蒙系统的 App Gallery，功能与 Andarium 极为相似。",
+      "id": "apkdjnmp",
+      "title": "特朗普：亚马逊和微软签署白宫人工智能协议",
+      "tag": "人物/微软",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-17 07:54",
+      "datetime": "2026-12-17 07:54",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekxit1544342.shtml",
+      "summary": "特朗普在社交媒体发文：我与全球最重要科技公司的领导人们在9月签署的具有历史意义的《白宫超级智能协议》（Historic White House Accord on Super Intelligence）...",
       "relatedStocks": [
-        "宽基指数"
+        "AI应用",
+        "算力"
       ],
       "bullConcepts": [
-        "防御板块"
+        "人工智能",
+        "AI算力",
+        "国产替代"
       ],
-      "bearConcepts": [
-        "周期股"
-      ],
+      "bearConcepts": [],
       "bullIndustries": [
-        "公用事业"
+        "AI应用",
+        "算力基础设施",
+        "计算机"
       ],
-      "bearIndustries": [
-        "顺周期"
+      "bearIndustries": [],
+      "heat": 56,
+      "momentum": 71,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "appd04bo",
+      "title": "特朗普在社交媒体发文：我与全球最重要科技公司的领导人们在9月签署的具有历史意义的《白宫超级智能协议》（Historic White House Accord on Super I…",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-17 07:54",
+      "datetime": "2026-12-17 07:54",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekxit1544124.d.html",
+      "summary": "特朗普在社交媒体发文：我与全球最重要科技公司的领导人们在9月签署的具有历史意义的《白宫超级智能协议》（Historic White House Accord on Super Intelligence），取得了巨大的成功。在与我的“超级智能工作组”（SIF）的合作下，Anthropic、谷歌（Google）、Meta、英伟达（NVIDIA）、OpenAI以及SpaceXSI一…",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
       ],
-      "heat": 24,
-      "momentum": 18,
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 46,
+      "momentum": 36,
       "shockHint": 50,
       "_auto": true
     },
@@ -68,23 +101,23 @@
       "_auto": true
     },
     {
-      "id": "apjszuf8",
-      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星 - 量子位",
-      "tag": "人物/OpenAI",
+      "id": "ap1ni6w0a",
+      "title": "Meta最大数据中心获供电保障 路易斯安那州批准新建七座天然气发电厂",
+      "tag": "人物/Meta",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-16 09:45",
-      "datetime": "2026-12-16 09:45",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JWU5COGljdHZOc1RLT09WeUdTY3N4cjgzSnFCLVlETmFhdDZjbTFIMm4tWExLZkdaZXJhZUE2ZEdIMEFyckNQclBkdzBRQ05HNjdWQg?oc=5",
-      "summary": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星 - 量子位",
+      "time": "2026-12-17 07:56",
+      "datetime": "2026-12-17 07:56",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekxkf7336954.shtml",
+      "summary": "路易斯安那州监管部门周三批准了Entergy Corp．建设七座天然气发电厂的提案，以满足Meta Platforms Inc．最大数据中心项目的电力需求。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "人工智能",
+        "算力",
         "AI算力",
         "半导体",
         "国产替代"
@@ -94,6 +127,7 @@
       ],
       "bullIndustries": [
         "计算机",
+        "通信",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -101,43 +135,9 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 87,
-      "momentum": 18,
-      "shockHint": 25,
-      "_auto": true
-    },
-    {
-      "id": "ap1kgn6kv",
-      "title": "特朗普曾在加密市场赚得盆满钵满，如今家族数十亿账面财富快速蒸发",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-16 19:50",
-      "datetime": "2026-12-16 19:50",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeirqi1888189.shtml",
-      "summary": "核心要点特朗普家族三大核心加密持仓，今年账面财富已经蒸发近 40 亿美元，跌幅高达 88%。家族加密业务流动性压力持续上升、收入来源萎缩...",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 25,
+      "heat": 60,
+      "momentum": 61,
+      "shockHint": 12,
       "_auto": true
     },
     {
@@ -168,8 +168,8 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 56,
-      "momentum": 61,
+      "heat": 51,
+      "momentum": 18,
       "shockHint": 12,
       "_auto": true
     },
@@ -207,38 +207,7 @@
         "计算机",
         "传统IT服务"
       ],
-      "heat": 87,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "apgpjavj",
-      "title": "Meta 将加强美国青少年社交媒体使用限制：明年 2 月起，Facebook、IG 每日只能刷 2 小时",
-      "tag": "人物/Meta",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-16 22:05",
-      "datetime": "2026-12-16 22:05",
-      "source": "IT之家",
-      "url": "/1/043/152.htm",
-      "summary": "Meta 在美国分阶段收紧青少年社交媒体限制：连续使用 15 分钟触发休息提醒，2027 年 2 月起每日滚动浏览限时 2 小时，夜间禁止发布内容，家长可控。#Meta# #青少年网络保护#",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 42,
+      "heat": 83,
       "momentum": 18,
       "shockHint": 12,
       "_auto": true
@@ -269,7 +238,7 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 42,
+      "heat": 56,
       "momentum": 18,
       "shockHint": 12,
       "_auto": true
@@ -302,7 +271,47 @@
         "通信",
         "顺周期"
       ],
-      "heat": 29,
+      "heat": 38,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "apu9on3x",
+      "title": "周四你需要知道的隔夜全球要闻：贝森特谈近期美国股市下跌原因，周三美科技股大涨，SpaceX与博通将合作开发自研AI芯片，苹果缩减Vision Pro销售",
+      "tag": "人物/苹果",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-17 06:03",
+      "datetime": "2026-12-17 06:03",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2564336",
+      "summary": "【周四你需要知道的隔夜全球要闻：贝森特谈近期美国股市下跌原因，周三美科技股大涨，SpaceX与博通将合作开发自研AI芯片，苹果缩减Vision Pro销售】 1、贝森特表示，美国股市大跌是民主党政策和对美联储的担忧两个因素共同作用的结果。 2、美联储理事鲍曼表示，不会反对调整或弃用点阵图。 3、高盛预计美联储将于2027年1月加息25个基点，此前预测为3月加息。 4、据报道，…",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
       "momentum": 26,
       "shockHint": 12,
       "_auto": true
@@ -346,38 +355,36 @@
       "_auto": true
     },
     {
-      "id": "ap71mubd",
-      "title": "英伟达芯片租赁计划或将压低短期营收、推高折旧费用",
+      "id": "ap13yv621",
+      "title": "美国民主党众议员要求就英伟达芯片问题对卢特尼克展开调查",
       "tag": "人物/英伟达",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-16 17:35",
-      "datetime": "2026-12-16 17:35",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-17 04:11",
+      "datetime": "2026-12-17 04:11",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeimhu4644841.shtml",
-      "summary": "会计领域专家表示，英伟达计划向部分新兴云厂商改为出租 AI 芯片、不再直接售卖，该举措最主要的影响是会减少公司短期可获得的现金流入，这项调整已于上周对外公布。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkeknum7499195.shtml",
+      "summary": "声明显示，美国众议院两名民主党议员要求对商务部长卢特尼克展开调查。 众议员Gabe Amo和Sydney Kamlager-Dove致函美国商务部代理监察长Duane Townsend。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "半导体",
-        "人工智能",
         "AI算力",
+        "半导体",
         "国产替代"
       ],
       "bearConcepts": [
         "传统软件"
       ],
       "bullIndustries": [
-        "电子",
-        "计算机",
         "半导体",
         "AI应用",
         "算力基础设施"
       ],
       "bearIndustries": [
+        "电子",
         "传统IT服务"
       ],
       "heat": 24,
@@ -386,92 +393,16 @@
       "_auto": true
     },
     {
-      "id": "ap1exehwy",
-      "title": "高盛、阿波罗等磋商为 Anthropic 安排 170 亿美元芯片债务融资",
-      "tag": "人物/Anthropic",
+      "id": "apn7h6jv",
+      "title": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件，冲刺春季上市",
+      "tag": "人物/OpenAI",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-17 00:21",
-      "datetime": "2026-12-17 00:21",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekaek1212137.d.html",
-      "summary": "【高盛、阿波罗等磋商为 Anthropic 安排 170 亿美元芯片债务融资】市场消息称，Anthropic 正与放贷机构洽谈融资约 170 亿美元，用于向英伟达采购芯片，这笔交易是黄仁勋今年早些时候宣布的 5000 亿美元合作框架下首单相关融资。知情人士称，高盛、阿波罗全球管理、黑石正在洽谈安排该笔芯片融资，目前融资尚处于早期阶段，谈判仍在进行，规模与结构等细节仍可能变动。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "半导体",
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 66,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1si80uf",
-      "title": "谷歌：Gemini Titanium定价为每百万输入词元6美元，每百万输出词元30美元。",
-      "tag": "人物/谷歌",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-17 00:03",
-      "datetime": "2026-12-17 00:03",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekaec1800352.d.html",
-      "summary": "谷歌：Gemini Titanium定价为每百万输入词元6美元，每百万输出词元30美元。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 87,
-      "momentum": 81,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1c5i09k",
-      "title": "Anthropic联手Arm开发软件标准 助力AI智能体远程操控实体设备",
-      "tag": "人物/Anthropic",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-17 00:41",
-      "datetime": "2026-12-17 00:41",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekaec1819235.shtml",
-      "summary": "Anthropic正与Arm Holdings Plc合作开发一项软件标准，让Claude等人工智能工具能够更好地与机器人、科研、制造业及其他领域的硬件设备协同工作...",
+      "time": "2026-12-17 07:21",
+      "datetime": "2026-12-17 07:21",
+      "source": "IT之家",
+      "url": "/1/043/194.htm",
+      "summary": "OpenAI 高管讨论最早 2 月下旬提交 IPO 文件，为 2027 年春季上市做准备，目前仍在评估多个时间表，公司 2026 年预计营收 350 亿美元，现金消耗 450 亿美元，正推进 1.25 万亿美元估值的 200 亿美元融资。#OpenAI上市#",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -496,7 +427,7 @@
         "传统IT服务"
       ],
       "heat": 87,
-      "momentum": 91,
+      "momentum": 46,
       "shockHint": 0,
       "_auto": true
     },
@@ -535,21 +466,194 @@
         "传统IT服务"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "apakws2r",
-      "title": "Adobe 推出“一键关闭生成式 AI”功能，支持 Lightroom、Photoshop",
-      "tag": "人物/Adobe",
+      "id": "apjt6xn2",
+      "title": "谷歌接受 10 亿美元 FTC 重罚，面向中小学生的搜索服务将不再强制绑定 AI",
+      "tag": "人物/谷歌",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-17 07:17",
+      "datetime": "2026-12-17 07:17",
+      "source": "IT之家",
+      "url": "/1/043/192.htm",
+      "summary": "10 亿美元的罚款金额创下美国《儿童在线隐私保护法》实施以来的最高纪录。根据这部法律，在线服务提供商收集、使用或披露 13 岁以下儿童的个人信息，须事先征得家长同意。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "人工智能",
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "计算机",
+        "传统IT服务"
+      ],
+      "heat": 51,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apc66s5g",
+      "title": "AMD 预热 CES 2027：更多设备、更多游戏，还有惊喜",
+      "tag": "人物/AMD",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-16 22:45",
-      "datetime": "2026-12-16 22:45",
+      "time": "2026-12-17 07:47",
+      "datetime": "2026-12-17 07:47",
       "source": "IT之家",
-      "url": "/1/043/160.htm",
-      "summary": "Adobe 向 Photoshop、Lightroom 等应用推送更新，用户更新至指定版本后即可一键禁用生成式填充、移除、扩展等功能，非生成式工具不受影响。#Adobe# #生成式AI# 明年 1 月将扩展至 Illustrator 和 InDesign，春季覆盖 Premiere 和 After Effects。",
+      "url": "/1/043/200.htm",
+      "summary": "AMD 高管在 X 平台发布 14 秒预热视频，主打游戏与笔记本场景，提及将有惊喜。业内预计 Zen6 架构移动芯片、新款掌机芯片有望亮相。#CES2027#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apyf0o17",
+      "title": "三星 Galaxy S27 Ultra 手机尺寸曝光：机身厚 7.97mm，相机总凸起 4.56mm",
+      "tag": "人物/三星",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-17 07:18",
+      "datetime": "2026-12-17 07:18",
+      "source": "IT之家",
+      "url": "/1/043/193.htm",
+      "summary": "消息源 @i冰宇宙 昨日（12 月 16 日）在 X 平台发布推文，继 Galaxy S27 Pro 机型之后，分享了三星 Galaxy S27 Ultra 旗舰手机的机身尺寸信息。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 33,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apydqiex",
+      "title": "特斯拉申请加州无人驾驶测试许可，为进军自动驾驶出租车市场铺路",
+      "tag": "人物/特斯拉",
+      "region": "全球",
+      "concept": "green",
+      "time": "2026-12-17 07:36",
+      "datetime": "2026-12-17 07:36",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekxiy0933595.d.html",
+      "summary": "【特斯拉申请加州无人驾驶测试许可，为进军自动驾驶出租车市场铺路】12月17日，据报道，特斯拉上月已向加州机动车辆管理局提交无人驾驶汽车测试许可申请，目前仍在审核中。此前，特斯拉仅获准在加州开展配备人类安全员的自动驾驶测试。此次申请意味着特斯拉正为未来在加州推出自动驾驶出租车业务做准备。该业务有望为公司开辟新的收入来源，并使其与Waymo、Zoox等自动驾驶出行企业展开竞争。目…",
+      "relatedStocks": [
+        "特斯拉",
+        "比亚迪"
+      ],
+      "bullConcepts": [
+        "智能驾驶",
+        "动力电池"
+      ],
+      "bearConcepts": [
+        "传统车企"
+      ],
+      "bullIndustries": [
+        "智能驾驶",
+        "锂电池"
+      ],
+      "bearIndustries": [
+        "传统汽车制造"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1de59v1",
+      "title": "三星股价盘前在NEXTRADE上涨4.1%，SK海力士上涨5.3%。",
+      "tag": "人物/三星",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-17 07:09",
+      "datetime": "2026-12-17 07:09",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2564355",
+      "summary": "三星股价盘前在NEXTRADE上涨4.1%，SK海力士上涨5.3%。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 31,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1c5i09k",
+      "title": "Anthropic联手Arm开发软件标准 助力AI智能体远程操控实体设备",
+      "tag": "人物/Anthropic",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-17 00:41",
+      "datetime": "2026-12-17 00:41",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekaec1819235.shtml",
+      "summary": "Anthropic正与Arm Holdings Plc合作开发一项软件标准，让Claude等人工智能工具能够更好地与机器人、科研、制造业及其他领域的硬件设备协同工作...",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -579,31 +683,30 @@
       "_auto": true
     },
     {
-      "id": "ap1r7evvb",
-      "title": "三星加码德州投资至1330亿美元，再新建三座晶圆厂",
-      "tag": "人物/三星",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-17 00:00",
-      "datetime": "2026-12-17 00:00",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekaee6834543.shtml",
-      "summary": "核心要点三星宣布，德州总投资额由 370 亿美元上调至 1330 亿美元，新增三座芯片晶圆厂。加上泰勒市已经在建的两座先进制程工厂，新厂代表三星在美国芯片制造布局的重大扩...",
+      "id": "ap42ehch",
+      "title": "AMD 发布 26.12.1 肾上腺素驱动：新增微软 DXCGC 支持，修复使命召唤等游戏崩溃问题",
+      "tag": "人物/微软",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-17 00:01",
+      "datetime": "2026-12-17 00:01",
+      "source": "IT之家",
+      "url": "/1/043/182.htm",
+      "summary": "AMD 发布 Adrenalin Edition 26.12.1 显卡驱动，新增对 DirectX Compute Graph Compiler (DXCGC) 的支持，覆盖 RX 9000 系列等产品，并为三款新游戏提供支持，同时修复了多款热门游戏中的崩溃、花屏、掉帧等问题。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "半导体",
         "AI算力",
+        "半导体",
         "国产替代"
       ],
       "bearConcepts": [
         "传统软件"
       ],
       "bullIndustries": [
-        "电子",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -611,8 +714,8 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 51,
-      "momentum": 26,
+      "heat": 38,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
@@ -648,56 +751,22 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 29,
-      "momentum": 26,
+      "heat": 38,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "apg610qj",
-      "title": "特斯拉已向加利福尼亚州机动车管理局（DMV）申请无人驾驶汽车测试许可。加州机动车管理局表示，目前正在审核该申请。",
-      "tag": "人物/特斯拉",
-      "region": "全球",
-      "concept": "green",
-      "time": "2026-12-16 23:29",
-      "datetime": "2026-12-16 23:29",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2564241",
-      "summary": "特斯拉已向加利福尼亚州机动车管理局（DMV）申请无人驾驶汽车测试许可。加州机动车管理局表示，目前正在审核该申请。",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
-      ],
-      "bearConcepts": [
-        "传统车企"
-      ],
-      "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
-      ],
-      "bearIndustries": [
-        "传统汽车制造"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1ty7xc0",
-      "title": "苹果与美光扩大合作：斥资约 85 亿美元采购首个美国制造 LPDDR5X 内存，用于其自研 5G 基带",
-      "tag": "人物/苹果",
+      "id": "apscea02",
+      "title": "Anthropic寻求融资170亿美元采购英伟达芯片 高盛和黑石正参与磋商",
+      "tag": "人物/Anthropic",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-16 22:19",
-      "datetime": "2026-12-16 22:19",
-      "source": "IT之家",
-      "url": "/1/043/155.htm",
-      "summary": "苹果与美光扩大合作，共同开发适配自研 5G 调制解调器的内存方案，2028 年起在美本土生产 LPDDR5X 内存，这是美国本土首款量产的该规格低功耗内存。#半导体#",
+      "time": "2026-12-17 00:38",
+      "datetime": "2026-12-17 00:38",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekaee6851975.shtml",
+      "summary": "Anthropic正与贷款机构洽谈筹集约170亿美元资金，用于购买英伟达芯片。这将是英伟达今年早些时候宣布的5000亿美元合作计划下的首笔此类交易。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -705,6 +774,7 @@
       ],
       "bullConcepts": [
         "半导体",
+        "人工智能",
         "AI算力",
         "国产替代"
       ],
@@ -713,6 +783,7 @@
       ],
       "bullIndustries": [
         "电子",
+        "计算机",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -720,103 +791,7 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap2jpkwv",
-      "title": "亚马逊在针对美国国家劳资关系委员会（NLRB）会议规则提出的挑战中败诉。",
-      "tag": "人物/亚马逊",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-16 23:38",
-      "datetime": "2026-12-16 23:38",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2564245",
-      "summary": "亚马逊在针对美国国家劳资关系委员会（NLRB）会议规则提出的挑战中败诉。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap6tsr36",
-      "title": "微软停用 Microsoft 365 三款伴侣应用：Calendar、People、Files",
-      "tag": "人物/微软",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-16 22:46",
-      "datetime": "2026-12-16 22:46",
-      "source": "IT之家",
-      "url": "/1/043/161.htm",
-      "summary": "微软于 2026 年 12 月 16 日正式停用 Calendar、People 和 Files 三款 Microsoft 365 伴侣应用，用户可通过 Outlook、Teams、Windows 搜索框等现有功能替代使用，不会影响用户已存储的文件、日历及联系人数据。#微软#",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "aptq0fdv",
-      "title": "美股云计算服务商延续昨日升势：CoreWeave升逾7% 甲骨文升逾5%",
-      "tag": "人物/甲骨文",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-16 22:40",
-      "datetime": "2026-12-16 22:40",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2564222",
-      "summary": "【美股云计算服务商延续昨日升势：CoreWeave升逾7% 甲骨文升逾5%】财联社12月16日电，美股云计算服务商延续昨日升势，Cerebras Systems升逾11%，CoreWeave升逾7%，甲骨文升逾5%，NEBIUS、IREN升逾3%。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 24,
+      "heat": 47,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
@@ -858,6 +833,37 @@
       ],
       "heat": 29,
       "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap7ttwe0",
+      "title": "美国证交会文件显示，博通预计截至2027年10月31日财年的资本支出将高于2026财年。",
+      "tag": "人物/博通",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-17 06:11",
+      "datetime": "2026-12-17 06:11",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2564339",
+      "summary": "美国证交会文件显示，博通预计截至2027年10月31日财年的资本支出将高于2026财年。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },

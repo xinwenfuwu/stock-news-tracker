@@ -1,37 +1,70 @@
 {
-  "generatedAt": "2026-12-17 01:01",
+  "generatedAt": "2026-12-17 07:58",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
     {
-      "id": "ab1qbwxwu",
-      "title": "鸿蒙也有安卓模拟器：Ohdroid 登陆华为应用市场，microG 和 Magisk 开箱即用",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-16 22:23",
-      "datetime": "2026-12-16 22:23",
-      "source": "IT之家",
-      "url": "/1/043/156.htm",
-      "summary": "今年 11 月，一款名为“Andarium”软件上架苹果 App Store 平台，支持在 iPhone 和 iPad 上运行 Android 应用。不过开发者随后发文，表示 Andarium 已被苹果从 App Store 下架。在 iOS 端玩法受限的同时，一款名为“Ohdroid”的应用登陆了鸿蒙系统的 App Gallery，功能与 Andarium 极为相似。",
+      "id": "abkdjnmp",
+      "title": "特朗普：亚马逊和微软签署白宫人工智能协议",
+      "tag": "科技/科学突破",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-17 07:54",
+      "datetime": "2026-12-17 07:54",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekxit1544342.shtml",
+      "summary": "特朗普在社交媒体发文：我与全球最重要科技公司的领导人们在9月签署的具有历史意义的《白宫超级智能协议》（Historic White House Accord on Super Intelligence）...",
       "relatedStocks": [
-        "宽基指数"
+        "AI应用",
+        "算力"
       ],
       "bullConcepts": [
-        "防御板块"
+        "人工智能",
+        "AI算力",
+        "国产替代"
       ],
-      "bearConcepts": [
-        "周期股"
-      ],
+      "bearConcepts": [],
       "bullIndustries": [
-        "公用事业"
+        "AI应用",
+        "算力基础设施",
+        "计算机"
       ],
-      "bearIndustries": [
-        "顺周期"
+      "bearIndustries": [],
+      "heat": 56,
+      "momentum": 71,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "abpd04bo",
+      "title": "特朗普在社交媒体发文：我与全球最重要科技公司的领导人们在9月签署的具有历史意义的《白宫超级智能协议》（Historic White House Accord on Super I…",
+      "tag": "科技/科学突破",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-17 07:54",
+      "datetime": "2026-12-17 07:54",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekxit1544124.d.html",
+      "summary": "特朗普在社交媒体发文：我与全球最重要科技公司的领导人们在9月签署的具有历史意义的《白宫超级智能协议》（Historic White House Accord on Super Intelligence），取得了巨大的成功。在与我的“超级智能工作组”（SIF）的合作下，Anthropic、谷歌（Google）、Meta、英伟达（NVIDIA）、OpenAI以及SpaceXSI一…",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
       ],
-      "heat": 24,
-      "momentum": 18,
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 46,
+      "momentum": 36,
       "shockHint": 50,
       "_auto": true
     },
@@ -64,6 +97,43 @@
       "bearIndustries": [],
       "heat": 24,
       "momentum": 18,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "abte6hvg",
+      "title": "Steam 客户端 12-16 更新发布：告别启动卡死，断网离线体验史诗级进化",
+      "tag": "科技/量子",
+      "region": "全球",
+      "concept": "quantum",
+      "time": "2026-12-17 06:46",
+      "datetime": "2026-12-17 06:46",
+      "source": "IT之家",
+      "url": "/1/043/185.htm",
+      "summary": "Valve 推送 Steam 客户端正式版更新，引入后量子 ML-KEM 密钥交换加密，离线模式可缓存成就图标与好友头像，并全面重构手柄检测逻辑。",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 50,
       "_auto": true
     },
@@ -168,41 +238,6 @@
       "_auto": true
     },
     {
-      "id": "ab1ql8obp",
-      "title": "以军误击叙利亚南部联合国设施 造成维和人员伤亡",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-17 00:10",
-      "datetime": "2026-12-17 00:10",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2564286",
-      "summary": "【以军误击叙利亚南部联合国设施 造成维和人员伤亡】财联社12月17日电，记者当地时间16日自以色列方面获悉，初步调查显示，以军炮兵当天误击了位于叙利亚一侧附近的一处联合国哨所。消息称，袭击造成多名联合国维和人员受伤，另有至少两人死亡。部分受伤人员已被送往以色列医院接受救治。有消息人士称，死亡的2人是尼泊尔籍联合国维和部队士兵。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
       "id": "ab1hlwleq",
       "title": "因安全隐患，四州起诉Anthropic、OpenAI、Meta、SpaceX、Alphabet",
       "tag": "科技/AI",
@@ -237,7 +272,7 @@
         "传统IT服务"
       ],
       "heat": 87,
-      "momentum": 56,
+      "momentum": 28,
       "shockHint": 12,
       "_auto": true
     },
@@ -275,7 +310,46 @@
         "计算机",
         "传统IT服务"
       ],
-      "heat": 87,
+      "heat": 83,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "abr5wa5r",
+      "title": "美国四州联手起诉中美AI巨头 要求实施独立安全监管 - RFI",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-17 05:25",
+      "datetime": "2026-12-17 05:25",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPSlEwWEZuMW9FWk5vTTR3MkJVM1F4N01VRThJS3pDb19xQm5QT1drN1JCNlRXR19STm54Sk9MbURFU2N2Q0ZGVnl3ZnBPYV82MG1lT2hhU3YzTWEyLUNYZFdqQ2lrbkVUT29pekNmaldaV1ZJUFY0a29jQ0lBVjMzV2VXd0ZfamhybEtKWkJ4U0J1eVc5S0Rld21kYThhamtpenoxcGRPc0lOd2l3TkFrX3RfVEp3UVdiS2hoSVFXNVV4TUlEb0YwMF9UWjd4bS1FRWVOUVp5c2hJTUxGeGhHX1luMTJiMndiOEp6T05LM3FzQU0yYnZmQVNlRkx2ZUV0R2h4MWUyWlVzY0FMdmRqbnI0VzZYM0Y5bUstS2lrck5SRVZva0g5cGkxTnFlWWwzZlNKdzNEcmlzQTM3a2RVTXNQaFFIWnphQjl2aWFRdzlEYmx6dXRfMEpZODJ5NV9CZnBVWVB1UjhudE0?oc=5",
+      "summary": "美国四州联手起诉中美AI巨头 要求实施独立安全监管 - RFI",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
       "momentum": 18,
       "shockHint": 12,
       "_auto": true
@@ -310,39 +384,6 @@
         "高杠杆地产"
       ],
       "heat": 29,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ab864bzp",
-      "title": "韩国多个出入境服务网站遭黑客攻击，约 1.2 万名外国人的个人信息外泄",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-16 21:46",
-      "datetime": "2026-12-16 21:46",
-      "source": "IT之家",
-      "url": "/1/043/150.htm",
-      "summary": "韩国法务部 12 月 16 日通报，K-ETA 网站遭黑客攻击，约 1.2 万外国旅客姓名、护照号等敏感信息泄露，Visa Portal、Hi Korea 网站也遭同类型攻击，目前已成立响应小组并报警调查。#网络安全#",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
       "momentum": 18,
       "shockHint": 12,
       "_auto": true
@@ -423,56 +464,16 @@
       "_auto": true
     },
     {
-      "id": "ab1exehwy",
-      "title": "高盛、阿波罗等磋商为 Anthropic 安排 170 亿美元芯片债务融资",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-17 00:21",
-      "datetime": "2026-12-17 00:21",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekaek1212137.d.html",
-      "summary": "【高盛、阿波罗等磋商为 Anthropic 安排 170 亿美元芯片债务融资】市场消息称，Anthropic 正与放贷机构洽谈融资约 170 亿美元，用于向英伟达采购芯片，这笔交易是黄仁勋今年早些时候宣布的 5000 亿美元合作框架下首单相关融资。知情人士称，高盛、阿波罗全球管理、黑石正在洽谈安排该笔芯片融资，目前融资尚处于早期阶段，谈判仍在进行，规模与结构等细节仍可能变动。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "半导体",
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 66,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abbifgpr",
-      "title": "怡安集团：黑客攻击频发，网络保险保费或将上涨",
+      "id": "ab1u3zgzw",
+      "title": "网络攻击致业务瘫痪，澳超市巨头伍尔沃思 CEO 称线上服务恢复还需数周",
       "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-16 17:26",
-      "datetime": "2026-12-16 17:26",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeimhs1304475.shtml",
-      "summary": "企业 IT 高管面对接连不断的网络攻击通报与风险警告，已经倍感疲惫。部分企业开始要求软件供应商在安全漏洞披露后数小时内完成修复。",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-17 07:29",
+      "datetime": "2026-12-17 07:29",
+      "source": "IT之家",
+      "url": "/1/043/197.htm",
+      "summary": "澳大利亚最大连锁超市伍尔沃思集团遭遇网络攻击，业务陷入瘫痪。集团 CEO 阿曼达 · 巴德韦尔表示，恢复线上服务还需数周时间，并警告未来几天商品短缺的情况仍将持续。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -490,78 +491,83 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 24,
-      "momentum": 18,
+      "heat": 29,
+      "momentum": 41,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1r5lr5n",
-      "title": "穆迪下调评级且周二股价暴跌后，布雷特・伊坎退出伊坎企业",
-      "tag": "宏观/综合",
+      "id": "ab1hts2fy",
+      "title": "英伟达股价承压导致黄仁勋身家几近腰斩，全球富豪第 18 位排在字节张一鸣之后",
+      "tag": "科技/AI",
       "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-17 00:51",
-      "datetime": "2026-12-17 00:51",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhnn0936227.shtml",
-      "summary": "卡尔・伊坎之子布雷特・伊坎于周二辞去 伊坎企业（IEP）、其子公司伊坎资本有限合伙（Icahn Capital LP），以及投资基金伊坎伙伴有限合伙（Icahn Partners...",
+      "concept": "ai",
+      "time": "2026-12-17 07:29",
+      "datetime": "2026-12-17 07:29",
+      "source": "IT之家",
+      "url": "/1/043/196.htm",
+      "summary": "科技媒体 Business Insider 昨日（12 月 16 日）发布博文，报道称英伟达首席执行官黄仁勋的财富正随公司股价大幅缩水。",
       "relatedStocks": [
-        "宽基指数"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "防御板块"
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "周期股"
+        "传统软件"
       ],
       "bullIndustries": [
-        "公用事业"
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "顺周期"
+        "传统IT服务"
       ],
-      "heat": 33,
+      "heat": 24,
       "momentum": 36,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "abm5c4tr",
-      "title": "市场消息：美国司法部遭人工智能驱动的网络攻击浪潮。",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-17 00:58",
-      "datetime": "2026-12-17 00:58",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhnh1095457.d.html",
-      "summary": "市场消息：美国司法部遭人工智能驱动的网络攻击浪潮。",
+      "id": "abbcy8fe",
+      "title": "大宗商品综述：油价上涨 铜价反弹 金价下跌",
+      "tag": "能源/资源",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2026-12-17 07:04",
+      "datetime": "2026-12-17 07:04",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkektai7433756.shtml",
+      "summary": "波斯湾再现船舶袭击事件，加上技术指标显示油价超卖，推动原油价格反弹。铜价从一年低点回升，科技股上涨提振市场情绪，进口铜供应受阻的担忧也为铜价提供支撑。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "中国石油",
+        "紫金矿业"
       ],
       "bullConcepts": [
-        "网络安全",
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "石油",
+        "油气",
+        "贵金属"
       ],
       "bearConcepts": [
-        "传统软件"
+        "高耗能制造"
       ],
       "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "石油石化",
+        "石油开采",
+        "贵金属"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "有色金属",
+        "航空运输",
+        "化工"
       ],
       "heat": 33,
-      "momentum": 46,
+      "momentum": 36,
       "shockHint": 0,
       "_auto": true
     },
@@ -599,43 +605,39 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 29,
-      "momentum": 41,
+      "heat": 38,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab1mkghgz",
-      "title": "伊朗总统：伊朗正与美国和欧盟处于经济战争之中。",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-17 00:18",
-      "datetime": "2026-12-17 00:18",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekaeq1056260.d.html",
-      "summary": "伊朗总统：伊朗正与美国和欧盟处于经济战争之中。",
+      "id": "ab12e8618",
+      "title": "十几万股民踩雷！两只A股提前锁定退市！一家是非ST股，董事长陷举报风波后告病，另一家前三季度亏超9亿元",
+      "tag": "宏观/综合",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-16 18:40",
+      "datetime": "2026-12-16 18:40",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-16/doc-inkeirqk6910342.shtml",
+      "summary": "十几万股民踩雷！两只A股提前锁定退市！一家是非ST股，董事长陷举报风波后告病，花2.5亿回购也没拉起股价；另一家前三季度亏超9亿元",
       "relatedStocks": [
-        "军工",
-        "黄金"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "军工",
-        "避险资产"
+        "防御板块"
       ],
       "bearConcepts": [
-        "风险资产"
+        "周期股"
       ],
       "bullIndustries": [
-        "军工",
-        "黄金"
+        "公用事业"
       ],
       "bearIndustries": [
-        "航空",
-        "旅游"
+        "顺周期"
       ],
-      "heat": 33,
-      "momentum": 36,
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
