@@ -1,20 +1,51 @@
 {
-  "generatedAt": "2026-12-16 13:51",
+  "generatedAt": "2026-12-17 01:01",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 4,
-  "autoCount": 7,
+  "sourceCount": 7,
+  "autoCount": 18,
   "events": [
     {
-      "id": "abij7ta6",
-      "title": "黎曼猜想证明后，数学的未来走向何方？ - 端傳媒Initium Media",
-      "tag": "科技/科学突破",
+      "id": "ab1qbwxwu",
+      "title": "鸿蒙也有安卓模拟器：Ohdroid 登陆华为应用市场，microG 和 Magisk 开箱即用",
+      "tag": "宏观/综合",
       "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-16 07:10",
-      "datetime": "2026-12-16 07:10",
+      "concept": "macro",
+      "time": "2026-12-16 22:23",
+      "datetime": "2026-12-16 22:23",
+      "source": "IT之家",
+      "url": "/1/043/156.htm",
+      "summary": "今年 11 月，一款名为“Andarium”软件上架苹果 App Store 平台，支持在 iPhone 和 iPad 上运行 Android 应用。不过开发者随后发文，表示 Andarium 已被苹果从 App Store 下架。在 iOS 端玩法受限的同时，一款名为“Ohdroid”的应用登陆了鸿蒙系统的 App Gallery，功能与 Andarium 极为相似。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab1ab0a9d",
+      "title": "千名中国青年借AI“开团”研究哥德巴赫猜想：一场数学“远征”与一段青春“猜想”丨C视频 - 四川新闻",
+      "tag": "科技/科学突破",
+      "region": "中国",
+      "concept": "llm",
+      "time": "2026-12-16 22:21",
+      "datetime": "2026-12-16 22:21",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON0h0ay1Na3UzcWMxNWRMWkFXX1JVMGdpQkgzbzgwSm9XbTVYendyaGxvd2NxYUlUckhvN3YxZjhERmgxcWdmQTJoYWR5LUhYQ2JoTzZBRWRCNFV5azRhQUl4S21QSVp3QzE1U1dxN1JYTGRKaTRZbV9sX2NKcnNDQUhoVmV2clpBWmVpRndzZ1RTbWt4Y3h0TlFPLWljUQ?oc=5",
-      "summary": "黎曼猜想证明后，数学的未来走向何方？ - 端傳媒Initium Media",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Kb3pSb1BXWVBkbGxjMEtMa1dZYWJoVEZqOWRrNFp0ZlExVndmZEp2d08yS3ppLTdSUHpuUVFsN09zVkVZWWhYeVE2OURrTkhrT0tvbnJYOWFEZG4xR1l4cjBDRQ?oc=5",
+      "summary": "千名中国青年借AI“开团”研究哥德巴赫猜想：一场数学“远征”与一段青春“猜想”丨C视频 - 四川新闻",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -37,50 +68,263 @@
       "_auto": true
     },
     {
-      "id": "abye3v4l",
-      "title": "比亚迪在英国起诉捷豹路虎，请求宣告卫士相关外观设计权无效",
-      "tag": "新能源车",
-      "region": "欧洲",
-      "concept": "green",
-      "time": "2026-12-16 13:45",
-      "datetime": "2026-12-16 13:45",
-      "source": "IT之家",
-      "url": "/1/042/682.htm",
-      "summary": "比亚迪已就方程豹钛 7（英国市场名称为 Ti 7）的外观设计纠纷向英国高等法院提起诉讼，依法应对海外设计权争议。案件已提交至该院专利法院，比亚迪请求宣告捷豹路虎卫士（Defender）SUV 的相关外观设计权无效。",
+      "id": "ab1v86kyu",
+      "title": "特朗普提出的“超级智能”表述写入G20宣言，宣言未提及乌克兰战争、气候变化",
+      "tag": "科技/科学突破",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-16 18:33",
+      "datetime": "2026-12-16 18:33",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeirqk6898625.shtml",
+      "summary": "核心要点G20 峰会会后宣言历史上首次省略气候变化相关表述；自 2022 年俄罗斯全面入侵乌克兰以来，这也是峰会公报首次不直接提及乌克兰战争。",
       "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
+        "AI应用",
+        "算力"
       ],
       "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
+        "人工智能",
+        "AI算力",
+        "国产替代"
       ],
-      "bearConcepts": [
-        "传统车企"
-      ],
+      "bearConcepts": [],
       "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
+        "AI应用",
+        "算力基础设施",
+        "计算机"
       ],
-      "bearIndustries": [
-        "传统汽车制造"
-      ],
+      "bearIndustries": [],
       "heat": 24,
-      "momentum": 36,
-      "shockHint": 18,
+      "momentum": 18,
+      "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "abybv95d",
-      "title": "数据安全再敲警钟！国安部披露超 4000 万部日本手机定位信息泄露，位置授权不能大意",
+      "id": "ab15nnpnb",
+      "title": "美联储理事鲍曼警告：若AI不及预期，市场或将出现大幅回调",
+      "tag": "科技/科学突破",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-16 22:40",
+      "datetime": "2026-12-16 22:40",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaeq1009784.shtml",
+      "summary": "美联储理事米歇尔・鲍曼周三发出警示：如果人工智能带来的回报不及预期，股市将遭受进一步冲击。 鲍曼在纽约一场活动的发言稿中表示：“倘若投资者认为超级智能（SI）相关投...",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab1x1m4ad",
+      "title": "以太坊价格暴跌，Tether发行的USDT升至加密货币市值第二位",
+      "tag": "数字货币",
+      "region": "全球",
+      "concept": "crypto",
+      "time": "2026-12-16 21:03",
+      "datetime": "2026-12-16 21:03",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeivwf1808612.shtml",
+      "summary": "多年来，以太坊的坚定支持者一直押注，为以太坊区块链提供支持的加密货币ETH将取代比特币，成为全球市值最大的数字资产。",
+      "relatedStocks": [
+        "Coinbase",
+        "MicroStrategy"
+      ],
+      "bullConcepts": [
+        "数字货币",
+        "区块链",
+        "稳定币"
+      ],
+      "bearConcepts": [
+        "高杠杆投机"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "金融科技",
+        "区块链"
+      ],
+      "bearIndustries": [
+        "传统支付"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 25,
+      "_auto": true
+    },
+    {
+      "id": "ab1ql8obp",
+      "title": "以军误击叙利亚南部联合国设施 造成维和人员伤亡",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-17 00:10",
+      "datetime": "2026-12-17 00:10",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2564286",
+      "summary": "【以军误击叙利亚南部联合国设施 造成维和人员伤亡】财联社12月17日电，记者当地时间16日自以色列方面获悉，初步调查显示，以军炮兵当天误击了位于叙利亚一侧附近的一处联合国哨所。消息称，袭击造成多名联合国维和人员受伤，另有至少两人死亡。部分受伤人员已被送往以色列医院接受救治。有消息人士称，死亡的2人是尼泊尔籍联合国维和部队士兵。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ab1hlwleq",
+      "title": "因安全隐患，四州起诉Anthropic、OpenAI、Meta、SpaceX、Alphabet",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-16 23:27",
+      "datetime": "2026-12-16 23:27",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaeq1034329.shtml",
+      "summary": "核心要点四名州总检察长对头部 AI 企业提起诉讼，指控它们竞相研发更强模型，却没有妥善处理现存安全风险。被告名单包含美国企业 Anthropic、OpenAI、Meta、谷歌、SpaceX...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 87,
+      "momentum": 56,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ablg7a6o",
+      "title": "美国四州检察长起诉OpenAI等AI巨头，要求暂停高风险模型开发 - ThePaper.cn",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-16 22:33",
+      "datetime": "2026-12-16 22:33",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0Mmt1NThNMDJlM0FDS0lUUXFmbW1kLU5za3ViZW5qejJrdzU1Q3NFSm4xM3JZTVdoV3BUWng2WVNEX1d3TXNwM1NyWkpnN2hVUnhkLWVOYi1ZTDY1SWhDbw?oc=5",
+      "summary": "美国四州检察长起诉OpenAI等AI巨头，要求暂停高风险模型开发 - ThePaper.cn",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "人工智能",
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "计算机",
+        "传统IT服务"
+      ],
+      "heat": 87,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "abfjwp9r",
+      "title": "PMI数据显示，英国私营部门12月经济增长近乎停滞",
+      "tag": "金融/宏观",
+      "region": "中国",
+      "concept": "bank",
+      "time": "2026-12-16 18:20",
+      "datetime": "2026-12-16 18:20",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeirqk6888849.shtml",
+      "summary": "一项备受关注的调查周三公布数据：英国私营部门经济在 12 月意外大幅放缓、增长近乎停滞；而就在次日，市场普遍预期英国央行将连续第二个月加息。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ab864bzp",
+      "title": "韩国多个出入境服务网站遭黑客攻击，约 1.2 万名外国人的个人信息外泄",
       "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-16 13:08",
-      "datetime": "2026-12-16 13:08",
+      "time": "2026-12-16 21:46",
+      "datetime": "2026-12-16 21:46",
       "source": "IT之家",
-      "url": "/1/042/674.htm",
-      "summary": "《日经亚洲》一项调查披露：海量日本手机定位数据在海外数据市场上流通贩卖，涉及首相官邸、国会议事堂、内阁官房、防卫省及陆海空自卫队等 300 余处设施。据国家安全部公众号分享，相关数据时间跨度约一个月，涵盖超过 4000 万条手机标识符记录。",
+      "url": "/1/043/150.htm",
+      "summary": "韩国法务部 12 月 16 日通报，K-ETA 网站遭黑客攻击，约 1.2 万外国旅客姓名、护照号等敏感信息泄露，Visa Portal、Hi Korea 网站也遭同类型攻击，目前已成立响应小组并报警调查。#网络安全#",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -99,52 +343,58 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "abirzuo4",
-      "title": "泽连斯基称如能停战愿立即下台",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-16 13:51",
-      "datetime": "2026-12-16 13:51",
-      "source": "今日头条热榜",
-      "url": "https://www.toutiao.com/trending/7719660623437300274/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719660623437300274%22%2C%22hot_board_impr_id%22%3A%2220261216135137285345CFF77854C36997%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E7%A7%B0%E5%A6%82%E8%83%BD%E5%81%9C%E6%88%98%E6%84%BF%E7%AB%8B%E5%8D%B3%E4%B8%8B%E5%8F%B0%22%7D&rank=&style_id=40132&topic_id=7719660623437300274",
-      "summary": "泽连斯基称如能停战愿立即下台",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 46,
-      "momentum": 36,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ab1g5mz08",
-      "title": "特朗普力挺黄仁勋：其芯片研发领先对手 10 年，让他带领英伟达再造 5 万亿美元",
+      "id": "ab1vwmtyf",
+      "title": "美国四个州起诉人工智能公司，要求暂停开发新模型",
       "tag": "科技/AI",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-16 13:12",
-      "datetime": "2026-12-16 13:12",
-      "source": "IT之家",
-      "url": "/1/042/675.htm",
-      "summary": "彭博社今天（12 月 16 日）发布博文，报道称在美国佛罗里达州二十国集团峰会闭幕新闻发布会上，美国总统特朗普谈及英伟达首席执行官黄仁勋，称其在芯片研发方面比任何竞争对手“领先 10 年”。",
+      "time": "2026-12-16 20:14",
+      "datetime": "2026-12-16 20:14",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeivwf1774030.shtml",
+      "summary": "美国四个州的总检察长已对前沿人工智能企业提起联邦诉讼，指控这些企业明知其产品存在安全隐患，仍继续开发，并要求暂停新模型的训练与开发。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "abfrx9du",
+      "title": "2亿美元英伟达芯片被盗：加州警方已追回 调查仍在进行中",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-16 19:33",
+      "datetime": "2026-12-16 19:33",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeirqq1277554.shtml",
+      "summary": "美国南加州警方周二通报，他们从两辆半挂卡车中追回被盗的英伟达芯片，涉案货值超2亿美元；警方称这起劫案是一个组织严密的犯罪团伙所为。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -167,59 +417,22 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 46,
-      "momentum": 26,
-      "shockHint": 0,
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "ab1l2g6i6",
-      "title": "10 天内第三场：英伟达黄仁勋承认更多婚外情对象，涉及多名外国女性",
+      "id": "ab1exehwy",
+      "title": "高盛、阿波罗等磋商为 Anthropic 安排 170 亿美元芯片债务融资",
       "tag": "科技/AI",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-16 13:35",
-      "datetime": "2026-12-16 13:35",
-      "source": "IT之家",
-      "url": "/1/042/681.htm",
-      "summary": "科技媒体 The Information 今天（12 月 16 日）发布博文，报道称上周在美国国会众议院情报委员会的闭门听证会上，英伟达首席执行官黄仁勋承认与多名外籍女性有染。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1ehbe9h",
-      "title": "黄仁勋最看重指标被超越！OpenAI自研芯片跑分惊人：能效达NVIDIA 17倍 - 驱动之家",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-16 11:13",
-      "datetime": "2026-12-16 11:13",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTaDBpY04yVjBWTno1T1JpYVZUT19BYk5McldqbGVvWGp6OXVHbDFBd1d3eDNaZkhZbm5DOVJBOU5uQUx3SjhCc2tQVkNfRWRLSnJjRHJ5enM?oc=5",
-      "summary": "黄仁勋最看重指标被超越！OpenAI自研芯片跑分惊人：能效达NVIDIA 17倍 - 驱动之家",
+      "time": "2026-12-17 00:21",
+      "datetime": "2026-12-17 00:21",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekaek1212137.d.html",
+      "summary": "【高盛、阿波罗等磋商为 Anthropic 安排 170 亿美元芯片债务融资】市场消息称，Anthropic 正与放贷机构洽谈融资约 170 亿美元，用于向英伟达采购芯片，这笔交易是黄仁勋今年早些时候宣布的 5000 亿美元合作框架下首单相关融资。知情人士称，高盛、阿波罗全球管理、黑石正在洽谈安排该笔芯片融资，目前融资尚处于早期阶段，谈判仍在进行，规模与结构等细节仍可能变动。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -244,8 +457,185 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 69,
+      "heat": 87,
+      "momentum": 66,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abbifgpr",
+      "title": "怡安集团：黑客攻击频发，网络保险保费或将上涨",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-16 17:26",
+      "datetime": "2026-12-16 17:26",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeimhs1304475.shtml",
+      "summary": "企业 IT 高管面对接连不断的网络攻击通报与风险警告，已经倍感疲惫。部分企业开始要求软件供应商在安全漏洞披露后数小时内完成修复。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
       "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1r5lr5n",
+      "title": "穆迪下调评级且周二股价暴跌后，布雷特・伊坎退出伊坎企业",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-17 00:51",
+      "datetime": "2026-12-17 00:51",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhnn0936227.shtml",
+      "summary": "卡尔・伊坎之子布雷特・伊坎于周二辞去 伊坎企业（IEP）、其子公司伊坎资本有限合伙（Icahn Capital LP），以及投资基金伊坎伙伴有限合伙（Icahn Partners...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 33,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abm5c4tr",
+      "title": "市场消息：美国司法部遭人工智能驱动的网络攻击浪潮。",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-17 00:58",
+      "datetime": "2026-12-17 00:58",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhnh1095457.d.html",
+      "summary": "市场消息：美国司法部遭人工智能驱动的网络攻击浪潮。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 46,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab17hym6p",
+      "title": "谷歌发布最强网络安全AI模型，竞品实验室权衡黑客风险",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-17 00:53",
+      "datetime": "2026-12-17 00:53",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhnn0937179.shtml",
+      "summary": "核心要点谷歌全新 Gemini Titanium 模型用于发现软件漏洞、测试漏洞是否可被利用，并编写修复补丁。谷歌史上最大收购标的 Wiz 使用 Titanium...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 41,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1mkghgz",
+      "title": "伊朗总统：伊朗正与美国和欧盟处于经济战争之中。",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-17 00:18",
+      "datetime": "2026-12-17 00:18",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekaeq1056260.d.html",
+      "summary": "伊朗总统：伊朗正与美国和欧盟处于经济战争之中。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 33,
+      "momentum": 36,
       "shockHint": 0,
       "_auto": true
     },
@@ -451,6 +841,41 @@
       ],
       "heat": 55,
       "momentum": 30
+    },
+    {
+      "id": "b7",
+      "title": "黄仁勋承认婚外情，英伟达董事会启动独立调查",
+      "tag": "公司治理/科技巨头",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-11-08",
+      "datetime": "2026-11-08 21:00",
+      "source": "央视/彭博/环球网/新浪财经",
+      "summary": "英伟达CEO黄仁勋11月8日发布致全员公开信，承认对妻子不忠，并向家人、员工、董事会及股东致歉。英伟达董事会随即宣布启动由独立董事委员会监督、外部律师协助的独立调查，核查其是否成为外国情报行动目标；美国众议院三委员会要求黄仁勋11月18日出席闭门简报。英伟达盘后跌超3%，公司确认黄仁勋继续担任CEO。",
+      "relatedStocks": [
+        "英伟达",
+        "AI芯片",
+        "美股AI"
+      ],
+      "bullConcepts": [
+        "竞品AI芯片",
+        "AMD",
+        "华为昇腾"
+      ],
+      "bearConcepts": [
+        "英伟达",
+        "AI算力"
+      ],
+      "bullIndustries": [
+        "半导体(竞品)",
+        "芯片设计"
+      ],
+      "bearIndustries": [
+        "AI芯片",
+        "英伟达产业链"
+      ],
+      "heat": 95,
+      "momentum": 92
     },
     {
       "id": "b8",
