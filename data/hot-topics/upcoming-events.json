@@ -1,130 +1,27 @@
 {
-  "generatedAt": "2026-12-15 19:21",
+  "generatedAt": "2026-12-16 13:51",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
-  "sourceCount": 5,
-  "calendarCount": 56,
-  "seedCount": 9,
-  "autoCount": 19,
+  "sourceCount": 4,
+  "calendarCount": 42,
+  "seedCount": 7,
+  "autoCount": 16,
   "events": [
     {
-      "id": "uc41",
-      "title": "G20 领导人峰会 2026",
-      "tag": "峰会/政治",
-      "date": "2026-12-14",
-      "endDate": "2026-12-15",
-      "region": "美国",
-      "scope": "us",
-      "location": "迈阿密·特朗普国家多拉尔",
-      "concept": "usMacro",
-      "source": "美国国务院/G20 官网",
-      "importance": 98,
-      "summary": "美国总统特朗普主持，21个成员经济体领导人出席，三大议程为消除监管负担、可负担能源供应链、新技术与创新；聚焦供应链、能源与金融治理。",
-      "relatedStocks": [
-        "全球宏观",
-        "能源",
-        "美股"
-      ]
-    },
-    {
-      "id": "au1tajkhk",
-      "title": "美联储官员警告网络安全风险或冲击美国经济",
-      "tag": "金融/宏观/日程",
-      "date": "2026-12-15",
-      "region": "美国",
-      "scope": "us",
-      "concept": "usFinance",
-      "source": "财联社",
-      "summary": "里士满联储主席托马斯·巴金表示，他不确定美国是否已建立足够的韧性，以应对技术系统中断带来的冲击。他称，正推动美联储及其监管的银行加强网络安全防范和故障恢复能力。巴金将于2027年成为美联储货币政策委员会投票委员。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "importance": 87,
-      "_auto": true
-    },
-    {
-      "id": "au1mrd4ql",
-      "title": "香港金管局与国际商会在香港设全球贸易融资中心",
-      "tag": "贸易/供应链/日程",
-      "date": "2026-12-15",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "crossEcom",
-      "source": "财联社",
-      "summary": "【香港金管局与国际商会在香港设全球贸易融资中心】财联社12月15日电，香港金管局与国际商会今日宣布签署双边协议，将在香港成立\"国际商会全球贸易融资中心\"，以强化全球贸易融资规则制定能力、推动贸易融资数字化。双方还将于2027年在港举办全球数字贸易与融资旗舰峰会，并在可持续贸易融资、代币化及数字货币等领域深化合作。",
-      "relatedStocks": [
-        "跨境电商",
-        "航运"
-      ],
-      "importance": 87,
-      "_auto": true
-    },
-    {
-      "id": "au6ayyam",
-      "title": "第十届数据资产管理大会暨首届本体与知识管理大会",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-15",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "broker",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-15 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "uc42",
-      "title": "美国11月PPI数据发布",
-      "tag": "数据/通胀",
-      "date": "2026-12-15",
-      "region": "美国",
-      "scope": "us",
-      "location": "华盛顿",
-      "concept": "usMacro",
-      "source": "美国劳工统计局(BLS)",
-      "importance": 70,
-      "summary": "生产者物价指数，补充验证年末通胀黏性。",
-      "relatedStocks": [
-        "美股",
-        "美债"
-      ]
-    },
-    {
-      "id": "au1l1mree",
-      "title": "光合组织人工智能创新大会举行",
+      "id": "au1o56w2s",
+      "title": "特朗普力挺黄仁勋：其芯片研发领先对手 10 年",
       "tag": "科技/AI/日程",
-      "date": "2026-12-15",
-      "region": "全球",
-      "scope": "world",
-      "concept": "ai",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-15 举行或公布，来源：每日经济新闻·财经日历。",
+      "date": "2026-12-16",
+      "region": "美国",
+      "scope": "us",
+      "concept": "aiCapex",
+      "source": "IT之家",
+      "summary": "彭博社今天（12 月 16 日）发布博文，报道称在美国佛罗里达州二十国集团峰会闭幕新闻发布会上，美国总统特朗普谈及英伟达首席执行官黄仁勋，称其在芯片研发方面比任何竞争对手“领先 10 年”。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
-      "importance": 69,
-      "_auto": true
-    },
-    {
-      "id": "au19s8gyn",
-      "title": "2026亚马逊全球开店跨境峰会",
-      "tag": "地缘/政治/日程",
-      "date": "2026-12-15",
-      "region": "全球",
-      "scope": "world",
-      "concept": "macro",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-15 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "importance": 69,
+      "importance": 77,
       "_auto": true
     },
     {
@@ -177,6 +74,24 @@
         "紫金矿业"
       ],
       "importance": 72,
+      "_auto": true
+    },
+    {
+      "id": "aurqbo6d",
+      "title": "10 天内第三场：英伟达黄仁勋承认更多婚外情对象",
+      "tag": "科技/AI/日程",
+      "date": "2026-12-16",
+      "region": "美国",
+      "scope": "us",
+      "concept": "aiCapex",
+      "source": "IT之家",
+      "summary": "科技媒体 The Information 今天（12 月 16 日）发布博文，报道称上周在美国国会众议院情报委员会的闭门听证会上，英伟达首席执行官黄仁勋承认与多名外籍女性有染。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "importance": 62,
       "_auto": true
     },
     {

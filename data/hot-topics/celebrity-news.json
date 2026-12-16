@@ -1,128 +1,20 @@
 {
-  "generatedAt": "2026-12-15 19:21",
+  "generatedAt": "2026-12-16 13:51",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 5,
-  "autoCount": 18,
+  "sourceCount": 4,
+  "autoCount": 12,
   "events": [
     {
-      "id": "apskmmrp",
-      "title": "OpenAI发布Skydive让具身算法负责人崩溃：AGI要来 我的工作很快就要没意义了 - 驱动之家",
-      "tag": "人物/OpenAI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-15 15:06",
-      "datetime": "2026-12-15 15:06",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1eGVPLU55dHBkYjI2ZHVVdVNEeWRPc0ZWanN0ZTFpQmNvWnV5ZENKWXhQMGw3ZGFjZV9mVDBFNVZIVjdGM21lajl5OWM5U216UEdVR2tYUTg?oc=5",
-      "summary": "OpenAI发布Skydive让具身算法负责人崩溃：AGI要来 我的工作很快就要没意义了 - 驱动之家",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "apgp3lff",
-      "title": "OpenAI 未发布的模型声称证明比尔猜想：究竟核实了什么 - OrcaRouter",
-      "tag": "人物/OpenAI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-15 16:34",
-      "datetime": "2026-12-15 16:34",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcUloUjlaaVpVbXFMa2ZLX3I5elpyektkb3JfeU1jdlYtRV95eVFXOWNYNkxzWG12dUNhYmVxZGZESWZKRkRiSjdCbzJLNmQwNmpJS2JyNDhNT2dOZTJBcXFpMld6RWhJWnRnVUFJbXdPWlNvMy0wVEs4V0RWZ2lVeUdtNEVJMDZQdUE?oc=5",
-      "summary": "OpenAI 未发布的模型声称证明比尔猜想：究竟核实了什么 - OrcaRouter",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 87,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ap13fgolv",
-      "title": "法国监管部门称，对英伟达的调查取得良好进展。",
-      "tag": "人物/英伟达",
-      "region": "欧洲",
-      "concept": "ai",
-      "time": "2026-12-15 18:29",
-      "datetime": "2026-12-15 18:29",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2562838",
-      "summary": "法国监管部门称，对英伟达的调查取得良好进展。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ap1ghxd3h",
-      "title": "特斯拉 TAD 辅助驾驶系统通过欧盟投票支持，正式推广时间待定",
-      "tag": "人物/特斯拉",
+      "id": "apye3v4l",
+      "title": "比亚迪在英国起诉捷豹路虎，请求宣告卫士相关外观设计权无效",
+      "tag": "人物/比亚迪",
       "region": "欧洲",
       "concept": "green",
-      "time": "2026-12-15 18:51",
-      "datetime": "2026-12-15 18:51",
+      "time": "2026-12-16 13:45",
+      "datetime": "2026-12-16 13:45",
       "source": "IT之家",
-      "url": "/1/042/391.htm",
-      "summary": "欧盟成员国投票通过特斯拉 TAD 辅助驾驶系统的欧洲范围内审批，待欧盟委员会正式公布结果后启动推广。此前荷兰已率先给予初步批准，多个欧洲国家后续跟进认可。#特斯拉#",
+      "url": "/1/042/682.htm",
+      "summary": "比亚迪已就方程豹钛 7（英国市场名称为 Ti 7）的外观设计纠纷向英国高等法院提起诉讼，依法应对海外设计权争议。案件已提交至该院专利法院，比亚迪请求宣告捷豹路虎卫士（Defender）SUV 的相关外观设计权无效。",
       "relatedStocks": [
         "特斯拉",
         "比亚迪"
@@ -142,83 +34,252 @@
         "传统汽车制造"
       ],
       "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
+      "momentum": 36,
+      "shockHint": 18,
       "_auto": true
     },
     {
-      "id": "ap1tnfblg",
-      "title": "腾讯提醒：国行 Nintendo Switch 及相关配件维修服务将于今年 12 月 31 日停止",
-      "tag": "人物/腾讯",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-15 18:26",
-      "datetime": "2026-12-15 18:26",
-      "source": "IT之家",
-      "url": "/1/042/386.htm",
-      "summary": "腾讯 NintendoSwitch 公众号今日发布《国行 Nintendo Switch 及相关配件维修服务即将停止的提醒》：国行 Nintendo Switch 将于 2026 年 12 月 31 日停止 Nintendo Switch 主机、Nintendo Switch 主机（OLED 版）及相关配件的维修服务。若您有维修需求，请务必于此日期前与客服中心联络，申请相关处…",
+      "id": "ap1srq76b",
+      "title": "OpenAI提议美国设联邦监管机构 最强AI系统须过“安全检查点”才能升级 - 财联社",
+      "tag": "人物/OpenAI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-15 23:03",
+      "datetime": "2026-12-15 23:03",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxQjFBRWNTVVFrc3RwM2JXY3B4SWsyNlNqRE1HSFdYNExwaWhjdDczYndIQmNsSkZCdHNXUDMteTBOMGc2VUl4RQ?oc=5",
+      "summary": "OpenAI提议美国设联邦监管机构 最强AI系统须过“安全检查点”才能升级 - 财联社",
       "relatedStocks": [
-        "宽基指数"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "防御板块"
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "周期股"
+        "传统软件"
       ],
       "bullIndustries": [
-        "公用事业"
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "顺周期"
+        "传统IT服务"
       ],
-      "heat": 24,
+      "heat": 78,
+      "momentum": 18,
+      "shockHint": 18,
+      "_auto": true
+    },
+    {
+      "id": "apiiwxv8",
+      "title": "AI“再现”李连杰武打场面：字节跳动发布 Seedance 2.6，号称能力覆盖最全面、表现最均衡新一代 SOTA 视频生成模型",
+      "tag": "人物/字节跳动",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-16 13:15",
+      "datetime": "2026-12-16 13:15",
+      "source": "IT之家",
+      "url": "/1/042/676.htm",
+      "summary": "根据介绍，新版本在多模态任务、基础稳定性、专业视频质量、创意发挥四大方向都迎来了升级：强化参考、编辑、延长任务能力，改善运动稳定性、指令遵循、内容一致性，提升剪辑、调度、特效成片效果。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apwy74ih",
+      "title": "OpenAI发布“嘴控”功能Skydive，动嘴就能让AI操控电脑，干活速度比人快近50倍 - 新浪网",
+      "tag": "人物/OpenAI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-16 13:02",
+      "datetime": "2026-12-16 13:02",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VRUtwWUVVblNxT0lON2lTX1FPLURVNkpxRUVSdjJXWXVxNzVIcFpPZlRjeHBHZXhHZU5MZ0xHUGk2dGtGMzRXTlNJVXNkcUtOc1NBNGNTZzBwcTRtOXFMajBXNllXeUxnbkFSdWU5cU5FVGZyUFJMa1hOTi1VNUU?oc=5",
+      "summary": "OpenAI发布“嘴控”功能Skydive，动嘴就能让AI操控电脑，干活速度比人快近50倍 - 新浪网",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 69,
       "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ap1d4gpq1",
-      "title": "消息称华为 Pura 90 系列手机销量突破 200 万台",
+      "id": "apnacln4",
+      "title": "华为 Mate 60 / 70、Pura 80 / 70 等机型开推鸿蒙 HarmonyOS 7.0.0.130 版本：AI 快捷栏上线、智感畅行下放",
       "tag": "人物/华为",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-16 12:53",
+      "datetime": "2026-12-16 12:53",
+      "source": "IT之家",
+      "url": "/1/042/673.htm",
+      "summary": "华为今日面向 Mate 60 / 70、Pura 80 / 70、nova 14 等机型推送了鸿蒙 HarmonyOS 7.0.0.130 版本。包体大小约 2.72 GB，带来了 AI 快捷栏、2D 壁纸转换成 3D 壁纸、智感畅行模式等功能。#华为鸿蒙# #HarmonyOS 7#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 51,
+      "momentum": 31,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1g5mz08",
+      "title": "特朗普力挺黄仁勋：其芯片研发领先对手 10 年，让他带领英伟达再造 5 万亿美元",
+      "tag": "人物/英伟达",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-16 13:12",
+      "datetime": "2026-12-16 13:12",
+      "source": "IT之家",
+      "url": "/1/042/675.htm",
+      "summary": "彭博社今天（12 月 16 日）发布博文，报道称在美国佛罗里达州二十国集团峰会闭幕新闻发布会上，美国总统特朗普谈及英伟达首席执行官黄仁勋，称其在芯片研发方面比任何竞争对手“领先 10 年”。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 46,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1l2g6i6",
+      "title": "10 天内第三场：英伟达黄仁勋承认更多婚外情对象，涉及多名外国女性",
+      "tag": "人物/英伟达",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-16 13:35",
+      "datetime": "2026-12-16 13:35",
+      "source": "IT之家",
+      "url": "/1/042/681.htm",
+      "summary": "科技媒体 The Information 今天（12 月 16 日）发布博文，报道称上周在美国国会众议院情报委员会的闭门听证会上，英伟达首席执行官黄仁勋承认与多名外籍女性有染。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap128uapk",
+      "title": "小米 18 标准版手机首销数据曝光，首销当日 + 后三天约前代同期 90%",
+      "tag": "人物/小米",
       "region": "中国",
       "concept": "broker",
-      "time": "2026-12-15 19:04",
-      "datetime": "2026-12-15 19:04",
+      "time": "2026-12-16 13:35",
+      "datetime": "2026-12-16 13:35",
       "source": "IT之家",
-      "url": "/1/042/402.htm",
-      "summary": "长期关注国内手机市场份额的博主 @RD观测 今日爆料，截至 2026 年第 49 周（11 月 30 日-12 月 6 日），华为 Pura 90 系列手机销量约 200.1 万台。从过往数据来看，华为 Pura 90 系列用时约 20 周，达成了第二个百万台销量。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 41,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1xttc56",
-      "title": "美国银行将迪士尼纳入其“US 1”重点股票名单，同时将Spotify移出该名单。",
-      "tag": "人物/迪士尼",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-15 18:59",
-      "datetime": "2026-12-15 18:59",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2562877",
-      "summary": "美国银行将迪士尼纳入其“US 1”重点股票名单，同时将Spotify移出该名单。",
+      "url": "/1/042/680.htm",
+      "summary": "长期关注国内手机市场份额的博主 @RD观测 今日爆料了小米 18 的首销情况：以首销当日（约 20:00 开售）+ 后三天为标准，小米 18 的 SO 同期约为小米 17 的 90%。#小米18#",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -240,16 +301,57 @@
       "_auto": true
     },
     {
-      "id": "apkahqtd",
-      "title": "京东 108 元：索爱 T8 剃须刀礼盒 58 元再发车（3 期免息）",
-      "tag": "人物/京东",
+      "id": "apc37pbh",
+      "title": "交出亮眼财报后，甲骨文股价大涨近 10%",
+      "tag": "人物/甲骨文",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-16 13:27",
+      "datetime": "2026-12-16 13:27",
+      "source": "IT之家",
+      "url": "/1/042/679.htm",
+      "summary": "甲骨文位于得州阿比林的数据中心提前建成，推动季度资本支出和云业务收入双增长。公司还披露了与 Alphabet 和 Meta 的业务往来，缓解了投资者对过度依赖 OpenAI 的担忧。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "算力",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "通信",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap190vj0o",
+      "title": "字节跳动发布豆包世界模型 Seed-World 1.0 Preview，支持单图构建可交互场景",
+      "tag": "人物/字节跳动",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-15 18:58",
-      "datetime": "2026-12-15 18:58",
+      "time": "2026-12-16 12:40",
+      "datetime": "2026-12-16 12:40",
       "source": "IT之家",
-      "url": "https://lapin.ithome.com/html/digi/1042394.htm",
-      "summary": "京东 108 元：索爱 T8 剃须刀礼盒 58 元再发车（3 期免息）",
+      "url": "/1/042/670.htm",
+      "summary": "在火山引擎原动力大会上，字节跳动正式发布豆包世界模型 Seed-World 1.0 Preview。该模型支持单张图片构建交互场景，用户可通过键鼠、对话指令或拖拽改变场景，并长时间保持空间结构一致。#豆包世界模型# #字节跳动#",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -265,124 +367,22 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 29,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap3zawgb",
-      "title": "微软被纳入摩根大通分析师关注名单，目标价625美元。",
-      "tag": "人物/微软",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-15 18:54",
-      "datetime": "2026-12-15 18:54",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2562871",
-      "summary": "微软被纳入摩根大通分析师关注名单，目标价625美元。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 29,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1910vea",
-      "title": "特斯拉盘前上涨3%，消息面上，欧盟已投票批准辅助驾驶系统。",
-      "tag": "人物/特斯拉",
-      "region": "欧洲",
-      "concept": "green",
-      "time": "2026-12-15 18:50",
-      "datetime": "2026-12-15 18:50",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2562867",
-      "summary": "特斯拉盘前上涨3%，消息面上，欧盟已投票批准辅助驾驶系统。",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
-      ],
-      "bearConcepts": [
-        "传统车企"
-      ],
-      "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
-      ],
-      "bearIndustries": [
-        "传统汽车制造"
-      ],
-      "heat": 24,
+      "heat": 55,
       "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "apl21tug",
-      "title": "比亚迪终止与巴西工厂建筑公司的合同。",
-      "tag": "人物/比亚迪",
-      "region": "全球",
-      "concept": "green",
-      "time": "2026-12-15 18:37",
-      "datetime": "2026-12-15 18:37",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2562851",
-      "summary": "比亚迪终止与巴西工厂建筑公司的合同。",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
-      ],
-      "bearConcepts": [
-        "传统车企"
-      ],
-      "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
-      ],
-      "bearIndustries": [
-        "传统汽车制造"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap80qft1",
-      "title": "MIT数学家完成独立核查：Anthropic与AI合作的41项数学命题全部通过形式化检查 - 凤凰网",
+      "id": "apl8mh36",
+      "title": "Anthropic：人类无法再跟上AI发展的时代已经来临 - BBC",
       "tag": "人物/Anthropic",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-15 13:32",
-      "datetime": "2026-12-15 13:32",
+      "time": "2026-12-16 12:51",
+      "datetime": "2026-12-16 12:51",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5QQjFJemF6TGhNV3dCOWNkNEw3aVJ4UXFKdWQ5WjREdDVoenlXU2VDalZRUTBhWWM3S0h4RVpWSmpTb01fYzk0OA?oc=5",
-      "summary": "MIT数学家完成独立核查：Anthropic与AI合作的41项数学命题全部通过形式化检查 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8ydzhmR1JPWW5QRWhKTmhIV1diNnhid0MtT1oxYXFEZDNaa0FjazV6N1AwQllNbmx0MEhqYUw4bThHT0tnMFdybWpJSWU3eURWXzNFRGhWQm5CbkZWemt2NTFWU3lYdFXSAWxBVV95cUxNMEpYcmxGQm9BRGhOZEx0TFc1MHNqQkhnWTRwWmI1NThkNXA0QmJwZXlkYnkzMEdxVkh1dG9kUEM3M2FRTlhZNUY1eU1sd3Jid0xGVVk4bl93WF82UDdVRGM4M3JLc0VSbkhOV1g?oc=5",
+      "summary": "Anthropic：人类无法再跟上AI发展的时代已经来临 - BBC",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -406,22 +406,22 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 29,
-      "momentum": 18,
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ap1c641a7",
-      "title": "消息称甲骨文裁掉 VirtualBox 虚拟机开发团队：项目代码活跃度自 9 月骤降、多名核心人员已离职",
-      "tag": "人物/甲骨文",
+      "id": "ap6z9vtv",
+      "title": "小米卢伟冰：REDMI Note 系列 12 年累计销量 517,518,528 台",
+      "tag": "人物/小米",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-15 17:54",
-      "datetime": "2026-12-15 17:54",
+      "time": "2026-12-16 11:49",
+      "datetime": "2026-12-16 11:49",
       "source": "IT之家",
-      "url": "/1/042/339.htm",
-      "summary": "据 Phoronix 报道，甲骨文 VirtualBox 项目代码提交活跃度骤降，24 年项目负责人已离职，有传闻称整个开发团队被裁，项目或走向停更，目前官方尚未回应。#科技快讯#",
+      "url": "/1/042/653.htm",
+      "summary": "今天（16 日）上午，小米集团合伙人兼总裁、手机部总裁、小米品牌总经理卢伟冰在微博发文披露，REDMI Note 系列，十二年累计销量 517,518,528 台。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -438,179 +438,7 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1fxzsv",
-      "title": "安卓手机运行 Darwin 内核：HackiOS 团队称“苹果无意对项目采取法律行动”",
-      "tag": "人物/苹果",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-15 17:44",
-      "datetime": "2026-12-15 17:44",
-      "source": "IT之家",
-      "url": "/1/042/317.htm",
-      "summary": "HackiOS 是将苹果 XNU 内核移植到安卓设备的开源实验项目，苹果已明确不会对其采取法律行动，该项目将于 12 月 31 日公开亮相并公布后续开发计划。#开源项目#",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1k7qssu",
-      "title": "英特尔遭勒索组织点名：限期 12 月 21 日前支付赎金，目前尚无入侵证据",
-      "tag": "人物/英特尔",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-15 17:55",
-      "datetime": "2026-12-15 17:55",
-      "source": "IT之家",
-      "url": "/1/042/343.htm",
-      "summary": "名为 The Gentlemen 的勒索软件组织将英特尔列入数据泄露受害者名单。微软追踪代号 Storm-2697，采用 RaaS 模式。不过目前尚无公开证据证实入侵，英特尔也未确认遭攻击。#网络安全#",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap5wbjf7",
-      "title": "京东：人工智能原生应用或将取代采购平台“货架” - 人民网财经",
-      "tag": "人物/京东",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-15 13:55",
-      "datetime": "2026-12-15 13:55",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XZzdUbHhRZk5DU2M0QnprRF9mU2xCUEk5YWZNcXdFRDJEMFo2TXBqQ2lWeENCY3pEWi1UZTM1TjVBWkswN2JfNk9kalZpM21vT2tYcUNVX3R6YmdsT2R1cEJqYkFhT01kelpWUmFn?oc=5",
-      "summary": "京东：人工智能原生应用或将取代采购平台“货架” - 人民网财经",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 29,
       "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "apt8f6do",
-      "title": "数学科学学院科研团队联合英伟达提出神经可变形优化器NeDO - 大连理工大学新闻网",
-      "tag": "人物/英伟达",
-      "region": "中国",
-      "concept": "llm",
-      "time": "2026-12-15 13:50",
-      "datetime": "2026-12-15 13:50",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8ybnFtSDBFblM5SnkzMndhRG5vck9qbUpMMnRiWGNhT2doUk1IWXd3ek9mc0hNWlpjWlNGTUpEay1RaDM3NGNZWnI4MGcxNFNmU3RHY0Z6R2I?oc=5",
-      "summary": "数学科学学院科研团队联合英伟达提出神经可变形优化器NeDO - 大连理工大学新闻网",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1mmimco",
-      "title": "RBC下调辉瑞目标价至25美元",
-      "tag": "人物/辉瑞",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-15 18:14",
-      "datetime": "2026-12-15 18:14",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2562816",
-      "summary": "财联社12月15日电，加拿大皇家银行（RBC）资本市场将辉瑞（Pfizer）目标价从28美元下调至25美元。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 29,
-      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },

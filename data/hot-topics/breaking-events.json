@@ -1,59 +1,20 @@
 {
-  "generatedAt": "2026-12-15 19:21",
+  "generatedAt": "2026-12-16 13:51",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 5,
-  "autoCount": 5,
+  "sourceCount": 4,
+  "autoCount": 7,
   "events": [
     {
-      "id": "abskmmrp",
-      "title": "OpenAI发布Skydive让具身算法负责人崩溃：AGI要来 我的工作很快就要没意义了 - 驱动之家",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-15 15:06",
-      "datetime": "2026-12-15 15:06",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1eGVPLU55dHBkYjI2ZHVVdVNEeWRPc0ZWanN0ZTFpQmNvWnV5ZENKWXhQMGw3ZGFjZV9mVDBFNVZIVjdGM21lajl5OWM5U216UEdVR2tYUTg?oc=5",
-      "summary": "OpenAI发布Skydive让具身算法负责人崩溃：AGI要来 我的工作很快就要没意义了 - 驱动之家",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "abgp3lff",
-      "title": "OpenAI 未发布的模型声称证明比尔猜想：究竟核实了什么 - OrcaRouter",
+      "id": "abij7ta6",
+      "title": "黎曼猜想证明后，数学的未来走向何方？ - 端傳媒Initium Media",
       "tag": "科技/科学突破",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-15 16:34",
-      "datetime": "2026-12-15 16:34",
+      "time": "2026-12-16 07:10",
+      "datetime": "2026-12-16 07:10",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcUloUjlaaVpVbXFMa2ZLX3I5elpyektkb3JfeU1jdlYtRV95eVFXOWNYNkxzWG12dUNhYmVxZGZESWZKRkRiSjdCbzJLNmQwNmpJS2JyNDhNT2dOZTJBcXFpMld6RWhJWnRnVUFJbXdPWlNvMy0wVEs4V0RWZ2lVeUdtNEVJMDZQdUE?oc=5",
-      "summary": "OpenAI 未发布的模型声称证明比尔猜想：究竟核实了什么 - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON0h0ay1Na3UzcWMxNWRMWkFXX1JVMGdpQkgzbzgwSm9XbTVYendyaGxvd2NxYUlUckhvN3YxZjhERmgxcWdmQTJoYWR5LUhYQ2JoTzZBRWRCNFV5azRhQUl4S21QSVp3QzE1U1dxN1JYTGRKaTRZbV9sX2NKcnNDQUhoVmV2clpBWmVpRndzZ1RTbWt4Y3h0TlFPLWljUQ?oc=5",
+      "summary": "黎曼猜想证明后，数学的未来走向何方？ - 端傳媒Initium Media",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -70,84 +31,56 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 87,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "abby9mxa",
-      "title": "纳指ETF汇添富(159660)将于2026年12月16日开市起停牌，自2026年12月16日10:30起复牌，停牌期间赎回业务照常办理。",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-15 18:36",
-      "datetime": "2026-12-15 18:36",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2562847",
-      "summary": "纳指ETF汇添富(159660)将于2026年12月16日开市起停牌，自2026年12月16日10:30起复牌，停牌期间赎回业务照常办理。",
+      "id": "abye3v4l",
+      "title": "比亚迪在英国起诉捷豹路虎，请求宣告卫士相关外观设计权无效",
+      "tag": "新能源车",
+      "region": "欧洲",
+      "concept": "green",
+      "time": "2026-12-16 13:45",
+      "datetime": "2026-12-16 13:45",
+      "source": "IT之家",
+      "url": "/1/042/682.htm",
+      "summary": "比亚迪已就方程豹钛 7（英国市场名称为 Ti 7）的外观设计纠纷向英国高等法院提起诉讼，依法应对海外设计权争议。案件已提交至该院专利法院，比亚迪请求宣告捷豹路虎卫士（Defender）SUV 的相关外观设计权无效。",
       "relatedStocks": [
-        "宽基指数"
+        "特斯拉",
+        "比亚迪"
       ],
       "bullConcepts": [
-        "防御板块"
+        "智能驾驶",
+        "动力电池"
       ],
       "bearConcepts": [
-        "周期股"
+        "传统车企"
       ],
       "bullIndustries": [
-        "公用事业"
+        "智能驾驶",
+        "锂电池"
       ],
       "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 100,
-      "momentum": 86,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab25pn1h",
-      "title": "全国总工会下拨350万元支持甘肃、宁夏开展抢险救灾工作",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-15 19:00",
-      "datetime": "2026-12-15 19:00",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2562878",
-      "summary": "【全国总工会下拨350万元支持甘肃、宁夏开展抢险救灾工作】财联社12月15日电，12月14日，甘肃省白银市会宁县发生5.8级地震。全国总工会于今日下拨350万元工会救灾资金，支持甘肃、宁夏工会开展抢险救灾工作。资金主要用于慰问受灾职工群众和抢险救灾人员。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
+        "传统汽车制造"
       ],
       "heat": 24,
       "momentum": 36,
-      "shockHint": 0,
+      "shockHint": 18,
       "_auto": true
     },
     {
-      "id": "ab1k7qssu",
-      "title": "英特尔遭勒索组织点名：限期 12 月 21 日前支付赎金，目前尚无入侵证据",
+      "id": "abybv95d",
+      "title": "数据安全再敲警钟！国安部披露超 4000 万部日本手机定位信息泄露，位置授权不能大意",
       "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-15 17:55",
-      "datetime": "2026-12-15 17:55",
+      "time": "2026-12-16 13:08",
+      "datetime": "2026-12-16 13:08",
       "source": "IT之家",
-      "url": "/1/042/343.htm",
-      "summary": "名为 The Gentlemen 的勒索软件组织将英特尔列入数据泄露受害者名单。微软追踪代号 Storm-2697，采用 RaaS 模式。不过目前尚无公开证据证实入侵，英特尔也未确认遭攻击。#网络安全#",
+      "url": "/1/042/674.htm",
+      "summary": "《日经亚洲》一项调查披露：海量日本手机定位数据在海外数据市场上流通贩卖，涉及首相官邸、国会议事堂、内阁官房、防卫省及陆海空自卫队等 300 余处设施。据国家安全部公众号分享，相关数据时间跨度约一个月，涵盖超过 4000 万条手机标识符记录。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -167,6 +100,152 @@
       ],
       "heat": 24,
       "momentum": 26,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "abirzuo4",
+      "title": "泽连斯基称如能停战愿立即下台",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-16 13:51",
+      "datetime": "2026-12-16 13:51",
+      "source": "今日头条热榜",
+      "url": "https://www.toutiao.com/trending/7719660623437300274/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719660623437300274%22%2C%22hot_board_impr_id%22%3A%2220261216135137285345CFF77854C36997%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E7%A7%B0%E5%A6%82%E8%83%BD%E5%81%9C%E6%88%98%E6%84%BF%E7%AB%8B%E5%8D%B3%E4%B8%8B%E5%8F%B0%22%7D&rank=&style_id=40132&topic_id=7719660623437300274",
+      "summary": "泽连斯基称如能停战愿立即下台",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 46,
+      "momentum": 36,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ab1g5mz08",
+      "title": "特朗普力挺黄仁勋：其芯片研发领先对手 10 年，让他带领英伟达再造 5 万亿美元",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-16 13:12",
+      "datetime": "2026-12-16 13:12",
+      "source": "IT之家",
+      "url": "/1/042/675.htm",
+      "summary": "彭博社今天（12 月 16 日）发布博文，报道称在美国佛罗里达州二十国集团峰会闭幕新闻发布会上，美国总统特朗普谈及英伟达首席执行官黄仁勋，称其在芯片研发方面比任何竞争对手“领先 10 年”。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 46,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1l2g6i6",
+      "title": "10 天内第三场：英伟达黄仁勋承认更多婚外情对象，涉及多名外国女性",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-16 13:35",
+      "datetime": "2026-12-16 13:35",
+      "source": "IT之家",
+      "url": "/1/042/681.htm",
+      "summary": "科技媒体 The Information 今天（12 月 16 日）发布博文，报道称上周在美国国会众议院情报委员会的闭门听证会上，英伟达首席执行官黄仁勋承认与多名外籍女性有染。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1ehbe9h",
+      "title": "黄仁勋最看重指标被超越！OpenAI自研芯片跑分惊人：能效达NVIDIA 17倍 - 驱动之家",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-16 11:13",
+      "datetime": "2026-12-16 11:13",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTaDBpY04yVjBWTno1T1JpYVZUT19BYk5McldqbGVvWGp6OXVHbDFBd1d3eDNaZkhZbm5DOVJBOU5uQUx3SjhCc2tQVkNfRWRLSnJjRHJ5enM?oc=5",
+      "summary": "黄仁勋最看重指标被超越！OpenAI自研芯片跑分惊人：能效达NVIDIA 17倍 - 驱动之家",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 69,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
@@ -372,41 +451,6 @@
       ],
       "heat": 55,
       "momentum": 30
-    },
-    {
-      "id": "b7",
-      "title": "黄仁勋承认婚外情，英伟达董事会启动独立调查",
-      "tag": "公司治理/科技巨头",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-11-08",
-      "datetime": "2026-11-08 21:00",
-      "source": "央视/彭博/环球网/新浪财经",
-      "summary": "英伟达CEO黄仁勋11月8日发布致全员公开信，承认对妻子不忠，并向家人、员工、董事会及股东致歉。英伟达董事会随即宣布启动由独立董事委员会监督、外部律师协助的独立调查，核查其是否成为外国情报行动目标；美国众议院三委员会要求黄仁勋11月18日出席闭门简报。英伟达盘后跌超3%，公司确认黄仁勋继续担任CEO。",
-      "relatedStocks": [
-        "英伟达",
-        "AI芯片",
-        "美股AI"
-      ],
-      "bullConcepts": [
-        "竞品AI芯片",
-        "AMD",
-        "华为昇腾"
-      ],
-      "bearConcepts": [
-        "英伟达",
-        "AI算力"
-      ],
-      "bullIndustries": [
-        "半导体(竞品)",
-        "芯片设计"
-      ],
-      "bearIndustries": [
-        "AI芯片",
-        "英伟达产业链"
-      ],
-      "heat": 95,
-      "momentum": 92
     },
     {
       "id": "b8",
