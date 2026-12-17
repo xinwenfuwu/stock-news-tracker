@@ -1,37 +1,82 @@
 {
-  "generatedAt": "2026-12-18 02:55",
+  "generatedAt": "2026-12-18 07:30",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 24,
   "events": [
     {
-      "id": "ap1u0sfzs",
-      "title": "参议院已掌握足够票数推翻特朗普对爱泼斯坦法案的否决。",
-      "tag": "人物/特朗普",
+      "id": "ap15kcpy4",
+      "title": "1、美国国会议员要求英伟达多名董事及该公司总法律顾问Tim Teter在未来六周内出席国会公开听证会。 2、美国总统特朗普表示，他对美联储非常失望。 3、继众议院之后，美国参议院…",
+      "tag": "人物/英伟达",
       "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-18 02:40",
-      "datetime": "2026-12-18 02:40",
+      "concept": "aiCapex",
+      "time": "2026-12-18 06:52",
+      "datetime": "2026-12-18 06:52",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrsx1388511.d.html",
-      "summary": "参议院已掌握足够票数推翻特朗普对爱泼斯坦法案的否决。",
+      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepahy0664190.d.html",
+      "summary": "1、美国国会议员要求英伟达多名董事及该公司总法律顾问Tim Teter在未来六周内出席国会公开听证会。 2、美国总统特朗普表示，他对美联储非常失望。 3、继众议院之后，美国参议院也以压倒性多数票推翻了特朗普对旨在公开爱泼斯坦案文件的法案的否决。 4、美国11月进口价格意外上涨，反映资本品价格单月涨幅创纪录，凸显人工智能（AI）基础设施建设带来的通胀压力。 5、英伟达开始就一种…",
       "relatedStocks": [
-        "宽基指数"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "防御板块"
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "周期股"
+        "传统软件"
       ],
       "bullIndustries": [
-        "公用事业"
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "顺周期"
+        "传统IT服务"
       ],
-      "heat": 29,
-      "momentum": 36,
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 25,
+      "_auto": true
+    },
+    {
+      "id": "ap2t5v4g",
+      "title": "12月18日外盘头条：两院推翻特朗普对爱泼斯坦法案的否决 英伟达拟与云服务商收入分成 美光Q1财报超预期",
+      "tag": "人物/英伟达",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-18 05:46",
+      "datetime": "2026-12-18 05:46",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenvyw6189526.shtml",
+      "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、共和党罕见倒戈 美国国会推翻特朗普对爱泼斯坦文件公开法案的否决 2、英伟达新商业模式细节浮出水面...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 38,
+      "momentum": 26,
       "shockHint": 25,
       "_auto": true
     },
@@ -69,6 +114,46 @@
       "heat": 24,
       "momentum": 18,
       "shockHint": 25,
+      "_auto": true
+    },
+    {
+      "id": "apzegaxy",
+      "title": "博通与SpaceX合作 芯片制造商披露半数收入来自5家客户",
+      "tag": "人物/SpaceX",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-17 21:18",
+      "datetime": "2026-12-17 21:18",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfcw6815836.shtml",
+      "summary": "根据博通的一份监管文件，在 2026 财年，仅五家终端客户就贡献了博通 50%的净收入，高于上一年的 40%。客户集中度不断上升，意味着博通在依靠这五家公司推动 AI...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 38,
+      "momentum": 18,
+      "shockHint": 12,
       "_auto": true
     },
     {
@@ -111,110 +196,34 @@
       "_auto": true
     },
     {
-      "id": "apzegaxy",
-      "title": "博通与SpaceX合作 芯片制造商披露半数收入来自5家客户",
-      "tag": "人物/SpaceX",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-17 21:18",
-      "datetime": "2026-12-17 21:18",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfcw6815836.shtml",
-      "summary": "根据博通的一份监管文件，在 2026 财年，仅五家终端客户就贡献了博通 50%的净收入，高于上一年的 40%。客户集中度不断上升，意味着博通在依靠这五家公司推动 AI...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "半导体",
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ap1du773j",
-      "title": "微软已确定 Microsoft 365 服务功能已完全恢复，原因调查中",
-      "tag": "人物/微软",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-17 22:29",
-      "datetime": "2026-12-17 22:29",
-      "source": "IT之家",
-      "url": "/1/043/766.htm",
-      "summary": "微软通报经监测已确认 Microsoft 365 受影响服务功能完全恢复，本次宕机从美东 17 日凌晨爆发，故障致用户登录循环或遇 HTTP 503 错误，官方仍在调查根本原因。#微软#",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "apvi2qa9",
-      "title": "盘前：纳指期货涨1.86% 英伟达领涨芯片股",
-      "tag": "人物/英伟达",
+      "id": "ap1gccg0v",
+      "title": "众议院委员会将调查特朗普就职典礼最大捐赠方",
+      "tag": "人物/特朗普",
       "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-17 21:30",
-      "datetime": "2026-12-17 21:30",
+      "concept": "antitrust",
+      "time": "2026-12-17 20:08",
+      "datetime": "2026-12-17 20:08",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfcc1482942.shtml",
-      "summary": "周四美国股市的反弹势头延续至第二个交易日，投资者正关注美光科技即将公布的财报，以及美国芯片出口问题面临的新一轮监管，以判断人工智能（AI）交易是否正在迎来转机。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemyvx0339498.shtml",
+      "summary": "即将就任司法委员会主席的民主党人询问：这笔捐赠是否使一家大型肉类加工企业免受总统关税影响。众议员 Jamie Raskin 将于 1 月出任众议院司法委员会主席。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "跨境电商",
+        "航运"
       ],
       "bullConcepts": [
-        "半导体",
-        "人工智能",
-        "AI算力",
+        "内需",
         "国产替代"
       ],
       "bearConcepts": [
-        "传统软件"
+        "出口链"
       ],
       "bullIndustries": [
-        "电子",
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "跨境电商",
+        "内需消费"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "出口制造",
+        "航运"
       ],
       "heat": 24,
       "momentum": 18,
@@ -255,131 +264,22 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 74,
+      "heat": 78,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "aprf301j",
-      "title": "Anthropic在Claude桌面端面向免费、Pro、Max和Ultra用户推出Quick Write测试版",
-      "tag": "人物/Anthropic",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-18 02:31",
-      "datetime": "2026-12-18 02:31",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2565495",
-      "summary": "【Anthropic在Claude桌面端面向免费、Pro、Max和Ultra用户推出Quick Write测试版】财联社12月18日电，Anthropic在Claude桌面端面向免费、Pro、Max和Ultra用户推出Quick Write测试版，同时实时翻译功能在iPhone和Android上面向Pro、Max和Ultra订阅用户推出测试版。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 65,
-      "momentum": 46,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "apiryjem",
-      "title": "Mistral AI与英伟达联合推出Mistral 5 Nano和Flash。",
-      "tag": "人物/英伟达",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-18 02:33",
-      "datetime": "2026-12-18 02:33",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2565496",
-      "summary": "Mistral AI与英伟达联合推出Mistral 5 Nano和Flash。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 38,
-      "momentum": 51,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1gdl0wm",
-      "title": "泽连斯基： 强大的国家应当开展合作，尤其是在安全领域。 我邀请以色列总理在他方便的任何时候访问乌克兰。",
-      "tag": "人物/泽连斯基",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 02:10",
-      "datetime": "2026-12-18 02:10",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrsx1375330.d.html",
-      "summary": "泽连斯基： 强大的国家应当开展合作，尤其是在安全领域。 我邀请以色列总理在他方便的任何时候访问乌克兰。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "apburloh",
-      "title": "Box与Anthropic扩大在企业智能体内容方面的合作协议。",
-      "tag": "人物/Anthropic",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-18 01:02",
-      "datetime": "2026-12-18 01:02",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2565482",
-      "summary": "Box与Anthropic扩大在企业智能体内容方面的合作协议。",
+      "id": "ap1tpjp1w",
+      "title": "12月18日隔夜要闻：三大股指大涨 布油涨4% 特朗普对美联储感到失望 Meta公布AI路线图 欧央行考虑进一步加息",
+      "tag": "人物/Meta",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-18 06:30",
+      "datetime": "2026-12-18 06:30",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenvyw6195075.shtml",
+      "summary": "市场 12月18日收盘：三大指数年内收益转正 纳指大涨4.1% 英伟达涨超11% 12月18日美股成交前20：英伟达收涨11.75% 成交额518.09亿美元 12月18日热门中概股涨跌不一...",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -409,6 +309,322 @@
       "_auto": true
     },
     {
+      "id": "ap1u0r5ag",
+      "title": "微软 XBOX 上线“假日福利”，XGP 会员可免费游玩 6 款 B 社游戏部分 DLC",
+      "tag": "人物/微软",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-18 06:49",
+      "datetime": "2026-12-18 06:49",
+      "source": "IT之家",
+      "url": "/1/043/795.htm",
+      "summary": "微软为《星空》《毁灭战士：永恒》等 6 款 B 社游戏推出 XGP 假日专属权益，不同等级会员可对应免费游玩指定 DLC，Essential、Ultimate 等会员权益覆盖不同游戏内容。#微软XGP#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 38,
+      "momentum": 31,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap5z4a6h",
+      "title": "三星 Galaxy XCover 8 Pro Scan 三防手机渲染图首曝，自带激光扫码枪",
+      "tag": "人物/三星",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-18 07:08",
+      "datetime": "2026-12-18 07:08",
+      "source": "IT之家",
+      "url": "/1/043/798.htm",
+      "summary": "科技媒体 SammyGuru 昨日（12 月 17 日）发布博文，分享了一组渲染图，展示了三星 Galaxy XCover 8 Pro Scan 三防手机。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 33,
+      "momentum": 46,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1uany4v",
+      "title": "代码显示三星正为合作伙伴 POSCO 开发定制 Galaxy Watch Ultra 2 手表，拥有限定户外运动表盘",
+      "tag": "人物/三星",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-18 07:12",
+      "datetime": "2026-12-18 07:12",
+      "source": "IT之家",
+      "url": "/1/043/799.htm",
+      "summary": "外媒拆解三星 Watch Manager 应用发现，正为 Galaxy Watch Ultra 2 开发 POSCO 特别版表盘，主打户外运动，设 7 个复杂功能组件，预计为员工专属定制，不对外销售。#三星#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 41,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap19a1x11",
+      "title": "本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力",
+      "tag": "人物/谷歌",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-18 07:24",
+      "datetime": "2026-12-18 07:24",
+      "source": "IT之家",
+      "url": "/1/043/801.htm",
+      "summary": "谷歌开发者博客昨日（12 月 17 日）发布博文，宣布携手英伟达、苹果、英特尔公司，增强跨平台端侧推理运行时 LiteRT，从而让 Gemma 4 在电脑上跑得更快、更省电。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "算力",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "通信",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 41,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1q66ccr",
+      "title": "苹果 iPad mini（A20 Pro）获 iFixit 5 分可维修性评分",
+      "tag": "人物/苹果",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-18 07:03",
+      "datetime": "2026-12-18 07:03",
+      "source": "IT之家",
+      "url": "/1/043/797.htm",
+      "summary": "iFixit 发布苹果 iPad mini（A20 Pro）拆解报告，该机可维修性获 5 分（满分 10 分），得益于内部结构改进与标准螺丝的使用，拆解全程仅耗时约 5 分钟，不过维修仍需先拆除屏幕存在损坏风险。#苹果#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 33,
+      "momentum": 46,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1m1yqo",
+      "title": "美参院民主党人称特朗普宽带计划偏袒SpaceX",
+      "tag": "人物/SpaceX",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-18 07:27",
+      "datetime": "2026-12-18 07:27",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepaht1291032.shtml",
+      "summary": "当地时间周四，由13名民主党参议员组成的团体对美国商务部在一项价值425亿美元、旨在扩大高速宽带接入的计划中，对SpaceX SPCX.O 相较其他服务提供商所受待遇提出了质疑。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 38,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1417a5b",
+      "title": "微软Copilot付费席位增速放缓 不再披露核心AI指标",
+      "tag": "人物/微软",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-18 07:00",
+      "datetime": "2026-12-18 07:00",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepaht1268491.shtml",
+      "summary": "据两名掌握该数据的知情人士透露，微软截至9月末，Microsoft 365 Copilot付费席位约3800万个；微软没有对外披露这一数字，原因是这款旗舰企业AI产品的增速大幅放缓。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 41,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1f29lcy",
+      "title": "Meta公布2027 AI路线图：上线企业版Muse、冲刺前沿大模型、WhatsApp开放竞品AI智能体",
+      "tag": "人物/Meta",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-18 03:55",
+      "datetime": "2026-12-18 03:55",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenrsx1424256.shtml",
+      "summary": "据一份Meta首席产品官克里斯·考克斯（Chris Cox）的内部备忘录披露，Meta计划在2027年上半年面向大型企业推出企业版Muse AI助手；这份备忘录梳理了公司2027年AI发展路线图...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 51,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1igqd6e",
+      "title": "Anthropic发布AI挖掘的生物序列索引 出资1亿美元支持后续研究",
+      "tag": "人物/Anthropic",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-18 03:34",
+      "datetime": "2026-12-18 03:34",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenrtu3335361.shtml",
+      "summary": "Anthropic周四发布一份包含数百条由AI识别的生物序列索引，称这些序列有望推动医学与科学取得新突破，并拿出1亿美元资金资助开展跟进研究的科研人员。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 42,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
       "id": "apt1wejd",
       "title": "Epic Games指控苹果隐瞒数百份App Store相关文件",
       "tag": "人物/苹果",
@@ -434,180 +650,22 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 33,
+      "heat": 38,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "apv0nkav",
-      "title": "TikTok回应欧盟19.1亿欧元罚款：该决定基于政治原因而非客观证据 将提起上诉",
-      "tag": "人物/字节跳动",
-      "region": "欧洲",
-      "concept": "macro",
-      "time": "2026-12-17 23:09",
-      "datetime": "2026-12-17 23:09",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2565432",
-      "summary": "【TikTok回应欧盟19.1亿欧元罚款：该决定基于政治原因而非客观证据 将提起上诉】针对欧盟委员会今日作出的19.1亿欧元罚款决定，TikTok发言人向《科创板日报》记者回应称，强烈反对该决定，并将向欧盟法院提起上诉。“我们本着诚意参与了磋商，并提出了切实可行的方案以回应其关切。但是，欧盟委员会选择无视这些方案，作出了一项基于政治原因而非客观证据的决定。”据悉。欧委会此前认…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 51,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1y1ugdg",
-      "title": "小米米家旅行箱 Pro 全渠道开售：静音轮组、航空级材质拉杆，首发价 799 元起",
-      "tag": "人物/小米",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-17 22:21",
-      "datetime": "2026-12-17 22:21",
-      "source": "IT之家",
-      "url": "/1/043/754.htm",
-      "summary": "小米米家旅行箱 Pro 全渠道开售，首发价 799 元起。该产品采用航空级合金拉杆、静音轮组与抑菌内衬，提供多尺寸多配色可选。#小米#",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "apogy9r1",
-      "title": "马斯克称，SpaceX股票可能于周二进入特朗普账户",
-      "tag": "人物/SpaceX",
+      "id": "ap1dcjqnk",
+      "title": "Anthropic的丹妮拉・阿莫代伊成为美国最富有的白手起家女性",
+      "tag": "人物/Anthropic",
       "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-18 00:41",
-      "datetime": "2026-12-18 00:41",
+      "concept": "aiCapex",
+      "time": "2026-12-18 00:47",
+      "datetime": "2026-12-18 00:47",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenmkz1461743.shtml",
-      "summary": "要点SpaceX 首席执行官埃隆・马斯克周三晚间在 X 平台发帖称，特朗普账户持有人最早可能于下周收到首批大规模 SpaceX 股票捐赠。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1vfvocf",
-      "title": "据报道，微软在席位增长大幅放缓后未披露Copilot数据。",
-      "tag": "人物/微软",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 01:22",
-      "datetime": "2026-12-18 01:22",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2565485",
-      "summary": "据报道，微软在席位增长大幅放缓后未披露Copilot数据。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1hmfzuu",
-      "title": "（全文）欧洲央行行长拉加德12月17日新闻发布会开场陈述",
-      "tag": "人物/拉加德",
-      "region": "中国",
-      "concept": "bank",
-      "time": "2026-12-17 22:08",
-      "datetime": "2026-12-17 22:08",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfcc1502407.shtml",
-      "summary": "以下是欧洲央行行长克里斯蒂娜·拉加德周四在新闻发布会上发表的开场陈述全文，经重新排版： 下午好，副行长和我欢迎各位出席本次新闻发布会。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1dqnxju",
-      "title": "Meta将于1月推出AI令牌预算，以控制成本",
-      "tag": "人物/Meta",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-17 18:22",
-      "datetime": "2026-12-17 18:22",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemupz0402075.shtml",
-      "summary": "据 The Information 查阅的一份内部备忘录，Meta 将于 1 月起为全职员工推出月度 AI 令牌预算，以控制内部 AI 成本。 备忘录由首席技术官安德鲁・博斯沃思和工程副总裁佩德...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenmma6325753.shtml",
+      "summary": "要点人工智能公司 Anthropic 联合创始人兼总裁丹妮拉・阿莫代伊，如今成为美国最富有的白手起家女性。受近期股价大涨推动，她的身家约为 320 亿美元。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -631,7 +689,7 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 29,
+      "heat": 42,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
@@ -705,40 +763,35 @@
       "_auto": true
     },
     {
-      "id": "ap1ydbh4i",
-      "title": "随着这些风险逼近，苹果股票在2027年可能面临严重麻烦",
-      "tag": "人物/苹果",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-17 21:24",
-      "datetime": "2026-12-17 21:24",
+      "id": "ap1hmfzuu",
+      "title": "（全文）欧洲央行行长拉加德12月17日新闻发布会开场陈述",
+      "tag": "人物/拉加德",
+      "region": "中国",
+      "concept": "bank",
+      "time": "2026-12-17 22:08",
+      "datetime": "2026-12-17 22:08",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfck0870826.shtml",
-      "summary": "苹果投资者正变得危险地安心。 今年，面对 AI 领域的巨额支出和不确定性，苹果股票已成为市场最青睐的避险出口。它是 “七巨头” 中表现最好的成员，年内上涨 21%。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfcc1502407.shtml",
+      "summary": "以下是欧洲央行行长克里斯蒂娜·拉加德周四在新闻发布会上发表的开场陈述全文，经重新排版： 下午好，副行长和我欢迎各位出席本次新闻发布会。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "美股科技",
+        "黄金"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "黄金",
+        "防御板块"
       ],
       "bearConcepts": [
-        "传统软件"
+        "高估值成长股"
       ],
       "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "银行",
+        "黄金"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "高杠杆地产"
       ],
-      "heat": 24,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
@@ -807,37 +860,6 @@
       ],
       "bearIndustries": [
         "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1ols5rw",
-      "title": "宁德时代：参股公司AutoFlight拟拆除红筹架构实施股权重组",
-      "tag": "人物/宁德时代",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-17 19:40",
-      "datetime": "2026-12-17 19:40",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/china/2026-12-17/doc-inkemyvx0324114.shtml",
-      "summary": "12月17日，宁德时代（300750/03750）发布公告，公司参股公司AutoFlightX Inc.（AutoFlight）拟拆除红筹架构并实施股权重组，公司全资子公司香港时代目前持有AutoFlight 30...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
       ],
       "heat": 24,
       "momentum": 18,

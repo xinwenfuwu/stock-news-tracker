@@ -1,9 +1,41 @@
 {
-  "generatedAt": "2026-12-18 02:55",
+  "generatedAt": "2026-12-18 07:30",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
-  "autoCount": 16,
+  "autoCount": 18,
   "events": [
+    {
+      "id": "ab9wve7e",
+      "title": "《科学》杂志评出2026年度十大科学突破，中国团队胶球研究和核光钟研制成果入选",
+      "tag": "科技/科学突破",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-18 07:24",
+      "datetime": "2026-12-18 07:24",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepaht1289275.d.html",
+      "summary": "【《科学》杂志评出2026年度十大科学突破，中国团队胶球研究和核光钟研制成果入选】最新一期美国《科学》杂志公布了2026年度十大科学突破，人工智能（AI）在数学研究领域取得的一系列成果位居榜首。值得关注的是，中国科研团队在胶球研究和核光钟研制方面的成果均榜上有名。此外，还有癌症靶向治疗、慢性乙肝治疗、脑机接口等领域的突破。（科技日报）",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 33,
+      "momentum": 41,
+      "shockHint": 50,
+      "_auto": true
+    },
     {
       "id": "abvh8t45",
       "title": "下一个「黎曼猜想」，会由AI提出吗？ - 新浪网",
@@ -31,9 +63,76 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 38,
+      "heat": 33,
       "momentum": 18,
       "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab8vyh2q",
+      "title": "AI对数学研究的影响被《科学》杂志评为年度头号突破",
+      "tag": "科技/科学突破",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-18 03:25",
+      "datetime": "2026-12-18 03:25",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2565505",
+      "summary": "【AI对数学研究的影响被《科学》杂志评为年度头号突破】财联社12月18日电，美国《科学》杂志17日公布其评选的2026年度十大科学突破，人工智能（AI）对数学研究的变革性影响获评年度头号突破。《科学》杂志认为，今年以来，AI在数学研究领域取得一系列重要进展，已进入数学研究前沿，并在短时间内接连推动长期研究难题取得重要成果。",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab2ypgla",
+      "title": "伊朗：美国必须认识到军事或经济手段无法结束美伊战争",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-18 04:25",
+      "datetime": "2026-12-18 04:25",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenvzs3226522.shtml",
+      "summary": "伊朗外交部长阿巴斯·阿拉格齐在接受电视采访时表示，美国必须认识到，“军事手段、制裁或经济手段”都无法结束与伊朗的战争。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 25,
       "_auto": true
     },
     {
@@ -105,7 +204,7 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 29,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 12,
       "_auto": true
@@ -148,16 +247,50 @@
       "_auto": true
     },
     {
-      "id": "abkdtz0b",
-      "title": "哥伦比亚军方17日发表声明说，该国西南部考卡山谷省云博市当天发生一起针对军方巡逻队的袭击事件，造成1名军人死亡、3名军人受伤。（新华社）",
-      "tag": "地缘/政治",
+      "id": "abmaxos8",
+      "title": "加拿大家居零售商Leon's Furniture：网络攻击干扰黑色星期五期间运营",
+      "tag": "消费/零售",
       "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 02:01",
-      "datetime": "2026-12-18 02:01",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrsy6226187.d.html",
-      "summary": "哥伦比亚军方17日发表声明说，该国西南部考卡山谷省云博市当天发生一起针对军方巡逻队的袭击事件，造成1名军人死亡、3名军人受伤。（新华社）",
+      "concept": "luxury",
+      "time": "2026-12-18 07:22",
+      "datetime": "2026-12-18 07:22",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepahu6110887.shtml",
+      "summary": "Leon‘s Furniture遭遇网络攻击，黑色星期五购物季期间的运营受到干扰。这家加拿大家居用品公司表示，11月27日发现其部分信息技术环境中存在未经授权的活动...",
+      "relatedStocks": [
+        "消费龙头"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "内需消费"
+      ],
+      "bearConcepts": [
+        "高端可选消费"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "零售",
+        "文旅"
+      ],
+      "bearIndustries": [
+        "奢侈品"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab14z3k11",
+      "title": "报道：美军正筹划对古巴采取军事行动 或主要动用特种部队",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-18 07:00",
+      "datetime": "2026-12-18 07:00",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepahy0669611.shtml",
+      "summary": "据报道援引三名现任及一名前任美国官员称，美国正为可能对古巴采取的军事行动拟定计划，但行动目标及时间仍不明朗。 美国国防部长海格塞斯的幕僚长本周主持了一场会议...",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -170,12 +303,81 @@
         "风险资产"
       ],
       "bullIndustries": [
+        "国防军工",
         "军工",
         "黄金"
       ],
       "bearIndustries": [
         "航空",
         "旅游"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abeju2xm",
+      "title": "梁杰财遇袭案审判出现重大转折，15岁女嫌犯被准许获释回家",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-18 07:25",
+      "datetime": "2026-12-18 07:25",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepahy0691071.d.html",
+      "summary": "【梁杰财遇袭案审判出现重大转折，15岁女嫌犯被准许获释回家】涉嫌参与中国籍厨师梁杰财（Jacky Liang）纽约地铁致命殴打案的15岁嫌犯亚娜·杰克逊（Yana Jackson），17日经法官裁定，在案件由家庭法院审理期间，准许她获释返家，由母亲照顾。据CNN等美国媒体报道，法官表示，该女获释后，将由“善牧服务机构”（Good Shepherd Services）通过远程方…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abd5x8da",
+      "title": "原油：布伦特涨4% 中东航运再遭袭击且金融市场整体走强",
+      "tag": "能源/资源",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2026-12-18 06:34",
+      "datetime": "2026-12-18 06:34",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepaiq3152744.shtml",
+      "summary": "原油上涨，金融市场整体情绪偏乐观，中东航运再遭袭击，威胁到该地区迄今仍保持坚挺的能源外运量。 随着科技股反弹带动股市走强，布伦特原油上涨4%...",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "石油",
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油石化",
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
       ],
       "heat": 24,
       "momentum": 26,
@@ -215,41 +417,7 @@
         "传统IT服务"
       ],
       "heat": 29,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1qiwgpj",
-      "title": "亿万富翁德拉希将于破产中失去Optimum控制权",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-18 02:04",
-      "datetime": "2026-12-18 02:04",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrte0773429.d.html",
-      "summary": "【亿万富翁德拉希将于破产中失去Optimum控制权】随着这家美国宽带和视频服务提供商于周三深夜申请破产保护以推进180亿美元的债务重组，亿万富翁德拉希（Patrick Drahi）即将失去对Optimum Communications的控制权。Optimum在得克萨斯州休斯敦申请了《破产法》第11章保护，其融资债务超过250亿美元，这使其成为过去十年中规模最大的破产案件之一。…",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
@@ -285,40 +453,43 @@
         "旅游"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab1uu4y0g",
-      "title": "欧洲央行官员考虑明年进一步加息 以应对顽固通胀",
-      "tag": "金融/宏观",
-      "region": "中国",
-      "concept": "bank",
-      "time": "2026-12-18 00:00",
-      "datetime": "2026-12-18 00:00",
+      "id": "abvs7j0l",
+      "title": "众议院情报委员会主席：泄露黄仁勋证词者必须承担后果",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-18 04:18",
+      "datetime": "2026-12-18 04:18",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenmmu6776844.shtml",
-      "summary": "据知情人士透露，欧洲央行官员对进一步收紧货币政策持开放态度，此前最新预测显示伊朗战争对通胀的影响将持续存在。 因涉及非公开讨论而要求匿名的知情人士表示...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenvyv1306017.shtml",
+      "summary": "美国众议院情报委员会主席Rick Crawford在谈及英伟达听证会的内容遭泄露一事时表示：“任何被发现泄露上述材料的人都必须承担后果，包括被逐出委员会...",
       "relatedStocks": [
-        "美股科技",
-        "黄金"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "黄金",
-        "防御板块"
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "高估值成长股"
+        "传统软件"
       ],
       "bullIndustries": [
-        "银行",
-        "黄金"
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "高杠杆地产"
+        "传统IT服务"
       ],
-      "heat": 29,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
@@ -364,37 +535,6 @@
       "_auto": true
     },
     {
-      "id": "ab1aa3nzv",
-      "title": "Stellantis股价创出新低，投资者质疑其扭亏计划",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-17 23:37",
-      "datetime": "2026-12-17 23:37",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenmmh0832625.shtml",
-      "summary": "要点Jeep 制造商 Stellantis 市值已被竞争对手雷诺反超；其股价今年累计暴跌超过 72%，创下 2021 年合并成立以来的最低水平。Stellantis 计划临时停产北美工厂...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
       "id": "ab1thetvv",
       "title": "欧洲央行跟随美联储加息，英国央行意外按兵不动",
       "tag": "金融/宏观",
@@ -429,114 +569,50 @@
       "_auto": true
     },
     {
-      "id": "abzeu3tg",
-      "title": "节日购物旺季前销售增长放缓，Currys股价暴跌",
-      "tag": "消费/零售",
-      "region": "欧洲",
-      "concept": "luxury",
-      "time": "2026-12-17 22:13",
-      "datetime": "2026-12-17 22:13",
+      "id": "ab1uu4y0g",
+      "title": "欧洲央行官员考虑明年进一步加息 以应对顽固通胀",
+      "tag": "金融/宏观",
+      "region": "中国",
+      "concept": "bank",
+      "time": "2026-12-18 00:00",
+      "datetime": "2026-12-18 00:00",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfce6380942.shtml",
-      "summary": "伦敦上市股票在欧洲午盘交易中下跌 15%。Currys 表示，自上半年结束以来销售增速已经放缓。 简要摘要 这家电器零售商公布节日购物旺季前销售增长放缓后...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenmmu6776844.shtml",
+      "summary": "据知情人士透露，欧洲央行官员对进一步收紧货币政策持开放态度，此前最新预测显示伊朗战争对通胀的影响将持续存在。 因涉及非公开讨论而要求匿名的知情人士表示...",
       "relatedStocks": [
-        "消费龙头"
+        "美股科技",
+        "黄金"
       ],
       "bullConcepts": [
-        "内需消费"
-      ],
-      "bearConcepts": [
-        "高端可选消费"
-      ],
-      "bullIndustries": [
-        "零售",
-        "文旅"
-      ],
-      "bearIndustries": [
-        "奢侈品"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1r2m1kx",
-      "title": "油轮遇袭叠加降温预期 欧洲天然气小幅走高",
-      "tag": "能源/资源",
-      "region": "欧洲",
-      "concept": "energy",
-      "time": "2026-12-17 17:14",
-      "datetime": "2026-12-17 17:14",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/world/2026-12-17/doc-inkemupq0940957.shtml",
-      "summary": "欧洲天然气价格在大跌之后反弹，中东油轮袭击事件增多、下周天气转冷的预期，令供应平衡面临风险。 基准期货周四最高上涨2.4%，前一交易日曾大跌6.5%。",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abf9cdz2",
-      "title": "菲律宾参议院正式罢免副总统杜特尔特",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-17 18:15",
-      "datetime": "2026-12-17 18:15",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/world/2026-12-17/doc-inkemupz0397380.shtml",
-      "summary": "菲律宾参议院周四正式裁定副总统萨拉·杜特尔特违反宪法，将其罢免并终身禁止担任公职。她成为菲律宾历史上因弹劾而遭罢免的最高级别民选官员。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
+        "黄金",
         "防御板块"
       ],
       "bearConcepts": [
-        "周期股"
+        "高估值成长股"
       ],
       "bullIndustries": [
-        "公用事业"
+        "银行",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
+        "高杠杆地产"
       ],
-      "heat": 46,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab62txpa",
-      "title": "000826，锁定退市",
+      "id": "ab1aa3nzv",
+      "title": "Stellantis股价创出新低，投资者质疑其扭亏计划",
       "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-17 19:41",
-      "datetime": "2026-12-17 19:41",
-      "source": "每日经济新闻",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-17/doc-inkemyvh6418914.shtml",
-      "summary": "记者|张益铭 编辑|何小桃黄博文易启江校对|程鹏 12月17日盘后，*ST启环（SZ000826，股价0.43元）披露《启迪环境科技发展股份有限公司关于公司股票存在可能因股价低于面值被...",
+      "time": "2026-12-17 23:37",
+      "datetime": "2026-12-17 23:37",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenmmh0832625.shtml",
+      "summary": "要点Jeep 制造商 Stellantis 市值已被竞争对手雷诺反超；其股价今年累计暴跌超过 72%，创下 2021 年合并成立以来的最低水平。Stellantis 计划临时停产北美工厂...",
       "relatedStocks": [
         "宽基指数"
       ],
