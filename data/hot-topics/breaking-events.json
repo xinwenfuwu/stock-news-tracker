@@ -1,57 +1,20 @@
 {
-  "generatedAt": "2026-12-17 20:48",
+  "generatedAt": "2026-12-18 02:55",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
-  "autoCount": 13,
+  "autoCount": 16,
   "events": [
     {
-      "id": "abc4i3zm",
-      "title": "京东超级 18 今晚 20:00 点开启：荣耀 Magic 8 Pro Air 手机 5599 → 3048 元",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-17 17:43",
-      "datetime": "2026-12-17 17:43",
-      "source": "IT之家",
-      "url": "/1/043/625.htm",
-      "summary": "京东“超级 18” S 级大促仅限 12 月 17 日 20 点～ 18 日 24 点，可领 200-20 元全品类叠加券 + 白条 3 期免息券：点此领红包。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 38,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "abo324pd",
-      "title": "OpenAI被解雇研究员：全球应当暂停AI训练十年",
+      "id": "abvh8t45",
+      "title": "下一个「黎曼猜想」，会由AI提出吗？ - 新浪网",
       "tag": "科技/科学突破",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-17 16:18",
-      "datetime": "2026-12-17 16:18",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemqfm1623796.shtml",
-      "summary": "一名被OpenAI解雇的人工智能安全研究人员表示，超级智能的训练需要长期暂停。 贾斯敏·王（Jasmine Wang）表示，全球需要“数年甚至数十年”的时间来确保超级智能实现安全对齐...",
+      "time": "2026-12-18 00:43",
+      "datetime": "2026-12-18 00:43",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aQlQ1WUE0UEVTeWRLVVZ4d1llZlEzd0lBZFhmUVdEeUdLelVUT3BJdWtZbVEwXzJGVC0ybUIxX2Y1aXpFNlE2elZEaGtWRGU3cWhaaC04UXBPQnFNQmtZNmM3TWhlSDdUb2tEZjYtdGE2X0VBbnEzRnNrZnAwUHM?oc=5",
+      "summary": "下一个「黎曼猜想」，会由AI提出吗？ - 新浪网",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -68,28 +31,63 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 60,
+      "heat": 38,
       "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "ab1c2s9hd",
-      "title": "多品牌显示器固件被曝 HDCP 私钥泄露，研究人员已成功解密 4K Netflix 视频",
+      "id": "ab15uhuur",
+      "title": "欧洲央行年内第三次加息 以遏制因伊朗战争而加剧的通胀",
+      "tag": "金融/宏观",
+      "region": "中国",
+      "concept": "bank",
+      "time": "2026-12-17 21:41",
+      "datetime": "2026-12-17 21:41",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/world/2026-12-17/doc-inkenfce6357550.shtml",
+      "summary": "欧洲央行今年第三次加息，以遏制因中东冲突持续而居高不下、远超目标水平的通胀。 欧洲央行将存款利率上调25个基点至2.75%，符合彭博调查中所有分析师的预期。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ab17bi6n5",
+      "title": "英国央行行长贝利警示：AI 网络攻击未必总能防范",
       "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-17 19:38",
-      "datetime": "2026-12-17 19:38",
-      "source": "IT之家",
-      "url": "/1/043/717.htm",
-      "summary": "安全研究员借助 AI 在 31 个品牌 303 款显示器的公开固件中发现 HDCP 2.x 私钥，可解密 4K Netflix 加密视频，目前三星、LG 等厂商已启动修复计划。#网络安全#",
+      "region": "中国",
+      "concept": "llm",
+      "time": "2026-12-17 20:50",
+      "datetime": "2026-12-17 20:50",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemyvn0977083.shtml",
+      "summary": "英国央行行长安德鲁・贝利周四在英国议会表示，即便监管机构与政策制定者全力应对，由人工智能赋能的网络破坏攻击也未必都能阻止。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
+        "网络安全",
         "人工智能",
         "AI算力",
         "半导体",
@@ -108,59 +106,99 @@
         "传统IT服务"
       ],
       "heat": 29,
-      "momentum": 26,
-      "shockHint": 25,
-      "_auto": true
-    },
-    {
-      "id": "ab1yoqh05",
-      "title": "日本立宪民主党参议员辻元清美17日在参议院外交防卫委员会会议上就一名陆上自卫队队员遭殴打死亡一事，追问防卫大臣小泉进次郎是否准备引咎辞职。小泉称，他不会逃避对此事应负的责任。（新…",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-17 20:45",
-      "datetime": "2026-12-17 20:45",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemyvf1571397.d.html",
-      "summary": "日本立宪民主党参议员辻元清美17日在参议院外交防卫委员会会议上就一名陆上自卫队队员遭殴打死亡一事，追问防卫大臣小泉进次郎是否准备引咎辞职。小泉称，他不会逃避对此事应负的责任。（新华社）",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
+      "momentum": 18,
       "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "ab1cpp299",
-      "title": "前思科CEO：5年内半数AI企业或将覆灭",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-17 14:48",
-      "datetime": "2026-12-17 14:48",
+      "id": "ab1iqtjho",
+      "title": "伊朗升级对中东油轮的袭击，油价大涨3%",
+      "tag": "能源/资源",
+      "region": "美国",
+      "concept": "shale",
+      "time": "2026-12-18 00:50",
+      "datetime": "2026-12-18 00:50",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemqfz3718093.shtml",
-      "summary": "有警告称，未来五年，现存人工智能（AI）企业当中可能有一半将会走向失败。 思科前首席执行官约翰·钱伯斯表示，尽管围绕创始人黄仁勋的各类新闻头条沸沸扬扬...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenmkz1466335.shtml",
+      "summary": "要点安全分析师警告，由于美国海上封锁导致伊朗石油收入枯竭，伊朗可能升级对航运船只的袭击。 周四，伊朗在过去 24 小时内升级了对中东地区油轮的袭击...",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "石油",
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油石化",
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abkdtz0b",
+      "title": "哥伦比亚军方17日发表声明说，该国西南部考卡山谷省云博市当天发生一起针对军方巡逻队的袭击事件，造成1名军人死亡、3名军人受伤。（新华社）",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-18 02:01",
+      "datetime": "2026-12-18 02:01",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrsy6226187.d.html",
+      "summary": "哥伦比亚军方17日发表声明说，该国西南部考卡山谷省云博市当天发生一起针对军方巡逻队的袭击事件，造成1名军人死亡、3名军人受伤。（新华社）",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab19x73ar",
+      "title": "欧洲股市在科技股大涨带动下走高 英国央行意外维持利率不变提振英股",
+      "tag": "科技/AI",
+      "region": "中国",
+      "concept": "llm",
+      "time": "2026-12-18 02:33",
+      "datetime": "2026-12-18 02:33",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenrtu3311220.shtml",
+      "summary": "欧洲股市六个交易日来首次上涨，一系列人工智能相关交易推动科技股走高。英国央行出人意料地决定暂不加息，英国股市触及日内高点。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "人工智能",
         "AI算力",
         "半导体",
         "国产替代"
@@ -169,7 +207,6 @@
         "传统软件"
       ],
       "bullIndustries": [
-        "计算机",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -177,22 +214,22 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 6,
+      "heat": 29,
+      "momentum": 36,
+      "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab1ichxlo",
-      "title": "英国央行意外维持利率不变",
+      "id": "ab1qiwgpj",
+      "title": "亿万富翁德拉希将于破产中失去Optimum控制权",
       "tag": "金融/宏观",
-      "region": "中国",
-      "concept": "bank",
-      "time": "2026-12-17 20:00",
-      "datetime": "2026-12-17 20:00",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2565278",
-      "summary": "财联社12月17日电，英国央行意外维持基准利率在4%不变，市场预期为加息25个基点。",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-18 02:04",
+      "datetime": "2026-12-18 02:04",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrte0773429.d.html",
+      "summary": "【亿万富翁德拉希将于破产中失去Optimum控制权】随着这家美国宽带和视频服务提供商于周三深夜申请破产保护以推进180亿美元的债务重组，亿万富翁德拉希（Patrick Drahi）即将失去对Optimum Communications的控制权。Optimum在得克萨斯州休斯敦申请了《破产法》第11章保护，其融资债务超过250亿美元，这使其成为过去十年中规模最大的破产案件之一。…",
       "relatedStocks": [
         "美股科技",
         "黄金"
@@ -217,67 +254,109 @@
       "_auto": true
     },
     {
-      "id": "ab1qpjwgj",
-      "title": "新加坡11月非石油出口增速大幅下滑，远低于预期",
-      "tag": "贸易/供应链",
+      "id": "ab1xgj4h7",
+      "title": "IFX：克里姆林宫称俄乌节日停火将涵盖黑海 前提是乌方不发动袭击",
+      "tag": "地缘/政治",
       "region": "全球",
-      "concept": "trade",
-      "time": "2026-12-17 17:02",
-      "datetime": "2026-12-17 17:02",
+      "concept": "macro",
+      "time": "2026-12-18 01:04",
+      "datetime": "2026-12-18 01:04",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemupz0343029.shtml",
-      "summary": "核心要点新加坡政府机构新加坡企业发展局表示，增速放缓主要由非电子产品出口走弱带动。受高基数影响，药品出口同比暴跌 80.5%。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenmma6335144.shtml",
+      "summary": "克里姆林宫发言人佩斯科夫表示，俄罗斯与乌克兰的节日停火安排也适用于黑海，前提是乌方不在那里发动袭击。 鉴于俄罗斯国防部的声明提到沿前线停火...",
       "relatedStocks": [
-        "跨境电商",
-        "航运"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "内需",
-        "国产替代"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "出口链"
+        "风险资产"
       ],
       "bullIndustries": [
-        "跨境电商",
-        "内需消费"
+        "国防军工",
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "出口制造",
-        "航运"
+        "航空",
+        "旅游"
       ],
-      "heat": 33,
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1uu4y0g",
+      "title": "欧洲央行官员考虑明年进一步加息 以应对顽固通胀",
+      "tag": "金融/宏观",
+      "region": "中国",
+      "concept": "bank",
+      "time": "2026-12-18 00:00",
+      "datetime": "2026-12-18 00:00",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenmmu6776844.shtml",
+      "summary": "据知情人士透露，欧洲央行官员对进一步收紧货币政策持开放态度，此前最新预测显示伊朗战争对通胀的影响将持续存在。 因涉及非公开讨论而要求匿名的知情人士表示...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 29,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab14pk31u",
-      "title": "黑客攻击瘫痪物流与线上系统，澳大利亚政府急劝民众勿恐慌囤货",
-      "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-17 15:42",
-      "datetime": "2026-12-17 15:42",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemqfm1590887.shtml",
-      "summary": "澳大利亚最大连锁超市Woolworths遭遇大规模网络攻击后，公司首席执行官阿曼达·巴德韦尔明确表示，由于安全排查及系统修复所需时间超出预期...",
+      "id": "ab1xpnsph",
+      "title": "曝鸿海子公司近百颗英伟达 B200 芯片失窃，涉事员工已被羁押",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-17 23:55",
+      "datetime": "2026-12-17 23:55",
+      "source": "IT之家",
+      "url": "/1/043/784.htm",
+      "summary": "鸿海旗下 AI 服务器厂商工业富联解雇数名盗窃英伟达芯片的员工，涉案芯片达数百颗，已有 12 人被羁押。#英伟达#",
       "relatedStocks": [
-        "宽基指数"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "网络安全",
-        "防御板块"
+        "半导体",
+        "人工智能",
+        "AI算力",
+        "国产替代"
       ],
       "bearConcepts": [
-        "周期股"
+        "传统软件"
       ],
       "bullIndustries": [
+        "电子",
         "计算机",
-        "公用事业"
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "顺周期"
+        "传统IT服务"
       ],
       "heat": 24,
       "momentum": 18,
@@ -285,36 +364,96 @@
       "_auto": true
     },
     {
-      "id": "ab1pmgqyp",
-      "title": "今日原油：连续两日上涨，美国原油库存下降压制供应过剩预期",
-      "tag": "能源/资源",
-      "region": "美国",
-      "concept": "shale",
-      "time": "2026-12-17 15:07",
-      "datetime": "2026-12-17 15:07",
+      "id": "ab1aa3nzv",
+      "title": "Stellantis股价创出新低，投资者质疑其扭亏计划",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-17 23:37",
+      "datetime": "2026-12-17 23:37",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemqfz3734639.shtml",
-      "summary": "12月17日，国际油价在亚洲交易时段延续涨势。伊朗扩大对中东地区商业船舶的袭击范围，引发市场对原油供应中断的担忧，而美国原油库存意外下降...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenmmh0832625.shtml",
+      "summary": "要点Jeep 制造商 Stellantis 市值已被竞争对手雷诺反超；其股价今年累计暴跌超过 72%，创下 2021 年合并成立以来的最低水平。Stellantis 计划临时停产北美工厂...",
       "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "石油",
-        "油气",
-        "贵金属"
+        "防御板块"
       ],
       "bearConcepts": [
-        "高耗能制造"
+        "周期股"
       ],
       "bullIndustries": [
-        "石油石化",
-        "石油开采",
-        "贵金属"
+        "公用事业"
       ],
       "bearIndustries": [
-        "航空运输",
-        "化工"
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1thetvv",
+      "title": "欧洲央行跟随美联储加息，英国央行意外按兵不动",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-17 22:57",
+      "datetime": "2026-12-17 22:57",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfce6410856.shtml",
+      "summary": "要点欧洲央行将关键存款利率上调 25 个基点至 2.75%，符合市场预期。这是欧洲央行 2026 年第三次加息。欧洲央行工作人员预测，2026 年和 2027 年通胀平均为 3.1%...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abzeu3tg",
+      "title": "节日购物旺季前销售增长放缓，Currys股价暴跌",
+      "tag": "消费/零售",
+      "region": "欧洲",
+      "concept": "luxury",
+      "time": "2026-12-17 22:13",
+      "datetime": "2026-12-17 22:13",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfce6380942.shtml",
+      "summary": "伦敦上市股票在欧洲午盘交易中下跌 15%。Currys 表示，自上半年结束以来销售增速已经放缓。 简要摘要 这家电器零售商公布节日购物旺季前销售增长放缓后...",
+      "relatedStocks": [
+        "消费龙头"
+      ],
+      "bullConcepts": [
+        "内需消费"
+      ],
+      "bearConcepts": [
+        "高端可选消费"
+      ],
+      "bullIndustries": [
+        "零售",
+        "文旅"
+      ],
+      "bearIndustries": [
+        "奢侈品"
       ],
       "heat": 24,
       "momentum": 18,
@@ -388,41 +527,6 @@
       "_auto": true
     },
     {
-      "id": "ab1f7nw9q",
-      "title": "伊朗战争推动全球煤炭消费量创历史新高",
-      "tag": "能源/资源",
-      "region": "全球",
-      "concept": "energy",
-      "time": "2026-12-17 14:36",
-      "datetime": "2026-12-17 14:36",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemqfs0921082.shtml",
-      "summary": "国际能源署（IEA）发现，霍尔木兹海峡石油和天然气供应中断，逆转了此前预计的全球煤炭需求下降趋势。 全球原本有望在今年开始摆脱对煤炭的依赖。",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
       "id": "ab62txpa",
       "title": "000826，锁定退市",
       "tag": "宏观/综合",
@@ -449,7 +553,7 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
