@@ -1,116 +1,20 @@
 {
-  "generatedAt": "2026-12-17 07:58",
+  "generatedAt": "2026-12-17 13:39",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
     {
-      "id": "abkdjnmp",
-      "title": "特朗普：亚马逊和微软签署白宫人工智能协议",
-      "tag": "科技/科学突破",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-17 07:54",
-      "datetime": "2026-12-17 07:54",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekxit1544342.shtml",
-      "summary": "特朗普在社交媒体发文：我与全球最重要科技公司的领导人们在9月签署的具有历史意义的《白宫超级智能协议》（Historic White House Accord on Super Intelligence）...",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "AI应用",
-        "算力基础设施",
-        "计算机"
-      ],
-      "bearIndustries": [],
-      "heat": 56,
-      "momentum": 71,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "abpd04bo",
-      "title": "特朗普在社交媒体发文：我与全球最重要科技公司的领导人们在9月签署的具有历史意义的《白宫超级智能协议》（Historic White House Accord on Super I…",
-      "tag": "科技/科学突破",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-17 07:54",
-      "datetime": "2026-12-17 07:54",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekxit1544124.d.html",
-      "summary": "特朗普在社交媒体发文：我与全球最重要科技公司的领导人们在9月签署的具有历史意义的《白宫超级智能协议》（Historic White House Accord on Super Intelligence），取得了巨大的成功。在与我的“超级智能工作组”（SIF）的合作下，Anthropic、谷歌（Google）、Meta、英伟达（NVIDIA）、OpenAI以及SpaceXSI一…",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 46,
-      "momentum": 36,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab1ab0a9d",
-      "title": "千名中国青年借AI“开团”研究哥德巴赫猜想：一场数学“远征”与一段青春“猜想”丨C视频 - 四川新闻",
-      "tag": "科技/科学突破",
-      "region": "中国",
-      "concept": "llm",
-      "time": "2026-12-16 22:21",
-      "datetime": "2026-12-16 22:21",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Kb3pSb1BXWVBkbGxjMEtMa1dZYWJoVEZqOWRrNFp0ZlExVndmZEp2d08yS3ppLTdSUHpuUVFsN09zVkVZWWhYeVE2OURrTkhrT0tvbnJYOWFEZG4xR1l4cjBDRQ?oc=5",
-      "summary": "千名中国青年借AI“开团”研究哥德巴赫猜想：一场数学“远征”与一段青春“猜想”丨C视频 - 四川新闻",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "abte6hvg",
-      "title": "Steam 客户端 12-16 更新发布：告别启动卡死，断网离线体验史诗级进化",
+      "id": "abq4ljvt",
+      "title": "国民技术午前涨近4% 量子科技与后量子密码迁移受关注",
       "tag": "科技/量子",
       "region": "全球",
       "concept": "quantum",
-      "time": "2026-12-17 06:46",
-      "datetime": "2026-12-17 06:46",
-      "source": "IT之家",
-      "url": "/1/043/185.htm",
-      "summary": "Valve 推送 Steam 客户端正式版更新，引入后量子 ML-KEM 密钥交换加密，离线模式可缓存成就图标与好友头像，并全面重构手柄检测逻辑。",
+      "time": "2026-12-17 11:48",
+      "datetime": "2026-12-17 11:48",
+      "source": "新浪港股",
+      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-17/doc-inkemcrr1653158.shtml",
+      "summary": "国民技术（02701）盘中一度涨超8%，截至发稿，股价上涨3.64%，现报6.415港元，成交额8162.38万港元。 消息面上，山东省印发措施聚焦量子科技等方向...",
       "relatedStocks": [
         "国盾量子",
         "光迅科技",
@@ -138,48 +42,16 @@
       "_auto": true
     },
     {
-      "id": "ab1v86kyu",
-      "title": "特朗普提出的“超级智能”表述写入G20宣言，宣言未提及乌克兰战争、气候变化",
+      "id": "abc720sf",
+      "title": "特朗普称亚马逊和微软将签署《白宫超级智能协议》",
       "tag": "科技/科学突破",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-16 18:33",
-      "datetime": "2026-12-16 18:33",
+      "time": "2026-12-17 09:17",
+      "datetime": "2026-12-17 09:17",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeirqk6898625.shtml",
-      "summary": "核心要点G20 峰会会后宣言历史上首次省略气候变化相关表述；自 2022 年俄罗斯全面入侵乌克兰以来，这也是峰会公报首次不直接提及乌克兰战争。",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "AI应用",
-        "算力基础设施",
-        "计算机"
-      ],
-      "bearIndustries": [],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab15nnpnb",
-      "title": "美联储理事鲍曼警告：若AI不及预期，市场或将出现大幅回调",
-      "tag": "科技/科学突破",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-16 22:40",
-      "datetime": "2026-12-16 22:40",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaeq1009784.shtml",
-      "summary": "美联储理事米歇尔・鲍曼周三发出警示：如果人工智能带来的回报不及预期，股市将遭受进一步冲击。 鲍曼在纽约一场活动的发言稿中表示：“倘若投资者认为超级智能（SI）相关投...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekxiy1028506.shtml",
+      "summary": "美国总统唐纳德·特朗普周三表示，亚马逊和微软将签署《白宫超级智能协议》。 该协议此前已有英伟达和OpenAI等其他科技公司签署；虽然它不具法律约束力...",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -202,35 +74,39 @@
       "_auto": true
     },
     {
-      "id": "ab1x1m4ad",
-      "title": "以太坊价格暴跌，Tether发行的USDT升至加密货币市值第二位",
-      "tag": "数字货币",
-      "region": "全球",
-      "concept": "crypto",
-      "time": "2026-12-16 21:03",
-      "datetime": "2026-12-16 21:03",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeivwf1808612.shtml",
-      "summary": "多年来，以太坊的坚定支持者一直押注，为以太坊区块链提供支持的加密货币ETH将取代比特币，成为全球市值最大的数字资产。",
+      "id": "ab1e6j4gw",
+      "title": "4.85 亿爆仓！比特币跌穿 4.3 万，柯克利预警年底或测 4 万",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-17 08:47",
+      "datetime": "2026-12-17 08:47",
+      "source": "智通财经APP",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-17/doc-inkekxiu6597377.shtml",
+      "summary": "据 Woofun AI 消息，特伦斯·津瓦拉报道指出，随着 4.85 亿美元加密持仓遭清算，比特币价格向 4.2 万美元关口逼近，全球结算网络公司首席执行官瑞安·柯克利发出严厉预警...",
       "relatedStocks": [
-        "Coinbase",
-        "MicroStrategy"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
         "数字货币",
-        "区块链",
-        "稳定币"
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "高杠杆投机"
+        "传统软件"
       ],
       "bullIndustries": [
         "计算机",
-        "金融科技",
-        "区块链"
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "传统支付"
+        "传统IT服务"
       ],
       "heat": 24,
       "momentum": 18,
@@ -238,16 +114,16 @@
       "_auto": true
     },
     {
-      "id": "ab1hlwleq",
-      "title": "因安全隐患，四州起诉Anthropic、OpenAI、Meta、SpaceX、Alphabet",
+      "id": "ab19axdw4",
+      "title": "美国四州联合起诉OpenAI、Anthropic、谷歌等要求暂缓新模型开发 - 新浪网",
       "tag": "科技/AI",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-16 23:27",
-      "datetime": "2026-12-16 23:27",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaeq1034329.shtml",
-      "summary": "核心要点四名州总检察长对头部 AI 企业提起诉讼，指控它们竞相研发更强模型，却没有妥善处理现存安全风险。被告名单包含美国企业 Anthropic、OpenAI、Meta、谷歌、SpaceX...",
+      "time": "2026-12-17 08:51",
+      "datetime": "2026-12-17 08:51",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtTEZsTTdOYlBKNFVLZTVkZkNGbnl1T3FkcFNaTWFxSFEtdE5GUUJ4cENyOGdsck1abmZram1Hd0ZPMlFfYTdaQWlxc1VsTVc3emwzZXAwR0pEbEhpX1RHZV9LNTR6RGJoSndkZWVJWVZwd1k3Zk9tdUZ6RmhsZw?oc=5",
+      "summary": "美国四州联合起诉OpenAI、Anthropic、谷歌等要求暂缓新模型开发 - 新浪网",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -272,170 +148,21 @@
         "传统IT服务"
       ],
       "heat": 87,
-      "momentum": 28,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ablg7a6o",
-      "title": "美国四州检察长起诉OpenAI等AI巨头，要求暂停高风险模型开发 - ThePaper.cn",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-16 22:33",
-      "datetime": "2026-12-16 22:33",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0Mmt1NThNMDJlM0FDS0lUUXFmbW1kLU5za3ViZW5qejJrdzU1Q3NFSm4xM3JZTVdoV3BUWng2WVNEX1d3TXNwM1NyWkpnN2hVUnhkLWVOYi1ZTDY1SWhDbw?oc=5",
-      "summary": "美国四州检察长起诉OpenAI等AI巨头，要求暂停高风险模型开发 - ThePaper.cn",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "人工智能",
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "计算机",
-        "传统IT服务"
-      ],
-      "heat": 83,
       "momentum": 18,
       "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "abr5wa5r",
-      "title": "美国四州联手起诉中美AI巨头 要求实施独立安全监管 - RFI",
+      "id": "abrvp6vc",
+      "title": "美国警方截获两辆被盗半挂卡车 追回价值超2亿美元英伟达芯片",
       "tag": "科技/AI",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-17 05:25",
-      "datetime": "2026-12-17 05:25",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPSlEwWEZuMW9FWk5vTTR3MkJVM1F4N01VRThJS3pDb19xQm5QT1drN1JCNlRXR19STm54Sk9MbURFU2N2Q0ZGVnl3ZnBPYV82MG1lT2hhU3YzTWEyLUNYZFdqQ2lrbkVUT29pekNmaldaV1ZJUFY0a29jQ0lBVjMzV2VXd0ZfamhybEtKWkJ4U0J1eVc5S0Rld21kYThhamtpenoxcGRPc0lOd2l3TkFrX3RfVEp3UVdiS2hoSVFXNVV4TUlEb0YwMF9UWjd4bS1FRWVOUVp5c2hJTUxGeGhHX1luMTJiMndiOEp6T05LM3FzQU0yYnZmQVNlRkx2ZUV0R2h4MWUyWlVzY0FMdmRqbnI0VzZYM0Y5bUstS2lrck5SRVZva0g5cGkxTnFlWWwzZlNKdzNEcmlzQTM3a2RVTXNQaFFIWnphQjl2aWFRdzlEYmx6dXRfMEpZODJ5NV9CZnBVWVB1UjhudE0?oc=5",
-      "summary": "美国四州联手起诉中美AI巨头 要求实施独立安全监管 - RFI",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "abfjwp9r",
-      "title": "PMI数据显示，英国私营部门12月经济增长近乎停滞",
-      "tag": "金融/宏观",
-      "region": "中国",
-      "concept": "bank",
-      "time": "2026-12-16 18:20",
-      "datetime": "2026-12-16 18:20",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeirqk6888849.shtml",
-      "summary": "一项备受关注的调查周三公布数据：英国私营部门经济在 12 月意外大幅放缓、增长近乎停滞；而就在次日，市场普遍预期英国央行将连续第二个月加息。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ab1vwmtyf",
-      "title": "美国四个州起诉人工智能公司，要求暂停开发新模型",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-16 20:14",
-      "datetime": "2026-12-16 20:14",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeivwf1774030.shtml",
-      "summary": "美国四个州的总检察长已对前沿人工智能企业提起联邦诉讼，指控这些企业明知其产品存在安全隐患，仍继续开发，并要求暂停新模型的训练与开发。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "abfrx9du",
-      "title": "2亿美元英伟达芯片被盗：加州警方已追回 调查仍在进行中",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-16 19:33",
-      "datetime": "2026-12-16 19:33",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeirqq1277554.shtml",
-      "summary": "美国南加州警方周二通报，他们从两辆半挂卡车中追回被盗的英伟达芯片，涉案货值超2亿美元；警方称这起劫案是一个组织严密的犯罪团伙所为。",
+      "time": "2026-12-17 12:17",
+      "datetime": "2026-12-17 12:17",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2564628",
+      "summary": "【美国警方截获两辆被盗半挂卡车 追回价值超2亿美元英伟达芯片】财联社12月17日电，美国加州方塔纳警察局通报称，警方在洛杉矶附近截获两辆被盗的大型半挂卡车，并追回了价值超过2亿美元、约合13.4亿元人民币的英伟达芯片。警方称，12月9日，位于洛杉矶东部的安大略市警方接到失窃报案后，在高速公路上截停了这辆半挂卡车。警员抓获司机、25岁的阿姆林德·辛格，起获车辆以及所载货物。调查…",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -458,34 +185,129 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
-      "momentum": 18,
+      "heat": 33,
+      "momentum": 26,
       "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "ab1u3zgzw",
-      "title": "网络攻击致业务瘫痪，澳超市巨头伍尔沃思 CEO 称线上服务恢复还需数周",
+      "id": "abeeztz2",
+      "title": "ST惠伦索赔时效尚未届满 后续股民仍可起诉",
       "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-17 07:29",
-      "datetime": "2026-12-17 07:29",
-      "source": "IT之家",
-      "url": "/1/043/197.htm",
-      "summary": "澳大利亚最大连锁超市伍尔沃思集团遭遇网络攻击，业务陷入瘫痪。集团 CEO 阿曼达 · 巴德韦尔表示，恢复线上服务还需数周时间，并警告未来几天商品短缺的情况仍将持续。",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-17 11:04",
+      "datetime": "2026-12-17 11:04",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-17/doc-inkemcrr1610726.shtml",
+      "summary": "近日，股民诉广东惠伦晶体科技股份有限公司（简称：惠伦晶体、ST惠伦，证券代码：300460）证券虚假陈述案持续推进。原告代理人之一、浙江裕丰律师事务所厉健律师表示...",
       "relatedStocks": [
         "宽基指数"
       ],
       "bullConcepts": [
-        "网络安全",
         "防御板块"
       ],
       "bearConcepts": [
         "周期股"
       ],
       "bullIndustries": [
-        "计算机",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ab1osg9gv",
+      "title": "国泰基金：纳指ETF国泰二级市场出现较大幅度溢价，下午开市起停牌至收市",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-17 12:57",
+      "datetime": "2026-12-17 12:57",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemixu0981389.d.html",
+      "summary": "【国泰基金：纳指ETF国泰二级市场出现较大幅度溢价，下午开市起停牌至收市】国泰基金发布公告称，旗下纳指ETF国泰（513100）近期二级市场交易价格明显高于基金份额参考净值，出现较大幅度溢价，提示投资者关注盲目投资风险。为维护投资者利益，该基金将于2026年12月17日下午开市起停牌至当日收市。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 65,
+      "momentum": 51,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1fcdz78",
+      "title": "印度东部西孟加拉邦一座煤矿13日晚发生爆炸，截至当地时间17日，该事故已造成33人死亡，仍有数十人被困。事发煤矿位于西孟加拉邦阿散索尔附近，属于印度东部煤田公司。据当地警方通报，…",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-17 13:20",
+      "datetime": "2026-12-17 13:20",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemixq6527612.d.html",
+      "summary": "印度东部西孟加拉邦一座煤矿13日晚发生爆炸，截至当地时间17日，该事故已造成33人死亡，仍有数十人被困。事发煤矿位于西孟加拉邦阿散索尔附近，属于印度东部煤田公司。据当地警方通报，已逮捕3名涉事人员。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab16o3etb",
+      "title": "菲律宾参议院：弹劾审判定罪门槛基于20名在场参议员，需14票才能判定副总统莎拉·杜特尔特有罪。",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-17 13:19",
+      "datetime": "2026-12-17 13:19",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemixp1592998.d.html",
+      "summary": "菲律宾参议院：弹劾审判定罪门槛基于20名在场参议员，需14票才能判定副总统莎拉·杜特尔特有罪。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
         "公用事业"
       ],
       "bearIndustries": [
@@ -493,101 +315,27 @@
       ],
       "heat": 29,
       "momentum": 41,
-      "shockHint": 6,
+      "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab1hts2fy",
-      "title": "英伟达股价承压导致黄仁勋身家几近腰斩，全球富豪第 18 位排在字节张一鸣之后",
+      "id": "ab1nzr4ty",
+      "title": "针对近期席卷澳大利亚的连锁网络攻击事件，澳大利亚内政及网络安全部长托尼·伯克表示，现阶段暂不透露黑客具体使用了哪些人工智能（AI）工具。",
       "tag": "科技/AI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-17 07:29",
-      "datetime": "2026-12-17 07:29",
-      "source": "IT之家",
-      "url": "/1/043/196.htm",
-      "summary": "科技媒体 Business Insider 昨日（12 月 16 日）发布博文，报道称英伟达首席执行官黄仁勋的财富正随公司股价大幅缩水。",
+      "time": "2026-12-17 12:51",
+      "datetime": "2026-12-17 12:51",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemixu0977691.d.html",
+      "summary": "针对近期席卷澳大利亚的连锁网络攻击事件，澳大利亚内政及网络安全部长托尼·伯克表示，现阶段暂不透露黑客具体使用了哪些人工智能（AI）工具。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abbcy8fe",
-      "title": "大宗商品综述：油价上涨 铜价反弹 金价下跌",
-      "tag": "能源/资源",
-      "region": "全球",
-      "concept": "energy",
-      "time": "2026-12-17 07:04",
-      "datetime": "2026-12-17 07:04",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkektai7433756.shtml",
-      "summary": "波斯湾再现船舶袭击事件，加上技术指标显示油价超卖，推动原油价格反弹。铜价从一年低点回升，科技股上涨提振市场情绪，进口铜供应受阻的担忧也为铜价提供支撑。",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "石油",
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "石油石化",
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "有色金属",
-        "航空运输",
-        "化工"
-      ],
-      "heat": 33,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab17hym6p",
-      "title": "谷歌发布最强网络安全AI模型，竞品实验室权衡黑客风险",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-17 00:53",
-      "datetime": "2026-12-17 00:53",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhnn0937179.shtml",
-      "summary": "核心要点谷歌全新 Gemini Titanium 模型用于发现软件漏洞、测试漏洞是否可被利用，并编写修复补丁。谷歌史上最大收购标的 Wiz 使用 Titanium...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
+        "网络安全",
         "人工智能",
         "AI算力",
         "半导体",
@@ -605,22 +353,197 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 38,
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1x5ct9v",
+      "title": "印度报业托拉斯：加尔各答SCI办公室发生火灾，多人被困。",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-17 13:31",
+      "datetime": "2026-12-17 13:31",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemixp1599905.d.html",
+      "summary": "印度报业托拉斯：加尔各答SCI办公室发生火灾，多人被困。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1wfnyhq",
+      "title": "Optimum Communications在德克萨斯州申请破产保护",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-17 13:13",
+      "datetime": "2026-12-17 13:13",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemiyc3786197.shtml",
+      "summary": "一份文件显示，Patrick Drahi旗下Optimum Communications已向美国德克萨斯州南区法院根据破产法第11章申请破产保护。 估计资产：100亿-500亿美元。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab14aiphx",
+      "title": "泽连斯基：“乌克兰不想结束战争”是无稽之谈",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-17 12:51",
+      "datetime": "2026-12-17 12:51",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2564654",
+      "summary": "【泽连斯基：“乌克兰不想结束战争”是无稽之谈】财联社12月17日电，乌克兰总统泽连斯基16日在社交媒体上发文说，美国总统特朗普声称俄罗斯总统想结束战争，而乌克兰总统不想结束战争，这是无稽之谈。泽连斯基写道：“这表明他（特朗普）站在俄罗斯一边。这不只是说说而已，这是危险的信号，显然不是调解方应有的样子。”泽连斯基表示，“让小国为结束战争付出代价显然更容易”，但如何真正结束战争并…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abs28vwl",
+      "title": "印度东部矿难遇难人数升至33人",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-17 13:20",
+      "datetime": "2026-12-17 13:20",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2564669",
+      "summary": "财联社12月17日电，印度东部西孟加拉邦一座煤矿13日晚发生爆炸，截至当地时间17日，该事故已造成33人死亡，仍有数十人被困。事发煤矿位于西孟加拉邦阿散索尔附近，属于印度东部煤田公司。据当地警方通报，已逮捕3名涉事人员。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abiqd8gh",
+      "title": "据报道，Anthropic称暂无证据显示其模型、客户数据在网络攻击中受影响或遭访问。",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-17 10:55",
+      "datetime": "2026-12-17 10:55",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2564575",
+      "summary": "据报道，Anthropic称暂无证据显示其模型、客户数据在网络攻击中受影响或遭访问。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 42,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab12e8618",
-      "title": "十几万股民踩雷！两只A股提前锁定退市！一家是非ST股，董事长陷举报风波后告病，另一家前三季度亏超9亿元",
+      "id": "abiqic7h",
+      "title": "曝《星球大战：旧共和国武士重制版》原定在 TGA 2026 免费压轴，预告意外泄露后开发商被索广告费、临时换成《逆转裁判》",
       "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-16 18:40",
-      "datetime": "2026-12-16 18:40",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-16/doc-inkeirqk6910342.shtml",
-      "summary": "十几万股民踩雷！两只A股提前锁定退市！一家是非ST股，董事长陷举报风波后告病，花2.5亿回购也没拉起股价；另一家前三季度亏超9亿元",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-17 11:21",
+      "datetime": "2026-12-17 11:21",
+      "source": "IT之家",
+      "url": "/1/043/313.htm",
+      "summary": "预告提前泄露后，报道称 TGA 制作人杰夫 · 基利（Geoff Keighley）先表示要把这段内容从节目里撤掉，随后改成要求开发商 Saber Interactive 为预告片留在 TGA 而付费。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -638,6 +561,71 @@
       ],
       "heat": 24,
       "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab2hrgcs",
+      "title": "澳大利亚最大超市Woolworths遭重创，反对党拟就圣诞前夕网络攻击传唤高管",
+      "tag": "宏观/综合",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-17 11:22",
+      "datetime": "2026-12-17 11:22",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemcsc7381882.shtml",
+      "summary": "在一年中最关键的圣诞购物季前夕，澳大利亚最大连锁超市集团Woolworths遭遇了灾难性的连续网络攻击，不仅导致其全国线上购物服务全面瘫痪至2027年、物流配送陷入混乱...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "absj79o7",
+      "title": "澳大利亚老牌百货David Jones接管人将再关闭4家门店",
+      "tag": "消费/零售",
+      "region": "全球",
+      "concept": "luxury",
+      "time": "2026-12-17 12:10",
+      "datetime": "2026-12-17 12:10",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemixu0941999.shtml",
+      "summary": "澳大利亚历史最悠久的百货连锁品牌David Jones的破产接管人宣布将进一步关闭4家门店。受长期亏损、高昂租金及债务压力拖累，这家拥有188年历史的零售商已于2026年11月5日进...",
+      "relatedStocks": [
+        "消费龙头"
+      ],
+      "bullConcepts": [
+        "内需消费"
+      ],
+      "bearConcepts": [
+        "高端可选消费"
+      ],
+      "bullIndustries": [
+        "零售",
+        "文旅"
+      ],
+      "bearIndustries": [
+        "奢侈品"
+      ],
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
