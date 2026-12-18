@@ -1,52 +1,60 @@
 {
-  "generatedAt": "2026-12-18 20:28",
+  "generatedAt": "2026-12-19 02:45",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
-  "autoCount": 14,
+  "autoCount": 18,
   "events": [
     {
-      "id": "abmtwo5t",
-      "title": "星环聚能：由有限责任公司变更为股份有限公司",
-      "tag": "科技/科学突破",
-      "region": "中国",
-      "concept": "llm",
-      "time": "2026-12-18 20:13",
-      "datetime": "2026-12-18 20:13",
+      "id": "abx9smf0",
+      "title": "Hyperscale Data：预计其Dowagiac园区的总投资约为14亿美元。计划新增40兆瓦电力容量和32兆瓦关键算力容量。",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-19 02:05",
+      "datetime": "2026-12-19 02:05",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkak0583610.d.html",
-      "summary": "【星环聚能：由有限责任公司变更为股份有限公司】上海星环聚能科技有限公司已于近日完成变更登记，公司组织形式由有限责任公司变更为股份有限公司，名称相应变更为上海星环聚能科技股份有限公司。变更后，公司统一社会信用代码保持不变，公司经营、技术研发及对外合作正常进行。星环聚能将继续专注于可控核聚变技术研发与产业化，按既定计划稳步推进各项工作。",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequse0513327.d.html",
+      "summary": "Hyperscale Data：预计其Dowagiac园区的总投资约为14亿美元。计划新增40兆瓦电力容量和32兆瓦关键算力容量。",
       "relatedStocks": [
-        "AI应用",
-        "算力"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "人工智能",
+        "算力",
         "AI算力",
+        "半导体",
         "国产替代"
       ],
-      "bearConcepts": [],
+      "bearConcepts": [
+        "传统软件"
+      ],
       "bullIndustries": [
         "计算机",
+        "通信",
+        "半导体",
         "AI应用",
         "算力基础设施"
       ],
-      "bearIndustries": [],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
       "heat": 24,
-      "momentum": 36,
+      "momentum": 26,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "ab1uwot61",
-      "title": "《科学》评出2026年度十大科学突破 “数学领域的人工智能革命”居首 - 中国新闻网",
+      "id": "abg225hz",
+      "title": "《科学》杂志评出2026年度十大科学突破 中国团队胶球研究和核光钟研制成果入选 - 中国科技网",
       "tag": "科技/科学突破",
       "region": "中国",
       "concept": "llm",
-      "time": "2026-12-18 13:11",
-      "datetime": "2026-12-18 13:11",
+      "time": "2026-12-18 07:43",
+      "datetime": "2026-12-18 07:43",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpMV9reGI2ZW9MejRId0dlRG01Sm42Wm5BSVU1ZTRJcXNIYi02elFCdEhyYU1rNmIycTZ0U2lqdGlQV0V5WkdIRnFMWVR3clBPSmFCd2d0X01YVlRpY1ZkMWZpeFU5SWRS?oc=5",
-      "summary": "《科学》评出2026年度十大科学突破 “数学领域的人工智能革命”居首 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11S05fWUhLbF9qNlpqR00xYmdmRVIxV2xISzFCOTl2cU1Gck5CcFkzc1M2cFJ5b1pTSmc3SHY4aldwcGVPT1JJdFVXMzQtbUtxZ0gtZDNFQThSemtMSUZrUTBkSWZiOG83a09rZGIwTC0?oc=5",
+      "summary": "《科学》杂志评出2026年度十大科学突破 中国团队胶球研究和核光钟研制成果入选 - 中国科技网",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -63,54 +71,95 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 51,
+      "heat": 47,
       "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "ab543t4o",
-      "title": "《科学》2026十大科学突破公布，中国科研成果入选，年度头号突破是…… - 上观新闻",
-      "tag": "科技/科学突破",
-      "region": "中国",
-      "concept": "llm",
-      "time": "2026-12-18 10:41",
-      "datetime": "2026-12-18 10:41",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIeHFPcEtPSzhXVUNCRTFkSHRYdFhhcFJ1SEZTN0tWRGlSdUp1TGdRaXI5cHpNdTVWM0JxT3lBMld3Y1F0UXYyaGZCZDRaaklOSjVPZG40akh0Zw?oc=5",
-      "summary": "《科学》2026十大科学突破公布，中国科研成果入选，年度头号突破是…… - 上观新闻",
+      "id": "abv06k72",
+      "title": "微软：将关键产品和服务向混合密码技术过渡的目标时间从2029年底提前至2027年底",
+      "tag": "科技/量子",
+      "region": "全球",
+      "concept": "quantum",
+      "time": "2026-12-19 01:01",
+      "datetime": "2026-12-19 01:01",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566642",
+      "summary": "【微软：将关键产品和服务向混合密码技术过渡的目标时间从2029年底提前至2027年底】财联社12月19日电，微软表示，加入后量子密码学联盟，共同制定行业标准，以便在不重写应用程序的情况下更换密码算法。将于2027年初在微软安全暴露管理和微软感知中推出新的安全加密及后量子密码就绪计划。将于2027年1月下旬提供有关密码学转型计划及路线图的更多细节。将更新技术指南，并动员现场团队…",
       "relatedStocks": [
-        "AI应用",
-        "算力"
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
+        "量子科技",
+        "网络安全",
         "国产替代"
       ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
+      "bearConcepts": [
+        "传统加密体系"
       ],
-      "bearIndustries": [],
-      "heat": 51,
-      "momentum": 18,
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "ab1rd3s39",
-      "title": "民调：韩国总统李在明及执政党支持率跌至新低",
+      "id": "abhjj8zs",
+      "title": "宁德时代起诉美国国防部：称业务仅涉及民用领域，要求撤销“中国军事企业”认定",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-18 22:26",
+      "datetime": "2026-12-18 22:26",
+      "source": "IT之家",
+      "url": "/1/044/331.htm",
+      "summary": "宁德时代称其电池仅用于民用领域，却被美国列入 1260H 清单，导致多家美国企业终止合作，损失严重，故起诉要求撤销该认定。#宁德时代#",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "abqjr0z1",
+      "title": "600606，退市警报拉响！市值曾超3000亿元",
       "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-18 20:15",
-      "datetime": "2026-12-18 20:15",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkcc5908476.d.html",
-      "summary": "【民调：韩国总统李在明及执政党支持率跌至新低】民调机构盖洛普韩国公司18日发布的最新民调结果显示，韩国总统李在明的支持率较上周下降4个百分点至31%，为其就任以来新低。人事任命争议和大法院（最高法院）院长弹劾案是韩国民众对李在明施政不满的主要原因。盖洛普韩国公司本月15日至17日采集1004名韩国成年人对李在明施政的意见。这项民调每周发布，显示李在明的支持率自11月第四周录得…",
+      "time": "2026-12-18 20:25",
+      "datetime": "2026-12-18 20:25",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-18/doc-inkeqkak0590969.shtml",
+      "summary": "曾经市值超3000亿元的地产龙头绿地控股，如今股价跌破1元。 绿地控股（600606），11年前市值还曾超过3000亿元。如今，伴随着产业周期的调整，公司股价直接跌破1元...",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -126,9 +175,9 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
+      "heat": 38,
+      "momentum": 18,
+      "shockHint": 12,
       "_auto": true
     },
     {
@@ -172,47 +221,121 @@
       "_auto": true
     },
     {
-      "id": "ab1eopuns",
-      "title": "绿地控股：股票收盘价首次低于1元 存在终止上市风险",
-      "tag": "宏观/综合",
+      "id": "abb0r20l",
+      "title": "沙特领导的联军称，也门胡塞武装袭击了吉赞的一处配电设施。",
+      "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-18 19:31",
-      "datetime": "2026-12-18 19:31",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566431",
-      "summary": "【绿地控股：股票收盘价首次低于1元 存在终止上市风险】财联社12月18日电，绿地控股(600606.SH)公告称，公司股票于2026年12月18日收盘价为0.98元/股，首次低于1元/股。根据相关规定，若连续20个交易日收盘价均低于1元，将触及交易类强制退市情形。",
+      "time": "2026-12-19 02:43",
+      "datetime": "2026-12-19 02:43",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequse0527846.d.html",
+      "summary": "沙特领导的联军称，也门胡塞武装袭击了吉赞的一处配电设施。",
       "relatedStocks": [
-        "宽基指数"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "周期股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "公用事业"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
+        "航空",
+        "旅游"
       ],
-      "heat": 42,
-      "momentum": 46,
+      "heat": 29,
+      "momentum": 36,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "abdcxwzi",
-      "title": "*ST赛为：法院准许撤回重整申请暨终止预重整",
+      "id": "ab1df7exs",
+      "title": "罗马尼亚内政部副部长表示，周五晚间罗马尼亚黑海沿岸附近又有两艘船只遭无人机袭击。",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-19 02:20",
+      "datetime": "2026-12-19 02:20",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequrx1117364.d.html",
+      "summary": "罗马尼亚内政部副部长表示，周五晚间罗马尼亚黑海沿岸附近又有两艘船只遭无人机袭击。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab2vupjl",
+      "title": "也门胡塞武装表示，已对沙特阿拉伯首都利雅得及吉赞地区的发电站发动袭击。",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-18 22:34",
+      "datetime": "2026-12-18 22:34",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566596",
+      "summary": "也门胡塞武装表示，已对沙特阿拉伯首都利雅得及吉赞地区的发电站发动袭击。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 42,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1mpy6ds",
+      "title": "巴西财政部表示，正在研究相关举措，使非居民投资者能够通过欧洲清算银行和明讯银行投资巴西国内政府债券。",
       "tag": "宏观/综合",
       "region": "中国",
       "concept": "broker",
-      "time": "2026-12-18 20:24",
-      "datetime": "2026-12-18 20:24",
+      "time": "2026-12-19 01:35",
+      "datetime": "2026-12-19 01:35",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkak0588491.d.html",
-      "summary": "【*ST赛为：法院准许撤回重整申请暨终止预重整】*ST赛为公告称，公司收到深圳中院《民事裁定书》及《决定书》，裁定准许申请人深圳市通网通信工程有限公司撤回对公司的破产重整申请，同时终结公司预重整程序。截至2026年9月30日，公司归属于上市公司股东的所有者权益为-11.52亿元（未经审计）；2026年12月17日公司股票收盘价为0.95元/股，首次低于1元。公司存在交易类强制…",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequrx1098637.d.html",
+      "summary": "巴西财政部表示，正在研究相关举措，使非居民投资者能够通过欧洲清算银行和明讯银行投资巴西国内政府债券。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -228,8 +351,39 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 29,
-      "momentum": 41,
+      "heat": 33,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1ugfuiw",
+      "title": "千岛群岛附近海域发生7.0级地震 俄罗斯发布海啸警报",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-18 23:43",
+      "datetime": "2026-12-18 23:43",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566626",
+      "summary": "【千岛群岛附近海域发生7.0级地震 俄罗斯发布海啸警报】财联社12月18日电，俄罗斯萨哈林州紧急情况局12月18日通报称，千岛群岛附近海域记录到有感地震。地震发生在太平洋水域，震源深度65公里，震级7.0级。萨哈林州境内震感最高达6度。俄紧急情况部将6度定性为“强震”。通报还称已发布海啸警报，预计海浪将抵达千岛群岛中的希科坦岛、库纳希尔岛（日本称色丹岛、国后岛），浪高可达1.…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 51,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
@@ -265,7 +419,7 @@
         "高杠杆地产"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
@@ -301,30 +455,109 @@
       "_auto": true
     },
     {
-      "id": "ab1d221qp",
-      "title": "封死跌停！10年前市值3000多亿元的A股地产一哥，股价跌破1元，退市警报拉响？",
-      "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-18 16:55",
-      "datetime": "2026-12-18 16:55",
-      "source": "每日经济新闻",
-      "url": "https://finance.sina.com.cn/stock/roll/2026-12-18/doc-inkepxni1291438.shtml",
-      "summary": "12月18日，A股房地产板块走弱。截至收盘，金科股份、福星股份、绿地控股、ST发展跌停，荣盛发展跌9.33%，光大嘉宝、华发股份、新正大、信达地产、金地集团跟跌。",
+      "id": "ab1l7864o",
+      "title": "古巴外长：愿通过严肃、负责、相互尊重的对话解决古美分歧",
+      "tag": "能源/资源",
+      "region": "美国",
+      "concept": "shale",
+      "time": "2026-12-19 01:23",
+      "datetime": "2026-12-19 01:23",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566648",
+      "summary": "【古巴外长：愿通过严肃、负责、相互尊重的对话解决古美分歧】财联社12月19日电，古巴外长罗德里格斯当地时间12月18日在社交媒体上表示，古巴愿意通过严肃、负责、相互尊重的对话，解决古巴与美国之间的双边分歧。他表示，古巴不干涉美国内政，也不接受美国干预古巴内政。他指出，军事侵略的可能性、战争与经济扼杀政策、能源围困，以及所谓泄密和心理战，都不能取代真正有助于解决问题根源的对话。…",
       "relatedStocks": [
-        "宽基指数"
+        "中国石油",
+        "紫金矿业"
       ],
       "bullConcepts": [
-        "防御板块"
+        "油气",
+        "贵金属"
       ],
       "bearConcepts": [
-        "周期股"
+        "高耗能制造"
       ],
       "bullIndustries": [
-        "公用事业"
+        "石油开采",
+        "贵金属"
       ],
       "bearIndustries": [
-        "顺周期"
+        "航空运输",
+        "化工"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1vbwduc",
+      "title": "英伟达董事会首次回应：不得不请回黄仁勋",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-19 01:23",
+      "datetime": "2026-12-19 01:23",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequry5784142.shtml",
+      "summary": "英伟达本周向国会说明，恢复黄仁勋首席执行官一职，是基于当下现实考量：公司没有合适继任人选，董事会担忧失去黄仁勋之后企业前景堪忧。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab11z52b3",
+      "title": "卢特尼克在国会接受质询后，英伟达接下来怎么走",
+      "tag": "科技/AI",
+      "region": "中国",
+      "concept": "llm",
+      "time": "2026-12-18 22:16",
+      "datetime": "2026-12-18 22:16",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqqka5830538.shtml",
+      "summary": "核心要点国会议员周四就先进英伟达芯片质询商务部长霍华德・卢特尼克，关注其部门的应对措施。英伟达股价周四上涨近 12%，为 11 月黄仁勋宣布回归首席执行官以来最大单日涨...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
       ],
       "heat": 24,
       "momentum": 18,
@@ -361,103 +594,41 @@
         "航空",
         "旅游"
       ],
-      "heat": 51,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1nda9fa",
-      "title": "欧洲央行加息至2.75%、英国央行按兵不动：一场关于通胀的\"分道扬镳\"",
-      "tag": "金融/宏观",
-      "region": "中国",
-      "concept": "bank",
-      "time": "2026-12-18 14:44",
-      "datetime": "2026-12-18 14:44",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeptes0692961.shtml",
-      "summary": "同一个夜晚，欧洲两家主要央行做出了截然不同的选择。欧洲央行将利率上调25个基点至2.75%，为今年以来第三次加息；英国央行则以5比4的微弱多数，意外维持利率在4%不变。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
       "heat": 24,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab11ur436",
-      "title": "下周一起停牌！301073，控股股东筹划公司控制权变更",
-      "tag": "宏观/综合",
+      "id": "ab1le1i6",
+      "title": "以色列总理称以军将在加沙保持“最强有力的部署”",
+      "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-18 18:42",
-      "datetime": "2026-12-18 18:42",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-18/doc-inkeqcuf1251806.shtml",
-      "summary": "君亭酒店控股股东筹划公司控制权变更，下周一开市起停牌。 君亭酒店（301073）12月18日晚公告，公司控股股东吴启元正在筹划公司控制权变更相关事宜...",
+      "time": "2026-12-18 23:59",
+      "datetime": "2026-12-18 23:59",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566630",
+      "summary": "【以色列总理称以军将在加沙保持“最强有力的部署”】财联社12月18日电，以色列总理埃森科特18日在与以南部地方政府官员会面时称，以色列国防军将在“可预见的未来”继续在加沙地带保持“最强有力的部署”，这种情况“不会很快结束”。据以总理办公室当天公布的讲话记录，埃森科特说，以色列最初设定的战争目标，即彻底瓦解巴勒斯坦伊斯兰抵抗运动（哈马斯）和巴勒斯坦伊斯兰圣战组织（杰哈德）治理和…",
       "relatedStocks": [
-        "宽基指数"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "周期股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "公用事业"
+        "国防军工",
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abpjfihs",
-      "title": "网络攻击波及美国近40个州失业救济系统",
-      "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-18 16:55",
-      "datetime": "2026-12-18 16:55",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepxnq0690672.shtml",
-      "summary": "一名知情的联邦官员周四表示，一波网络攻击已影响近40个州的失业保险系统。 这一数字远高于此前有关攻击范围的报道。并非所有入侵尝试都成功...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
+        "航空",
+        "旅游"
       ],
       "heat": 24,
       "momentum": 18,

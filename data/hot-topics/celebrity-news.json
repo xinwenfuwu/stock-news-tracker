@@ -1,9 +1,86 @@
 {
-  "generatedAt": "2026-12-18 20:28",
+  "generatedAt": "2026-12-19 02:45",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
+    {
+      "id": "apv06k72",
+      "title": "微软：将关键产品和服务向混合密码技术过渡的目标时间从2029年底提前至2027年底",
+      "tag": "人物/微软",
+      "region": "全球",
+      "concept": "quantum",
+      "time": "2026-12-19 01:01",
+      "datetime": "2026-12-19 01:01",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566642",
+      "summary": "【微软：将关键产品和服务向混合密码技术过渡的目标时间从2029年底提前至2027年底】财联社12月19日电，微软表示，加入后量子密码学联盟，共同制定行业标准，以便在不重写应用程序的情况下更换密码算法。将于2027年初在微软安全暴露管理和微软感知中推出新的安全加密及后量子密码就绪计划。将于2027年1月下旬提供有关密码学转型计划及路线图的更多细节。将更新技术指南，并动员现场团队…",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ap11i53fq",
+      "title": "文件显示：英伟达要求AI云服务商审查其客户的客户",
+      "tag": "人物/英伟达",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-18 22:49",
+      "datetime": "2026-12-18 22:49",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqqiz1155308.shtml",
+      "summary": "核心要点看到的文件显示，英伟达目前要求云服务商向其报告已知或疑似违反出口管制的行为。这些新的合规措施，是华盛顿围绕英伟达芯片争议扩大后...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 43,
+      "_auto": true
+    },
     {
       "id": "ap12fpxok",
       "title": "纽约市议会通过监管亚马逊配送的法案",
@@ -37,53 +114,16 @@
       "_auto": true
     },
     {
-      "id": "ap3kkt8i",
-      "title": "英伟达平稳的利润率值得更严格审视",
-      "tag": "人物/英伟达",
+      "id": "ap1ovvx0f",
+      "title": "Anthropic：Claude Mythos 5.2和Claude Fable 5.2错误率上升 已部署修复方案",
+      "tag": "人物/Anthropic",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-18 20:15",
-      "datetime": "2026-12-18 20:15",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqkcc5908498.shtml",
-      "summary": "过去两年细微的会计调整，可能决定业绩是超预期还是不及预期 作者：Jonathan Weil、Anissa Gardizy 在人工智能热潮的大部分时间里...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "apqows14",
-      "title": "微软用 Rust 重写 Win11 系统监视器 Sysmon 15.3，Sysinternals 组件陆续迁移中",
-      "tag": "人物/微软",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-18 18:42",
-      "datetime": "2026-12-18 18:42",
-      "source": "IT之家",
-      "url": "/1/044/254.htm",
-      "summary": "微软以 Rust 重写 Win11 系统监视器 Sysmon 15.3，借助智能体 AI 辅助开发，作为 Sysinternals 套件首个完成迁移的组件，后续将推动更多工具采用 Rust。##微软 Sysmon Rust 迁移##",
+      "time": "2026-12-18 23:39",
+      "datetime": "2026-12-18 23:39",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566625",
+      "summary": "【Anthropic：Claude Mythos 5.2和Claude Fable 5.2错误率上升 已部署修复方案】财联社12月19日电，Anthropic状态页面显示，Claude Mythos 5.2和Claude Fable 5.2出现错误率上升问题。Anthropic于12月18日15:27 UTC确认正在调查相关故障，并于15:32 UTC表示已部署修复方案，目前…",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -107,8 +147,8 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
-      "momentum": 26,
+      "heat": 56,
+      "momentum": 18,
       "shockHint": 12,
       "_auto": true
     },
@@ -146,154 +186,58 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 60,
+      "heat": 65,
       "momentum": 18,
       "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "ap3lbqlq",
-      "title": "支持 iPhone AVS + 华为 66W + 小米 67W：绿联 70W 快充头 99 → 75 元国补直降",
-      "tag": "人物/华为",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 20:05",
-      "datetime": "2026-12-18 20:05",
-      "source": "IT之家",
-      "url": "/1/044/303.htm",
-      "summary": "绿联 70W 全协议快充头定价 99 元，支持：",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1sqrx2n",
-      "title": "Anthropic首席执行官阿莫代伊：我把Claude想象成一只金毛",
-      "tag": "人物/Anthropic",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-18 19:39",
-      "datetime": "2026-12-18 19:39",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqcuf1291421.shtml",
-      "summary": "在接受节目采访时，Anthropic首席执行官达里奥·阿莫代伊被问及是否认为人工智能具有感知能力。他表示，自己将公司的AI模型Claude想象成一只金毛寻回犬。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 38,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1valuda",
-      "title": "华境汽车与宁德时代、时代电服将建设第三代巧克力换电站，首款车型 2027 年第二季度亮相",
+      "id": "aphjj8zs",
+      "title": "宁德时代起诉美国国防部：称业务仅涉及民用领域，要求撤销“中国军事企业”认定",
       "tag": "人物/宁德时代",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 19:40",
-      "datetime": "2026-12-18 19:40",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-18 22:26",
+      "datetime": "2026-12-18 22:26",
       "source": "IT之家",
-      "url": "/1/044/295.htm",
-      "summary": "华境与宁德时代、时代电服达成换电合作，将共建第三代巧克力换电站；首款换电 SUV 将于 2027 年第二季度亮相，支持车电分离补能，同时搭载华为乾崑智驾。#华境汽车宁德时代#",
+      "url": "/1/044/331.htm",
+      "summary": "宁德时代称其电池仅用于民用领域，却被美国列入 1260H 清单，导致多家美国企业终止合作，损失严重，故起诉要求撤销该认定。#宁德时代#",
       "relatedStocks": [
-        "宽基指数"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "周期股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "公用事业"
+        "国防军工",
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
+        "航空",
+        "旅游"
       ],
       "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
+      "momentum": 18,
+      "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "ap1ftzyne",
-      "title": "特朗普周末行程：在海湖庄园会晤韩国总统，连续三天出席工作晚宴",
-      "tag": "人物/特朗普",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-18 20:24",
-      "datetime": "2026-12-18 20:24",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkac1187020.d.html",
-      "summary": "【特朗普周末行程：在海湖庄园会晤韩国总统，连续三天出席工作晚宴】 12月18日21:00（北京时间，下同）：在海湖庄园处理行政事务。 12月18日23:00：在海湖庄园参加政策会议，闭门进行。 12月19日05:00：在海湖庄园会晤韩国总统，闭门进行。 12月19日08:00：在海湖庄园出席工作晚宴，闭门进行。 12月19日21:00：在海湖庄园处理行政事务。 12月20日0…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap4rrxvk",
-      "title": "富国银行将Adobe目标价从200美元下调至180美元；将CrowdStrike目标价从265美元上调至280美元。",
-      "tag": "人物/Adobe",
+      "id": "aphu2sqh",
+      "title": "哈塞特：有关美联储理事库克的调查报告将很快提交特朗普",
+      "tag": "人物/苹果",
       "region": "美国",
       "concept": "usFinance",
-      "time": "2026-12-18 19:27",
-      "datetime": "2026-12-18 19:27",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566425",
-      "summary": "富国银行将Adobe目标价从200美元下调至180美元；将CrowdStrike目标价从265美元上调至280美元。",
+      "time": "2026-12-18 21:58",
+      "datetime": "2026-12-18 21:58",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/world/2026-12-18/doc-inkeqkak0647776.shtml",
+      "summary": "白宫国家经济委员会主任凯文·哈塞特表示，负责调查针对美联储理事丽莎·库克的抵押贷款相关指控的白宫委员会，将很快向总统特朗普提交一份报告。",
       "relatedStocks": [
         "美股科技",
         "黄金"
@@ -312,126 +256,22 @@
       "bearIndustries": [
         "高杠杆地产"
       ],
-      "heat": 87,
-      "momentum": 51,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "aps65b6w",
-      "title": "GPT-6.3 Astra能连续工作24小时：OpenAI开始把AI变成真正的员工 - ThePaper.cn",
-      "tag": "人物/OpenAI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-18 12:54",
-      "datetime": "2026-12-18 12:54",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wYzBReWhiNk0wdVVsXzRyS3VTTkpmd2ZIZzB5cFNYOVlUNE1WLTRMd2o5OTQxamxPM0FTZF9ZcGxRLVphNVBiNG1VaFFqN2ZxZUI0Vmk4TEM2Y3A4WWV3VQ?oc=5",
-      "summary": "GPT-6.3 Astra能连续工作24小时：OpenAI开始把AI变成真正的员工 - ThePaper.cn",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 78,
+      "heat": 24,
       "momentum": 18,
-      "shockHint": 0,
+      "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "aps1yp0v",
-      "title": "Counterpoint 预测：三星电子 2026 年重夺 DRAM 市占王座，长鑫份额逼近一成",
-      "tag": "人物/三星",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-18 18:12",
-      "datetime": "2026-12-18 18:12",
-      "source": "IT之家",
-      "url": "/1/044/249.htm",
-      "summary": "Counterpoint 预计 DRAM 市场规模今年接近 7000 亿美元，明年则将突破 1.2 万亿美元。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "apyts992",
-      "title": "华境 S 五座版上市：全系标配华为乾崑科技和宁德时代电芯，超级置换价 17.68 万元起",
-      "tag": "人物/华为",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 19:21",
-      "datetime": "2026-12-18 19:21",
-      "source": "IT之家",
-      "url": "/1/044/264.htm",
-      "summary": "2026 年 12 月 18 日华境 S 五座版 SUV 正式上市，全系标配华为乾崑智驾 ADS5 Pro、鸿蒙座舱、宁德时代电芯及 15.6 英寸前后智慧双大屏。#华境 S 五座版上市#",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "apqn24nq",
-      "title": "英伟达 GeForce NOW 将于 2027H1 率先支持 HDR10+ GAMING 特性",
+      "id": "ap3kkt8i",
+      "title": "英伟达平稳的利润率值得更严格审视",
       "tag": "人物/英伟达",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-18 19:09",
-      "datetime": "2026-12-18 19:09",
-      "source": "IT之家",
-      "url": "/1/044/260.htm",
-      "summary": "该特性能够分析显示内容，呈现针对显示器和场景优化的 HDR 图像；同时支持的 HDR10+ ADAPTIVE 则将环境光引入画面控制。",
+      "time": "2026-12-18 20:15",
+      "datetime": "2026-12-18 20:15",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqkcc5908498.shtml",
+      "summary": "过去两年细微的会计调整，可能决定业绩是超预期还是不及预期 作者：Jonathan Weil、Anissa Gardizy 在人工智能热潮的大部分时间里...",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -454,21 +294,54 @@
         "传统IT服务"
       ],
       "heat": 24,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ap46ajkp",
+      "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
+      "tag": "人物/谷歌",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-19 00:46",
+      "datetime": "2026-12-19 00:46",
+      "source": "IT之家",
+      "url": "/1/044/345.htm",
+      "summary": "谷歌推出 Gemini Helium 模型。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 60,
       "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ap1w24tie",
-      "title": "Anthropic英国员工2025年人均薪酬达120万英镑",
-      "tag": "人物/Anthropic",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-18 18:47",
-      "datetime": "2026-12-18 18:47",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqcuh5976590.shtml",
-      "summary": "Anthropic的英国员工2025年平均薪酬约为120万英镑（150万美元），是上年水平的两倍以上，凸显人工智能（AI）行业从业人员所能获得的丰厚回报。",
+      "id": "apwxgtod",
+      "title": "OpenAI推出支持全双工视频的GPT-Live-1.2 - 东方财富",
+      "tag": "人物/OpenAI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-19 00:14",
+      "datetime": "2026-12-19 00:14",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LU2YyeE9BMHRGNXEyYzV5aWZLUnl5V3gwNzlrVEpDZFFRS2Z5X0VQXzlnRVI0VXFHOXg2OHVKMHVQd1JzRjlvbHRBOFFkakpZbHBpeVJ1NUdWRmx6TWF1a0VENA?oc=5",
+      "summary": "OpenAI推出支持全双工视频的GPT-Live-1.2 - 东方财富",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -492,8 +365,164 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 38,
+      "heat": 87,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1nln4t2",
+      "title": "谷歌推出Gemini Helium AI模型 可将部分编程任务成本降低20%至30%",
+      "tag": "人物/谷歌",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-19 00:11",
+      "datetime": "2026-12-19 00:11",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566638",
+      "summary": "【谷歌推出Gemini Helium AI模型】财联社12月19日电，谷歌推出Gemini Helium AI模型，能够降低编码成本。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 65,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap9ledo",
+      "title": "Anthropic股价创上市后新高，最新上涨4.5%，报143.6美元。",
+      "tag": "人物/Anthropic",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-19 01:28",
+      "datetime": "2026-12-19 01:28",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequse0497286.d.html",
+      "summary": "Anthropic股价创上市后新高，最新上涨4.5%，报143.6美元。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 65,
       "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apwr2aa",
+      "title": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
+      "tag": "人物/华为",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-18 23:16",
+      "datetime": "2026-12-18 23:16",
+      "source": "IT之家",
+      "url": "/1/044/341.htm",
+      "summary": "其自回归基座模型的训练链路覆盖前期数据预处理与后续大规模训练，各环节均基于昇腾 AI 基础软硬件平台完成。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1j6ast1",
+      "title": "Meta将于1月推出AI token额度管控 控制相关成本",
+      "tag": "人物/Meta",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-18 22:09",
+      "datetime": "2026-12-18 22:09",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqkac1252580.shtml",
+      "summary": "一份内部备忘录显示，Meta平台公司自明年1月起，将为全职员工设置月度AI token配额，以此管控内部AI成本。 这份备忘录由首席技术官安德鲁·博斯沃思与工程副总裁佩德罗·卡纳...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
@@ -523,22 +552,22 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 33,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "apa8exxl",
-      "title": "特朗普解雇美国常驻联合国副代表塔米・布鲁斯，官员称此前美驻联合国使团内部动荡",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-18 15:10",
-      "datetime": "2026-12-18 15:10",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepten6070404.shtml",
-      "summary": "一名政府官员周四表示，美国总统唐纳德・特朗普已解除美国常驻联合国副代表塔米・布鲁斯的职务。此前，有报道称美国驻联合国使团内部出现动荡。",
+      "id": "ap190r66q",
+      "title": "华为鸿蒙 HarmonyOS 7.0.0（API 26.0.0/1）设备量占比突破 90%",
+      "tag": "人物/华为",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-19 00:01",
+      "datetime": "2026-12-19 00:01",
+      "source": "IT之家",
+      "url": "/1/044/343.htm",
+      "summary": "华为开发者官网昨日更新了存量设备 API 版本使用数量参考。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -556,39 +585,6 @@
       ],
       "heat": 24,
       "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "apvvdnx2",
-      "title": "普京签署总统令 俄武装力量编制员额增加2200名",
-      "tag": "人物/普京",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 19:02",
-      "datetime": "2026-12-18 19:02",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566406",
-      "summary": "【普京签署总统令 俄武装力量编制员额增加2200名】财联社12月18日电，俄罗斯总统普京12月18日签署总统令，将俄罗斯联邦武装力量编制员额确定为244.383万名，其中现役军人155.27万名。总统令自签署之日起生效。与9月底相比，俄联邦武装力量编制员额增加了2200名。12月17日，普京在俄国防部部务会扩大会议中指出，俄军人数增加与北约扩大有关。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "军工",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 55,
-      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
@@ -625,6 +621,40 @@
       ],
       "bearIndustries": [
         "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap59ux4w",
+      "title": "特朗普“目前”对美联储主席沃什感到失望",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-18 20:59",
+      "datetime": "2026-12-18 20:59",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqkak0606722.shtml",
+      "summary": "美国总统特朗普周四对美联储加息表达不满，称自己对美联储主席凯文・沃什感到失望。 特朗普在迈阿密 “美国商业论坛” 接受采访时谈到美联储：“他们高度政治化。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
       ],
       "heat": 24,
       "momentum": 18,
