@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19 02:45",
+  "generatedAt": "2026-12-19 07:31",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
   "sourceCount": 7,
   "calendarCount": 26,
   "seedCount": 7,
-  "autoCount": 13,
+  "autoCount": 12,
   "events": [
     {
       "id": "au1fwg3dh",
@@ -19,22 +19,6 @@
       "relatedStocks": [
         "军工",
         "黄金"
-      ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "au57jm3w",
-      "title": "TCL：2026 年 Token 消耗量超 14 万亿",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-19",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "broker",
-      "source": "IT之家",
-      "summary": "2026 TCL 全球技术创新大会（TIC2026）今日在广州举办。",
-      "relatedStocks": [
-        "宽基指数"
       ],
       "importance": 72,
       "_auto": true
@@ -226,19 +210,20 @@
       ]
     },
     {
-      "id": "auz3jqtw",
-      "title": "联合国安理会就黎巴嫩相关决议投票通过",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-31",
-      "region": "全球",
-      "scope": "world",
-      "concept": "macro",
-      "source": "新浪7×24",
-      "summary": "计划于 2026-12-31 举行或公布，来源：新浪7×24。",
+      "id": "au3taxek",
+      "title": "美国众议院民主党领袖公布新一届国会议程：包括结束对伊朗战事以及废除美政府实施的关税措施等",
+      "tag": "贸易/供应链/日程",
+      "date": "2027-01-03",
+      "region": "美国",
+      "scope": "us",
+      "concept": "antitrust",
+      "source": "财联社",
+      "summary": "记者当地时间12月18日获悉，美国国会众议院民主党领袖杰弗里斯公布了新一届国会开始运作后首个100小时的议程，包括撤销共和党对医疗补助计划的削减措施、结束对伊朗战事以及废除美政府实施的关税措施等。杰弗里斯预计将于2027年1月3日新一届国会开启后出任众议院议长。他表示，民主党掌控众议院后首月的工作重点还包括恢复《平价医疗法案》下的医保税收抵免、推进人工智…",
       "relatedStocks": [
-        "宽基指数"
+        "跨境电商",
+        "航运"
       ],
-      "importance": 80,
+      "importance": 58,
       "_auto": true
     },
     {

@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-19 02:45",
+  "generatedAt": "2026-12-19 07:31",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
-  "autoCount": 18,
+  "autoCount": 24,
   "events": [
     {
-      "id": "apv06k72",
-      "title": "微软：将关键产品和服务向混合密码技术过渡的目标时间从2029年底提前至2027年底",
+      "id": "ap62h1j",
+      "title": "微软将后量子加密防御目标提前至2027年底",
       "tag": "人物/微软",
-      "region": "全球",
+      "region": "美国",
       "concept": "quantum",
-      "time": "2026-12-19 01:01",
-      "datetime": "2026-12-19 01:01",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566642",
-      "summary": "【微软：将关键产品和服务向混合密码技术过渡的目标时间从2029年底提前至2027年底】财联社12月19日电，微软表示，加入后量子密码学联盟，共同制定行业标准，以便在不重写应用程序的情况下更换密码算法。将于2027年初在微软安全暴露管理和微软感知中推出新的安全加密及后量子密码就绪计划。将于2027年1月下旬提供有关密码学转型计划及路线图的更多细节。将更新技术指南，并动员现场团队…",
+      "time": "2026-12-19 05:58",
+      "datetime": "2026-12-19 05:58",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerfft0945559.shtml",
+      "summary": "在美国国家安全局（NSA）发出警示、且人工智能（AI）模型演进日益威胁互联网安全根基的背景下，微软正大幅加快其安全升级步伐，计划将旗下产品和服务具备“抗量子加密攻击”...",
       "relatedStocks": [
         "国盾量子",
         "光迅科技",
@@ -23,6 +23,7 @@
       "bullConcepts": [
         "量子科技",
         "网络安全",
+        "人工智能",
         "国产替代"
       ],
       "bearConcepts": [
@@ -36,7 +37,7 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
+      "heat": 46,
       "momentum": 26,
       "shockHint": 50,
       "_auto": true
@@ -82,6 +83,76 @@
       "_auto": true
     },
     {
+      "id": "ap1birl8u",
+      "title": "周六你需要知道的隔夜全球要闻：美国众议院民主党领袖公布新一届国会议程，CBO预计美联储2027年继续加息，欧美股市全线上涨，Anthropic总市值突破2万亿美元",
+      "tag": "人物/Anthropic",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-19 06:10",
+      "datetime": "2026-12-19 06:10",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566693",
+      "summary": "【周六你需要知道的隔夜全球要闻：美国众议院民主党领袖公布新一届国会议程，CBO预计美联储2027年继续加息，欧美股市全线上涨，Anthropic总市值突破2万亿美元】 1、美国众议院民主党领袖公布新一届国会议程，包括结束对伊朗战事以及废除美政府实施的关税措施等。 2、美国国会预算办公室（CBO）上调增长和通胀预期，并预计美联储2027年继续加息。 3、美联储威廉姆斯称利率可能…",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 64,
+      "momentum": 26,
+      "shockHint": 25,
+      "_auto": true
+    },
+    {
+      "id": "ap9yt80u",
+      "title": "美国上诉法院驳回特朗普政府的请求，该请求旨在推翻一项禁止其阻止国际学生进入哈佛大学的裁决。",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-19 06:08",
+      "datetime": "2026-12-19 06:08",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerfhw8932557.d.html",
+      "summary": "美国上诉法院驳回特朗普政府的请求，该请求旨在推翻一项禁止其阻止国际学生进入哈佛大学的裁决。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 25,
+      "_auto": true
+    },
+    {
       "id": "ap12fpxok",
       "title": "纽约市议会通过监管亚马逊配送的法案",
       "tag": "人物/亚马逊",
@@ -114,41 +185,33 @@
       "_auto": true
     },
     {
-      "id": "ap1ovvx0f",
-      "title": "Anthropic：Claude Mythos 5.2和Claude Fable 5.2错误率上升 已部署修复方案",
-      "tag": "人物/Anthropic",
+      "id": "ap1tajaon",
+      "title": "新兴勒索团伙 n0n 声称窃取亚马逊超 1.02 亿条数据，要求公司一周内支付赎金",
+      "tag": "人物/亚马逊",
       "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-18 23:39",
-      "datetime": "2026-12-18 23:39",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566625",
-      "summary": "【Anthropic：Claude Mythos 5.2和Claude Fable 5.2错误率上升 已部署修复方案】财联社12月19日电，Anthropic状态页面显示，Claude Mythos 5.2和Claude Fable 5.2出现错误率上升问题。Anthropic于12月18日15:27 UTC确认正在调查相关故障，并于15:32 UTC表示已部署修复方案，目前…",
+      "concept": "macro",
+      "time": "2026-12-19 06:42",
+      "datetime": "2026-12-19 06:42",
+      "source": "IT之家",
+      "url": "/1/044/348.htm",
+      "summary": "新兴勒索团伙 n0n 近日声称窃取亚马逊超 1.02 亿条用户及卖家数据，限一周内支付赎金否则暗网公开。亚马逊回应称暂无安全事件证据，正开展调查。#亚马逊遭勒索#",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "防御板块"
       ],
       "bearConcepts": [
-        "传统软件"
+        "周期股"
       ],
       "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "公用事业"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "顺周期"
       ],
-      "heat": 56,
-      "momentum": 18,
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 12,
       "_auto": true
     },
@@ -186,43 +249,7 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 65,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "aphjj8zs",
-      "title": "宁德时代起诉美国国防部：称业务仅涉及民用领域，要求撤销“中国军事企业”认定",
-      "tag": "人物/宁德时代",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-18 22:26",
-      "datetime": "2026-12-18 22:26",
-      "source": "IT之家",
-      "url": "/1/044/331.htm",
-      "summary": "宁德时代称其电池仅用于民用领域，却被美国列入 1260H 清单，导致多家美国企业终止合作，损失严重，故起诉要求撤销该认定。#宁德时代#",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
+      "heat": 83,
       "momentum": 18,
       "shockHint": 12,
       "_auto": true
@@ -299,49 +326,85 @@
       "_auto": true
     },
     {
-      "id": "ap46ajkp",
-      "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
-      "tag": "人物/谷歌",
+      "id": "ap1jrhsol",
+      "title": "微软确认正持续推进 Win11 系统优化：新一批改进明年 1 月向预览成员推送，重点降低 Windows Shell 内存占用",
+      "tag": "人物/微软",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-19 00:46",
-      "datetime": "2026-12-19 00:46",
+      "time": "2026-12-19 07:13",
+      "datetime": "2026-12-19 07:13",
       "source": "IT之家",
-      "url": "/1/044/345.htm",
-      "summary": "谷歌推出 Gemini Helium 模型。",
+      "url": "/1/044/354.htm",
+      "summary": "微软宣布明年 1 月将面向预览体验成员推出 Windows 11 内存优化首批更新，重点降低 Windows Shell 内存占用。此前实测显示，8GB 内存设备升级后占用最多降 1.7GB。#Windows11内存优化#",
       "relatedStocks": [
         "宽基指数"
       ],
       "bullConcepts": [
-        "人工智能",
         "防御板块"
       ],
       "bearConcepts": [
         "周期股"
       ],
       "bullIndustries": [
-        "计算机",
         "公用事业"
       ],
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 60,
-      "momentum": 26,
-      "shockHint": 0,
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "apwxgtod",
-      "title": "OpenAI推出支持全双工视频的GPT-Live-1.2 - 东方财富",
+      "id": "ap13s3mqj",
+      "title": "特朗普召集贝森特和卢特尼克开会化解纷争 称会议成果是“团结”",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-19 07:06",
+      "datetime": "2026-12-19 07:06",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffy0382888.shtml",
+      "summary": "美国总统唐纳德·特朗普表示，他周五与财政部长斯科特·贝森特和商务部长霍华德·卢特尼克举行了会晤，以化解英伟达芯片出口管控这一争议引发的内阁纷争。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 38,
+      "momentum": 51,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1kxw8iq",
+      "title": "OpenAI升级语音模型 ChatGPT向真人交流体验再进一步 - 财联社",
       "tag": "人物/OpenAI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-19 00:14",
-      "datetime": "2026-12-19 00:14",
+      "time": "2026-12-18 22:15",
+      "datetime": "2026-12-18 22:15",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LU2YyeE9BMHRGNXEyYzV5aWZLUnl5V3gwNzlrVEpDZFFRS2Z5X0VQXzlnRVI0VXFHOXg2OHVKMHVQd1JzRjlvbHRBOFFkakpZbHBpeVJ1NUdWRmx6TWF1a0VENA?oc=5",
-      "summary": "OpenAI推出支持全双工视频的GPT-Live-1.2 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE92Vjk2cnN1LW05ci0xUFo1Vno3T1hLV3dGVEd0MElRVC1yRjJsMlo1dmlMcWMwX0N4Qjl2NHZVVl9ZOTE4V3V4aw?oc=5",
+      "summary": "OpenAI升级语音模型 ChatGPT向真人交流体验再进一步 - 财联社",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -367,20 +430,20 @@
       ],
       "heat": 87,
       "momentum": 18,
-      "shockHint": 0,
+      "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap1nln4t2",
-      "title": "谷歌推出Gemini Helium AI模型 可将部分编程任务成本降低20%至30%",
+      "id": "ap1r1o1g7",
+      "title": "当地时间12月18日，谷歌正式推出Gemini Helium。据介绍，Helium擅长端到端处理定点代码修改、Bug修复、后端Pull Request、UI迭代以及代码库排查。H…",
       "tag": "人物/谷歌",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-19 00:11",
-      "datetime": "2026-12-19 00:11",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566638",
-      "summary": "【谷歌推出Gemini Helium AI模型】财联社12月19日电，谷歌推出Gemini Helium AI模型，能够降低编码成本。",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-19 07:19",
+      "datetime": "2026-12-19 07:19",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerffy0392565.d.html",
+      "summary": "当地时间12月18日，谷歌正式推出Gemini Helium。据介绍，Helium擅长端到端处理定点代码修改、Bug修复、后端Pull Request、UI迭代以及代码库排查。Helium的定价为每百万输入token 1.50美元，每百万输出token 7.50美元，支持100万token的上下文窗口。即日起，它将在Gemini API、Google AI Studio、Go…",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -404,22 +467,22 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 65,
-      "momentum": 18,
+      "heat": 47,
+      "momentum": 36,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ap9ledo",
-      "title": "Anthropic股价创上市后新高，最新上涨4.5%，报143.6美元。",
+      "id": "ap1dj871y",
+      "title": "股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司",
       "tag": "人物/Anthropic",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-19 01:28",
-      "datetime": "2026-12-19 01:28",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequse0497286.d.html",
-      "summary": "Anthropic股价创上市后新高，最新上涨4.5%，报143.6美元。",
+      "time": "2026-12-19 06:43",
+      "datetime": "2026-12-19 06:43",
+      "source": "IT之家",
+      "url": "/1/044/349.htm",
+      "summary": "AI 公司 Anthropic 股价本周五股价收盘上涨 12%，市值首次突破 2 万亿美元大关。这也是其股价连续六天上涨后的结果。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -443,7 +506,247 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 65,
+      "heat": 100,
+      "momentum": 46,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apedpsz0",
+      "title": "Valve 开发者再为 AMD GCN 1.0 架构带来驱动更新，改善 HD 7000 / RX 200 系列显卡 Vulkan 支持能力",
+      "tag": "人物/AMD",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-19 07:21",
+      "datetime": "2026-12-19 07:21",
+      "source": "IT之家",
+      "url": "/1/044/357.htm",
+      "summary": "Valve 开发者 Timur Kristóf 为 15 年历史的 AMD GCN 1.0 架构显卡更新开源驱动，启用稀疏资源功能解决游戏卡死问题，相关显卡性能曾提升 30%，所有 Linux Mesa 驱动用户均可受益。#AMD 显卡驱动#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 41,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apbqrao7",
+      "title": "曝三星 Galaxy S27 Pro 手机采用 S27 Ultra 同款 M16 OLED 面板和窄边框",
+      "tag": "人物/三星",
+      "region": "全球",
+      "concept": "trade",
+      "time": "2026-12-19 07:29",
+      "datetime": "2026-12-19 07:29",
+      "source": "IT之家",
+      "url": "/1/044/359.htm",
+      "summary": "消息源 Lanzuk（yeux1122）昨日（12 月 18 日）在 Naver 博客爆料，援引韩国供应链消息称，三星 Galaxy S27 Pro 有望采用与 Galaxy S27 Ultra 相同的 M16 OLED 面板，并配备超窄边框设计。",
+      "relatedStocks": [
+        "跨境电商",
+        "航运"
+      ],
+      "bullConcepts": [
+        "内需",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "出口链"
+      ],
+      "bullIndustries": [
+        "跨境电商",
+        "内需消费"
+      ],
+      "bearIndustries": [
+        "出口制造",
+        "航运"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apz4rq8x",
+      "title": "谷歌 Pixel 11a 手机曝光：Tensor G6 芯片、满电续航 36 小时、6.3 英寸屏幕",
+      "tag": "人物/谷歌",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-19 07:17",
+      "datetime": "2026-12-19 07:17",
+      "source": "IT之家",
+      "url": "/1/044/355.htm",
+      "summary": "网友 u/Alphabet_pasta 昨日（12 月 18 日）在 Reddit 社区发帖，分享了一张在澳大利亚线下门店拍摄的互动展示屏照片，意外显示了谷歌 Pixel 11a 手机的规格信息。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1w0glmc",
+      "title": "特朗普当地时间周五表示，他“想”解雇美联储理事库克。数日前，白宫一个委员会就针对她的抵押贷款欺诈指控举行了闭门听证会，她拒绝出席。当被问及库克做了什么才该被解雇时，特朗普说：“第…",
+      "tag": "人物/苹果",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-19 06:47",
+      "datetime": "2026-12-19 06:47",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerffy0371947.d.html",
+      "summary": "特朗普当地时间周五表示，他“想”解雇美联储理事库克。数日前，白宫一个委员会就针对她的抵押贷款欺诈指控举行了闭门听证会，她拒绝出席。当被问及库克做了什么才该被解雇时，特朗普说：“第一，我认为她不称职；第二，我认为她不诚实，她不该担任那个职位。而且美联储应该降低利率。”",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1jwgtkt",
+      "title": "马斯克：配备内置电池的Starlink Mini V2非常适合在世界各地旅行或徒步时使用。",
+      "tag": "人物/马斯克",
+      "region": "全球",
+      "concept": "green",
+      "time": "2026-12-19 06:36",
+      "datetime": "2026-12-19 06:36",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerfhw8943500.d.html",
+      "summary": "马斯克：配备内置电池的Starlink Mini V2非常适合在世界各地旅行或徒步时使用。",
+      "relatedStocks": [
+        "特斯拉",
+        "比亚迪"
+      ],
+      "bullConcepts": [
+        "智能驾驶",
+        "动力电池"
+      ],
+      "bearConcepts": [
+        "传统车企"
+      ],
+      "bullIndustries": [
+        "智能驾驶",
+        "锂电池"
+      ],
+      "bearIndustries": [
+        "传统汽车制造"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap9s38dz",
+      "title": "三星加快步伐：旗舰 S27 系列手机尚未发布，“青春”版 S27 FE 已在路上",
+      "tag": "人物/三星",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-19 07:09",
+      "datetime": "2026-12-19 07:09",
+      "source": "IT之家",
+      "url": "/1/044/353.htm",
+      "summary": "科技媒体 SammyGuru 昨日（12 月 18 日）发布博文，通过挖掘海关记录，发现了三星 Galaxy S27 FE 手机的踪迹，暗示三星正在推动该手机研发工作。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apgiu21n",
+      "title": "Leafwell表示，9月10日，公司发现一名未经授权的行为者利用了Leafwell所使用的第三方应用Metabase中的一个漏洞。",
+      "tag": "人物/Meta",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-19 06:04",
+      "datetime": "2026-12-19 06:04",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerffy0349533.d.html",
+      "summary": "Leafwell表示，9月10日，公司发现一名未经授权的行为者利用了Leafwell所使用的第三方应用Metabase中的一个漏洞。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
       "momentum": 26,
       "shockHint": 0,
       "_auto": true
@@ -527,37 +830,6 @@
       "_auto": true
     },
     {
-      "id": "apzpbl8p",
-      "title": "机构：预计三星电子今年登顶全球DRAM市场",
-      "tag": "人物/三星",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-18 17:09",
-      "datetime": "2026-12-18 17:09",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepxnq0702571.shtml",
-      "summary": "市场研究机构Counterpoint Research18日表示，预计今年全球DRAM销售额份额为：三星电子38%、SK海力士28%、美国美光22%。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
       "id": "ap190r66q",
       "title": "华为鸿蒙 HarmonyOS 7.0.0（API 26.0.0/1）设备量占比突破 90%",
       "tag": "人物/华为",
@@ -582,79 +854,6 @@
       ],
       "bearIndustries": [
         "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1mon13u",
-      "title": "微软在Copilot席位增速大幅放缓后隐去相关数据",
-      "tag": "人物/微软",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-18 17:53",
-      "datetime": "2026-12-18 17:53",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqcun0607708.shtml",
-      "summary": "两位直接了解相关数字的人士称，截至 9 月底，微软 Microsoft 365 Copilot 的付费席位约为 3800 万个。公司没有披露这一数字，因为它显示这款面向企业的旗舰 AI...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap59ux4w",
-      "title": "特朗普“目前”对美联储主席沃什感到失望",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-18 20:59",
-      "datetime": "2026-12-18 20:59",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqkak0606722.shtml",
-      "summary": "美国总统特朗普周四对美联储加息表达不满，称自己对美联储主席凯文・沃什感到失望。 特朗普在迈阿密 “美国商业论坛” 接受采访时谈到美联储：“他们高度政治化。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
       ],
       "heat": 24,
       "momentum": 18,

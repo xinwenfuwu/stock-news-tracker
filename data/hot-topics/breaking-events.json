@@ -1,60 +1,20 @@
 {
-  "generatedAt": "2026-12-19 02:45",
+  "generatedAt": "2026-12-19 07:31",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
     {
-      "id": "abx9smf0",
-      "title": "Hyperscale Data：预计其Dowagiac园区的总投资约为14亿美元。计划新增40兆瓦电力容量和32兆瓦关键算力容量。",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-19 02:05",
-      "datetime": "2026-12-19 02:05",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequse0513327.d.html",
-      "summary": "Hyperscale Data：预计其Dowagiac园区的总投资约为14亿美元。计划新增40兆瓦电力容量和32兆瓦关键算力容量。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "算力",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "通信",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "abg225hz",
-      "title": "《科学》杂志评出2026年度十大科学突破 中国团队胶球研究和核光钟研制成果入选 - 中国科技网",
+      "id": "ab1ypln80",
+      "title": "《科学》杂志评出2026年度十大科学突破：中国团队胶球研究和核光钟研制成果入选 - 新浪网",
       "tag": "科技/科学突破",
       "region": "中国",
       "concept": "llm",
-      "time": "2026-12-18 07:43",
-      "datetime": "2026-12-18 07:43",
+      "time": "2026-12-19 06:46",
+      "datetime": "2026-12-19 06:46",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11S05fWUhLbF9qNlpqR00xYmdmRVIxV2xISzFCOTl2cU1Gck5CcFkzc1M2cFJ5b1pTSmc3SHY4aldwcGVPT1JJdFVXMzQtbUtxZ0gtZDNFQThSemtMSUZrUTBkSWZiOG83a09rZGIwTC0?oc=5",
-      "summary": "《科学》杂志评出2026年度十大科学突破 中国团队胶球研究和核光钟研制成果入选 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQXI3NE9HWl80bkZiNjhsaHh1NnhFMEI0d21IeHM0ekxRYkRaR2tzVTM0M0N0WG92TDFyZXdtT3h1aG9WaVlfTEZ3cVpSYmduWFljQ3pWUWVXREY2R0kzcnJwWTZ3U0JmeE1LaUNnN1BJbTBKNDZhRWx3a2lMV2tyUWNJRQ?oc=5",
+      "summary": "《科学》杂志评出2026年度十大科学突破：中国团队胶球研究和核光钟研制成果入选 - 新浪网",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -71,22 +31,54 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 47,
+      "heat": 87,
+      "momentum": 46,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab14k5mq",
+      "title": "清华教师领衔，成果入选多项年度科学突破！ - 京报网",
+      "tag": "科技/科学突破",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-18 21:58",
+      "datetime": "2026-12-18 21:58",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZQy1kcHNjVWdnN0FEUHk3bjdrUzRNVHJTR0tWZVdUNHdLM0VDTldzRFdpWGVkejJMMWRpSXBrMmhldXVKSHZya0NLVFMya0xyWjhuN0NPMjh4cWNUYUFFdmx1Q19YczlpWkZZTWFndEIxUQ?oc=5",
+      "summary": "清华教师领衔，成果入选多项年度科学突破！ - 京报网",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 24,
       "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "abv06k72",
-      "title": "微软：将关键产品和服务向混合密码技术过渡的目标时间从2029年底提前至2027年底",
+      "id": "ab62h1j",
+      "title": "微软将后量子加密防御目标提前至2027年底",
       "tag": "科技/量子",
-      "region": "全球",
+      "region": "美国",
       "concept": "quantum",
-      "time": "2026-12-19 01:01",
-      "datetime": "2026-12-19 01:01",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566642",
-      "summary": "【微软：将关键产品和服务向混合密码技术过渡的目标时间从2029年底提前至2027年底】财联社12月19日电，微软表示，加入后量子密码学联盟，共同制定行业标准，以便在不重写应用程序的情况下更换密码算法。将于2027年初在微软安全暴露管理和微软感知中推出新的安全加密及后量子密码就绪计划。将于2027年1月下旬提供有关密码学转型计划及路线图的更多细节。将更新技术指南，并动员现场团队…",
+      "time": "2026-12-19 05:58",
+      "datetime": "2026-12-19 05:58",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerfft0945559.shtml",
+      "summary": "在美国国家安全局（NSA）发出警示、且人工智能（AI）模型演进日益威胁互联网安全根基的背景下，微软正大幅加快其安全升级步伐，计划将旗下产品和服务具备“抗量子加密攻击”...",
       "relatedStocks": [
         "国盾量子",
         "光迅科技",
@@ -95,6 +87,7 @@
       "bullConcepts": [
         "量子科技",
         "网络安全",
+        "人工智能",
         "国产替代"
       ],
       "bearConcepts": [
@@ -108,44 +101,175 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
+      "heat": 46,
       "momentum": 26,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "abhjj8zs",
-      "title": "宁德时代起诉美国国防部：称业务仅涉及民用领域，要求撤销“中国军事企业”认定",
-      "tag": "地缘/政治",
+      "id": "ab1birl8u",
+      "title": "周六你需要知道的隔夜全球要闻：美国众议院民主党领袖公布新一届国会议程，CBO预计美联储2027年继续加息，欧美股市全线上涨，Anthropic总市值突破2万亿美元",
+      "tag": "科技/AI",
       "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-18 22:26",
-      "datetime": "2026-12-18 22:26",
-      "source": "IT之家",
-      "url": "/1/044/331.htm",
-      "summary": "宁德时代称其电池仅用于民用领域，却被美国列入 1260H 清单，导致多家美国企业终止合作，损失严重，故起诉要求撤销该认定。#宁德时代#",
+      "concept": "aiCapex",
+      "time": "2026-12-19 06:10",
+      "datetime": "2026-12-19 06:10",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566693",
+      "summary": "【周六你需要知道的隔夜全球要闻：美国众议院民主党领袖公布新一届国会议程，CBO预计美联储2027年继续加息，欧美股市全线上涨，Anthropic总市值突破2万亿美元】 1、美国众议院民主党领袖公布新一届国会议程，包括结束对伊朗战事以及废除美政府实施的关税措施等。 2、美国国会预算办公室（CBO）上调增长和通胀预期，并预计美联储2027年继续加息。 3、美联储威廉姆斯称利率可能…",
       "relatedStocks": [
-        "军工",
-        "黄金"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "军工",
-        "避险资产"
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "风险资产"
+        "传统软件"
       ],
       "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "航空",
-        "旅游"
+        "传统IT服务"
+      ],
+      "heat": 64,
+      "momentum": 26,
+      "shockHint": 25,
+      "_auto": true
+    },
+    {
+      "id": "abgx1622",
+      "title": "美国地质调查局：阿根廷埃尔阿吉拉尔以西100公里处发生5.1级地震。",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-19 06:52",
+      "datetime": "2026-12-19 06:52",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerffy0374774.d.html",
+      "summary": "美国地质调查局：阿根廷埃尔阿吉拉尔以西100公里处发生5.1级地震。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 31,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ab163pgap",
+      "title": "诺和诺德针对semaglutide的31家进口商提起诉讼。",
+      "tag": "贸易/供应链",
+      "region": "全球",
+      "concept": "trade",
+      "time": "2026-12-19 07:13",
+      "datetime": "2026-12-19 07:13",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerfft0986352.d.html",
+      "summary": "诺和诺德针对semaglutide的31家进口商提起诉讼。",
+      "relatedStocks": [
+        "跨境电商",
+        "航运"
+      ],
+      "bullConcepts": [
+        "内需",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "出口链"
+      ],
+      "bullIndustries": [
+        "跨境电商",
+        "内需消费"
+      ],
+      "bearIndustries": [
+        "出口制造",
+        "航运"
       ],
       "heat": 24,
-      "momentum": 18,
+      "momentum": 36,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "abt90obq",
+      "title": "历时两年法律博弈 Luigi Mangione枪杀联合健康保险CEO获刑35年",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-19 06:34",
+      "datetime": "2026-12-19 06:34",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerfft0962999.shtml",
+      "summary": "Luigi Mangione因枪杀联合健康保险首席执行官Brian Thompson被判处35年监禁。 Mangione承认自己在2024年跟踪并杀害了Thompson。 周五，联邦法庭对Mangione宣判。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 69,
+      "momentum": 56,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abq4k7yh",
+      "title": "美国一名士兵因在 Polymarket 平台押注委内瑞拉马杜罗下台，在内幕交易审判中被判有罪。",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-19 06:25",
+      "datetime": "2026-12-19 06:25",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerffy0360247.d.html",
+      "summary": "美国一名士兵因在 Polymarket 平台押注委内瑞拉马杜罗下台，在内幕交易审判中被判有罪。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 12,
       "_auto": true
     },
@@ -175,7 +299,7 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 38,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 12,
       "_auto": true
@@ -221,51 +345,81 @@
       "_auto": true
     },
     {
-      "id": "abb0r20l",
-      "title": "沙特领导的联军称，也门胡塞武装袭击了吉赞的一处配电设施。",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-19 02:43",
-      "datetime": "2026-12-19 02:43",
+      "id": "ab1o0avwm",
+      "title": "美国士兵押注马杜罗被捕获利40万美元 被裁定犯电信欺诈罪",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-19 06:54",
+      "datetime": "2026-12-19 06:54",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequse0527846.d.html",
-      "summary": "沙特领导的联军称，也门胡塞武装袭击了吉赞的一处配电设施。",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerfft0974094.d.html",
+      "summary": "【美国士兵押注马杜罗被捕获利40万美元 被裁定犯电信欺诈罪】美国特种部队士兵Gannon Van Dyke因被控利用有关抓捕尼古拉斯·马杜罗行动的情报在Polymarket赢得40万美元，于周五被裁定犯有电信欺诈罪，陪审团作出部分有罪、部分无罪的裁决。不过，陪审团裁定Van Dyke利用机密信息谋取私利以及另外三项指控不成立。",
       "relatedStocks": [
-        "军工",
+        "美股科技",
         "黄金"
       ],
       "bullConcepts": [
-        "军工",
-        "避险资产"
+        "黄金",
+        "防御板块"
       ],
       "bearConcepts": [
-        "风险资产"
+        "高估值成长股"
       ],
       "bullIndustries": [
-        "军工",
+        "银行",
         "黄金"
       ],
       "bearIndustries": [
-        "航空",
-        "旅游"
+        "高杠杆地产"
       ],
       "heat": 29,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abvqyq0e",
+      "title": "市场消息：北马里亚纳群岛塞班岛以北244公里处发生5.6级地震。",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-19 06:44",
+      "datetime": "2026-12-19 06:44",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerfft0968762.d.html",
+      "summary": "市场消息：北马里亚纳群岛塞班岛以北244公里处发生5.6级地震。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 33,
       "momentum": 36,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab1df7exs",
-      "title": "罗马尼亚内政部副部长表示，周五晚间罗马尼亚黑海沿岸附近又有两艘船只遭无人机袭击。",
+      "id": "ab1jqafzj",
+      "title": "秘鲁Poderosa矿报告十天内遭遇第二次袭击。",
       "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-19 02:20",
-      "datetime": "2026-12-19 02:20",
+      "time": "2026-12-19 06:51",
+      "datetime": "2026-12-19 06:51",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequrx1117364.d.html",
-      "summary": "罗马尼亚内政部副部长表示，周五晚间罗马尼亚黑海沿岸附近又有两艘船只遭无人机袭击。",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerffy0373991.d.html",
+      "summary": "秘鲁Poderosa矿报告十天内遭遇第二次袭击。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -286,103 +440,116 @@
         "旅游"
       ],
       "heat": 24,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab2vupjl",
-      "title": "也门胡塞武装表示，已对沙特阿拉伯首都利雅得及吉赞地区的发电站发动袭击。",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 22:34",
-      "datetime": "2026-12-18 22:34",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566596",
-      "summary": "也门胡塞武装表示，已对沙特阿拉伯首都利雅得及吉赞地区的发电站发动袭击。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 42,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1mpy6ds",
-      "title": "巴西财政部表示，正在研究相关举措，使非居民投资者能够通过欧洲清算银行和明讯银行投资巴西国内政府债券。",
-      "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-19 01:35",
-      "datetime": "2026-12-19 01:35",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequrx1098637.d.html",
-      "summary": "巴西财政部表示，正在研究相关举措，使非居民投资者能够通过欧洲清算银行和明讯银行投资巴西国内政府债券。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 33,
       "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab1ugfuiw",
-      "title": "千岛群岛附近海域发生7.0级地震 俄罗斯发布海啸警报",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 23:43",
-      "datetime": "2026-12-18 23:43",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566626",
-      "summary": "【千岛群岛附近海域发生7.0级地震 俄罗斯发布海啸警报】财联社12月18日电，俄罗斯萨哈林州紧急情况局12月18日通报称，千岛群岛附近海域记录到有感地震。地震发生在太平洋水域，震源深度65公里，震级7.0级。萨哈林州境内震感最高达6度。俄紧急情况部将6度定性为“强震”。通报还称已发布海啸警报，预计海浪将抵达千岛群岛中的希科坦岛、库纳希尔岛（日本称色丹岛、国后岛），浪高可达1.…",
+      "id": "ab9japj3",
+      "title": "英伟达披露黄仁勋复职前美国财长曾与董事会讨论安全问题",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-19 06:38",
+      "datetime": "2026-12-19 06:38",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffy0366747.shtml",
+      "summary": "根据英伟达董事会致美国参议员Cory Booker的一封信，美国财政部长斯科特·贝森特曾在该公司权衡是否恢复黄仁勋首席执行官职务期间与董事会沟通。",
       "relatedStocks": [
-        "宽基指数"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1l2sp6b",
+      "title": "美国总统特朗普表示，通过代表与英伟达CEO黄仁勋交谈。",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-19 05:40",
+      "datetime": "2026-12-19 05:40",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566688",
+      "summary": "美国总统特朗普表示，通过代表与英伟达CEO黄仁勋交谈。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 65,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab17kgwkx",
+      "title": "原油：油价震荡但录得两个月来最大单周涨幅 中东石油运输保持韧性",
+      "tag": "金融/宏观",
+      "region": "全球",
+      "concept": "finance",
+      "time": "2026-12-19 04:47",
+      "datetime": "2026-12-19 04:47",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqyyy9031865.shtml",
+      "summary": "原油价格周五走势震荡，但仍录得两个月最大单周涨幅；在市场流动性稀薄之际，投资者在权衡中东船只遇袭与该地区石油出口保持韧性的影响。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "石油",
+        "黄金",
         "防御板块"
       ],
       "bearConcepts": [
-        "周期股"
+        "高估值成长股"
       ],
       "bullIndustries": [
-        "公用事业"
+        "石油石化",
+        "银行",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
+        "高杠杆地产"
       ],
-      "heat": 51,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
@@ -448,187 +615,6 @@
       ],
       "bearIndustries": [
         "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1l7864o",
-      "title": "古巴外长：愿通过严肃、负责、相互尊重的对话解决古美分歧",
-      "tag": "能源/资源",
-      "region": "美国",
-      "concept": "shale",
-      "time": "2026-12-19 01:23",
-      "datetime": "2026-12-19 01:23",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566648",
-      "summary": "【古巴外长：愿通过严肃、负责、相互尊重的对话解决古美分歧】财联社12月19日电，古巴外长罗德里格斯当地时间12月18日在社交媒体上表示，古巴愿意通过严肃、负责、相互尊重的对话，解决古巴与美国之间的双边分歧。他表示，古巴不干涉美国内政，也不接受美国干预古巴内政。他指出，军事侵略的可能性、战争与经济扼杀政策、能源围困，以及所谓泄密和心理战，都不能取代真正有助于解决问题根源的对话。…",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1vbwduc",
-      "title": "英伟达董事会首次回应：不得不请回黄仁勋",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-19 01:23",
-      "datetime": "2026-12-19 01:23",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequry5784142.shtml",
-      "summary": "英伟达本周向国会说明，恢复黄仁勋首席执行官一职，是基于当下现实考量：公司没有合适继任人选，董事会担忧失去黄仁勋之后企业前景堪忧。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab11z52b3",
-      "title": "卢特尼克在国会接受质询后，英伟达接下来怎么走",
-      "tag": "科技/AI",
-      "region": "中国",
-      "concept": "llm",
-      "time": "2026-12-18 22:16",
-      "datetime": "2026-12-18 22:16",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqqka5830538.shtml",
-      "summary": "核心要点国会议员周四就先进英伟达芯片质询商务部长霍华德・卢特尼克，关注其部门的应对措施。英伟达股价周四上涨近 12%，为 11 月黄仁勋宣布回归首席执行官以来最大单日涨...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "半导体",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "电子",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abuthoel",
-      "title": "俄罗斯：克里米亚大桥预计数小时内恢复通行",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 17:25",
-      "datetime": "2026-12-18 17:25",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepxni1312098.shtml",
-      "summary": "俄罗斯交通部发布声明称，乌克兰无人机袭击导致克里米亚大桥铁路服务暂时中断，预计大桥将在数小时内恢复通行。 大桥铁路交通暂时中断。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1le1i6",
-      "title": "以色列总理称以军将在加沙保持“最强有力的部署”",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 23:59",
-      "datetime": "2026-12-18 23:59",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566630",
-      "summary": "【以色列总理称以军将在加沙保持“最强有力的部署”】财联社12月18日电，以色列总理埃森科特18日在与以南部地方政府官员会面时称，以色列国防军将在“可预见的未来”继续在加沙地带保持“最强有力的部署”，这种情况“不会很快结束”。据以总理办公室当天公布的讲话记录，埃森科特说，以色列最初设定的战争目标，即彻底瓦解巴勒斯坦伊斯兰抵抗运动（哈马斯）和巴勒斯坦伊斯兰圣战组织（杰哈德）治理和…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
       ],
       "heat": 24,
       "momentum": 18,
