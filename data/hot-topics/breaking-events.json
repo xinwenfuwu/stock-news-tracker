@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-18 07:30",
+  "generatedAt": "2026-12-18 12:59",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
-  "autoCount": 18,
+  "autoCount": 11,
   "events": [
     {
-      "id": "ab9wve7e",
-      "title": "《科学》杂志评出2026年度十大科学突破，中国团队胶球研究和核光钟研制成果入选",
+      "id": "ab543t4o",
+      "title": "《科学》2026十大科学突破公布，中国科研成果入选，年度头号突破是…… - 上观新闻",
       "tag": "科技/科学突破",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-18 07:24",
-      "datetime": "2026-12-18 07:24",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepaht1289275.d.html",
-      "summary": "【《科学》杂志评出2026年度十大科学突破，中国团队胶球研究和核光钟研制成果入选】最新一期美国《科学》杂志公布了2026年度十大科学突破，人工智能（AI）在数学研究领域取得的一系列成果位居榜首。值得关注的是，中国科研团队在胶球研究和核光钟研制方面的成果均榜上有名。此外，还有癌症靶向治疗、慢性乙肝治疗、脑机接口等领域的突破。（科技日报）",
+      "region": "中国",
+      "concept": "llm",
+      "time": "2026-12-18 10:41",
+      "datetime": "2026-12-18 10:41",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIeHFPcEtPSzhXVUNCRTFkSHRYdFhhcFJ1SEZTN0tWRGlSdUp1TGdRaXI5cHpNdTVWM0JxT3lBMld3Y1F0UXYyaGZCZDRaaklOSjVPZG40akh0Zw?oc=5",
+      "summary": "《科学》2026十大科学突破公布，中国科研成果入选，年度头号突破是…… - 上观新闻",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -31,22 +31,22 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 33,
-      "momentum": 41,
+      "heat": 74,
+      "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "abvh8t45",
-      "title": "下一个「黎曼猜想」，会由AI提出吗？ - 新浪网",
+      "id": "ab1vkay4l",
+      "title": "AI科研复现困境：从数学突破到科学验证的范式重构 - Baidu AI Cloud",
       "tag": "科技/科学突破",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-18 00:43",
-      "datetime": "2026-12-18 00:43",
+      "time": "2026-12-17 21:56",
+      "datetime": "2026-12-17 21:56",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aQlQ1WUE0UEVTeWRLVVZ4d1llZlEzd0lBZFhmUVdEeUdLelVUT3BJdWtZbVEwXzJGVC0ybUIxX2Y1aXpFNlE2elZEaGtWRGU3cWhaaC04UXBPQnFNQmtZNmM3TWhlSDdUb2tEZjYtdGE2X0VBbnEzRnNrZnAwUHM?oc=5",
-      "summary": "下一个「黎曼猜想」，会由AI提出吗？ - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fMDNzMkF4S2IwTUdUa2prNXN5d1lIWGx4T2s1WWo5dmhLVHduUmZBbV9BcHBCOXlEUjVmLW1xMkZONkZ1YVE0aTFvVTBmQVAtRVpicldxUUVycTg?oc=5",
+      "summary": "AI科研复现困境：从数学突破到科学验证的范式重构 - Baidu AI Cloud",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -63,234 +63,54 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 33,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "ab8vyh2q",
-      "title": "AI对数学研究的影响被《科学》杂志评为年度头号突破",
+      "id": "ab1c65ji",
+      "title": "午评：创业板指高开低走翻绿 海南自贸概念股集体爆发",
       "tag": "科技/科学突破",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-18 03:25",
-      "datetime": "2026-12-18 03:25",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2565505",
-      "summary": "【AI对数学研究的影响被《科学》杂志评为年度头号突破】财联社12月18日电，美国《科学》杂志17日公布其评选的2026年度十大科学突破，人工智能（AI）对数学研究的变革性影响获评年度头号突破。《科学》杂志认为，今年以来，AI在数学研究领域取得一系列重要进展，已进入数学研究前沿，并在短时间内接连推动长期研究难题取得重要成果。",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab2ypgla",
-      "title": "伊朗：美国必须认识到军事或经济手段无法结束美伊战争",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-18 04:25",
-      "datetime": "2026-12-18 04:25",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenvzs3226522.shtml",
-      "summary": "伊朗外交部长阿巴斯·阿拉格齐在接受电视采访时表示，美国必须认识到，“军事手段、制裁或经济手段”都无法结束与伊朗的战争。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 25,
-      "_auto": true
-    },
-    {
-      "id": "ab15uhuur",
-      "title": "欧洲央行年内第三次加息 以遏制因伊朗战争而加剧的通胀",
-      "tag": "金融/宏观",
-      "region": "中国",
-      "concept": "bank",
-      "time": "2026-12-17 21:41",
-      "datetime": "2026-12-17 21:41",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/world/2026-12-17/doc-inkenfce6357550.shtml",
-      "summary": "欧洲央行今年第三次加息，以遏制因中东冲突持续而居高不下、远超目标水平的通胀。 欧洲央行将存款利率上调25个基点至2.75%，符合彭博调查中所有分析师的预期。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ab17bi6n5",
-      "title": "英国央行行长贝利警示：AI 网络攻击未必总能防范",
-      "tag": "科技/AI",
       "region": "中国",
       "concept": "llm",
-      "time": "2026-12-17 20:50",
-      "datetime": "2026-12-17 20:50",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemyvn0977083.shtml",
-      "summary": "英国央行行长安德鲁・贝利周四在英国议会表示，即便监管机构与政策制定者全力应对，由人工智能赋能的网络破坏攻击也未必都能阻止。",
+      "time": "2026-12-18 11:32",
+      "datetime": "2026-12-18 11:32",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2565778",
+      "summary": "【午评：创业板指高开低走翻绿 海南自贸概念股集体爆发】财联社12月18日电，市场早盘震荡回落，创业板指翻绿，早盘一度涨超1%。沪深两市半日成交额8338亿，较上个交易日缩量616亿。全市场超2800只个股上涨。盘面上，热点快速轮动，海南自贸概念爆发，海马汽车5天3板，双成药业、康芝药业、海汽集团、海南发展涨停；机器人巨轮智能4天2板，龙洲股份、粤宏远A涨停；可控核聚变概念反复…",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "AI应用",
+        "算力"
       ],
       "bullConcepts": [
-        "网络安全",
         "人工智能",
         "AI算力",
-        "半导体",
         "国产替代"
       ],
-      "bearConcepts": [
-        "传统软件"
-      ],
+      "bearConcepts": [],
       "bullIndustries": [
         "计算机",
-        "半导体",
         "AI应用",
         "算力基础设施"
       ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
+      "bearIndustries": [],
       "heat": 24,
-      "momentum": 18,
-      "shockHint": 12,
+      "momentum": 26,
+      "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "ab1iqtjho",
-      "title": "伊朗升级对中东油轮的袭击，油价大涨3%",
-      "tag": "能源/资源",
-      "region": "美国",
-      "concept": "shale",
-      "time": "2026-12-18 00:50",
-      "datetime": "2026-12-18 00:50",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenmkz1466335.shtml",
-      "summary": "要点安全分析师警告，由于美国海上封锁导致伊朗石油收入枯竭，伊朗可能升级对航运船只的袭击。 周四，伊朗在过去 24 小时内升级了对中东地区油轮的袭击...",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "石油",
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "石油石化",
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abmaxos8",
-      "title": "加拿大家居零售商Leon's Furniture：网络攻击干扰黑色星期五期间运营",
-      "tag": "消费/零售",
-      "region": "全球",
-      "concept": "luxury",
-      "time": "2026-12-18 07:22",
-      "datetime": "2026-12-18 07:22",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepahu6110887.shtml",
-      "summary": "Leon‘s Furniture遭遇网络攻击，黑色星期五购物季期间的运营受到干扰。这家加拿大家居用品公司表示，11月27日发现其部分信息技术环境中存在未经授权的活动...",
-      "relatedStocks": [
-        "消费龙头"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "内需消费"
-      ],
-      "bearConcepts": [
-        "高端可选消费"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "零售",
-        "文旅"
-      ],
-      "bearIndustries": [
-        "奢侈品"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab14z3k11",
-      "title": "报道：美军正筹划对古巴采取军事行动 或主要动用特种部队",
+      "id": "abl7diyn",
+      "title": "在2026年12月18日主持审查西孟加拉邦奇纳库里（Chinakuri）3号煤矿爆炸救援进展的高级别会议上，印度总理莫迪明确要求对此次矿难展开彻底调查，以防止类似致命矿井事故再次…",
       "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-18 07:00",
-      "datetime": "2026-12-18 07:00",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepahy0669611.shtml",
-      "summary": "据报道援引三名现任及一名前任美国官员称，美国正为可能对古巴采取的军事行动拟定计划，但行动目标及时间仍不明朗。 美国国防部长海格塞斯的幕僚长本周主持了一场会议...",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-18 12:14",
+      "datetime": "2026-12-18 12:14",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepnwp1308811.d.html",
+      "summary": "在2026年12月18日主持审查西孟加拉邦奇纳库里（Chinakuri）3号煤矿爆炸救援进展的高级别会议上，印度总理莫迪明确要求对此次矿难展开彻底调查，以防止类似致命矿井事故再次发生。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -303,7 +123,6 @@
         "风险资产"
       ],
       "bullIndustries": [
-        "国防军工",
         "军工",
         "黄金"
       ],
@@ -311,22 +130,55 @@
         "航空",
         "旅游"
       ],
-      "heat": 24,
+      "heat": 33,
       "momentum": 36,
-      "shockHint": 0,
+      "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "abeju2xm",
-      "title": "梁杰财遇袭案审判出现重大转折，15岁女嫌犯被准许获释回家",
+      "id": "ab16yxmn7",
+      "title": "路透社17日获得的一份美国国务院内部备忘录显示，因遭遇“潜在安全事件”，美国国务院将部分网络系统下线。报道说，美国国务院网络事件应急响应小组正就此事展开调查，另外，受影响系统将在…",
       "tag": "宏观/综合",
       "region": "美国",
       "concept": "usMacro",
-      "time": "2026-12-18 07:25",
-      "datetime": "2026-12-18 07:25",
+      "time": "2026-12-18 12:25",
+      "datetime": "2026-12-18 12:25",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepahy0691071.d.html",
-      "summary": "【梁杰财遇袭案审判出现重大转折，15岁女嫌犯被准许获释回家】涉嫌参与中国籍厨师梁杰财（Jacky Liang）纽约地铁致命殴打案的15岁嫌犯亚娜·杰克逊（Yana Jackson），17日经法官裁定，在案件由家庭法院审理期间，准许她获释返家，由母亲照顾。据CNN等美国媒体报道，法官表示，该女获释后，将由“善牧服务机构”（Good Shepherd Services）通过远程方…",
+      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepnwu0719430.d.html",
+      "summary": "路透社17日获得的一份美国国务院内部备忘录显示，因遭遇“潜在安全事件”，美国国务院将部分网络系统下线。报道说，美国国务院网络事件应急响应小组正就此事展开调查，另外，受影响系统将在“调查和修复期间”保持停用状态。美国国务院并未直接回应路透社有关黑客攻击的提问，但表示，鉴于美国微软公司的互联网服务器软件IIS本月9日被曝存在安全漏洞，影响广泛，“国务院已迅速采取有力措施，通过安装…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ab1w4lwc0",
+      "title": "连续六年年报造假，编造发行文件！红相股份及实控人杨成等被公诉",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-18 09:13",
+      "datetime": "2026-12-18 09:13",
+      "source": "澎湃新闻",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-18/doc-inkephrn3129813.shtml",
+      "summary": "12月17日，红相股份（300427.SZ，红相股份有限公司）披露关于公司收到起诉书的公告。 根据公告显示，公司收到福建省厦门市人民检察院《起诉书》...",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -343,95 +195,85 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 36,
-      "shockHint": 0,
+      "momentum": 18,
+      "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "abd5x8da",
-      "title": "原油：布伦特涨4% 中东航运再遭袭击且金融市场整体走强",
-      "tag": "能源/资源",
+      "id": "abdn3pf1",
+      "title": "韩国金融服务委员会将就黑客攻击事件会见大型银行",
+      "tag": "宏观/综合",
       "region": "全球",
-      "concept": "energy",
-      "time": "2026-12-18 06:34",
-      "datetime": "2026-12-18 06:34",
+      "concept": "macro",
+      "time": "2026-12-18 07:44",
+      "datetime": "2026-12-18 07:44",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepaiq3152744.shtml",
-      "summary": "原油上涨，金融市场整体情绪偏乐观，中东航运再遭袭击，威胁到该地区迄今仍保持坚挺的能源外运量。 随着科技股反弹带动股市走强，布伦特原油上涨4%...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepaht1301672.shtml",
+      "summary": "据媒体周四援引未具名金融监管机构和行业消息人士报道，在近期发生一系列黑客攻击事件后，韩国金融服务委员会（FSC）将于12月22日与该国五大金融控股集团和银行的高管召开...",
       "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "石油",
-        "油气",
-        "贵金属"
+        "网络安全",
+        "防御板块"
       ],
       "bearConcepts": [
-        "高耗能制造"
+        "周期股"
       ],
       "bullIndustries": [
-        "石油石化",
-        "石油开采",
-        "贵金属"
+        "计算机",
+        "公用事业"
       ],
       "bearIndustries": [
-        "航空运输",
-        "化工"
+        "顺周期"
       ],
       "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
+      "momentum": 18,
+      "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "ab19x73ar",
-      "title": "欧洲股市在科技股大涨带动下走高 英国央行意外维持利率不变提振英股",
-      "tag": "科技/AI",
-      "region": "中国",
-      "concept": "llm",
-      "time": "2026-12-18 02:33",
-      "datetime": "2026-12-18 02:33",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenrtu3311220.shtml",
-      "summary": "欧洲股市六个交易日来首次上涨，一系列人工智能相关交易推动科技股走高。英国央行出人意料地决定暂不加息，英国股市触及日内高点。",
+      "id": "abx9i9gs",
+      "title": "菲律宾前副总统莎拉· 杜特尔特：尚未与律师交谈。弹劾案存在诸多法律问题。",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-18 12:53",
+      "datetime": "2026-12-18 12:53",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepnwu0742379.d.html",
+      "summary": "菲律宾前副总统莎拉· 杜特尔特：尚未与律师交谈。弹劾案存在诸多法律问题。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "防御板块"
       ],
       "bearConcepts": [
-        "传统软件"
+        "周期股"
       ],
       "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "公用事业"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "顺周期"
       ],
-      "heat": 29,
-      "momentum": 18,
+      "heat": 87,
+      "momentum": 96,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab1xgj4h7",
-      "title": "IFX：克里姆林宫称俄乌节日停火将涵盖黑海 前提是乌方不发动袭击",
+      "id": "abv6wo46",
+      "title": "当地时间12月17日，联合国安理会一致通过向即将卸任的联合国秘书长古特雷斯致敬的决议草案，成为第2843号决议。古特雷斯致辞表示，他向安理会所有成员表示感谢，肯定他们通过建设性谈…",
       "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-18 01:04",
-      "datetime": "2026-12-18 01:04",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenmma6335144.shtml",
-      "summary": "克里姆林宫发言人佩斯科夫表示，俄罗斯与乌克兰的节日停火安排也适用于黑海，前提是乌方不在那里发动袭击。 鉴于俄罗斯国防部的声明提到沿前线停火...",
+      "time": "2026-12-18 12:04",
+      "datetime": "2026-12-18 12:04",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepnwu0702009.d.html",
+      "summary": "当地时间12月17日，联合国安理会一致通过向即将卸任的联合国秘书长古特雷斯致敬的决议草案，成为第2843号决议。古特雷斯致辞表示，他向安理会所有成员表示感谢，肯定他们通过建设性谈判为和平作出努力。他强调，国际人道法必须得到切实遵守，平民必须得到保护，医院和学校绝不能成为攻击目标，绝不能将饥饿作为战争武器。 古特雷斯2017年1月上任，2021年获得连任，任期至今年12月31日…",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -444,7 +286,6 @@
         "风险资产"
       ],
       "bullIndustries": [
-        "国防军工",
         "军工",
         "黄金"
       ],
@@ -452,177 +293,69 @@
         "航空",
         "旅游"
       ],
-      "heat": 24,
-      "momentum": 18,
+      "heat": 46,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "abvs7j0l",
-      "title": "众议院情报委员会主席：泄露黄仁勋证词者必须承担后果",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-18 04:18",
-      "datetime": "2026-12-18 04:18",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenvyv1306017.shtml",
-      "summary": "美国众议院情报委员会主席Rick Crawford在谈及英伟达听证会的内容遭泄露一事时表示：“任何被发现泄露上述材料的人都必须承担后果，包括被逐出委员会...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1xpnsph",
-      "title": "曝鸿海子公司近百颗英伟达 B200 芯片失窃，涉事员工已被羁押",
-      "tag": "科技/AI",
+      "id": "ab1hrfed5",
+      "title": "印度政府：印度煤矿爆炸事故死亡人数升至42人。",
+      "tag": "地缘/政治",
       "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-17 23:55",
-      "datetime": "2026-12-17 23:55",
-      "source": "IT之家",
-      "url": "/1/043/784.htm",
-      "summary": "鸿海旗下 AI 服务器厂商工业富联解雇数名盗窃英伟达芯片的员工，涉案芯片达数百颗，已有 12 人被羁押。#英伟达#",
+      "concept": "macro",
+      "time": "2026-12-18 12:45",
+      "datetime": "2026-12-18 12:45",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepnwq6101240.d.html",
+      "summary": "印度政府：印度煤矿爆炸事故死亡人数升至42人。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "半导体",
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1thetvv",
-      "title": "欧洲央行跟随美联储加息，英国央行意外按兵不动",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-17 22:57",
-      "datetime": "2026-12-17 22:57",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfce6410856.shtml",
-      "summary": "要点欧洲央行将关键存款利率上调 25 个基点至 2.75%，符合市场预期。这是欧洲央行 2026 年第三次加息。欧洲央行工作人员预测，2026 年和 2027 年通胀平均为 3.1%...",
-      "relatedStocks": [
-        "美股科技",
+        "军工",
         "黄金"
       ],
       "bullConcepts": [
-        "黄金",
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "高估值成长股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "银行",
+        "军工",
         "黄金"
       ],
       "bearIndustries": [
-        "高杠杆地产"
+        "航空",
+        "旅游"
       ],
       "heat": 29,
-      "momentum": 18,
+      "momentum": 36,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab1uu4y0g",
-      "title": "欧洲央行官员考虑明年进一步加息 以应对顽固通胀",
-      "tag": "金融/宏观",
-      "region": "中国",
-      "concept": "bank",
-      "time": "2026-12-18 00:00",
-      "datetime": "2026-12-18 00:00",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenmmu6776844.shtml",
-      "summary": "据知情人士透露，欧洲央行官员对进一步收紧货币政策持开放态度，此前最新预测显示伊朗战争对通胀的影响将持续存在。 因涉及非公开讨论而要求匿名的知情人士表示...",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1aa3nzv",
-      "title": "Stellantis股价创出新低，投资者质疑其扭亏计划",
+      "id": "ab1kdsro2",
+      "title": "韩国出台措施加大对网络攻击的打击力度",
       "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-17 23:37",
-      "datetime": "2026-12-17 23:37",
+      "time": "2026-12-18 09:17",
+      "datetime": "2026-12-18 09:17",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenmmh0832625.shtml",
-      "summary": "要点Jeep 制造商 Stellantis 市值已被竞争对手雷诺反超；其股价今年累计暴跌超过 72%，创下 2021 年合并成立以来的最低水平。Stellantis 计划临时停产北美工厂...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkephqs6061002.shtml",
+      "summary": "韩国周五宣布了一系列旨在加强网络安全能力的措施，内容涵盖从组建跨政府磋商小组以应对黑客，到加大对黑客犯罪的惩处力度等多个方面。",
       "relatedStocks": [
         "宽基指数"
       ],
       "bullConcepts": [
+        "网络安全",
         "防御板块"
       ],
       "bearConcepts": [
         "周期股"
       ],
       "bullIndustries": [
+        "计算机",
         "公用事业"
       ],
       "bearIndustries": [
