@@ -1,9 +1,73 @@
 {
-  "generatedAt": "2026-12-18 12:59",
+  "generatedAt": "2026-12-18 20:28",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
-  "autoCount": 11,
+  "autoCount": 14,
   "events": [
+    {
+      "id": "abmtwo5t",
+      "title": "星环聚能：由有限责任公司变更为股份有限公司",
+      "tag": "科技/科学突破",
+      "region": "中国",
+      "concept": "llm",
+      "time": "2026-12-18 20:13",
+      "datetime": "2026-12-18 20:13",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkak0583610.d.html",
+      "summary": "【星环聚能：由有限责任公司变更为股份有限公司】上海星环聚能科技有限公司已于近日完成变更登记，公司组织形式由有限责任公司变更为股份有限公司，名称相应变更为上海星环聚能科技股份有限公司。变更后，公司统一社会信用代码保持不变，公司经营、技术研发及对外合作正常进行。星环聚能将继续专注于可控核聚变技术研发与产业化，按既定计划稳步推进各项工作。",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab1uwot61",
+      "title": "《科学》评出2026年度十大科学突破 “数学领域的人工智能革命”居首 - 中国新闻网",
+      "tag": "科技/科学突破",
+      "region": "中国",
+      "concept": "llm",
+      "time": "2026-12-18 13:11",
+      "datetime": "2026-12-18 13:11",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpMV9reGI2ZW9MejRId0dlRG01Sm42Wm5BSVU1ZTRJcXNIYi02elFCdEhyYU1rNmIycTZ0U2lqdGlQV0V5WkdIRnFMWVR3clBPSmFCd2d0X01YVlRpY1ZkMWZpeFU5SWRS?oc=5",
+      "summary": "《科学》评出2026年度十大科学突破 “数学领域的人工智能革命”居首 - 中国新闻网",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 51,
+      "momentum": 18,
+      "shockHint": 50,
+      "_auto": true
+    },
     {
       "id": "ab543t4o",
       "title": "《科学》2026十大科学突破公布，中国科研成果入选，年度头号突破是…… - 上观新闻",
@@ -31,86 +95,253 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 74,
+      "heat": 51,
       "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "ab1vkay4l",
-      "title": "AI科研复现困境：从数学突破到科学验证的范式重构 - Baidu AI Cloud",
-      "tag": "科技/科学突破",
+      "id": "ab1rd3s39",
+      "title": "民调：韩国总统李在明及执政党支持率跌至新低",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-18 20:15",
+      "datetime": "2026-12-18 20:15",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkcc5908476.d.html",
+      "summary": "【民调：韩国总统李在明及执政党支持率跌至新低】民调机构盖洛普韩国公司18日发布的最新民调结果显示，韩国总统李在明的支持率较上周下降4个百分点至31%，为其就任以来新低。人事任命争议和大法院（最高法院）院长弹劾案是韩国民众对李在明施政不满的主要原因。盖洛普韩国公司本月15日至17日采集1004名韩国成年人对李在明施政的意见。这项民调每周发布，显示李在明的支持率自11月第四周录得…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1ii6wy8",
+      "title": "波兰总理称AI助长网络攻击 该国金融机构11月遇袭次数超过去两年总和",
+      "tag": "科技/AI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-17 21:56",
-      "datetime": "2026-12-17 21:56",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fMDNzMkF4S2IwTUdUa2prNXN5d1lIWGx4T2s1WWo5dmhLVHduUmZBbV9BcHBCOXlEUjVmLW1xMkZONkZ1YVE0aTFvVTBmQVAtRVpicldxUUVycTg?oc=5",
-      "summary": "AI科研复现困境：从数学突破到科学验证的范式重构 - Baidu AI Cloud",
+      "time": "2026-12-18 17:44",
+      "datetime": "2026-12-18 17:44",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqcuf1197696.shtml",
+      "summary": "波兰总理唐纳德·图斯克表示，人工智能（AI）被越来越多地用于针对该国的不断升级的网络攻击之中。 他周五在华沙出席一场活动时表示...",
       "relatedStocks": [
-        "AI应用",
-        "算力"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
+        "网络安全",
         "人工智能",
         "AI算力",
+        "半导体",
         "国产替代"
       ],
-      "bearConcepts": [],
+      "bearConcepts": [
+        "传统软件"
+      ],
       "bullIndustries": [
         "计算机",
+        "半导体",
         "AI应用",
         "算力基础设施"
       ],
-      "bearIndustries": [],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
       "heat": 24,
       "momentum": 18,
-      "shockHint": 50,
+      "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1c65ji",
-      "title": "午评：创业板指高开低走翻绿 海南自贸概念股集体爆发",
-      "tag": "科技/科学突破",
-      "region": "中国",
-      "concept": "llm",
-      "time": "2026-12-18 11:32",
-      "datetime": "2026-12-18 11:32",
+      "id": "ab1eopuns",
+      "title": "绿地控股：股票收盘价首次低于1元 存在终止上市风险",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-18 19:31",
+      "datetime": "2026-12-18 19:31",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2565778",
-      "summary": "【午评：创业板指高开低走翻绿 海南自贸概念股集体爆发】财联社12月18日电，市场早盘震荡回落，创业板指翻绿，早盘一度涨超1%。沪深两市半日成交额8338亿，较上个交易日缩量616亿。全市场超2800只个股上涨。盘面上，热点快速轮动，海南自贸概念爆发，海马汽车5天3板，双成药业、康芝药业、海汽集团、海南发展涨停；机器人巨轮智能4天2板，龙洲股份、粤宏远A涨停；可控核聚变概念反复…",
+      "url": "https://www.cls.cn/detail/2566431",
+      "summary": "【绿地控股：股票收盘价首次低于1元 存在终止上市风险】财联社12月18日电，绿地控股(600606.SH)公告称，公司股票于2026年12月18日收盘价为0.98元/股，首次低于1元/股。根据相关规定，若连续20个交易日收盘价均低于1元，将触及交易类强制退市情形。",
       "relatedStocks": [
-        "AI应用",
-        "算力"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
+        "防御板块"
       ],
-      "bearConcepts": [],
+      "bearConcepts": [
+        "周期股"
+      ],
       "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
+        "公用事业"
       ],
-      "bearIndustries": [],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 50,
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 42,
+      "momentum": 46,
+      "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "abl7diyn",
-      "title": "在2026年12月18日主持审查西孟加拉邦奇纳库里（Chinakuri）3号煤矿爆炸救援进展的高级别会议上，印度总理莫迪明确要求对此次矿难展开彻底调查，以防止类似致命矿井事故再次…",
+      "id": "abdcxwzi",
+      "title": "*ST赛为：法院准许撤回重整申请暨终止预重整",
+      "tag": "宏观/综合",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-18 20:24",
+      "datetime": "2026-12-18 20:24",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkak0588491.d.html",
+      "summary": "【*ST赛为：法院准许撤回重整申请暨终止预重整】*ST赛为公告称，公司收到深圳中院《民事裁定书》及《决定书》，裁定准许申请人深圳市通网通信工程有限公司撤回对公司的破产重整申请，同时终结公司预重整程序。截至2026年9月30日，公司归属于上市公司股东的所有者权益为-11.52亿元（未经审计）；2026年12月17日公司股票收盘价为0.95元/股，首次低于1元。公司存在交易类强制…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 41,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abg9tvh2",
+      "title": "布伦特原油维持在90美元附近，伊朗油轮袭击范围扩大至霍尔木兹海峡以外",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-18 18:32",
+      "datetime": "2026-12-18 18:32",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqcuh5965889.shtml",
+      "summary": "核心要点油价周五小幅回落，但仍有望实现单周涨幅超 5%；油轮遇袭事件激增，再度引发市场对石油供应中断的担忧。据报道，伊朗在中东多地袭击至少 8 艘油轮...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "石油",
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "石油石化",
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1o9th6h",
+      "title": "连续5跌停、9道退市警报！60岁“重庆许家印”上市之路走到头了",
+      "tag": "宏观/综合",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-18 17:27",
+      "datetime": "2026-12-18 17:27",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-18/doc-inkepxnk6052647.shtml",
+      "summary": "来源：南财社 昔日赫赫有名的“西南房企王”股价连续崩塌，即将迎来“面值退市”。当年意气风发的“重庆许家印”在失去上市公司控制权后，仍要面对诸多问题。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1d221qp",
+      "title": "封死跌停！10年前市值3000多亿元的A股地产一哥，股价跌破1元，退市警报拉响？",
+      "tag": "宏观/综合",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-18 16:55",
+      "datetime": "2026-12-18 16:55",
+      "source": "每日经济新闻",
+      "url": "https://finance.sina.com.cn/stock/roll/2026-12-18/doc-inkepxni1291438.shtml",
+      "summary": "12月18日，A股房地产板块走弱。截至收盘，金科股份、福星股份、绿地控股、ST发展跌停，荣盛发展跌9.33%，光大嘉宝、华发股份、新正大、信达地产、金地集团跟跌。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abuthoel",
+      "title": "俄罗斯：克里米亚大桥预计数小时内恢复通行",
       "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-18 12:14",
-      "datetime": "2026-12-18 12:14",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepnwp1308811.d.html",
-      "summary": "在2026年12月18日主持审查西孟加拉邦奇纳库里（Chinakuri）3号煤矿爆炸救援进展的高级别会议上，印度总理莫迪明确要求对此次矿难展开彻底调查，以防止类似致命矿井事故再次发生。",
+      "time": "2026-12-18 17:25",
+      "datetime": "2026-12-18 17:25",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepxni1312098.shtml",
+      "summary": "俄罗斯交通部发布声明称，乌克兰无人机袭击导致克里米亚大桥铁路服务暂时中断，预计大桥将在数小时内恢复通行。 大桥铁路交通暂时中断。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -130,220 +361,87 @@
         "航空",
         "旅游"
       ],
-      "heat": 33,
-      "momentum": 36,
-      "shockHint": 12,
+      "heat": 51,
+      "momentum": 18,
+      "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab16yxmn7",
-      "title": "路透社17日获得的一份美国国务院内部备忘录显示，因遭遇“潜在安全事件”，美国国务院将部分网络系统下线。报道说，美国国务院网络事件应急响应小组正就此事展开调查，另外，受影响系统将在…",
+      "id": "ab1nda9fa",
+      "title": "欧洲央行加息至2.75%、英国央行按兵不动：一场关于通胀的\"分道扬镳\"",
+      "tag": "金融/宏观",
+      "region": "中国",
+      "concept": "bank",
+      "time": "2026-12-18 14:44",
+      "datetime": "2026-12-18 14:44",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeptes0692961.shtml",
+      "summary": "同一个夜晚，欧洲两家主要央行做出了截然不同的选择。欧洲央行将利率上调25个基点至2.75%，为今年以来第三次加息；英国央行则以5比4的微弱多数，意外维持利率在4%不变。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab11ur436",
+      "title": "下周一起停牌！301073，控股股东筹划公司控制权变更",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-18 18:42",
+      "datetime": "2026-12-18 18:42",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-18/doc-inkeqcuf1251806.shtml",
+      "summary": "君亭酒店控股股东筹划公司控制权变更，下周一开市起停牌。 君亭酒店（301073）12月18日晚公告，公司控股股东吴启元正在筹划公司控制权变更相关事宜...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abpjfihs",
+      "title": "网络攻击波及美国近40个州失业救济系统",
       "tag": "宏观/综合",
       "region": "美国",
       "concept": "usMacro",
-      "time": "2026-12-18 12:25",
-      "datetime": "2026-12-18 12:25",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepnwu0719430.d.html",
-      "summary": "路透社17日获得的一份美国国务院内部备忘录显示，因遭遇“潜在安全事件”，美国国务院将部分网络系统下线。报道说，美国国务院网络事件应急响应小组正就此事展开调查，另外，受影响系统将在“调查和修复期间”保持停用状态。美国国务院并未直接回应路透社有关黑客攻击的提问，但表示，鉴于美国微软公司的互联网服务器软件IIS本月9日被曝存在安全漏洞，影响广泛，“国务院已迅速采取有力措施，通过安装…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ab1w4lwc0",
-      "title": "连续六年年报造假，编造发行文件！红相股份及实控人杨成等被公诉",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 09:13",
-      "datetime": "2026-12-18 09:13",
-      "source": "澎湃新闻",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-18/doc-inkephrn3129813.shtml",
-      "summary": "12月17日，红相股份（300427.SZ，红相股份有限公司）披露关于公司收到起诉书的公告。 根据公告显示，公司收到福建省厦门市人民检察院《起诉书》...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "abdn3pf1",
-      "title": "韩国金融服务委员会将就黑客攻击事件会见大型银行",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 07:44",
-      "datetime": "2026-12-18 07:44",
+      "time": "2026-12-18 16:55",
+      "datetime": "2026-12-18 16:55",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepaht1301672.shtml",
-      "summary": "据媒体周四援引未具名金融监管机构和行业消息人士报道，在近期发生一系列黑客攻击事件后，韩国金融服务委员会（FSC）将于12月22日与该国五大金融控股集团和银行的高管召开...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "abx9i9gs",
-      "title": "菲律宾前副总统莎拉· 杜特尔特：尚未与律师交谈。弹劾案存在诸多法律问题。",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 12:53",
-      "datetime": "2026-12-18 12:53",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepnwu0742379.d.html",
-      "summary": "菲律宾前副总统莎拉· 杜特尔特：尚未与律师交谈。弹劾案存在诸多法律问题。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 87,
-      "momentum": 96,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abv6wo46",
-      "title": "当地时间12月17日，联合国安理会一致通过向即将卸任的联合国秘书长古特雷斯致敬的决议草案，成为第2843号决议。古特雷斯致辞表示，他向安理会所有成员表示感谢，肯定他们通过建设性谈…",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 12:04",
-      "datetime": "2026-12-18 12:04",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepnwu0702009.d.html",
-      "summary": "当地时间12月17日，联合国安理会一致通过向即将卸任的联合国秘书长古特雷斯致敬的决议草案，成为第2843号决议。古特雷斯致辞表示，他向安理会所有成员表示感谢，肯定他们通过建设性谈判为和平作出努力。他强调，国际人道法必须得到切实遵守，平民必须得到保护，医院和学校绝不能成为攻击目标，绝不能将饥饿作为战争武器。 古特雷斯2017年1月上任，2021年获得连任，任期至今年12月31日…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 46,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1hrfed5",
-      "title": "印度政府：印度煤矿爆炸事故死亡人数升至42人。",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 12:45",
-      "datetime": "2026-12-18 12:45",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepnwq6101240.d.html",
-      "summary": "印度政府：印度煤矿爆炸事故死亡人数升至42人。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 29,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1kdsro2",
-      "title": "韩国出台措施加大对网络攻击的打击力度",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 09:17",
-      "datetime": "2026-12-18 09:17",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkephqs6061002.shtml",
-      "summary": "韩国周五宣布了一系列旨在加强网络安全能力的措施，内容涵盖从组建跨政府磋商小组以应对黑客，到加大对黑客犯罪的惩处力度等多个方面。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepxnq0690672.shtml",
+      "summary": "一名知情的联邦官员周四表示，一波网络攻击已影响近40个州的失业保险系统。 这一数字远高于此前有关攻击范围的报道。并非所有入侵尝试都成功...",
       "relatedStocks": [
         "宽基指数"
       ],

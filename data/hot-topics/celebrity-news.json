@@ -1,20 +1,89 @@
 {
-  "generatedAt": "2026-12-18 12:59",
+  "generatedAt": "2026-12-18 20:28",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
     {
-      "id": "ap1vupohv",
-      "title": "大和证券首次覆盖Anthropic PBC A类股，给予“买入”评级，目标价定为160美元，较上一收盘价隐含16%的上涨空间。",
-      "tag": "人物/Anthropic",
+      "id": "ap12fpxok",
+      "title": "纽约市议会通过监管亚马逊配送的法案",
+      "tag": "人物/亚马逊",
       "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-18 12:56",
-      "datetime": "2026-12-18 12:56",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepnwu0744722.d.html",
-      "summary": "大和证券首次覆盖Anthropic PBC A类股，给予“买入”评级，目标价定为160美元，较上一收盘价隐含16%的上涨空间。",
+      "concept": "retail",
+      "time": "2026-12-18 17:22",
+      "datetime": "2026-12-18 17:22",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepxnk6041945.shtml",
+      "summary": "亚马逊 CEO 安迪・贾西此前警告称，该法案若通过，可能迫使亚马逊将配送业务迁出纽约，进而导致纽约消费者支付更高价格。",
+      "relatedStocks": [
+        "消费龙头"
+      ],
+      "bullConcepts": [
+        "内需消费"
+      ],
+      "bearConcepts": [
+        "高端可选消费"
+      ],
+      "bullIndustries": [
+        "零售",
+        "文旅"
+      ],
+      "bearIndustries": [
+        "奢侈品"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 18,
+      "_auto": true
+    },
+    {
+      "id": "ap3kkt8i",
+      "title": "英伟达平稳的利润率值得更严格审视",
+      "tag": "人物/英伟达",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-18 20:15",
+      "datetime": "2026-12-18 20:15",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqkcc5908498.shtml",
+      "summary": "过去两年细微的会计调整，可能决定业绩是超预期还是不及预期 作者：Jonathan Weil、Anissa Gardizy 在人工智能热潮的大部分时间里...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "apqows14",
+      "title": "微软用 Rust 重写 Win11 系统监视器 Sysmon 15.3，Sysinternals 组件陆续迁移中",
+      "tag": "人物/微软",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-18 18:42",
+      "datetime": "2026-12-18 18:42",
+      "source": "IT之家",
+      "url": "/1/044/254.htm",
+      "summary": "微软以 Rust 重写 Win11 系统监视器 Sysmon 15.3，借助智能体 AI 辅助开发，作为 Sysinternals 套件首个完成迁移的组件，后续将推动更多工具采用 Rust。##微软 Sysmon Rust 迁移##",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -38,28 +107,29 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 87,
-      "momentum": 96,
-      "shockHint": 0,
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "ap1j5edv5",
-      "title": "花旗：降三星电子目标价至30万韩元 仍维持“买入”评级",
-      "tag": "人物/三星",
+      "id": "ap1i6vccm",
+      "title": "OpenAI硬件时间表延后，公司转向企业应用场景",
+      "tag": "人物/OpenAI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-18 12:38",
-      "datetime": "2026-12-18 12:38",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2565820",
-      "summary": "【花旗：降三星电子目标价至30万韩元 仍维持“买入”评级】《科创板日报》18日讯，花旗发表报告，下调三星电子第四季经营溢利预测至124.9万亿韩元，较该行先前估计的132.9万亿韩元低6%，反映汇兑逆风及位元出货增长逊于预期。该行将2027年经营溢利预测下调10%，并把目标价由35万韩元降至30万韩元。尽管近端有逆风，仍维持“买入”评级，因人工智能存储器需求的结构性增长及吸引…",
+      "time": "2026-12-18 17:34",
+      "datetime": "2026-12-18 17:34",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepxpi6062034.shtml",
+      "summary": "OpenAI 高层山姆・奥特曼和格雷格・布罗克曼正在努力遏制公司备受期待的首款硬件设备延期。他们还需要弄清，这款产品如何融入这家 ChatGPT 开发商不断调整的商业战略。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
+        "人工智能",
         "AI算力",
         "半导体",
         "国产替代"
@@ -68,6 +138,7 @@
         "传统软件"
       ],
       "bullIndustries": [
+        "计算机",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -75,22 +146,154 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 83,
-      "momentum": 86,
+      "heat": 60,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ap3lbqlq",
+      "title": "支持 iPhone AVS + 华为 66W + 小米 67W：绿联 70W 快充头 99 → 75 元国补直降",
+      "tag": "人物/华为",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-18 20:05",
+      "datetime": "2026-12-18 20:05",
+      "source": "IT之家",
+      "url": "/1/044/303.htm",
+      "summary": "绿联 70W 全协议快充头定价 99 元，支持：",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 36,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ap1lq71qx",
-      "title": "施压升级？特朗普再次“开炮”：美联储应降息 对沃什感到失望！",
+      "id": "ap1sqrx2n",
+      "title": "Anthropic首席执行官阿莫代伊：我把Claude想象成一只金毛",
+      "tag": "人物/Anthropic",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-18 19:39",
+      "datetime": "2026-12-18 19:39",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqcuf1291421.shtml",
+      "summary": "在接受节目采访时，Anthropic首席执行官达里奥·阿莫代伊被问及是否认为人工智能具有感知能力。他表示，自己将公司的AI模型Claude想象成一只金毛寻回犬。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 38,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1valuda",
+      "title": "华境汽车与宁德时代、时代电服将建设第三代巧克力换电站，首款车型 2027 年第二季度亮相",
+      "tag": "人物/宁德时代",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-18 19:40",
+      "datetime": "2026-12-18 19:40",
+      "source": "IT之家",
+      "url": "/1/044/295.htm",
+      "summary": "华境与宁德时代、时代电服达成换电合作，将共建第三代巧克力换电站；首款换电 SUV 将于 2027 年第二季度亮相，支持车电分离补能，同时搭载华为乾崑智驾。#华境汽车宁德时代#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1ftzyne",
+      "title": "特朗普周末行程：在海湖庄园会晤韩国总统，连续三天出席工作晚宴",
       "tag": "人物/特朗普",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-18 20:24",
+      "datetime": "2026-12-18 20:24",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkac1187020.d.html",
+      "summary": "【特朗普周末行程：在海湖庄园会晤韩国总统，连续三天出席工作晚宴】 12月18日21:00（北京时间，下同）：在海湖庄园处理行政事务。 12月18日23:00：在海湖庄园参加政策会议，闭门进行。 12月19日05:00：在海湖庄园会晤韩国总统，闭门进行。 12月19日08:00：在海湖庄园出席工作晚宴，闭门进行。 12月19日21:00：在海湖庄园处理行政事务。 12月20日0…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap4rrxvk",
+      "title": "富国银行将Adobe目标价从200美元下调至180美元；将CrowdStrike目标价从265美元上调至280美元。",
+      "tag": "人物/Adobe",
       "region": "美国",
       "concept": "usFinance",
-      "time": "2026-12-18 07:56",
-      "datetime": "2026-12-18 07:56",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/money/forex/whxwsd/2026-12-18/doc-inkepaiq3209355.shtml",
-      "summary": "文章来源：财联社 当地时间周四，美国总统特朗普再次对美联储加息表达不满，称他对美联储以及自己挑选的美联储主席凯文·沃什感到失望。",
+      "time": "2026-12-18 19:27",
+      "datetime": "2026-12-18 19:27",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566425",
+      "summary": "富国银行将Adobe目标价从200美元下调至180美元；将CrowdStrike目标价从265美元上调至280美元。",
       "relatedStocks": [
         "美股科技",
         "黄金"
@@ -109,267 +312,233 @@
       "bearIndustries": [
         "高杠杆地产"
       ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 6,
+      "heat": 87,
+      "momentum": 51,
+      "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "apugw0ph",
-      "title": "据美联社17日援引匿名美国政府官员消息报道，美国总统特朗普已解雇美国常驻联合国副代表塔米·布鲁斯。 这名官员称，特朗普16日作出上述决定，即刻生效。 布鲁斯17日在社交媒体发帖说…",
+      "id": "aps65b6w",
+      "title": "GPT-6.3 Astra能连续工作24小时：OpenAI开始把AI变成真正的员工 - ThePaper.cn",
+      "tag": "人物/OpenAI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-18 12:54",
+      "datetime": "2026-12-18 12:54",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wYzBReWhiNk0wdVVsXzRyS3VTTkpmd2ZIZzB5cFNYOVlUNE1WLTRMd2o5OTQxamxPM0FTZF9ZcGxRLVphNVBiNG1VaFFqN2ZxZUI0Vmk4TEM2Y3A4WWV3VQ?oc=5",
+      "summary": "GPT-6.3 Astra能连续工作24小时：OpenAI开始把AI变成真正的员工 - ThePaper.cn",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 78,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "aps1yp0v",
+      "title": "Counterpoint 预测：三星电子 2026 年重夺 DRAM 市占王座，长鑫份额逼近一成",
+      "tag": "人物/三星",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-18 18:12",
+      "datetime": "2026-12-18 18:12",
+      "source": "IT之家",
+      "url": "/1/044/249.htm",
+      "summary": "Counterpoint 预计 DRAM 市场规模今年接近 7000 亿美元，明年则将突破 1.2 万亿美元。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apyts992",
+      "title": "华境 S 五座版上市：全系标配华为乾崑科技和宁德时代电芯，超级置换价 17.68 万元起",
+      "tag": "人物/华为",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-18 19:21",
+      "datetime": "2026-12-18 19:21",
+      "source": "IT之家",
+      "url": "/1/044/264.htm",
+      "summary": "2026 年 12 月 18 日华境 S 五座版 SUV 正式上市，全系标配华为乾崑智驾 ADS5 Pro、鸿蒙座舱、宁德时代电芯及 15.6 英寸前后智慧双大屏。#华境 S 五座版上市#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apqn24nq",
+      "title": "英伟达 GeForce NOW 将于 2027H1 率先支持 HDR10+ GAMING 特性",
+      "tag": "人物/英伟达",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-18 19:09",
+      "datetime": "2026-12-18 19:09",
+      "source": "IT之家",
+      "url": "/1/044/260.htm",
+      "summary": "该特性能够分析显示内容，呈现针对显示器和场景优化的 HDR 图像；同时支持的 HDR10+ ADAPTIVE 则将环境光引入画面控制。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1w24tie",
+      "title": "Anthropic英国员工2025年人均薪酬达120万英镑",
+      "tag": "人物/Anthropic",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-18 18:47",
+      "datetime": "2026-12-18 18:47",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqcuh5976590.shtml",
+      "summary": "Anthropic的英国员工2025年平均薪酬约为120万英镑（150万美元），是上年水平的两倍以上，凸显人工智能（AI）行业从业人员所能获得的丰厚回报。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 38,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apzpbl8p",
+      "title": "机构：预计三星电子今年登顶全球DRAM市场",
+      "tag": "人物/三星",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-18 17:09",
+      "datetime": "2026-12-18 17:09",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepxnq0702571.shtml",
+      "summary": "市场研究机构Counterpoint Research18日表示，预计今年全球DRAM销售额份额为：三星电子38%、SK海力士28%、美国美光22%。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apa8exxl",
+      "title": "特朗普解雇美国常驻联合国副代表塔米・布鲁斯，官员称此前美驻联合国使团内部动荡",
       "tag": "人物/特朗普",
       "region": "美国",
       "concept": "usMacro",
-      "time": "2026-12-18 12:38",
-      "datetime": "2026-12-18 12:38",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepnwq6096722.d.html",
-      "summary": "据美联社17日援引匿名美国政府官员消息报道，美国总统特朗普已解雇美国常驻联合国副代表塔米·布鲁斯。 这名官员称，特朗普16日作出上述决定，即刻生效。 布鲁斯17日在社交媒体发帖说：“昨天（16日）是我为特朗普政府工作的最后一天。”她回顾了自己的任期经历，称两年前收到特朗普在圣诞节的邀请电话时“感到荣幸和意外”，并表示在35年的职业生涯中，为国效力是“亮点之一”。 布鲁斯曾供职…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1xr64yf",
-      "title": "印度总理莫迪主持奇纳库里（Chinakuri）3号煤矿爆炸事故的救援行动会议。",
-      "tag": "人物/莫迪",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 12:13",
-      "datetime": "2026-12-18 12:13",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepnwp1308065.d.html",
-      "summary": "印度总理莫迪主持奇纳库里（Chinakuri）3号煤矿爆炸事故的救援行动会议。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 38,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap3jyc7h",
-      "title": "微软必应新招数阻止谷歌换默认搜索引擎：你向用户弹窗，我上面再盖一层弹窗",
-      "tag": "人物/谷歌",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 12:44",
-      "datetime": "2026-12-18 12:44",
-      "source": "IT之家",
-      "url": "/1/043/977.htm",
-      "summary": "一名谷歌员工在 Chromium 项目中提交了一份缺陷报告。当 Chrome 浏览器询问用户是否要将默认搜索引擎改回谷歌时，微软必应壁纸（Bing Wallpaper）会在确认框上方再弹出一张卡片，引导用户点击“Keep it”，保留当前的搜索引擎。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap16x6ynv",
-      "title": "限定宁夏产区奶源：夏进纯牛奶 29.8 元 15 瓶大促（京东自营 48 元）",
-      "tag": "人物/京东",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 12:37",
-      "datetime": "2026-12-18 12:37",
-      "source": "IT之家",
-      "url": "https://lapin.ithome.com/html/digi/1043976.htm",
-      "summary": "限定宁夏产区奶源：夏进纯牛奶 29.8 元 15 瓶大促（京东自营 48 元）",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "apmct8b9",
-      "title": "OpenAI高管讨论2月下旬提交IPO文件，或为春季上市做准备 - 新浪网",
-      "tag": "人物/OpenAI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-18 09:06",
-      "datetime": "2026-12-18 09:06",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNEJrZVphREdNWkJjVFY5UEw5XzVDOG8zcG9HWTlQR2FreFZscG1OTjVrWlZWMTJBYlhPVjNLWjUtWi05ckV0UFBNNklpeHlVZm9WUjVCMFp6cXIyXzhTbmFIR19NREZrM1ZzNW1jcHJMMXpvR2tBNF9mdDdMQUlXTjR3?oc=5",
-      "summary": "OpenAI高管讨论2月下旬提交IPO文件，或为春季上市做准备 - 新浪网",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 60,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1lr7del",
-      "title": "安卓版 OpenAI Skydive 登场：0.1 秒听懂指令，AI 可看菜单找最便宜拉面 - IT之家",
-      "tag": "人物/OpenAI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-18 08:35",
-      "datetime": "2026-12-18 08:35",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IcFpLbnlOSHZPTWdzMTBNWEZKd2pVX3ZPRjI4T2Q0S1ZDSmJDcTNyajdnb09aTXR6c2lRY0JfUDVDT0stT3pPVGVuRFQzQQ?oc=5",
-      "summary": "安卓版 OpenAI Skydive 登场：0.1 秒听懂指令，AI 可看菜单找最便宜拉面 - IT之家",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 60,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1r8gx8",
-      "title": "Anthropic智能体单日提交逾6万次审批，马斯克锐评：本质上就是熵增",
-      "tag": "人物/Anthropic",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-18 11:34",
-      "datetime": "2026-12-18 11:34",
+      "time": "2026-12-18 15:10",
+      "datetime": "2026-12-18 15:10",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepnwp1270406.shtml",
-      "summary": "当地时间12月16日，特斯拉及xAI首席执行官埃隆·马斯克在社交平台转发了一则关于人工智能公司Anthropic内部研究报告的帖子，并留下一句简短评论：“官僚主义本质上就是熵增”...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 47,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1rag8sp",
-      "title": "首发价 2899 元：小米米家冰箱巨能装 Pro 513L 法式开启预约，双系统设计、机身薄至 60cm",
-      "tag": "人物/小米",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 11:34",
-      "datetime": "2026-12-18 11:34",
-      "source": "IT之家",
-      "url": "/1/043/933.htm",
-      "summary": "小米米家冰箱巨能装 Pro 513L 法式预约，首发价 2899 元。这款冰箱采用双系统设计，除菌率达 99.999%，机身薄至 60cm，支持小米澎湃智联，可接入米家 App。#小米冰箱#",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepten6070404.shtml",
+      "summary": "一名政府官员周四表示，美国总统唐纳德・特朗普已解除美国常驻联合国副代表塔米・布鲁斯的职务。此前，有报道称美国驻联合国使团内部出现动荡。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -384,43 +553,6 @@
       ],
       "bearIndustries": [
         "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1wgaz7r",
-      "title": "三星电子与英伟达达成合作，GeForce NOW将于2027年上半年率先在云端支持HDR10+",
-      "tag": "人物/英伟达",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-18 10:39",
-      "datetime": "2026-12-18 10:39",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkephqw0748063.shtml",
-      "summary": "12月18日，三星电子与英伟达（NVIDIA）联合宣布达成合作，计划将HDR10+ GAMING与HDR10+ ADAPTIVE两项显示标准整合至英伟达旗下云游戏服务GeForce NOW...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
       ],
       "heat": 24,
       "momentum": 18,
@@ -428,125 +560,56 @@
       "_auto": true
     },
     {
-      "id": "ap1yc9rrj",
-      "title": "美国一男子听信 Grok 赌博建议输光积蓄后自杀，遗属把 xAI 告上法庭",
-      "tag": "人物/xAI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-18 11:25",
-      "datetime": "2026-12-18 11:25",
-      "source": "IT之家",
-      "url": "/1/043/929.htm",
-      "summary": "据彭博社报道，美国马里兰州一名 27 岁男子的家人将马斯克旗下的 xAI 告上法庭，称男子听信聊天机器人 Grok 的赌博建议，输光毕生积蓄，后来又按照 Grok 提供的方法自杀身亡。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap12lr88f",
-      "title": "Reddit与谷歌数据授权协议进入最后120天窗口期，续约前景未明拖累盘后股价走低",
-      "tag": "人物/谷歌",
+      "id": "apvvdnx2",
+      "title": "普京签署总统令 俄武装力量编制员额增加2200名",
+      "tag": "人物/普京",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-18 11:12",
-      "datetime": "2026-12-18 11:12",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepnwq6032676.shtml",
-      "summary": "12月17日，社交媒体平台Reddit（NYSE： RDDT）在公司博客发布简短更新称，其与谷歌现有的数据授权协议即将进入最后120天周期，期间现有条款继续有效...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1v1obfj",
-      "title": "马斯克自曝 17 年前委屈往事：芒格当面唱衰特斯拉，却未提及已重仓比亚迪",
-      "tag": "人物/特斯拉",
-      "region": "全球",
-      "concept": "green",
-      "time": "2026-12-18 11:07",
-      "datetime": "2026-12-18 11:07",
-      "source": "IT之家",
-      "url": "/1/043/924.htm",
-      "summary": "全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 17 日）在 X 平台发布推文，回忆 17 年前和已故投资人查理 · 芒格（Charlie Munger）的往事，称当时他唱衰特斯拉时已投资比亚迪。",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
-      ],
-      "bearConcepts": [
-        "传统车企"
-      ],
-      "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
-      ],
-      "bearIndustries": [
-        "传统汽车制造"
-      ],
-      "heat": 29,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "apfnlsie",
-      "title": "临近午盘华为算力概念局部回暖 荣联科技直线涨停",
-      "tag": "人物/华为",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-18 11:27",
-      "datetime": "2026-12-18 11:27",
+      "time": "2026-12-18 19:02",
+      "datetime": "2026-12-18 19:02",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2565770",
-      "summary": "【临近午盘华为算力概念局部回暖 荣联科技直线涨停】财联社12月18日电，临近午盘，华为算力概念局部回暖，荣联科技直线涨停，云天励飞、常山北明、浙大网新、先进数通、真视通等跟涨。消息面上，华为轮值董事长徐直军表示，2026年昇腾发货量突破百万，发货大幅增长，超出年初预期，未来5年昇腾有望取得10倍增长。",
+      "url": "https://www.cls.cn/detail/2566406",
+      "summary": "【普京签署总统令 俄武装力量编制员额增加2200名】财联社12月18日电，俄罗斯总统普京12月18日签署总统令，将俄罗斯联邦武装力量编制员额确定为244.383万名，其中现役军人155.27万名。总统令自签署之日起生效。与9月底相比，俄联邦武装力量编制员额增加了2200名。12月17日，普京在俄国防部部务会扩大会议中指出，俄军人数增加与北约扩大有关。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "军工",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 55,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1mon13u",
+      "title": "微软在Copilot席位增速大幅放缓后隐去相关数据",
+      "tag": "人物/微软",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-18 17:53",
+      "datetime": "2026-12-18 17:53",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqcun0607708.shtml",
+      "summary": "两位直接了解相关数字的人士称，截至 9 月底，微软 Microsoft 365 Copilot 的付费席位约为 3800 万个。公司没有披露这一数字，因为它显示这款面向企业的旗舰 AI...",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "算力",
+        "人工智能",
         "AI算力",
         "半导体",
         "国产替代"
@@ -556,7 +619,6 @@
       ],
       "bullIndustries": [
         "计算机",
-        "通信",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -565,77 +627,6 @@
         "传统IT服务"
       ],
       "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "apw5yfci",
-      "title": "特斯拉Cybercab在得州发生撞车事故",
-      "tag": "人物/特斯拉",
-      "region": "全球",
-      "concept": "green",
-      "time": "2026-12-18 10:48",
-      "datetime": "2026-12-18 10:48",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkephqr1355989.shtml",
-      "summary": "周二，一辆未搭载乘客的特斯拉自动驾驶Cybercab在得克萨斯州奥斯汀以北的一段道路上撞上路障。此次事故发生之际，特斯拉正加紧推动Robotaxi（自动驾驶出租车）业务向新市场...",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
-      ],
-      "bearConcepts": [
-        "传统车企"
-      ],
-      "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
-      ],
-      "bearIndustries": [
-        "传统汽车制造"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "apzotmng",
-      "title": "英伟达与云提供商探索新收入分成模式，股价大涨 11.75%",
-      "tag": "人物/英伟达",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-18 10:49",
-      "datetime": "2026-12-18 10:49",
-      "source": "IT之家",
-      "url": "/1/043/912.htm",
-      "summary": "彭博社昨日（12 月 17 日）发布博文，报道称售英伟达与云提供商探索新收入分成模式等利好消息影响，英伟达股价周四大涨 11.75%，当前市值为 3.31 万亿美元。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 46,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
