@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19 07:31",
+  "generatedAt": "2026-12-19 12:52",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
@@ -32,38 +32,6 @@
       ],
       "bearIndustries": [],
       "heat": 87,
-      "momentum": 46,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab14k5mq",
-      "title": "清华教师领衔，成果入选多项年度科学突破！ - 京报网",
-      "tag": "科技/科学突破",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-18 21:58",
-      "datetime": "2026-12-18 21:58",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZQy1kcHNjVWdnN0FEUHk3bjdrUzRNVHJTR0tWZVdUNHdLM0VDTldzRFdpWGVkejJMMWRpSXBrMmhldXVKSHZya0NLVFMya0xyWjhuN0NPMjh4cWNUYUFFdmx1Q19YczlpWkZZTWFndEIxUQ?oc=5",
-      "summary": "清华教师领衔，成果入选多项年度科学突破！ - 京报网",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 24,
       "momentum": 18,
       "shockHint": 50,
       "_auto": true
@@ -102,7 +70,7 @@
         "传统IT服务"
       ],
       "heat": 46,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
@@ -140,133 +108,112 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 64,
-      "momentum": 26,
+      "heat": 46,
+      "momentum": 18,
       "shockHint": 25,
       "_auto": true
     },
     {
-      "id": "abgx1622",
-      "title": "美国地质调查局：阿根廷埃尔阿吉拉尔以西100公里处发生5.1级地震。",
-      "tag": "宏观/综合",
+      "id": "ab1xna8ep",
+      "title": "跨越 70 年、约 50 TB 档案失而复得：美国电视台 Nine PBS 两度起诉云存储商后成功取回",
+      "tag": "科技/AI",
       "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-19 06:52",
-      "datetime": "2026-12-19 06:52",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerffy0374774.d.html",
-      "summary": "美国地质调查局：阿根廷埃尔阿吉拉尔以西100公里处发生5.1级地震。",
+      "concept": "aiCapex",
+      "time": "2026-12-19 11:43",
+      "datetime": "2026-12-19 11:43",
+      "source": "IT之家",
+      "url": "/1/044/414.htm",
+      "summary": "这批资料最早的已有 70 年历史，可追溯至创台之初。为取回这约有 50 TB 的档案，这家电视台先后起诉了云存储服务商和存放服务器的数据中心运营商。",
       "relatedStocks": [
-        "宽基指数"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 31,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ab163pgap",
-      "title": "诺和诺德针对semaglutide的31家进口商提起诉讼。",
-      "tag": "贸易/供应链",
-      "region": "全球",
-      "concept": "trade",
-      "time": "2026-12-19 07:13",
-      "datetime": "2026-12-19 07:13",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerfft0986352.d.html",
-      "summary": "诺和诺德针对semaglutide的31家进口商提起诉讼。",
-      "relatedStocks": [
-        "跨境电商",
-        "航运"
-      ],
-      "bullConcepts": [
-        "内需",
+        "算力",
+        "AI算力",
+        "半导体",
         "国产替代"
       ],
       "bearConcepts": [
-        "出口链"
+        "传统软件"
       ],
       "bullIndustries": [
-        "跨境电商",
-        "内需消费"
+        "计算机",
+        "通信",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "出口制造",
-        "航运"
+        "传统IT服务"
       ],
       "heat": 24,
-      "momentum": 36,
+      "momentum": 26,
       "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "abt90obq",
-      "title": "历时两年法律博弈 Luigi Mangione枪杀联合健康保险CEO获刑35年",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-19 06:34",
-      "datetime": "2026-12-19 06:34",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerfft0962999.shtml",
-      "summary": "Luigi Mangione因枪杀联合健康保险首席执行官Brian Thompson被判处35年监禁。 Mangione承认自己在2024年跟踪并杀害了Thompson。 周五，联邦法庭对Mangione宣判。",
+      "id": "abr0qkrh",
+      "title": "美国政府同意扩大关税退款范围 涉及小型进口商",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-19 10:35",
+      "datetime": "2026-12-19 10:35",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566747",
+      "summary": "【美国政府同意扩大关税退款范围 涉及小型进口商】当地时间12月18日，美国特朗普政府同意开始为此前未被纳入退款范围的小型进口商办理关税退款。美国最高法院此前已裁定相关关税的征收违法。根据当天提交的集体诉讼协议，小型进口商有望获得最高达300亿美元的关税退款。根据协议，美国政府将在60天内更新电子退款系统，允许更多进口商使用该系统申请退款，包括此前未单独提起诉讼的进口商。 美国…",
       "relatedStocks": [
-        "宽基指数"
+        "美股科技",
+        "黄金"
       ],
       "bullConcepts": [
+        "黄金",
         "防御板块"
       ],
       "bearConcepts": [
-        "周期股"
+        "高估值成长股"
       ],
       "bullIndustries": [
-        "公用事业"
+        "银行",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
+        "高杠杆地产"
       ],
-      "heat": 69,
-      "momentum": 56,
-      "shockHint": 6,
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "abq4k7yh",
-      "title": "美国一名士兵因在 Polymarket 平台押注委内瑞拉马杜罗下台，在内幕交易审判中被判有罪。",
-      "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-19 06:25",
-      "datetime": "2026-12-19 06:25",
+      "id": "abod6o8d",
+      "title": "前三季度检察机关起诉医保骗保犯罪3200余人",
+      "tag": "医药/医疗",
+      "region": "全球",
+      "concept": "pharma",
+      "time": "2026-12-19 11:24",
+      "datetime": "2026-12-19 11:24",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerffy0360247.d.html",
-      "summary": "美国一名士兵因在 Polymarket 平台押注委内瑞拉马杜罗下台，在内幕交易审判中被判有罪。",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerrwx8924842.d.html",
+      "summary": "【前三季度检察机关起诉医保骗保犯罪3200余人】记者12月19日从最高人民检察院获悉，2026年1月至9月，全国检察机关共批准逮捕医保骗保犯罪1300余人，起诉3200余人，推动形成“不敢骗”的高压态势。（新华社）",
       "relatedStocks": [
-        "宽基指数"
+        "创新药",
+        "医药"
       ],
       "bullConcepts": [
-        "防御板块"
+        "创新药"
       ],
       "bearConcepts": [
-        "周期股"
+        "仿制药"
       ],
       "bullIndustries": [
-        "公用事业"
+        "创新药",
+        "医疗器械"
       ],
       "bearIndustries": [
-        "顺周期"
+        "仿制药"
       ],
       "heat": 24,
       "momentum": 26,
@@ -299,9 +246,40 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 29,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "abt90obq",
+      "title": "历时两年法律博弈 Luigi Mangione枪杀联合健康保险CEO获刑35年",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-19 06:34",
+      "datetime": "2026-12-19 06:34",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerfft0962999.shtml",
+      "summary": "Luigi Mangione因枪杀联合健康保险首席执行官Brian Thompson被判处35年监禁。 Mangione承认自己在2024年跟踪并杀害了Thompson。 周五，联邦法庭对Mangione宣判。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 56,
+      "momentum": 18,
+      "shockHint": 6,
       "_auto": true
     },
     {
@@ -345,50 +323,16 @@
       "_auto": true
     },
     {
-      "id": "ab1o0avwm",
-      "title": "美国士兵押注马杜罗被捕获利40万美元 被裁定犯电信欺诈罪",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-19 06:54",
-      "datetime": "2026-12-19 06:54",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerfft0974094.d.html",
-      "summary": "【美国士兵押注马杜罗被捕获利40万美元 被裁定犯电信欺诈罪】美国特种部队士兵Gannon Van Dyke因被控利用有关抓捕尼古拉斯·马杜罗行动的情报在Polymarket赢得40万美元，于周五被裁定犯有电信欺诈罪，陪审团作出部分有罪、部分无罪的裁决。不过，陪审团裁定Van Dyke利用机密信息谋取私利以及另外三项指控不成立。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 29,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abvqyq0e",
-      "title": "市场消息：北马里亚纳群岛塞班岛以北244公里处发生5.6级地震。",
+      "id": "ab1qxjo0h",
+      "title": "据智利媒体报道，智利一家法院12月18日就2024年该国发生的特大森林火灾案判处7名被告20年至38年不等的监禁。法院认定，2023年10月至2024年2月期间，7名被告组成犯罪…",
       "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-19 06:44",
-      "datetime": "2026-12-19 06:44",
+      "time": "2026-12-19 12:32",
+      "datetime": "2026-12-19 12:32",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerfft0968762.d.html",
-      "summary": "市场消息：北马里亚纳群岛塞班岛以北244公里处发生5.6级地震。",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerwcs0243190.d.html",
+      "summary": "据智利媒体报道，智利一家法院12月18日就2024年该国发生的特大森林火灾案判处7名被告20年至38年不等的监禁。法院认定，2023年10月至2024年2月期间，7名被告组成犯罪团伙，在瓦尔帕莱索大区蓄意制造多起森林火灾。其中，2024年2月发生的特大森林火灾波及比尼亚德尔马等多个城市，造成重大人员伤亡和财产损失。负责此案的检察官奥斯瓦尔多·奥桑东当天对媒体表示，7名被告所犯…",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -404,79 +348,74 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 33,
+      "heat": 24,
       "momentum": 36,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab1jqafzj",
-      "title": "秘鲁Poderosa矿报告十天内遭遇第二次袭击。",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-19 06:51",
-      "datetime": "2026-12-19 06:51",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerffy0373991.d.html",
-      "summary": "秘鲁Poderosa矿报告十天内遭遇第二次袭击。",
+      "id": "ab4inlfe",
+      "title": "国际油价本周涨超5% 布伦特油价重返每桶90美元关口",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-19 12:40",
+      "datetime": "2026-12-19 12:40",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566779",
+      "summary": "【国际油价本周涨超5% 布伦特油价重返每桶90美元关口】财联社12月19日电，受中东油轮持续遇袭事件刺激，国际油价本周显著上涨，纽约轻质原油期货与伦敦布伦特原油期货主力合约价格分别累计上涨5.25%和6.19%。截至周五收盘，纽约商品交易所明年1月交货的轻质原油期货价格报每桶81.25美元，明年2月交货的伦敦布伦特原油期货价格报每桶90.02美元，重返90美元关口。本周四，伊…",
       "relatedStocks": [
-        "军工",
+        "美股科技",
         "黄金"
       ],
       "bullConcepts": [
-        "军工",
-        "避险资产"
+        "石油",
+        "黄金",
+        "防御板块"
       ],
       "bearConcepts": [
-        "风险资产"
+        "高估值成长股"
       ],
       "bullIndustries": [
-        "军工",
+        "石油石化",
+        "银行",
         "黄金"
       ],
       "bearIndustries": [
-        "航空",
-        "旅游"
+        "高杠杆地产"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 36,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab9japj3",
-      "title": "英伟达披露黄仁勋复职前美国财长曾与董事会讨论安全问题",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-19 06:38",
-      "datetime": "2026-12-19 06:38",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffy0366747.shtml",
-      "summary": "根据英伟达董事会致美国参议员Cory Booker的一封信，美国财政部长斯科特·贝森特曾在该公司权衡是否恢复黄仁勋首席执行官职务期间与董事会沟通。",
+      "id": "abyao92q",
+      "title": "缅甸仰光19日发生地震，当地震感较强。（新华社）",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-19 12:05",
+      "datetime": "2026-12-19 12:05",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerwcs0218516.d.html",
+      "summary": "缅甸仰光19日发生地震，当地震感较强。（新华社）",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "防御板块"
       ],
       "bearConcepts": [
-        "传统软件"
+        "周期股"
       ],
       "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "公用事业"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "顺周期"
       ],
-      "heat": 24,
+      "heat": 46,
       "momentum": 26,
       "shockHint": 0,
       "_auto": true
@@ -513,8 +452,42 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 65,
-      "momentum": 26,
+      "heat": 60,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abjddxy5",
+      "title": "消息称“虚假招聘面试”成黑客新型攻击手段，近期已致多家企业出现重大网络安全事故",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-19 10:51",
+      "datetime": "2026-12-19 10:51",
+      "source": "IT之家",
+      "url": "/1/044/404.htm",
+      "summary": "近期黑客将虚假招聘面试作为攻击企业新手段，伪装 HR 诱骗求职者下载含恶意代码的编程测试文件，窃取凭证与内部数据。1Password、币安均遭此类攻击，币安更是因此损失 63 亿美元创盗窃纪录。#网络安全 #虚假招聘攻击#",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
@@ -591,30 +564,71 @@
       "_auto": true
     },
     {
-      "id": "ab1o9th6h",
-      "title": "连续5跌停、9道退市警报！60岁“重庆许家印”上市之路走到头了",
-      "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-18 17:27",
-      "datetime": "2026-12-18 17:27",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-18/doc-inkepxnk6052647.shtml",
-      "summary": "来源：南财社 昔日赫赫有名的“西南房企王”股价连续崩塌，即将迎来“面值退市”。当年意气风发的“重庆许家印”在失去上市公司控制权后，仍要面对诸多问题。",
+      "id": "abd0wgnn",
+      "title": "黄仁勋之女黄敏珊缓和行事风格 助力重塑父亲声誉",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-19 08:05",
+      "datetime": "2026-12-19 08:05",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpw0290224.shtml",
+      "summary": "12月初在华盛顿举办的GTC大会上，黄仁勋并不是唯一一位高调亮相的英伟达高管。 在黄仁勋临时现身一场专题讨论会之后，他的女儿黄敏珊带领一行人穿行展会现场。",
       "relatedStocks": [
-        "宽基指数"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "防御板块"
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "周期股"
+        "传统软件"
       ],
       "bullIndustries": [
-        "公用事业"
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "顺周期"
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1ae2zq1",
+      "title": "伊朗质疑柏林会议成效 呼吁谴责军事侵略",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-19 08:06",
+      "datetime": "2026-12-19 08:06",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566707",
+      "summary": "财联社12月19日电，据伊朗方面18日消息，伊朗驻德国大使马吉德·尼利回应八国外长在柏林举行的会议时表示，如果与会者无视美国在霍尔木兹海峡危机中的作用，特别是对伊朗的非法封锁，不谴责美方对伊朗米纳卜小学袭击的暴行，也不把2025年6月和2026年2月对伊朗的军事侵略称为违反国际法的行为，伊朗强烈怀疑此次会议能否产生实质性成果。尼利表示，伊朗一再强调，地区持久和平与安全需要解决…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
       ],
       "heat": 24,
       "momentum": 18,
