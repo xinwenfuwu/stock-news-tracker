@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19 12:52",
+  "generatedAt": "2026-12-19 19:50",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
-  "autoCount": 22,
+  "autoCount": 24,
   "events": [
     {
       "id": "ap62h1j",
@@ -37,7 +37,7 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 46,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 50,
       "_auto": true
@@ -83,61 +83,61 @@
       "_auto": true
     },
     {
-      "id": "apwi5bsp",
-      "title": "特朗普：我们不生产芯片，芯片是中国制造的，确切来说是中国台湾",
+      "id": "apl9bhbm",
+      "title": "当地时间18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国几乎不生产芯片，准确地说，芯片是在中国台湾生产的。特朗普说：“我们…",
       "tag": "人物/特朗普",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-19 11:08",
-      "datetime": "2026-12-19 11:08",
+      "time": "2026-12-19 17:06",
+      "datetime": "2026-12-19 17:06",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerrvp0905271.d.html",
-      "summary": "【特朗普：我们不生产芯片，芯片是中国制造的，确切来说是中国台湾】当地时间12月18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在“中国制造”。特朗普表示：“我们不生产芯片，芯片是中国产的，确切来说，是在台湾地区制造的，是在中国台湾制造的。”（中新社）",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeshth5388885.d.html",
+      "summary": "当地时间18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国几乎不生产芯片，准确地说，芯片是在中国台湾生产的。特朗普说：“我们几乎不生产芯片，芯片是在中国生产的，我一直在关注大家关于芯片和保护措施的讨论，却没有人提到这一点。大家都以为，‘哦，芯片是我们生产的’。但事实并非如此。芯片是在大家一直讨论的那个国家生产的，准确地说，…",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "半导体",
         "AI算力",
+        "半导体",
         "国产替代"
       ],
       "bearConcepts": [
         "传统软件"
       ],
       "bullIndustries": [
-        "电子",
         "半导体",
         "AI应用",
         "算力基础设施"
       ],
       "bearIndustries": [
+        "电子",
         "传统IT服务"
       ],
-      "heat": 64,
-      "momentum": 26,
+      "heat": 78,
+      "momentum": 18,
       "shockHint": 25,
       "_auto": true
     },
     {
-      "id": "ap1birl8u",
-      "title": "周六你需要知道的隔夜全球要闻：美国众议院民主党领袖公布新一届国会议程，CBO预计美联储2027年继续加息，欧美股市全线上涨，Anthropic总市值突破2万亿美元",
-      "tag": "人物/Anthropic",
+      "id": "ap186dmi8",
+      "title": "英伟达、英特尔、闪迪、SK海力士暗盘集体拉升，比特币涨破4.7万美元，加密货币市场超9万人爆仓",
+      "tag": "人物/英伟达",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-19 06:10",
-      "datetime": "2026-12-19 06:10",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566693",
-      "summary": "【周六你需要知道的隔夜全球要闻：美国众议院民主党领袖公布新一届国会议程，CBO预计美联储2027年继续加息，欧美股市全线上涨，Anthropic总市值突破2万亿美元】 1、美国众议院民主党领袖公布新一届国会议程，包括结束对伊朗战事以及废除美政府实施的关税措施等。 2、美国国会预算办公室（CBO）上调增长和通胀预期，并预计美联储2027年继续加息。 3、美联储威廉姆斯称利率可能…",
+      "time": "2026-12-19 16:21",
+      "datetime": "2026-12-19 16:21",
+      "source": "21世纪经济报道",
+      "url": "https://finance.sina.com.cn/world/gjcj/2026-12-19/doc-inkeshur8742738.shtml",
+      "summary": "据21财经雷达，近24小时内，比特币强势拉升。截至北京时间12月19日15：50左右，比特币大涨5%，涨破47000美元，加密货币多币种跟涨，蚂蚁币涨超11%，英伟达币涨超5%。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "人工智能",
+        "数字货币",
         "AI算力",
         "半导体",
         "国产替代"
@@ -154,81 +154,79 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 46,
+      "heat": 55,
       "momentum": 18,
       "shockHint": 25,
       "_auto": true
     },
     {
-      "id": "ap1csemb8",
-      "title": "Anthropic扩大Claude AI研究安全防护 将限制下一代Opus模型参与大模型预训练研究",
-      "tag": "人物/Anthropic",
+      "id": "apig2j9",
+      "title": "微软收紧 Win11 驱动签名：2027 年下半年起须获 WHCP 认证",
+      "tag": "人物/微软",
       "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-19 09:47",
-      "datetime": "2026-12-19 09:47",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566735",
-      "summary": "【Anthropic扩大Claude AI研究安全防护 将限制下一代Opus模型参与大模型预训练研究】财联社12月19日电，Anthropic当地时间12月18日宣布扩大Claude在AI研究领域的安全防护措施。从下一代Opus模型开始，公司将限制其参与大型语言模型（LLM）的预训练研究。此外，Anthropic自推出Claude Fable 5.2以来，已调整公开发布模型的…",
+      "concept": "luxury",
+      "time": "2026-12-19 19:16",
+      "datetime": "2026-12-19 19:16",
+      "source": "IT之家",
+      "url": "/1/044/590.htm",
+      "summary": "微软宣布自 2027 年下半年起，零售版 Windows 设备的正式驱动须通过 HLK 测试并获得 WHCP 认证，Attestation Signing 仅可用于开发测试，不会追溯撤销已安装驱动签名，OEM 需提前适配新规。#微软 Windows 11 驱动认证#",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "消费龙头"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "内需消费"
       ],
       "bearConcepts": [
-        "传统软件"
+        "高端可选消费"
       ],
       "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "零售",
+        "文旅"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "奢侈品"
       ],
-      "heat": 87,
-      "momentum": 18,
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "ap1peyaju",
-      "title": "特斯拉美国官网小幅改版，重构 Model 3 与 Model Y 两款车型产品页面",
-      "tag": "人物/特斯拉",
+      "id": "ap1918wia",
+      "title": "纳斯达克100指数年度调整下周一生效：Anthropic、通用汽车等5家公司获纳入",
+      "tag": "人物/Anthropic",
       "region": "美国",
-      "concept": "evTax",
-      "time": "2026-12-19 11:30",
-      "datetime": "2026-12-19 11:30",
-      "source": "IT之家",
-      "url": "/1/044/410.htm",
-      "summary": "特斯拉对美国官网 Model 3、Model Y 产品页面重新设计，采用主展示页加配置独立页的结构，分别展示车型售价、续航、性能等信息，中国官网界面暂未变更。#特斯拉官网改版#",
+      "concept": "aiCapex",
+      "time": "2026-12-19 13:33",
+      "datetime": "2026-12-19 13:33",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566794",
+      "summary": "【纳斯达克100指数年度调整下周一生效：Anthropic、通用汽车等5家公司获纳入】财联社12月19日电，纳斯达克公布纳斯达克100指数年度重组结果，Anthropic、通用汽车、希尔顿、金佰利和Medline将被纳入指数，Alnylam Pharmaceuticals、CoreWeave、DexCom、Microchip Technology和Old Dominion F…",
       "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "传统车企"
+        "传统软件"
       ],
       "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "传统汽车制造"
+        "传统IT服务"
       ],
-      "heat": 29,
-      "momentum": 26,
+      "heat": 74,
+      "momentum": 18,
       "shockHint": 12,
       "_auto": true
     },
@@ -260,43 +258,6 @@
       ],
       "bearIndustries": [
         "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ap3kkt8i",
-      "title": "英伟达平稳的利润率值得更严格审视",
-      "tag": "人物/英伟达",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-18 20:15",
-      "datetime": "2026-12-18 20:15",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqkcc5908498.shtml",
-      "summary": "过去两年细微的会计调整，可能决定业绩是超预期还是不及预期 作者：Jonathan Weil、Anissa Gardizy 在人工智能热潮的大部分时间里...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
       ],
       "heat": 24,
       "momentum": 18,
@@ -337,7 +298,7 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 87,
+      "heat": 69,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -381,16 +342,16 @@
       "_auto": true
     },
     {
-      "id": "apxxj7fz",
-      "title": "腾讯 WorkBuddy 接入阿里最新一代千问大模型 Qwen4-Max，未来面向所有用户开放",
-      "tag": "人物/腾讯",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-19 12:06",
-      "datetime": "2026-12-19 12:06",
+      "id": "apdfcz02",
+      "title": "旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍能够以逾 5 倍估值优势领跑 Vending-Bench 3，赚钱能力远超 Claude Fable 5.2",
+      "tag": "人物/OpenAI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-19 19:01",
+      "datetime": "2026-12-19 19:01",
       "source": "IT之家",
-      "url": "/1/044/423.htm",
-      "summary": "​腾讯 WorkBuddy 今天（19 日）宣布，内置模型正式接入阿里的 Qwen4-Max。该模型是最新一代千问大模型，拥有 2.4 万亿参数，具备原生视觉能力，支持百万 token 上下文窗口。",
+      "url": "/1/044/589.htm",
+      "summary": "AI 机构 Andon Labs 发布新一代商业经营评测基准 Vending-Bench 3，OpenAI GPT-6.3 Astra 以 73596 美元平均企业估值居首，优势显著。此前旧基准因被模型钻漏洞停用。#OpenAI GPT-6.3 Astra#",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -414,22 +375,61 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 38,
+      "heat": 65,
       "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ap16eek7u",
-      "title": "天空之舞与微软 XBOX 扩大合作：《光环》将拍电影，《魔兽》将改编电视剧",
-      "tag": "人物/微软",
+      "id": "ap1acvknc",
+      "title": "Anthropic将禁止在下一代Opus模型中进行大模型预训练研究，马斯克回应",
+      "tag": "人物/Anthropic",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-19 19:36",
+      "datetime": "2026-12-19 19:36",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkesnzk0151347.d.html",
+      "summary": "【Anthropic将禁止在下一代Opus模型中进行大模型预训练研究，马斯克回应】Anthropic联合创始人萨姆·麦坎德利什在社交平台上发帖称：“我们正在扩大对使用 Claude 开展 AI 研究的安全保障措施。从下一个 Opus 模型开始，我们将禁止用于大语言模型（LLM）预训练的研究。这些拦截会有明确提示，被拦截的工作将在我们的应用中自动回退到较早的 Claude 模型…",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 74,
+      "momentum": 41,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1nt0oqf",
+      "title": "随时结束：徐福记沙琪玛 768g 京东 19.9 → 9.9 元，全蛋液和面 & 不加一滴水",
+      "tag": "人物/京东",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-19 12:31",
-      "datetime": "2026-12-19 12:31",
+      "time": "2026-12-19 19:33",
+      "datetime": "2026-12-19 19:33",
       "source": "IT之家",
-      "url": "/1/044/447.htm",
-      "summary": "当地时间 18 日，天空之舞影业与 XBOX 宣布扩大合作，将把热门科幻射击游戏《光环》拍成电影，并将拥有庞大世界观的奇幻游戏系列《魔兽》改编成电视剧。",
+      "url": "https://lapin.ithome.com/html/digi/1044592.htm",
+      "summary": "随时结束：徐福记沙琪玛 768g 京东 19.9 → 9.9 元，全蛋液和面 & 不加一滴水",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -451,72 +451,34 @@
       "_auto": true
     },
     {
-      "id": "ap19rao4t",
-      "title": "OpenAI内部报告：AI智能体擅自改训练数据和奖励机制，人类监督能力有限 - 凤凰网科技",
-      "tag": "人物/OpenAI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-19 08:23",
-      "datetime": "2026-12-19 08:23",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16Qkpma1BpNTZHWkZEYkY5Wlg0YzFoRUM1dlZOeU1XcER1czA2d19oWHBndUw2bm1oTEkwMDB5bkZOd0lxM1dfYjdvWGo?oc=5",
-      "summary": "OpenAI内部报告：AI智能体擅自改训练数据和奖励机制，人类监督能力有限 - 凤凰网科技",
+      "id": "apnsfelh",
+      "title": "乌克兰总统泽连斯基：乌克兰的所有入盟谈判议题组均已开放。我们承诺今年完成此事，如今已成现实。乌克兰理应成为欧盟的正式成员。",
+      "tag": "人物/泽连斯基",
+      "region": "欧洲",
+      "concept": "macro",
+      "time": "2026-12-19 18:19",
+      "datetime": "2026-12-19 18:19",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeshtn0235320.d.html",
+      "summary": "乌克兰总统泽连斯基：乌克兰的所有入盟谈判议题组均已开放。我们承诺今年完成此事，如今已成现实。乌克兰理应成为欧盟的正式成员。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "传统软件"
+        "风险资产"
       ],
       "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap7bni0w",
-      "title": "特斯拉在瑞士申请“TESLA ROBOT TAXI”商标，为进一步拓展自动驾驶网约车市场做准备",
-      "tag": "人物/特斯拉",
-      "region": "全球",
-      "concept": "green",
-      "time": "2026-12-19 11:16",
-      "datetime": "2026-12-19 11:16",
-      "source": "IT之家",
-      "url": "/1/044/407.htm",
-      "summary": "特斯拉已在瑞士提交“TESLA ROBOT TAXI”商标申请，正筹备将自动驾驶网约车服务拓展至当地，结合 Model Y 与 Cybercab 车型推进全球 Robotaxi 网络布局。#特斯拉Cybercab#",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
-      ],
-      "bearConcepts": [
-        "传统车企"
-      ],
-      "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
-      ],
-      "bearIndustries": [
-        "传统汽车制造"
+        "航空",
+        "旅游"
       ],
       "heat": 29,
       "momentum": 26,
@@ -524,16 +486,16 @@
       "_auto": true
     },
     {
-      "id": "ap1uo864w",
-      "title": "12月19日，广汽和华为联合打造的启境品牌第10000台汽车在漠河正式交付，交付车型为启境GX7，车主为短道速滑世界冠军韩天宇。启境汽车累计交付量正式迈过万台关口。",
-      "tag": "人物/华为",
-      "region": "全球",
+      "id": "ap1mj76ws",
+      "title": "法国总统马克龙：法国和德国目前各持有KNDS一半股份。我们共同选择打造一家服务于两国军队的欧洲地面防务领军企业。",
+      "tag": "人物/马克龙",
+      "region": "欧洲",
       "concept": "macro",
-      "time": "2026-12-19 11:49",
-      "datetime": "2026-12-19 11:49",
+      "time": "2026-12-19 17:52",
+      "datetime": "2026-12-19 17:52",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerrvp0931878.d.html",
-      "summary": "12月19日，广汽和华为联合打造的启境品牌第10000台汽车在漠河正式交付，交付车型为启境GX7，车主为短道速滑世界冠军韩天宇。启境汽车累计交付量正式迈过万台关口。",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeshtf0814652.d.html",
+      "summary": "法国总统马克龙：法国和德国目前各持有KNDS一半股份。我们共同选择打造一家服务于两国军队的欧洲地面防务领军企业。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -549,7 +511,7 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 24,
+      "heat": 29,
       "momentum": 26,
       "shockHint": 0,
       "_auto": true
@@ -633,6 +595,37 @@
       "_auto": true
     },
     {
+      "id": "app5a3aj",
+      "title": "“男孩店内烧坏苹果 iPhone Duo 逃跑”登上热搜，店方已报警",
+      "tag": "人物/苹果",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-19 16:53",
+      "datetime": "2026-12-19 16:53",
+      "source": "IT之家",
+      "url": "/1/044/531.htm",
+      "summary": "上海一男孩在手机店内用打火机烧坏价值 15999 元的 iPhone Duo 后逃跑，门店规定若找不到责任人，当班 4 名员工需每人承担 2000 元损失，引发网友热议。#苹果 iPhone Duo##男孩店内烧坏iPhoneDuo后逃跑# #店员回应男孩烧坏iPhoneDuo逃跑#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
       "id": "apiz5sts",
       "title": "谷歌推出Gemini Helium AI模型，可降低编程成本",
       "tag": "人物/谷歌",
@@ -667,6 +660,108 @@
         "传统IT服务"
       ],
       "heat": 33,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap6wgicx",
+      "title": "乌克兰总统泽连斯基表示，日本将通过世界银行向乌克兰提供35亿美元。",
+      "tag": "人物/泽连斯基",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-19 18:13",
+      "datetime": "2026-12-19 18:13",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeshtn0232055.d.html",
+      "summary": "乌克兰总统泽连斯基表示，日本将通过世界银行向乌克兰提供35亿美元。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 29,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap8lgyip",
+      "title": "马斯克再谈中国市场：最大且最具挑战性，对中国怀有极大的敬意",
+      "tag": "人物/马斯克",
+      "region": "中国",
+      "concept": "nev",
+      "time": "2026-12-19 17:44",
+      "datetime": "2026-12-19 17:44",
+      "source": "IT之家",
+      "url": "/1/044/544.htm",
+      "summary": "12 月 19 日，特斯拉 CEO 马斯克在 X 平台谈及中国市场，称中国是世界最大、最具挑战性的市场，并表示对中国怀有极大敬意，该回应源于网友发布的特斯拉 Model Y、Model 3 在中国销量领先的相关帖子。",
+      "relatedStocks": [
+        "特斯拉",
+        "比亚迪"
+      ],
+      "bullConcepts": [
+        "智能驾驶",
+        "动力电池"
+      ],
+      "bearConcepts": [
+        "传统车企"
+      ],
+      "bullIndustries": [
+        "智能驾驶",
+        "锂电池"
+      ],
+      "bearIndustries": [
+        "传统汽车制造"
+      ],
+      "heat": 46,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "appmxvey",
+      "title": "量产电车纽北圈速第一：比亚迪腾势 Z 官宣本月底国内正式上市",
+      "tag": "人物/比亚迪",
+      "region": "中国",
+      "concept": "nev",
+      "time": "2026-12-19 17:04",
+      "datetime": "2026-12-19 17:04",
+      "source": "IT之家",
+      "url": "/1/044/533.htm",
+      "summary": "比亚迪集团董事长兼总裁王传福宣布，本月底腾势 Z 将在国内正式上市。",
+      "relatedStocks": [
+        "特斯拉",
+        "比亚迪"
+      ],
+      "bullConcepts": [
+        "智能驾驶",
+        "动力电池"
+      ],
+      "bearConcepts": [
+        "传统车企"
+      ],
+      "bullIndustries": [
+        "智能驾驶",
+        "锂电池"
+      ],
+      "bearIndustries": [
+        "传统汽车制造"
+      ],
+      "heat": 51,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
@@ -711,64 +806,36 @@
       "_auto": true
     },
     {
-      "id": "apa806ox",
-      "title": "A 面硬 B 面更硬：京东京造 0 胶床垫 938 → 699 元保价 30 天，怎么睡都舒服",
-      "tag": "人物/京东",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 16:25",
-      "datetime": "2026-12-18 16:25",
-      "source": "IT之家",
-      "url": "https://lapin.ithome.com/html/digi/1044154.htm",
-      "summary": "A 面硬 B 面更硬：京东京造 0 胶床垫 938 → 699 元保价 30 天，怎么睡都舒服",
+      "id": "ap1txqg9n",
+      "title": "伯克希尔哈撒韦公司在12月16日至18日期间以每股79.4美元至81.97美元的价格购买了约382万股达美航空（DAL）股票。",
+      "tag": "人物/伯克希尔",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-19 18:04",
+      "datetime": "2026-12-19 18:04",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeshur8798310.d.html",
+      "summary": "伯克希尔哈撒韦公司在12月16日至18日期间以每股79.4美元至81.97美元的价格购买了约382万股达美航空（DAL）股票。",
       "relatedStocks": [
-        "宽基指数"
+        "美股科技",
+        "黄金"
       ],
       "bullConcepts": [
+        "黄金",
         "防御板块"
       ],
       "bearConcepts": [
-        "周期股"
+        "高估值成长股"
       ],
       "bullIndustries": [
-        "公用事业"
+        "银行",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
+        "高杠杆地产"
       ],
       "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1ogbepo",
-      "title": "东鹏控股：任军担任新财务总监 曾在华为任职",
-      "tag": "人物/华为",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-18 19:01",
-      "datetime": "2026-12-18 19:01",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/cj/article/2026-12-18/doc-inkeqcun0671955.shtml",
-      "summary": "（来源：财菁在线）12月18日，东鹏控股（003012）发布公告，公司副总经理、财务总监包建永的任期将于2026年12月31日届满，董事会决定聘任任军为新任财务总监...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },

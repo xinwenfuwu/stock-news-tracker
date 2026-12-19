@@ -1,37 +1,42 @@
 {
-  "generatedAt": "2026-12-19 12:52",
+  "generatedAt": "2026-12-19 19:50",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
     {
-      "id": "ab1ypln80",
-      "title": "《科学》杂志评出2026年度十大科学突破：中国团队胶球研究和核光钟研制成果入选 - 新浪网",
-      "tag": "科技/科学突破",
+      "id": "ab1b4m9z2",
+      "title": "人工智能尚未攻克的三大数学难题 - 中国科技网",
+      "tag": "科技/AI",
       "region": "中国",
       "concept": "llm",
-      "time": "2026-12-19 06:46",
-      "datetime": "2026-12-19 06:46",
+      "time": "2026-12-19 01:45",
+      "datetime": "2026-12-19 01:45",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQXI3NE9HWl80bkZiNjhsaHh1NnhFMEI0d21IeHM0ekxRYkRaR2tzVTM0M0N0WG92TDFyZXdtT3h1aG9WaVlfTEZ3cVpSYmduWFljQ3pWUWVXREY2R0kzcnJwWTZ3U0JmeE1LaUNnN1BJbTBKNDZhRWx3a2lMV2tyUWNJRQ?oc=5",
-      "summary": "《科学》杂志评出2026年度十大科学突破：中国团队胶球研究和核光钟研制成果入选 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6ZnBhWVRJU1ZqNWR3aG41MUFnLTUwdjBid2gxcnhNeTJoRXVkZkdzRHA1WkJ6MlZWN2ZUQzdXVXZFSnl0eUtDenM3ZkxwZUN5Z013Wl9IQWpaUFR6ckkza1NKcWdOS050OWphcTJyc2k?oc=5",
+      "summary": "人工智能尚未攻克的三大数学难题 - 中国科技网",
       "relatedStocks": [
-        "AI应用",
-        "算力"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "人工智能",
         "AI算力",
+        "半导体",
         "国产替代"
       ],
-      "bearConcepts": [],
+      "bearConcepts": [
+        "传统软件"
+      ],
       "bullIndustries": [
-        "计算机",
+        "半导体",
         "AI应用",
         "算力基础设施"
       ],
-      "bearIndustries": [],
-      "heat": 87,
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 38,
       "momentum": 18,
       "shockHint": 50,
       "_auto": true
@@ -69,155 +74,9 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 46,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab1birl8u",
-      "title": "周六你需要知道的隔夜全球要闻：美国众议院民主党领袖公布新一届国会议程，CBO预计美联储2027年继续加息，欧美股市全线上涨，Anthropic总市值突破2万亿美元",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-19 06:10",
-      "datetime": "2026-12-19 06:10",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566693",
-      "summary": "【周六你需要知道的隔夜全球要闻：美国众议院民主党领袖公布新一届国会议程，CBO预计美联储2027年继续加息，欧美股市全线上涨，Anthropic总市值突破2万亿美元】 1、美国众议院民主党领袖公布新一届国会议程，包括结束对伊朗战事以及废除美政府实施的关税措施等。 2、美国国会预算办公室（CBO）上调增长和通胀预期，并预计美联储2027年继续加息。 3、美联储威廉姆斯称利率可能…",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 46,
-      "momentum": 18,
-      "shockHint": 25,
-      "_auto": true
-    },
-    {
-      "id": "ab1xna8ep",
-      "title": "跨越 70 年、约 50 TB 档案失而复得：美国电视台 Nine PBS 两度起诉云存储商后成功取回",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-19 11:43",
-      "datetime": "2026-12-19 11:43",
-      "source": "IT之家",
-      "url": "/1/044/414.htm",
-      "summary": "这批资料最早的已有 70 年历史，可追溯至创台之初。为取回这约有 50 TB 的档案，这家电视台先后起诉了云存储服务商和存放服务器的数据中心运营商。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "算力",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "通信",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "abr0qkrh",
-      "title": "美国政府同意扩大关税退款范围 涉及小型进口商",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-19 10:35",
-      "datetime": "2026-12-19 10:35",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566747",
-      "summary": "【美国政府同意扩大关税退款范围 涉及小型进口商】当地时间12月18日，美国特朗普政府同意开始为此前未被纳入退款范围的小型进口商办理关税退款。美国最高法院此前已裁定相关关税的征收违法。根据当天提交的集体诉讼协议，小型进口商有望获得最高达300亿美元的关税退款。根据协议，美国政府将在60天内更新电子退款系统，允许更多进口商使用该系统申请退款，包括此前未单独提起诉讼的进口商。 美国…",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "abod6o8d",
-      "title": "前三季度检察机关起诉医保骗保犯罪3200余人",
-      "tag": "医药/医疗",
-      "region": "全球",
-      "concept": "pharma",
-      "time": "2026-12-19 11:24",
-      "datetime": "2026-12-19 11:24",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerrwx8924842.d.html",
-      "summary": "【前三季度检察机关起诉医保骗保犯罪3200余人】记者12月19日从最高人民检察院获悉，2026年1月至9月，全国检察机关共批准逮捕医保骗保犯罪1300余人，起诉3200余人，推动形成“不敢骗”的高压态势。（新华社）",
-      "relatedStocks": [
-        "创新药",
-        "医药"
-      ],
-      "bullConcepts": [
-        "创新药"
-      ],
-      "bearConcepts": [
-        "仿制药"
-      ],
-      "bullIndustries": [
-        "创新药",
-        "医疗器械"
-      ],
-      "bearIndustries": [
-        "仿制药"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 12,
       "_auto": true
     },
     {
@@ -246,7 +105,7 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 24,
+      "heat": 42,
       "momentum": 18,
       "shockHint": 12,
       "_auto": true
@@ -277,62 +136,22 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 56,
+      "heat": 33,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1ii6wy8",
-      "title": "波兰总理称AI助长网络攻击 该国金融机构11月遇袭次数超过去两年总和",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-18 17:44",
-      "datetime": "2026-12-18 17:44",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqcuf1197696.shtml",
-      "summary": "波兰总理唐纳德·图斯克表示，人工智能（AI）被越来越多地用于针对该国的不断升级的网络攻击之中。 他周五在华沙出席一场活动时表示...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1qxjo0h",
-      "title": "据智利媒体报道，智利一家法院12月18日就2024年该国发生的特大森林火灾案判处7名被告20年至38年不等的监禁。法院认定，2023年10月至2024年2月期间，7名被告组成犯罪…",
+      "id": "ab1lyze4",
+      "title": "据俄罗斯莫斯科州紧急情况部消息，莫斯科市中心发生火灾后，包括两名儿童在内的七人寻求了医疗救助。",
       "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-19 12:32",
-      "datetime": "2026-12-19 12:32",
+      "time": "2026-12-19 19:37",
+      "datetime": "2026-12-19 19:37",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerwcs0243190.d.html",
-      "summary": "据智利媒体报道，智利一家法院12月18日就2024年该国发生的特大森林火灾案判处7名被告20年至38年不等的监禁。法院认定，2023年10月至2024年2月期间，7名被告组成犯罪团伙，在瓦尔帕莱索大区蓄意制造多起森林火灾。其中，2024年2月发生的特大森林火灾波及比尼亚德尔马等多个城市，造成重大人员伤亡和财产损失。负责此案的检察官奥斯瓦尔多·奥桑东当天对媒体表示，7名被告所犯…",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkesnzk0151928.d.html",
+      "summary": "据俄罗斯莫斯科州紧急情况部消息，莫斯科市中心发生火灾后，包括两名儿童在内的七人寻求了医疗救助。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -348,95 +167,163 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 24,
+      "heat": 33,
+      "momentum": 46,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1t18l5t",
+      "title": "莫斯科市中心一家餐馆发生火灾，当时餐馆内正在举办儿童派对。据当地应急部门通报，二楼可能仍有人被困。",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-19 19:08",
+      "datetime": "2026-12-19 19:08",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkesnzk0138001.d.html",
+      "summary": "莫斯科市中心一家餐馆发生火灾，当时餐馆内正在举办儿童派对。据当地应急部门通报，二楼可能仍有人被困。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 33,
       "momentum": 36,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab4inlfe",
-      "title": "国际油价本周涨超5% 布伦特油价重返每桶90美元关口",
-      "tag": "金融/宏观",
+      "id": "ab1wgkuh6",
+      "title": "美国宇航局卫星图像显示，俄罗斯南部克拉斯诺达尔边疆区的伊尔斯基炼油厂可能发生火灾。此前当地政府报告称，该地区一处未指明的工业设施在遭到无人机袭击后发生火灾。",
+      "tag": "地缘/政治",
       "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-19 12:40",
-      "datetime": "2026-12-19 12:40",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566779",
-      "summary": "【国际油价本周涨超5% 布伦特油价重返每桶90美元关口】财联社12月19日电，受中东油轮持续遇袭事件刺激，国际油价本周显著上涨，纽约轻质原油期货与伦敦布伦特原油期货主力合约价格分别累计上涨5.25%和6.19%。截至周五收盘，纽约商品交易所明年1月交货的轻质原油期货价格报每桶81.25美元，明年2月交货的伦敦布伦特原油期货价格报每桶90.02美元，重返90美元关口。本周四，伊…",
+      "concept": "defense",
+      "time": "2026-12-19 19:13",
+      "datetime": "2026-12-19 19:13",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkespas9506448.d.html",
+      "summary": "美国宇航局卫星图像显示，俄罗斯南部克拉斯诺达尔边疆区的伊尔斯基炼油厂可能发生火灾。此前当地政府报告称，该地区一处未指明的工业设施在遭到无人机袭击后发生火灾。",
       "relatedStocks": [
-        "美股科技",
+        "军工",
         "黄金"
       ],
       "bullConcepts": [
-        "石油",
-        "黄金",
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "高估值成长股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "石油石化",
-        "银行",
+        "军工",
         "黄金"
       ],
       "bearIndustries": [
-        "高杠杆地产"
+        "航空",
+        "旅游"
       ],
       "heat": 24,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abyao92q",
-      "title": "缅甸仰光19日发生地震，当地震感较强。（新华社）",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-19 12:05",
-      "datetime": "2026-12-19 12:05",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerwcs0218516.d.html",
-      "summary": "缅甸仰光19日发生地震，当地震感较强。（新华社）",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 46,
       "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab1l2sp6b",
-      "title": "美国总统特朗普表示，通过代表与英伟达CEO黄仁勋交谈。",
+      "id": "ab125kf9n",
+      "title": "哈马斯谴责以色列总理艾森科特 “公然无视”停火协议。",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-19 18:59",
+      "datetime": "2026-12-19 18:59",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkespas9497521.d.html",
+      "summary": "哈马斯谴责以色列总理艾森科特 “公然无视”停火协议。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1kcxgdl",
+      "title": "当地时间12月19日，法国下莱茵省政府发布公报称，当天上午，位于该省莫尔塞姆市的军工企业赛峰集团旗下一家工厂发生火灾，已造成3人受伤。下莱茵省省长已启动专项应急预案，并在现场设立…",
+      "tag": "宏观/综合",
+      "region": "欧洲",
+      "concept": "macro",
+      "time": "2026-12-19 17:57",
+      "datetime": "2026-12-19 17:57",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeshtn0220784.d.html",
+      "summary": "当地时间12月19日，法国下莱茵省政府发布公报称，当天上午，位于该省莫尔塞姆市的军工企业赛峰集团旗下一家工厂发生火灾，已造成3人受伤。下莱茵省省长已启动专项应急预案，并在现场设立应急指挥部。宪兵部门已在厂区周边设置安全警戒区，封锁通往厂区的道路，警戒区内所有活动暂停，直至另行通知。省政府要求工厂附近居民立即进入室内避险，关闭并密封门窗，避免接触飘落的烟尘。截至公报发布时，灭火…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "军工",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 47,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abtjhe7b",
+      "title": "也门军方：战机对塔兹（Taiz）西北部塔巴·扎比亚（Taba al-Zabya）地区，以及防空阵地后方的胡塞民兵集结地实施了空袭。",
       "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-19 05:40",
-      "datetime": "2026-12-19 05:40",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566688",
-      "summary": "美国总统特朗普表示，通过代表与英伟达CEO黄仁勋交谈。",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-19 18:32",
+      "datetime": "2026-12-19 18:32",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeshuw4206404.d.html",
+      "summary": "也门军方：战机对塔兹（Taiz）西北部塔巴·扎比亚（Taba al-Zabya）地区，以及防空阵地后方的胡塞民兵集结地实施了空袭。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
+        "军工",
         "AI算力",
         "半导体",
         "国产替代"
@@ -445,6 +332,7 @@
         "传统软件"
       ],
       "bullIndustries": [
+        "国防军工",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -452,42 +340,8 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 60,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abjddxy5",
-      "title": "消息称“虚假招聘面试”成黑客新型攻击手段，近期已致多家企业出现重大网络安全事故",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-19 10:51",
-      "datetime": "2026-12-19 10:51",
-      "source": "IT之家",
-      "url": "/1/044/404.htm",
-      "summary": "近期黑客将虚假招聘面试作为攻击企业新手段，伪装 HR 诱骗求职者下载含恶意代码的编程测试文件，窃取凭证与内部数据。1Password、币安均遭此类攻击，币安更是因此损失 63 亿美元创盗窃纪录。#网络安全 #虚假招聘攻击#",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
       "heat": 24,
-      "momentum": 18,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
@@ -528,16 +382,16 @@
       "_auto": true
     },
     {
-      "id": "abg9tvh2",
-      "title": "布伦特原油维持在90美元附近，伊朗油轮袭击范围扩大至霍尔木兹海峡以外",
+      "id": "ab4inlfe",
+      "title": "国际油价本周涨超5% 布伦特油价重返每桶90美元关口",
       "tag": "金融/宏观",
       "region": "美国",
       "concept": "usFinance",
-      "time": "2026-12-18 18:32",
-      "datetime": "2026-12-18 18:32",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqcuh5965889.shtml",
-      "summary": "核心要点油价周五小幅回落，但仍有望实现单周涨幅超 5%；油轮遇袭事件激增，再度引发市场对石油供应中断的担忧。据报道，伊朗在中东多地袭击至少 8 艘油轮...",
+      "time": "2026-12-19 12:40",
+      "datetime": "2026-12-19 12:40",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566779",
+      "summary": "【国际油价本周涨超5% 布伦特油价重返每桶90美元关口】财联社12月19日电，受中东油轮持续遇袭事件刺激，国际油价本周显著上涨，纽约轻质原油期货与伦敦布伦特原油期货主力合约价格分别累计上涨5.25%和6.19%。截至周五收盘，纽约商品交易所明年1月交货的轻质原油期货价格报每桶81.25美元，明年2月交货的伦敦布伦特原油期货价格报每桶90.02美元，重返90美元关口。本周四，伊…",
       "relatedStocks": [
         "美股科技",
         "黄金"
@@ -601,16 +455,153 @@
       "_auto": true
     },
     {
-      "id": "ab1ae2zq1",
-      "title": "伊朗质疑柏林会议成效 呼吁谴责军事侵略",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-19 08:06",
-      "datetime": "2026-12-19 08:06",
+      "id": "abfptshd",
+      "title": "网易一员工因“泄露敏感信息至外部群聊”被通报开除，官方暂无回应",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-19 18:42",
+      "datetime": "2026-12-19 18:42",
+      "source": "新浪科技",
+      "url": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkeshuw4212518.shtml",
+      "summary": "新浪科技讯 12月19日晚间消息，据报道，近日有网易员工因“擅自将敏感工作信息传播到外部即时通讯工具”而被开除。 据悉，有员工在一群聊中晒出网易创始人丁磊分享的员工汇报...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abi3m8rc",
+      "title": "印尼马鲁古省附近海域发生5.9级地震",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-19 14:13",
+      "datetime": "2026-12-19 14:13",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566707",
-      "summary": "财联社12月19日电，据伊朗方面18日消息，伊朗驻德国大使马吉德·尼利回应八国外长在柏林举行的会议时表示，如果与会者无视美国在霍尔木兹海峡危机中的作用，特别是对伊朗的非法封锁，不谴责美方对伊朗米纳卜小学袭击的暴行，也不把2025年6月和2026年2月对伊朗的军事侵略称为违反国际法的行为，伊朗强烈怀疑此次会议能否产生实质性成果。尼利表示，伊朗一再强调，地区持久和平与安全需要解决…",
+      "url": "https://www.cls.cn/detail/2566801",
+      "summary": "财联社12月19日电，据印尼气象、气候和地球物理局发布的报告，雅加达时间12月19日13时03分，印尼马鲁古省东塞兰县以南201公里海域发生5.9级地震，震源深度15公里。预计不会有海啸风险。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1vbwduc",
+      "title": "英伟达董事会首次回应：不得不请回黄仁勋",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-19 01:23",
+      "datetime": "2026-12-19 01:23",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequry5784142.shtml",
+      "summary": "英伟达本周向国会说明，恢复黄仁勋首席执行官一职，是基于当下现实考量：公司没有合适继任人选，董事会担忧失去黄仁勋之后企业前景堪忧。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab11z52b3",
+      "title": "卢特尼克在国会接受质询后，英伟达接下来怎么走",
+      "tag": "科技/AI",
+      "region": "中国",
+      "concept": "llm",
+      "time": "2026-12-18 22:16",
+      "datetime": "2026-12-18 22:16",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqqka5830538.shtml",
+      "summary": "核心要点国会议员周四就先进英伟达芯片质询商务部长霍华德・卢特尼克，关注其部门的应对措施。英伟达股价周四上涨近 12%，为 11 月黄仁勋宣布回归首席执行官以来最大单日涨...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab6myt2r",
+      "title": "以军袭击加沙地带多地 致多人伤亡",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-19 16:47",
+      "datetime": "2026-12-19 16:47",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566834",
+      "summary": "财联社12月19日电，当地时间19日，据加沙地带医疗部门消息，自当天凌晨起，以军对加沙地带中部和南部多地发动袭击。据悉，以军战机19日轰炸加沙地带中部迈加齐难民营一处房屋并引发火灾，造成2名巴勒斯坦人死亡、多人受伤。以军炮兵当天还炮击了加沙地带中部布赖杰难民营北部地区，以军坦克也在汗尤尼斯西北部开火。此外，一名巴勒斯坦人18日晚在以军对加沙地带南部汗尤尼斯的空袭中受伤，于19…",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -623,6 +614,7 @@
         "风险资产"
       ],
       "bullIndustries": [
+        "国防军工",
         "军工",
         "黄金"
       ],
