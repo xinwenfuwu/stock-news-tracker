@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20 00:54",
+  "generatedAt": "2026-12-20 05:08",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 6,
+  "sourceCount": 7,
   "autoCount": 22,
   "events": [
     {
@@ -122,6 +122,45 @@
       "_auto": true
     },
     {
+      "id": "apixi12p",
+      "title": "Anthropic：正在调查Claude iOS应用中使用Apple登录的问题。",
+      "tag": "人物/Anthropic",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-20 01:59",
+      "datetime": "2026-12-20 01:59",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inketcwz9996772.d.html",
+      "summary": "Anthropic：正在调查Claude iOS应用中使用Apple登录的问题。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "人工智能",
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "计算机",
+        "传统IT服务"
+      ],
+      "heat": 87,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
       "id": "ap1918wia",
       "title": "纳斯达克100指数年度调整下周一生效：Anthropic、通用汽车等5家公司获纳入",
       "tag": "人物/Anthropic",
@@ -155,7 +194,69 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 69,
+      "heat": 78,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ap11nqdx2",
+      "title": "美国总统特朗普在通话中对调查进展缓慢表达了不满。",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-20 02:11",
+      "datetime": "2026-12-20 02:11",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inketcyk9368380.d.html",
+      "summary": "美国总统特朗普在通话中对调查进展缓慢表达了不满。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ap6e854b",
+      "title": "美国总统特朗普与司法部长布兰奇就针对其对手的调查进行了30分钟“激烈”通话。",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-20 02:10",
+      "datetime": "2026-12-20 02:10",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inketcyn3935641.d.html",
+      "summary": "美国总统特朗普与司法部长布兰奇就针对其对手的调查进行了30分钟“激烈”通话。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 33,
       "momentum": 18,
       "shockHint": 12,
       "_auto": true
@@ -229,54 +330,16 @@
       "_auto": true
     },
     {
-      "id": "ap13s3mqj",
-      "title": "特朗普召集贝森特和卢特尼克开会化解纷争 称会议成果是“团结”",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-19 07:06",
-      "datetime": "2026-12-19 07:06",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffy0382888.shtml",
-      "summary": "美国总统唐纳德·特朗普表示，他周五与财政部长斯科特·贝森特和商务部长霍华德·卢特尼克举行了会晤，以化解英伟达芯片出口管控这一争议引发的内阁纷争。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "半导体",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "电子",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 38,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "aphr0biu",
-      "title": "12月19日外盘头条：美国AI企业大幅削减股票回购 Anthropic总市值突破2万亿美元 美国CBO上调增长和通胀预期",
-      "tag": "人物/Anthropic",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-19 06:14",
-      "datetime": "2026-12-19 06:14",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffu5620759.shtml",
-      "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、美国消费者信心指数升至10个月高点 通胀预期有所降温 2、法国2027年预算案获通过...",
+      "id": "ap11zoqz9",
+      "title": "OpenAI首份公益报告出炉！12亿人在用的ChatGPT，被奥特曼紧急踩刹车 - 新浪网",
+      "tag": "人物/OpenAI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-20 04:53",
+      "datetime": "2026-12-20 04:53",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3c3lVeWxKQkxsV0d3NEtyVmJzUDJ0SFBvWW8xZnVicmVqaDZ5WjhaM3cwaGV2ZnloLTR5Zll5SEdpaU9KeXZNM1NmekRDQVRESXpKejRVbk9ENG9BamZMVDNxQXpicEUxUkVPeUxzQTJlTXpxVFdtVlhjVHo1Z3M?oc=5",
+      "summary": "OpenAI首份公益报告出炉！12亿人在用的ChatGPT，被奥特曼紧急踩刹车 - 新浪网",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -300,22 +363,22 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 83,
-      "momentum": 18,
+      "heat": 100,
+      "momentum": 51,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ap3thicg",
-      "title": "OpenAI GPT-6.3 Astra 学会汽修了，听声就能修",
+      "id": "ap19hjg9t",
+      "title": "郭明錤：OpenAI首款AI硬件明年出货料达700万台 或成IPO关键卖点 - 财联社",
       "tag": "人物/OpenAI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-19 23:40",
-      "datetime": "2026-12-19 23:40",
-      "source": "IT之家",
-      "url": "/1/044/632.htm",
-      "summary": "GPT-6.3 Astra 可仅凭汽车异响诊断故障，6 个案例答对 5 个，开发者据此推出 CarNoise 付费诊断工具，还能反推唇语、笔迹等隐藏信息。#GPT-6.3 Astra AI 汽修#",
+      "time": "2026-12-19 23:21",
+      "datetime": "2026-12-19 23:21",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85aGdzcFdxbUFGU2w0N1hGOGpJel9sS0R6WmRSdUZfLUJCanc0bVR5UW1zVktSWkxLNjJteXpWYWlwNnNrUjdHYg?oc=5",
+      "summary": "郭明錤：OpenAI首款AI硬件明年出货料达700万台 或成IPO关键卖点 - 财联社",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -339,8 +402,8 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 47,
-      "momentum": 26,
+      "heat": 82,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
@@ -416,85 +479,6 @@
         "传统IT服务"
       ],
       "heat": 29,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1h4rna6",
-      "title": "特朗普：当前中美关系历史最佳！ “美国不生产芯片，准确地说，芯片是在中国台湾生产的 ”",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-19 13:22",
-      "datetime": "2026-12-19 13:22",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/world/2026-12-19/doc-inkerwev8902614.shtml",
-      "summary": "来源：华夏时报 当地时间12月18日，美国总统特朗普在海湖庄园表示，“美国与中国之间的关系恐怕是历史上最好的，这要归功于我与习近平主席之间的关系。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "半导体",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "电子",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 51,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1x8otvh",
-      "title": "甲骨文与OpenAI合作数据中心配套天然气管道延期三个月",
-      "tag": "人物/OpenAI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-19 07:33",
-      "datetime": "2026-12-19 07:33",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpr0868213.shtml",
-      "summary": "甲骨文为OpenAI在新墨西哥州建设大型数据中心，其配套天然气管道项目再度推迟三个月。 管道开发商Energy Transfer LP周五提交文件显示...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "算力",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "通信",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 42,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
@@ -604,7 +588,7 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
@@ -713,7 +697,7 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
