@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19 19:50",
+  "generatedAt": "2026-12-20 00:54",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 7,
-  "autoCount": 24,
+  "sourceCount": 6,
+  "autoCount": 22,
   "events": [
     {
       "id": "ap62h1j",
@@ -83,44 +83,6 @@
       "_auto": true
     },
     {
-      "id": "apl9bhbm",
-      "title": "当地时间18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国几乎不生产芯片，准确地说，芯片是在中国台湾生产的。特朗普说：“我们…",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-19 17:06",
-      "datetime": "2026-12-19 17:06",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeshth5388885.d.html",
-      "summary": "当地时间18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国几乎不生产芯片，准确地说，芯片是在中国台湾生产的。特朗普说：“我们几乎不生产芯片，芯片是在中国生产的，我一直在关注大家关于芯片和保护措施的讨论，却没有人提到这一点。大家都以为，‘哦，芯片是我们生产的’。但事实并非如此。芯片是在大家一直讨论的那个国家生产的，准确地说，…",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "电子",
-        "传统IT服务"
-      ],
-      "heat": 78,
-      "momentum": 18,
-      "shockHint": 25,
-      "_auto": true
-    },
-    {
       "id": "ap186dmi8",
       "title": "英伟达、英特尔、闪迪、SK海力士暗盘集体拉升，比特币涨破4.7万美元，加密货币市场超9万人爆仓",
       "tag": "人物/英伟达",
@@ -154,41 +116,9 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 55,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 25,
-      "_auto": true
-    },
-    {
-      "id": "apig2j9",
-      "title": "微软收紧 Win11 驱动签名：2027 年下半年起须获 WHCP 认证",
-      "tag": "人物/微软",
-      "region": "全球",
-      "concept": "luxury",
-      "time": "2026-12-19 19:16",
-      "datetime": "2026-12-19 19:16",
-      "source": "IT之家",
-      "url": "/1/044/590.htm",
-      "summary": "微软宣布自 2027 年下半年起，零售版 Windows 设备的正式驱动须通过 HLK 测试并获得 WHCP 认证，Attestation Signing 仅可用于开发测试，不会追溯撤销已安装驱动签名，OEM 需提前适配新规。#微软 Windows 11 驱动认证#",
-      "relatedStocks": [
-        "消费龙头"
-      ],
-      "bullConcepts": [
-        "内需消费"
-      ],
-      "bearConcepts": [
-        "高端可选消费"
-      ],
-      "bullIndustries": [
-        "零售",
-        "文旅"
-      ],
-      "bearIndustries": [
-        "奢侈品"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 12,
       "_auto": true
     },
     {
@@ -225,7 +155,7 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 74,
+      "heat": 69,
       "momentum": 18,
       "shockHint": 12,
       "_auto": true
@@ -265,40 +195,35 @@
       "_auto": true
     },
     {
-      "id": "ap1kxw8iq",
-      "title": "OpenAI升级语音模型 ChatGPT向真人交流体验再进一步 - 财联社",
-      "tag": "人物/OpenAI",
+      "id": "apr2cs7v",
+      "title": "小米 REDMI Note18 Pro 规格曝光：6.83 英寸 OLED 直屏，12 月 22 日发布",
+      "tag": "人物/小米",
       "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-19 04:23",
-      "datetime": "2026-12-19 04:23",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE92Vjk2cnN1LW05ci0xUFo1Vno3T1hLV3dGVEd0MElRVC1yRjJsMlo1dmlMcWMwX0N4Qjl2NHZVVl9ZOTE4V3V4aw?oc=5",
-      "summary": "OpenAI升级语音模型 ChatGPT向真人交流体验再进一步 - 财联社",
+      "concept": "green",
+      "time": "2026-12-19 21:50",
+      "datetime": "2026-12-19 21:50",
+      "source": "IT之家",
+      "url": "/1/044/607.htm",
+      "summary": "REDMI Note18 Pro 搭载天玑 7300e Ultra 处理器，配备 9350mAh 电池，将于 12 月 22 日正式发布。该系列共三款机型，主打超国标品质，耐用性全面升级。#红米手机#",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "特斯拉",
+        "比亚迪"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "智能驾驶",
+        "动力电池"
       ],
       "bearConcepts": [
-        "传统软件"
+        "传统车企"
       ],
       "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "智能驾驶",
+        "锂电池"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "传统汽车制造"
       ],
-      "heat": 69,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -342,16 +267,16 @@
       "_auto": true
     },
     {
-      "id": "apdfcz02",
-      "title": "旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍能够以逾 5 倍估值优势领跑 Vending-Bench 3，赚钱能力远超 Claude Fable 5.2",
-      "tag": "人物/OpenAI",
+      "id": "aphr0biu",
+      "title": "12月19日外盘头条：美国AI企业大幅削减股票回购 Anthropic总市值突破2万亿美元 美国CBO上调增长和通胀预期",
+      "tag": "人物/Anthropic",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-19 19:01",
-      "datetime": "2026-12-19 19:01",
-      "source": "IT之家",
-      "url": "/1/044/589.htm",
-      "summary": "AI 机构 Andon Labs 发布新一代商业经营评测基准 Vending-Bench 3，OpenAI GPT-6.3 Astra 以 73596 美元平均企业估值居首，优势显著。此前旧基准因被模型钻漏洞停用。#OpenAI GPT-6.3 Astra#",
+      "time": "2026-12-19 06:14",
+      "datetime": "2026-12-19 06:14",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffu5620759.shtml",
+      "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、美国消费者信心指数升至10个月高点 通胀预期有所降温 2、法国2027年预算案获通过...",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -375,22 +300,22 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 65,
-      "momentum": 26,
+      "heat": 83,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ap1acvknc",
-      "title": "Anthropic将禁止在下一代Opus模型中进行大模型预训练研究，马斯克回应",
-      "tag": "人物/Anthropic",
+      "id": "ap3thicg",
+      "title": "OpenAI GPT-6.3 Astra 学会汽修了，听声就能修",
+      "tag": "人物/OpenAI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-19 19:36",
-      "datetime": "2026-12-19 19:36",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkesnzk0151347.d.html",
-      "summary": "【Anthropic将禁止在下一代Opus模型中进行大模型预训练研究，马斯克回应】Anthropic联合创始人萨姆·麦坎德利什在社交平台上发帖称：“我们正在扩大对使用 Claude 开展 AI 研究的安全保障措施。从下一个 Opus 模型开始，我们将禁止用于大语言模型（LLM）预训练的研究。这些拦截会有明确提示，被拦截的工作将在我们的应用中自动回退到较早的 Claude 模型…",
+      "time": "2026-12-19 23:40",
+      "datetime": "2026-12-19 23:40",
+      "source": "IT之家",
+      "url": "/1/044/632.htm",
+      "summary": "GPT-6.3 Astra 可仅凭汽车异响诊断故障，6 个案例答对 5 个，开发者据此推出 CarNoise 付费诊断工具，还能反推唇语、笔迹等隐藏信息。#GPT-6.3 Astra AI 汽修#",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -414,71 +339,81 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 74,
-      "momentum": 41,
+      "heat": 47,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ap1nt0oqf",
-      "title": "随时结束：徐福记沙琪玛 768g 京东 19.9 → 9.9 元，全蛋液和面 & 不加一滴水",
-      "tag": "人物/京东",
+      "id": "ap1yn3pns",
+      "title": "谷歌推出更快、更便宜的Gemini模型，AI竞赛转向价格竞争",
+      "tag": "人物/谷歌",
       "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-19 19:33",
-      "datetime": "2026-12-19 19:33",
+      "concept": "ai",
+      "time": "2026-12-19 00:54",
+      "datetime": "2026-12-19 00:54",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequsz2366324.shtml",
+      "summary": "谷歌称 Gemini Helium 可将编程任务成本降低 20%~30%；一周前，OpenAI 发布了自家更高效的模型。 谷歌周五发布 Gemini 系列新模型 Helium。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 38,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap12thssh",
+      "title": "马斯克：二手特斯拉价格正上涨，已停产的 Model S/X 未来或比新车还贵",
+      "tag": "人物/特斯拉",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-19 23:19",
+      "datetime": "2026-12-19 23:19",
       "source": "IT之家",
-      "url": "https://lapin.ithome.com/html/digi/1044592.htm",
-      "summary": "随时结束：徐福记沙琪玛 768g 京东 19.9 → 9.9 元，全蛋液和面 & 不加一滴水",
+      "url": "/1/044/629.htm",
+      "summary": "马斯克发文表示二手特斯拉价格正快速上涨，并预测搭载 AI4 系统的 Model S/X 最终可能超过新车原价，原因是这两款车已停产。原版 Roadster 的二手价也已高于新车价。 ##特斯拉##",
       "relatedStocks": [
-        "宽基指数"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "防御板块"
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "周期股"
+        "传统软件"
       ],
       "bullIndustries": [
-        "公用事业"
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "apnsfelh",
-      "title": "乌克兰总统泽连斯基：乌克兰的所有入盟谈判议题组均已开放。我们承诺今年完成此事，如今已成现实。乌克兰理应成为欧盟的正式成员。",
-      "tag": "人物/泽连斯基",
-      "region": "欧洲",
-      "concept": "macro",
-      "time": "2026-12-19 18:19",
-      "datetime": "2026-12-19 18:19",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeshtn0235320.d.html",
-      "summary": "乌克兰总统泽连斯基：乌克兰的所有入盟谈判议题组均已开放。我们承诺今年完成此事，如今已成现实。乌克兰理应成为欧盟的正式成员。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
+        "传统IT服务"
       ],
       "heat": 29,
       "momentum": 26,
@@ -486,33 +421,81 @@
       "_auto": true
     },
     {
-      "id": "ap1mj76ws",
-      "title": "法国总统马克龙：法国和德国目前各持有KNDS一半股份。我们共同选择打造一家服务于两国军队的欧洲地面防务领军企业。",
-      "tag": "人物/马克龙",
-      "region": "欧洲",
-      "concept": "macro",
-      "time": "2026-12-19 17:52",
-      "datetime": "2026-12-19 17:52",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeshtf0814652.d.html",
-      "summary": "法国总统马克龙：法国和德国目前各持有KNDS一半股份。我们共同选择打造一家服务于两国军队的欧洲地面防务领军企业。",
+      "id": "ap1h4rna6",
+      "title": "特朗普：当前中美关系历史最佳！ “美国不生产芯片，准确地说，芯片是在中国台湾生产的 ”",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-19 13:22",
+      "datetime": "2026-12-19 13:22",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/world/2026-12-19/doc-inkerwev8902614.shtml",
+      "summary": "来源：华夏时报 当地时间12月18日，美国总统特朗普在海湖庄园表示，“美国与中国之间的关系恐怕是历史上最好的，这要归功于我与习近平主席之间的关系。",
       "relatedStocks": [
-        "宽基指数"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "防御板块"
+        "半导体",
+        "AI算力",
+        "国产替代"
       ],
       "bearConcepts": [
-        "周期股"
+        "传统软件"
       ],
       "bullIndustries": [
-        "公用事业"
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "顺周期"
+        "传统IT服务"
       ],
-      "heat": 29,
-      "momentum": 26,
+      "heat": 51,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1x8otvh",
+      "title": "甲骨文与OpenAI合作数据中心配套天然气管道延期三个月",
+      "tag": "人物/OpenAI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-19 07:33",
+      "datetime": "2026-12-19 07:33",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpr0868213.shtml",
+      "summary": "甲骨文为OpenAI在新墨西哥州建设大型数据中心，其配套天然气管道项目再度推迟三个月。 管道开发商Energy Transfer LP周五提交文件显示...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "算力",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "通信",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 42,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
@@ -556,76 +539,6 @@
       "_auto": true
     },
     {
-      "id": "ap1yn3pns",
-      "title": "谷歌推出更快、更便宜的Gemini模型，AI竞赛转向价格竞争",
-      "tag": "人物/谷歌",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-19 00:54",
-      "datetime": "2026-12-19 00:54",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequsz2366324.shtml",
-      "summary": "谷歌称 Gemini Helium 可将编程任务成本降低 20%~30%；一周前，OpenAI 发布了自家更高效的模型。 谷歌周五发布 Gemini 系列新模型 Helium。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "app5a3aj",
-      "title": "“男孩店内烧坏苹果 iPhone Duo 逃跑”登上热搜，店方已报警",
-      "tag": "人物/苹果",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-19 16:53",
-      "datetime": "2026-12-19 16:53",
-      "source": "IT之家",
-      "url": "/1/044/531.htm",
-      "summary": "上海一男孩在手机店内用打火机烧坏价值 15999 元的 iPhone Duo 后逃跑，门店规定若找不到责任人，当班 4 名员工需每人承担 2000 元损失，引发网友热议。#苹果 iPhone Duo##男孩店内烧坏iPhoneDuo后逃跑# #店员回应男孩烧坏iPhoneDuo逃跑#",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
       "id": "apiz5sts",
       "title": "谷歌推出Gemini Helium AI模型，可降低编程成本",
       "tag": "人物/谷歌",
@@ -659,109 +572,77 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 33,
+      "heat": 38,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ap6wgicx",
-      "title": "乌克兰总统泽连斯基表示，日本将通过世界银行向乌克兰提供35亿美元。",
-      "tag": "人物/泽连斯基",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-19 18:13",
-      "datetime": "2026-12-19 18:13",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeshtn0232055.d.html",
-      "summary": "乌克兰总统泽连斯基表示，日本将通过世界银行向乌克兰提供35亿美元。",
+      "id": "apriweu2",
+      "title": "《白银之城》就公测问题致歉并发放补偿：送自选五星与抽卡资源，华为鸿蒙适配与云游戏开发中",
+      "tag": "人物/华为",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-19 23:31",
+      "datetime": "2026-12-19 23:31",
+      "source": "IT之家",
+      "url": "/1/044/630.htm",
+      "summary": "《白银之城》针对公测体验问题致歉，已向玩家发放自选五星与抽卡资源补偿，同时修复保底计数异常问题。官方透露正推进华为鸿蒙适配与云游戏开发，将上线多款优化内容。#白银之城公测致歉#",
       "relatedStocks": [
-        "美股科技",
-        "黄金"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "黄金",
         "防御板块"
       ],
       "bearConcepts": [
-        "高估值成长股"
+        "周期股"
       ],
       "bullIndustries": [
-        "银行",
-        "黄金"
+        "公用事业"
       ],
       "bearIndustries": [
-        "高杠杆地产"
+        "顺周期"
       ],
-      "heat": 29,
+      "heat": 24,
       "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ap8lgyip",
-      "title": "马斯克再谈中国市场：最大且最具挑战性，对中国怀有极大的敬意",
-      "tag": "人物/马斯克",
-      "region": "中国",
-      "concept": "nev",
-      "time": "2026-12-19 17:44",
-      "datetime": "2026-12-19 17:44",
+      "id": "apto15qf",
+      "title": "联想百应 AI 主机 D50 发布：AMD R5 3500U、16+500GB 存储，2999 元",
+      "tag": "人物/AMD",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-19 22:21",
+      "datetime": "2026-12-19 22:21",
       "source": "IT之家",
-      "url": "/1/044/544.htm",
-      "summary": "12 月 19 日，特斯拉 CEO 马斯克在 X 平台谈及中国市场，称中国是世界最大、最具挑战性的市场，并表示对中国怀有极大敬意，该回应源于网友发布的特斯拉 Model Y、Model 3 在中国销量领先的相关帖子。",
+      "url": "/1/044/610.htm",
+      "summary": "联想发布百应 AI 主机 D50，搭载 AMD 锐龙 R5-3500U、16GB 内存、500GB SSD，内置百应 AI，8L 小机箱，京东售价 2999 元。",
       "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "传统车企"
+        "传统软件"
       ],
       "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "传统汽车制造"
+        "传统IT服务"
       ],
-      "heat": 46,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "appmxvey",
-      "title": "量产电车纽北圈速第一：比亚迪腾势 Z 官宣本月底国内正式上市",
-      "tag": "人物/比亚迪",
-      "region": "中国",
-      "concept": "nev",
-      "time": "2026-12-19 17:04",
-      "datetime": "2026-12-19 17:04",
-      "source": "IT之家",
-      "url": "/1/044/533.htm",
-      "summary": "比亚迪集团董事长兼总裁王传福宣布，本月底腾势 Z 将在国内正式上市。",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
-      ],
-      "bearConcepts": [
-        "传统车企"
-      ],
-      "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
-      ],
-      "bearIndustries": [
-        "传统汽车制造"
-      ],
-      "heat": 51,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
@@ -806,16 +687,47 @@
       "_auto": true
     },
     {
-      "id": "ap1txqg9n",
-      "title": "伯克希尔哈撒韦公司在12月16日至18日期间以每股79.4美元至81.97美元的价格购买了约382万股达美航空（DAL）股票。",
-      "tag": "人物/伯克希尔",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-19 18:04",
-      "datetime": "2026-12-19 18:04",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeshur8798310.d.html",
-      "summary": "伯克希尔哈撒韦公司在12月16日至18日期间以每股79.4美元至81.97美元的价格购买了约382万股达美航空（DAL）股票。",
+      "id": "ap19xxqaw",
+      "title": "华为鸿蒙平台适配游戏超 3.6 万款，玩家渗透率超 50%、付费率提升超 35%",
+      "tag": "人物/华为",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-19 22:59",
+      "datetime": "2026-12-19 22:59",
+      "source": "IT之家",
+      "url": "/1/044/617.htm",
+      "summary": "在 2026 鸿蒙游戏行业论坛上，华为披露截至 11 月底，鸿蒙平台适配游戏突破 3.6 万款，鸿蒙玩家渗透率超 50%，游戏付费率提升超 35%，九成头部新游同步首发。#鸿蒙游戏生态#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1cx7c85",
+      "title": "马斯克：我对中国怀有极大敬意",
+      "tag": "人物/马斯克",
+      "region": "中国",
+      "concept": "bank",
+      "time": "2026-12-19 15:29",
+      "datetime": "2026-12-19 15:29",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkesamq0241985.shtml",
+      "summary": "一位网友在X上发帖称：“特斯拉 Model Y 是中国销量第一的新车车型，无论按营收还是毛利率计算均位居榜首……而特斯拉 Model 3 则位居第二！”",
       "relatedStocks": [
         "美股科技",
         "黄金"
@@ -834,8 +746,8 @@
       "bearIndustries": [
         "高杠杆地产"
       ],
-      "heat": 24,
-      "momentum": 26,
+      "heat": 29,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
@@ -872,6 +784,41 @@
       ],
       "bearIndustries": [
         "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1j2mvsj",
+      "title": "内塔尼亚胡再次号召民众抗议",
+      "tag": "人物/内塔尼亚胡",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-19 14:39",
+      "datetime": "2026-12-19 14:39",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566802",
+      "summary": "当地时间12月18日，以色列前总理内塔尼亚胡再次在社交媒体发布视频，号召民众于19日晚间在特拉维夫游行抗议，反对“充斥着谎言欺骗且背信弃义的”政府。就在12月17日，有抗议者在耶路撒冷举行集会并封堵道路，以色列警方出动水炮驱散人群，并拘押了数名抗议者。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
       ],
       "heat": 24,
       "momentum": 18,

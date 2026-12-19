@@ -1,42 +1,37 @@
 {
-  "generatedAt": "2026-12-19 19:50",
+  "generatedAt": "2026-12-20 00:54",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 7,
+  "sourceCount": 6,
   "autoCount": 18,
   "events": [
     {
-      "id": "ab1b4m9z2",
-      "title": "人工智能尚未攻克的三大数学难题 - 中国科技网",
-      "tag": "科技/AI",
+      "id": "ab194dynx",
+      "title": "年度十大科学突破中国占两席，国际同行点赞 - 凤凰网",
+      "tag": "科技/科学突破",
       "region": "中国",
       "concept": "llm",
-      "time": "2026-12-19 01:45",
-      "datetime": "2026-12-19 01:45",
+      "time": "2026-12-19 18:20",
+      "datetime": "2026-12-19 18:20",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6ZnBhWVRJU1ZqNWR3aG41MUFnLTUwdjBid2gxcnhNeTJoRXVkZkdzRHA1WkJ6MlZWN2ZUQzdXVXZFSnl0eUtDenM3ZkxwZUN5Z013Wl9IQWpaUFR6ckkza1NKcWdOS050OWphcTJyc2k?oc=5",
-      "summary": "人工智能尚未攻克的三大数学难题 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YUlU4Z1VGVVRwTnk5eGFMQ3VrR25MbnNTUjl3TzFhQWNiaUQ0YU1rWkk5X1YwQWk3aE5SUWdMOXpiMGQ1VlVfQUNoMlA?oc=5",
+      "summary": "年度十大科学突破中国占两席，国际同行点赞 - 凤凰网",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "AI应用",
+        "算力"
       ],
       "bullConcepts": [
+        "人工智能",
         "AI算力",
-        "半导体",
         "国产替代"
       ],
-      "bearConcepts": [
-        "传统软件"
-      ],
+      "bearConcepts": [],
       "bullIndustries": [
-        "半导体",
+        "计算机",
         "AI应用",
         "算力基础设施"
       ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 38,
+      "bearIndustries": [],
+      "heat": 24,
       "momentum": 18,
       "shockHint": 50,
       "_auto": true
@@ -80,16 +75,49 @@
       "_auto": true
     },
     {
-      "id": "abqjr0z1",
-      "title": "600606，退市警报拉响！市值曾超3000亿元",
+      "id": "ab1f2kdjd",
+      "title": "科乐美 Style 商城遭未授权访问：最多约 224 万条注册信息或外泄，可追溯至 2003 年",
       "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-18 20:25",
-      "datetime": "2026-12-18 20:25",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-18/doc-inkeqkak0590969.shtml",
-      "summary": "曾经市值超3000亿元的地产龙头绿地控股，如今股价跌破1元。 绿地控股（600606），11年前市值还曾超过3000亿元。如今，伴随着产业周期的调整，公司股价直接跌破1元...",
+      "time": "2026-12-19 23:33",
+      "datetime": "2026-12-19 23:33",
+      "source": "IT之家",
+      "url": "/1/044/631.htm",
+      "summary": "事件涉及 2003 年以来客户记录，含姓名、电话、地址及购买记录，密码与信用卡信息未受影响。部分游戏及 DLC 兑换码可能外泄，官方已紧急维护并上报日本个人信息保护委员会。##科乐美## #数据泄露#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 25,
+      "_auto": true
+    },
+    {
+      "id": "abwagsvd",
+      "title": "乌克兰前武装部队总司令辞去驻英大使职务 或有意竞选总统",
+      "tag": "宏观/综合",
+      "region": "欧洲",
+      "concept": "macro",
+      "time": "2026-12-19 22:46",
+      "datetime": "2026-12-19 22:46",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-19/doc-inkestkq9516365.shtml",
+      "summary": "在辞去乌克兰驻英国大使职务后，扎卢日内正准备在条件允许时挑战乌克兰总统泽连斯基。这位深受欢迎的前乌军总司令于周五突然辞职，引发外界猜测...",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -105,7 +133,38 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 42,
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ab1iftdrh",
+      "title": "7名军人在俄军方医院火灾中死亡",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-19 22:05",
+      "datetime": "2026-12-19 22:05",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566873",
+      "summary": "财联社12月19日电，俄罗斯南部军区19日通报称，伏尔加格勒一处军方医院当天发生火灾，造成7名军人死亡。通报说，莫斯科时间19日凌晨4时许，该医院内一座独立木制建筑起火，该建筑内设有结核病隔离病房。事故导致7名军人死亡。初步调查显示，起火原因为电线短路。目前大火已被扑灭。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
       "momentum": 18,
       "shockHint": 12,
       "_auto": true
@@ -136,212 +195,77 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 33,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1lyze4",
-      "title": "据俄罗斯莫斯科州紧急情况部消息，莫斯科市中心发生火灾后，包括两名儿童在内的七人寻求了医疗救助。",
-      "tag": "宏观/综合",
+      "id": "ab1ctyxia",
+      "title": "伊朗称霍尔木兹海峡以东两艘油轮发生爆炸",
+      "tag": "能源/资源",
       "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-19 19:37",
-      "datetime": "2026-12-19 19:37",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkesnzk0151928.d.html",
-      "summary": "据俄罗斯莫斯科州紧急情况部消息，莫斯科市中心发生火灾后，包括两名儿童在内的七人寻求了医疗救助。",
+      "concept": "energy",
+      "time": "2026-12-20 00:23",
+      "datetime": "2026-12-20 00:23",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566880",
+      "summary": "财联社12月20日电，当地时间19日，伊朗伊斯兰革命卫队海军宣布，在过去几个小时内，两艘正在进行原油“船对船”转运作业的油轮，在霍尔木兹海峡以东海域发生爆炸并起火。加上这两艘船，自当天清晨以来，在霍尔木兹海峡附近发生爆炸的油轮总数已达四艘。",
       "relatedStocks": [
-        "宽基指数"
+        "中国石油",
+        "紫金矿业"
       ],
       "bullConcepts": [
-        "防御板块"
+        "石油",
+        "油气",
+        "贵金属"
       ],
       "bearConcepts": [
-        "周期股"
+        "高耗能制造"
       ],
       "bullIndustries": [
-        "公用事业"
+        "石油石化",
+        "石油开采",
+        "贵金属"
       ],
       "bearIndustries": [
-        "顺周期"
+        "航空运输",
+        "化工"
       ],
       "heat": 33,
-      "momentum": 46,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1t18l5t",
-      "title": "莫斯科市中心一家餐馆发生火灾，当时餐馆内正在举办儿童派对。据当地应急部门通报，二楼可能仍有人被困。",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-19 19:08",
-      "datetime": "2026-12-19 19:08",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkesnzk0138001.d.html",
-      "summary": "莫斯科市中心一家餐馆发生火灾，当时餐馆内正在举办儿童派对。据当地应急部门通报，二楼可能仍有人被困。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 33,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1wgkuh6",
-      "title": "美国宇航局卫星图像显示，俄罗斯南部克拉斯诺达尔边疆区的伊尔斯基炼油厂可能发生火灾。此前当地政府报告称，该地区一处未指明的工业设施在遭到无人机袭击后发生火灾。",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-19 19:13",
-      "datetime": "2026-12-19 19:13",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkespas9506448.d.html",
-      "summary": "美国宇航局卫星图像显示，俄罗斯南部克拉斯诺达尔边疆区的伊尔斯基炼油厂可能发生火灾。此前当地政府报告称，该地区一处未指明的工业设施在遭到无人机袭击后发生火灾。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
       "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab125kf9n",
-      "title": "哈马斯谴责以色列总理艾森科特 “公然无视”停火协议。",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-19 18:59",
-      "datetime": "2026-12-19 18:59",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkespas9497521.d.html",
-      "summary": "哈马斯谴责以色列总理艾森科特 “公然无视”停火协议。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1kcxgdl",
-      "title": "当地时间12月19日，法国下莱茵省政府发布公报称，当天上午，位于该省莫尔塞姆市的军工企业赛峰集团旗下一家工厂发生火灾，已造成3人受伤。下莱茵省省长已启动专项应急预案，并在现场设立…",
-      "tag": "宏观/综合",
-      "region": "欧洲",
-      "concept": "macro",
-      "time": "2026-12-19 17:57",
-      "datetime": "2026-12-19 17:57",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeshtn0220784.d.html",
-      "summary": "当地时间12月19日，法国下莱茵省政府发布公报称，当天上午，位于该省莫尔塞姆市的军工企业赛峰集团旗下一家工厂发生火灾，已造成3人受伤。下莱茵省省长已启动专项应急预案，并在现场设立应急指挥部。宪兵部门已在厂区周边设置安全警戒区，封锁通往厂区的道路，警戒区内所有活动暂停，直至另行通知。省政府要求工厂附近居民立即进入室内避险，关闭并密封门窗，避免接触飘落的烟尘。截至公报发布时，灭火…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "军工",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 47,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abtjhe7b",
-      "title": "也门军方：战机对塔兹（Taiz）西北部塔巴·扎比亚（Taba al-Zabya）地区，以及防空阵地后方的胡塞民兵集结地实施了空袭。",
-      "tag": "科技/AI",
+      "id": "ab15dgz52",
+      "title": "为 AI Coding 而生：Anthropic 开源类 Rust 语言 Rattle，含 AnTT 定理证明器和 x86 形式化模型",
+      "tag": "科技/科学突破",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-19 18:32",
-      "datetime": "2026-12-19 18:32",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeshuw4206404.d.html",
-      "summary": "也门军方：战机对塔兹（Taiz）西北部塔巴·扎比亚（Taba al-Zabya）地区，以及防空阵地后方的胡塞民兵集结地实施了空袭。",
+      "time": "2026-12-19 22:50",
+      "datetime": "2026-12-19 22:50",
+      "source": "IT之家",
+      "url": "/1/044/616.htm",
+      "summary": "Anthropic 于 12 月 17 日开源类 Rust 依赖类型语言 Rattle，主打端到端形式化验证，含 AnTT 定理证明器与 x86 形式化模型，目前处于预览阶段不建议生产使用。#AI 编程 #开源项目#",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "AI应用",
+        "算力"
       ],
       "bullConcepts": [
-        "军工",
+        "人工智能",
         "AI算力",
-        "半导体",
         "国产替代"
       ],
-      "bearConcepts": [
-        "传统软件"
-      ],
+      "bearConcepts": [],
       "bullIndustries": [
-        "国防军工",
-        "半导体",
+        "计算机",
         "AI应用",
         "算力基础设施"
       ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
+      "bearIndustries": [],
+      "heat": 65,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
@@ -382,38 +306,38 @@
       "_auto": true
     },
     {
-      "id": "ab4inlfe",
-      "title": "国际油价本周涨超5% 布伦特油价重返每桶90美元关口",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-19 12:40",
-      "datetime": "2026-12-19 12:40",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566779",
-      "summary": "【国际油价本周涨超5% 布伦特油价重返每桶90美元关口】财联社12月19日电，受中东油轮持续遇袭事件刺激，国际油价本周显著上涨，纽约轻质原油期货与伦敦布伦特原油期货主力合约价格分别累计上涨5.25%和6.19%。截至周五收盘，纽约商品交易所明年1月交货的轻质原油期货价格报每桶81.25美元，明年2月交货的伦敦布伦特原油期货价格报每桶90.02美元，重返90美元关口。本周四，伊…",
+      "id": "abwusr07",
+      "title": "罗马尼亚在黑海上空击落无人机，货船遇袭事件增多",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-19 23:22",
+      "datetime": "2026-12-19 23:22",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-19/doc-inkesxsq3985164.shtml",
+      "summary": "罗马尼亚国防部已证实，一架F-16战斗机周六击落了一架进入该国黑海上空领空的无人机。此事发生之际，罗马尼亚领海内及附近作业的商船接连遭到袭击，安全担忧日益加剧。",
       "relatedStocks": [
-        "美股科技",
+        "军工",
         "黄金"
       ],
       "bullConcepts": [
-        "石油",
-        "黄金",
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "高估值成长股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "石油石化",
-        "银行",
+        "国防军工",
+        "军工",
         "黄金"
       ],
       "bearIndustries": [
-        "高杠杆地产"
+        "航空",
+        "旅游"
       ],
       "heat": 24,
-      "momentum": 18,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
@@ -481,7 +405,40 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1yc2m80",
+      "title": "法国一军工企业工厂发生火灾 已致3人受伤",
+      "tag": "宏观/综合",
+      "region": "欧洲",
+      "concept": "macro",
+      "time": "2026-12-19 17:57",
+      "datetime": "2026-12-19 17:57",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566848",
+      "summary": "财联社12月19日电，当地时间12月19日，法国下莱茵省政府发布公报称，当天上午，位于该省莫尔塞姆市的军工企业赛峰集团旗下一家工厂发生火灾，已造成3人受伤。据了解，涉事工厂主要生产军用及民用飞机的机轮、制动系统和液压设备等。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "军工",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
@@ -588,6 +545,41 @@
       ],
       "heat": 24,
       "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abtym420",
+      "title": "胡塞武装称袭击沙特吉赞地区三座电站",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-19 23:12",
+      "datetime": "2026-12-19 23:12",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-19/doc-inkestkm8720237.shtml",
+      "summary": "胡塞武装周六称，其袭击了沙特阿拉伯西南部吉赞地区的三座电站。该组织称，其中一处被袭设施位于迈达亚（Al Madaya），并称这是其第二次打击该地。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
@@ -864,44 +856,6 @@
       ],
       "heat": 95,
       "momentum": 92
-    },
-    {
-      "id": "b8",
-      "title": "霍尔木兹海峡三艘油轮爆炸起火，伊朗多地遭袭",
-      "tag": "地缘/能源",
-      "region": "全球",
-      "concept": "energy",
-      "time": "2026-11-08",
-      "datetime": "2026-11-08 11:20",
-      "source": "央视/塔斯尼姆通讯社",
-      "summary": "伊朗革命卫队称11月8日当天已有三艘违规油轮在霍尔木兹海峡东部禁航区触雷爆炸起火；同日格什姆岛等地传出爆炸声，伊朗称遭美军袭击。特朗普宣布针对伊朗的\"铁门\"特遣行动全面展开。海峡通航风险推升原油与航运溢价。",
-      "relatedStocks": [
-        "中国海油",
-        "山东黄金",
-        "航运"
-      ],
-      "bullConcepts": [
-        "石油",
-        "黄金",
-        "油运",
-        "军工"
-      ],
-      "bearConcepts": [
-        "航空",
-        "化工(成本端)"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "航运",
-        "黄金",
-        "军工"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 90,
-      "momentum": 88
     },
     {
       "id": "b9",
