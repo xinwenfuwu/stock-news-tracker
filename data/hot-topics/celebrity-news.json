@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-21 03:55",
+  "generatedAt": "2026-12-21 07:19",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 5,
-  "autoCount": 12,
+  "autoCount": 11,
   "events": [
     {
       "id": "ap13cwv9z",
@@ -31,8 +31,8 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 100,
-      "momentum": 26,
+      "heat": 87,
+      "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
@@ -69,41 +69,33 @@
       "_auto": true
     },
     {
-      "id": "ap1p7wtro",
-      "title": "Anthropic限制大模型研发 开发者发起取消Claude订阅 - 新浪网",
-      "tag": "人物/Anthropic",
+      "id": "ap4envs3",
+      "title": "开发者质疑微软旁落 C# 生态转向 Rust，高管回应其仍支撑核心服务",
+      "tag": "人物/微软",
       "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-21 02:51",
-      "datetime": "2026-12-21 02:51",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42VXJ1VXNfR05tUkVyT2hhZFYtUUFSUHB3UVhJMWdsRFBaTjVoamkxNzBXMDFBUHlJZjM2Y3ZkaWtzTERTWVpxRG15Z3pBbDUxS1IyOFBkUVl5VG5KcURpdTZQQkM1RktNU1pWYVNZOWp2UQ?oc=5",
-      "summary": "Anthropic限制大模型研发 开发者发起取消Claude订阅 - 新浪网",
+      "concept": "macro",
+      "time": "2026-12-21 07:14",
+      "datetime": "2026-12-21 07:14",
+      "source": "IT之家",
+      "url": "/1/044/849.htm",
+      "summary": "近期有开发者指出微软多个热门项目未使用 C#引发生态未来担忧，高管回应 C#仍支撑大量核心服务。Stack Overflow 调查显示 C#使用率高于 Rust、Go，其与原生技术构建的应用未来发展备受关注。##C# .NET 微软##",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "防御板块"
       ],
       "bearConcepts": [
-        "传统软件"
+        "周期股"
       ],
       "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "公用事业"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "顺周期"
       ],
-      "heat": 56,
-      "momentum": 26,
+      "heat": 24,
+      "momentum": 36,
       "shockHint": 12,
       "_auto": true
     },
@@ -147,6 +139,68 @@
       "_auto": true
     },
     {
+      "id": "apse06xk",
+      "title": "‌SpaceX称，在第16次飞行推进剂加注过程中，地面侧推进剂系统出现严重泄漏。",
+      "tag": "人物/SpaceX",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-21 05:31",
+      "datetime": "2026-12-21 05:31",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2567138",
+      "summary": "‌SpaceX称，在第16次飞行推进剂加注过程中，地面侧推进剂系统出现严重泄漏。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 38,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1mzf28z",
+      "title": "SpaceX(SPCX.O)称现已将星舰第16次飞行的目标时间窗口定为美国中部时间下午3:10开始。",
+      "tag": "人物/SpaceX",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-21 04:01",
+      "datetime": "2026-12-21 04:01",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2567129",
+      "summary": "SpaceX(SPCX.O)称现已将星舰第16次飞行的目标时间窗口定为美国中部时间下午3:10开始。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 38,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
       "id": "ap11zijtg",
       "title": "消息称 LG 电子击败博通获得 Meta 视频编码转码 ASIC 芯片设计订单",
       "tag": "人物/Meta",
@@ -178,74 +232,6 @@
       ],
       "bearIndustries": [
         "传统IT服务"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap11gh1lp",
-      "title": "问题实际影响范围更广：AMD 解释 Radeon RX 7000 系列显卡固件更新原因",
-      "tag": "人物/AMD",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-20 21:03",
-      "datetime": "2026-12-20 21:03",
-      "source": "IT之家",
-      "url": "/1/044/822.htm",
-      "summary": "对于 \"RDNA 1/2\" 的 Radeon / Radeon PRO W 独立显卡，由于固有局限，AMD 没有计划修复。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1ms3hel",
-      "title": "Meta表示将在以色列的WhatsApp上恢复Instinct。",
-      "tag": "人物/Meta",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-20 23:04",
-      "datetime": "2026-12-20 23:04",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2567113",
-      "summary": "Meta表示将在以色列的WhatsApp上恢复Instinct。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
       ],
       "heat": 29,
       "momentum": 18,
@@ -290,7 +276,38 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1ms3hel",
+      "title": "Meta表示将在以色列的WhatsApp上恢复Instinct。",
+      "tag": "人物/Meta",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-20 23:04",
+      "datetime": "2026-12-20 23:04",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2567113",
+      "summary": "Meta表示将在以色列的WhatsApp上恢复Instinct。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
@@ -306,40 +323,6 @@
       "source": "IT之家",
       "url": "/1/044/838.htm",
       "summary": "工信部显示，新款小米 SU7 Ultra 搭载 93.7kWh 电池，提供多版本续航，最高 630km；采用三电机四驱布局，综合功率 1138kW，最高车速 318km/h，电池由宁德时代供应。#小米 SU7 Ultra #",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
-      ],
-      "bearConcepts": [
-        "传统车企"
-      ],
-      "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
-      ],
-      "bearIndustries": [
-        "传统汽车制造"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap540zy0",
-      "title": "比亚迪方程豹钛 6 最新测试车谍照曝光，预计明年上半年推出",
-      "tag": "人物/比亚迪",
-      "region": "全球",
-      "concept": "green",
-      "time": "2026-12-20 20:51",
-      "datetime": "2026-12-20 20:51",
-      "source": "IT之家",
-      "url": "/1/044/820.htm",
-      "summary": "12 月 20 日，比亚迪方程豹钛 6 最新测试车谍照曝光，新车延续方盒子硬派设计，搭载激光雷达支持高阶智驾，定位城市轻越野，售价有望低于钛 7，预计 2027 年上半年推出。#比亚迪方程豹钛6#",
       "relatedStocks": [
         "特斯拉",
         "比亚迪"
@@ -394,40 +377,6 @@
       ],
       "bearIndustries": [
         "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap3jwqr3",
-      "title": "比亚迪杨冬生：预判在 2028 年 L3 能上路",
-      "tag": "人物/比亚迪",
-      "region": "全球",
-      "concept": "green",
-      "time": "2026-12-20 20:57",
-      "datetime": "2026-12-20 20:57",
-      "source": "IT之家",
-      "url": "/1/044/821.htm",
-      "summary": "在 2026 地平线技术生态大会上，比亚迪集团高级副总裁、汽车新技术研究院院长杨冬生与地平线创始人兼 CEO 余凯对话。",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
-      ],
-      "bearConcepts": [
-        "传统车企"
-      ],
-      "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
-      ],
-      "bearIndustries": [
-        "传统汽车制造"
       ],
       "heat": 24,
       "momentum": 18,

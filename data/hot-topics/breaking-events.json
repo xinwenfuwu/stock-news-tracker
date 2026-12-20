@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21 03:55",
+  "generatedAt": "2026-12-21 07:19",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 5,
   "autoCount": 14,
@@ -31,8 +31,8 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 100,
-      "momentum": 26,
+      "heat": 87,
+      "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
@@ -66,116 +66,6 @@
       "heat": 87,
       "momentum": 18,
       "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "abqpdpv4",
-      "title": "可控核聚变领域迎来项目与政策双重催化，分析师看好2027年产业有望更进一步，核心环节的景气度有望随项目推进持续提升；底部震荡，科技还是消费占优",
-      "tag": "科技/科学突破",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-20 21:37",
-      "datetime": "2026-12-20 21:37",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2567000",
-      "summary": "①底部震荡，科技还是消费占优；②可控核聚变领域迎来项目与政策双重催化，分析师看好2027年产业有望更进一步，核心环节的景气度有望随项目推进持续提升；③今日全市场机构研报共发布337篇，国邦医药评级得到上调，26家公司获得首度覆盖，其中宇树科技、江山股份获新财富分析师深度覆盖；④在个股机构关注度排行中，宏发股份首次上榜，前五名依次为鑫巨宏>长城汽车>宏发股份>中海油服>儒竞科技。",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "abwai7vf",
-      "title": "担忧AI安全，谷歌、OpenAI、Anthropic近半年接连出现员工离职情况",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-20 19:23",
-      "datetime": "2026-12-20 19:23",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2567061",
-      "summary": "【担忧AI安全，谷歌、OpenAI、Anthropic近半年接连出现员工离职情况】财联社12月20日电，今年6月以来，美国谷歌公司、开放人工智能研究中心（OpenAI）和Anthropic公司已有20多名从事AI安全和伦理相关工作的研究人员、工程师及管理人员离职。其中，10人在辞职时明确表达了对AI安全或治理问题的担忧，8人为从事独立的AI安全工作而离职。Anthropic公…",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 83,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ab5liywz",
-      "title": "美四州起诉OpenAI等企业要求严管AI模型 - 新浪网",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-20 10:32",
-      "datetime": "2026-12-20 10:32",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95b0Q3bGpDQ0VnR2ZIelF3UWhVdXR5SDhraWdUaXhXb3k4LUJ6OTgyRUpZTXQtc0tKQUNTTWRGMlhILVVnS1JMSFRvVV9FYVc3RGE3RU1qN3E1N3UtQ0twR0hDMS1SUUZ5REN0QXhNMEVWVUNoamtkVHhIb2xOQQ?oc=5",
-      "summary": "美四州起诉OpenAI等企业要求严管AI模型 - 新浪网",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 18,
-      "shockHint": 12,
       "_auto": true
     },
     {
@@ -284,6 +174,110 @@
       "_auto": true
     },
     {
+      "id": "ab13qouye",
+      "title": "美铜回流叠加美联储加息预期铜价承压 中长期不必过度看空",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-21 07:10",
+      "datetime": "2026-12-21 07:10",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2567158",
+      "summary": "【美铜回流叠加美联储加息预期铜价承压 中长期不必过度看空】财联社12月21日电，全球市场对大宗商品新一轮“超级周期”的期待持续降温。在国际铜价下行背景下，国内铜精矿加工费（TC/RCs）自11月下旬开始抬升。国内主流铜冶炼企业同步提出联合减产倡议，计划主动压减投料，在设计产能基础上减产10%以上，若市场未能及时回归正常则进一步加大减产幅度。在全球金属铜市场上，美国受关税预期带…",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1qmevpk",
+      "title": "布伦特原油期货开盘上涨0.7%，伊朗加大对船只的袭击力度。",
+      "tag": "能源/资源",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2026-12-21 07:02",
+      "datetime": "2026-12-21 07:02",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2567154",
+      "summary": "布伦特原油期货开盘上涨0.7%，伊朗加大对船只的袭击力度。",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "石油",
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油石化",
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1lwr5wg",
+      "title": "日本全家便利店打印服务遭黑客非法访问，36 万余条信息泄露",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-21 06:41",
+      "datetime": "2026-12-21 06:41",
+      "source": "IT之家",
+      "url": "/1/044/842.htm",
+      "summary": "日本全家便利店旗下「FamilyMart Network Print」应用服务器遭非法访问，36.5 万余条用户打印信息或泄露，涉 11 月 30 日至 12 月 16 日上传的文件缩略图与打印编号，暂未恢复服务。#全家便利店#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
       "id": "ab1xs8wjx",
       "title": "上半年飙涨 下半年暴跌——中国AI热潮走到十字路口 - DW.com",
       "tag": "科技/AI",
@@ -323,6 +317,41 @@
       "_auto": true
     },
     {
+      "id": "ab1mxafvf",
+      "title": "哥伦比亚西部发生武装袭击事件 已致8死5伤",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-21 05:23",
+      "datetime": "2026-12-21 05:23",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2567137",
+      "summary": "【哥伦比亚西部发生武装袭击事件 已致8死5伤】当地时间12月20日凌晨，哥伦比亚西部里萨拉尔达省金恰市一农村地区发生武装袭击事件，已造成8人死亡，5人受伤。据悉，事发时，数十人正聚集在一处公路旁，多名武装人员乘车抵达现场后向人群开枪。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
       "id": "ab1k6s0xa",
       "title": "也门胡塞武装称袭击沙特天然气公司、港口及输油泵站",
       "tag": "能源/资源",
@@ -351,40 +380,6 @@
       "bearIndustries": [
         "航空运输",
         "化工"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1jhdruf",
-      "title": "高盛、摩根大通和瑞银等国际投行加码阿联酋财富管理业务",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-20 19:31",
-      "datetime": "2026-12-20 19:31",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2567062",
-      "summary": "【高盛、摩根大通和瑞银等国际投行加码阿联酋财富管理业务】财联社12月20日电，尽管伊朗战争一度冲击阿联酋作为全球财富管理中心的地位，但高盛、摩根大通、瑞银、野村证券、巴克莱及德意志银行仍在当地扩大业务布局。其中，摩根大通过去一年在迪拜的私人银行团队规模增至原来的三倍以上。波士顿咨询集团数据显示，2025年阿联酋跨境财富规模同比增长11.1%至7210亿美元。尽管部分富裕家族将…",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
       ],
       "heat": 24,
       "momentum": 18,
@@ -422,7 +417,7 @@
         "旅游"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },

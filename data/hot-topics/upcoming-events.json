@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21 03:55",
+  "generatedAt": "2026-12-21 07:19",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
   "sourceCount": 5,
   "calendarCount": 22,
   "seedCount": 7,
-  "autoCount": 8,
+  "autoCount": 9,
   "events": [
     {
       "id": "au1imstc4",
@@ -209,6 +209,24 @@
       "relatedStocks": [
         "全球宏观"
       ]
+    },
+    {
+      "id": "au1t0iavf",
+      "title": "一边大力拥抱 AI、一边禁止用自家游戏训练 AI",
+      "tag": "科技/AI/日程",
+      "date": "2027-01-21",
+      "region": "全球",
+      "scope": "world",
+      "concept": "ai",
+      "source": "IT之家",
+      "summary": "新版条款将于 2027 年 1 月 21 日生效，明确禁止将授权产品的代码或内容用作生成式 AI 训练数据，同时要求监护人承担未成年人账号的一切行为责任。玩家指出 Epic 自己大量使用 AI 开发产品，质疑其前后立场矛盾。#Epic# #生成式AI#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "importance": 51,
+      "_auto": true
     },
     {
       "id": "uc48",
