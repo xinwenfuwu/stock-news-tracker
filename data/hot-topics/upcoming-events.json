@@ -1,11 +1,27 @@
 {
-  "generatedAt": "2026-12-20 05:08",
+  "generatedAt": "2026-12-20 08:41",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
-  "sourceCount": 7,
+  "sourceCount": 5,
   "calendarCount": 22,
   "seedCount": 7,
-  "autoCount": 8,
+  "autoCount": 9,
   "events": [
+    {
+      "id": "au1db2n5l",
+      "title": "SpaceX 星舰完成堆叠迎接第 16 次试飞",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-20",
+      "region": "美国",
+      "scope": "us",
+      "concept": "usMacro",
+      "source": "IT之家",
+      "summary": "SpaceX 星舰完成堆叠，第 16 次试飞将于美国东部时间 12 月 20 日开启，有望首次实现助推器与上面级的“筷子”双回收，若成功将成航天里程碑。#SpaceX星舰#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 62,
+      "_auto": true
+    },
     {
       "id": "au1imstc4",
       "title": "2026第五届热塑性复合材料产业大会",

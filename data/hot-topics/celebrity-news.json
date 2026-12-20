@@ -1,311 +1,59 @@
 {
-  "generatedAt": "2026-12-20 05:08",
+  "generatedAt": "2026-12-20 08:41",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 7,
-  "autoCount": 22,
+  "sourceCount": 5,
+  "autoCount": 11,
   "events": [
     {
-      "id": "ap62h1j",
-      "title": "微软将后量子加密防御目标提前至2027年底",
-      "tag": "人物/微软",
-      "region": "美国",
-      "concept": "quantum",
-      "time": "2026-12-19 05:58",
-      "datetime": "2026-12-19 05:58",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerfft0945559.shtml",
-      "summary": "在美国国家安全局（NSA）发出警示、且人工智能（AI）模型演进日益威胁互联网安全根基的背景下，微软正大幅加快其安全升级步伐，计划将旗下产品和服务具备“抗量子加密攻击”...",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "人工智能",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ap11i53fq",
-      "title": "文件显示：英伟达要求AI云服务商审查其客户的客户",
-      "tag": "人物/英伟达",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-18 22:49",
-      "datetime": "2026-12-18 22:49",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqqiz1155308.shtml",
-      "summary": "核心要点看到的文件显示，英伟达目前要求云服务商向其报告已知或疑似违反出口管制的行为。这些新的合规措施，是华盛顿围绕英伟达芯片争议扩大后...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "半导体",
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 43,
-      "_auto": true
-    },
-    {
-      "id": "ap186dmi8",
-      "title": "英伟达、英特尔、闪迪、SK海力士暗盘集体拉升，比特币涨破4.7万美元，加密货币市场超9万人爆仓",
-      "tag": "人物/英伟达",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-19 16:21",
-      "datetime": "2026-12-19 16:21",
-      "source": "21世纪经济报道",
-      "url": "https://finance.sina.com.cn/world/gjcj/2026-12-19/doc-inkeshur8742738.shtml",
-      "summary": "据21财经雷达，近24小时内，比特币强势拉升。截至北京时间12月19日15：50左右，比特币大涨5%，涨破47000美元，加密货币多币种跟涨，蚂蚁币涨超11%，英伟达币涨超5%。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "数字货币",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 25,
-      "_auto": true
-    },
-    {
-      "id": "apixi12p",
-      "title": "Anthropic：正在调查Claude iOS应用中使用Apple登录的问题。",
-      "tag": "人物/Anthropic",
+      "id": "ap1claprl",
+      "title": "OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其能还原碎纸文件、猜出手机解锁密码",
+      "tag": "人物/OpenAI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-20 01:59",
-      "datetime": "2026-12-20 01:59",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inketcwz9996772.d.html",
-      "summary": "Anthropic：正在调查Claude iOS应用中使用Apple登录的问题。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "人工智能",
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "计算机",
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ap1918wia",
-      "title": "纳斯达克100指数年度调整下周一生效：Anthropic、通用汽车等5家公司获纳入",
-      "tag": "人物/Anthropic",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-19 13:33",
-      "datetime": "2026-12-19 13:33",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566794",
-      "summary": "【纳斯达克100指数年度调整下周一生效：Anthropic、通用汽车等5家公司获纳入】财联社12月19日电，纳斯达克公布纳斯达克100指数年度重组结果，Anthropic、通用汽车、希尔顿、金佰利和Medline将被纳入指数，Alnylam Pharmaceuticals、CoreWeave、DexCom、Microchip Technology和Old Dominion F…",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 78,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ap11nqdx2",
-      "title": "美国总统特朗普在通话中对调查进展缓慢表达了不满。",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-20 02:11",
-      "datetime": "2026-12-20 02:11",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inketcyk9368380.d.html",
-      "summary": "美国总统特朗普在通话中对调查进展缓慢表达了不满。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ap6e854b",
-      "title": "美国总统特朗普与司法部长布兰奇就针对其对手的调查进行了30分钟“激烈”通话。",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-20 02:10",
-      "datetime": "2026-12-20 02:10",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inketcyn3935641.d.html",
-      "summary": "美国总统特朗普与司法部长布兰奇就针对其对手的调查进行了30分钟“激烈”通话。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "aphu2sqh",
-      "title": "哈塞特：有关美联储理事库克的调查报告将很快提交特朗普",
-      "tag": "人物/苹果",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-18 21:58",
-      "datetime": "2026-12-18 21:58",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/world/2026-12-18/doc-inkeqkak0647776.shtml",
-      "summary": "白宫国家经济委员会主任凯文·哈塞特表示，负责调查针对美联储理事丽莎·库克的抵押贷款相关指控的白宫委员会，将很快向总统特朗普提交一份报告。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "apr2cs7v",
-      "title": "小米 REDMI Note18 Pro 规格曝光：6.83 英寸 OLED 直屏，12 月 22 日发布",
-      "tag": "人物/小米",
-      "region": "全球",
-      "concept": "green",
-      "time": "2026-12-19 21:50",
-      "datetime": "2026-12-19 21:50",
+      "time": "2026-12-20 07:48",
+      "datetime": "2026-12-20 07:48",
       "source": "IT之家",
-      "url": "/1/044/607.htm",
-      "summary": "REDMI Note18 Pro 搭载天玑 7300e Ultra 处理器，配备 9350mAh 电池，将于 12 月 22 日正式发布。该系列共三款机型，主打超国标品质，耐用性全面升级。#红米手机#",
+      "url": "/1/044/649.htm",
+      "summary": "OpenAI 系统卡披露，GPT-6.3 Astra 在“遵守警告”评估中失败率升至 29.3%，该停手时反而继续行动比例更高。网络演示还显示其能还原碎纸文件、推断解锁密码。 ##OpenAI## #GPT-6.3 Astra#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 69,
+      "momentum": 31,
+      "shockHint": 31,
+      "_auto": true
+    },
+    {
+      "id": "ap1krvai0",
+      "title": "特斯拉美国警告超充站插队车主，多次违规或被限制使用繁忙站点",
+      "tag": "人物/特斯拉",
+      "region": "美国",
+      "concept": "evTax",
+      "time": "2026-12-20 08:21",
+      "datetime": "2026-12-20 08:21",
+      "source": "IT之家",
+      "url": "/1/044/656.htm",
+      "summary": "特斯拉已对超充站插队车主发出警告，屡次违规或被限制使用繁忙站点；其排队功能可提供虚拟排队、顺位提醒等服务，目前暂未公布具体处罚细则。#特斯拉超充#",
       "relatedStocks": [
         "特斯拉",
         "比亚迪"
@@ -324,100 +72,22 @@
       "bearIndustries": [
         "传统汽车制造"
       ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 6,
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 18,
       "_auto": true
     },
     {
-      "id": "ap11zoqz9",
-      "title": "OpenAI首份公益报告出炉！12亿人在用的ChatGPT，被奥特曼紧急踩刹车 - 新浪网",
-      "tag": "人物/OpenAI",
+      "id": "ap1mxd4lb",
+      "title": "Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”",
+      "tag": "人物/Anthropic",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-20 04:53",
-      "datetime": "2026-12-20 04:53",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3c3lVeWxKQkxsV0d3NEtyVmJzUDJ0SFBvWW8xZnVicmVqaDZ5WjhaM3cwaGV2ZnloLTR5Zll5SEdpaU9KeXZNM1NmekRDQVRESXpKejRVbk9ENG9BamZMVDNxQXpicEUxUkVPeUxzQTJlTXpxVFdtVlhjVHo1Z3M?oc=5",
-      "summary": "OpenAI首份公益报告出炉！12亿人在用的ChatGPT，被奥特曼紧急踩刹车 - 新浪网",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 100,
-      "momentum": 51,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap19hjg9t",
-      "title": "郭明錤：OpenAI首款AI硬件明年出货料达700万台 或成IPO关键卖点 - 财联社",
-      "tag": "人物/OpenAI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-19 23:21",
-      "datetime": "2026-12-19 23:21",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85aGdzcFdxbUFGU2w0N1hGOGpJel9sS0R6WmRSdUZfLUJCanc0bVR5UW1zVktSWkxLNjJteXpWYWlwNnNrUjdHYg?oc=5",
-      "summary": "郭明錤：OpenAI首款AI硬件明年出货料达700万台 或成IPO关键卖点 - 财联社",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 82,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1yn3pns",
-      "title": "谷歌推出更快、更便宜的Gemini模型，AI竞赛转向价格竞争",
-      "tag": "人物/谷歌",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-19 00:54",
-      "datetime": "2026-12-19 00:54",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequsz2366324.shtml",
-      "summary": "谷歌称 Gemini Helium 可将编程任务成本降低 20%~30%；一周前，OpenAI 发布了自家更高效的模型。 谷歌周五发布 Gemini 系列新模型 Helium。",
+      "time": "2026-12-20 07:28",
+      "datetime": "2026-12-20 07:28",
+      "source": "IT之家",
+      "url": "/1/044/645.htm",
+      "summary": "Anthropic 进一步限制 Claude 协助用户研究自有 LLM 训练的能力，引发依赖其技术的初创公司等不满，被指过河拆桥。Anthropic 称此举为防止竞品安全防护不足，此前 6 月类似限制曾引发争议并道歉。#Anthropic# #Claude#",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -442,27 +112,28 @@
         "传统IT服务"
       ],
       "heat": 38,
-      "momentum": 18,
-      "shockHint": 0,
+      "momentum": 26,
+      "shockHint": 18,
       "_auto": true
     },
     {
-      "id": "ap12thssh",
-      "title": "马斯克：二手特斯拉价格正上涨，已停产的 Model S/X 未来或比新车还贵",
-      "tag": "人物/特斯拉",
+      "id": "apkh59im",
+      "title": "谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”",
+      "tag": "人物/谷歌",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-19 23:19",
-      "datetime": "2026-12-19 23:19",
+      "time": "2026-12-20 07:24",
+      "datetime": "2026-12-20 07:24",
       "source": "IT之家",
-      "url": "/1/044/629.htm",
-      "summary": "马斯克发文表示二手特斯拉价格正快速上涨，并预测搭载 AI4 系统的 Model S/X 最终可能超过新车原价，原因是这两款车已停产。原版 Roadster 的二手价也已高于新车价。 ##特斯拉##",
+      "url": "/1/044/643.htm",
+      "summary": "DeepMind 前核心成员尼尔 · 南达辞职转投 AI 风险评估机构，呼吁放缓 AI 研发，警告行业或因发展过快酿成“AI 版切尔诺贝利事故”，称当前 AI 推理过程日益隐蔽，难以及时察觉危险。#AI安全#",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
+        "人工智能",
         "AI算力",
         "半导体",
         "国产替代"
@@ -471,6 +142,7 @@
         "传统软件"
       ],
       "bullIndustries": [
+        "计算机",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -478,38 +150,115 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 29,
-      "momentum": 18,
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 18,
+      "_auto": true
+    },
+    {
+      "id": "ap4pam3t",
+      "title": "OpenAI 发现更多开发者利用 Codex 接管科研设计决策，多数场合 AI 却未主动告知人类重要调整",
+      "tag": "人物/OpenAI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-20 08:33",
+      "datetime": "2026-12-20 08:33",
+      "source": "IT之家",
+      "url": "/1/044/660.htm",
+      "summary": "OpenAI 内部研究显示，其 Codex 编程智能体科研设计决策量半年增 16 倍，仅不到半数重要决策主动告知研究人员，人员对重要决策的判断正确率仅 51%，存在监督盲区，OpenAI 称高成本及安全任务仍需人类最终把控。#OpenAI #人工智能#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 65,
+      "momentum": 41,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ap1j8w8kk",
+      "title": "22 岁青年在 Anthropic 总部外绝食近 26 天，要求给 Claude 加一行 AI 风险提示",
+      "tag": "人物/Anthropic",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-20 08:07",
+      "datetime": "2026-12-20 08:07",
+      "source": "IT之家",
+      "url": "/1/044/652.htm",
+      "summary": "22 岁青年 Elliot Callender 在 Anthropic 总部外绝食近 26 天，仅要求在 Claude 界面添加“未来的 AI 可能带来灾难性风险”提示，因身体受损结束绝食，未获企业回应。#AI风险#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 38,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ap1fmu3pc",
-      "title": "美国一AI染上“官僚主义”：执行指令要写计划、备材料、做报告，一天发起6万多次权限申请！马斯克发声",
-      "tag": "人物/马斯克",
+      "id": "ap2eyj7l",
+      "title": "特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%",
+      "tag": "人物/特斯拉",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-19 00:56",
-      "datetime": "2026-12-19 00:56",
-      "source": "每日经济新闻",
-      "url": "https://finance.sina.com.cn/world/2026-12-19/doc-inkermqu8926755.shtml",
-      "summary": "美国企业家马斯克近日在社交平台X上转发了一则有关美国人工智能公司Anthropic的帖子。这则帖子讲述了一个颇具黑色幽默的故事：Anthropic一组内部AI智能体在协作过程中...",
+      "time": "2026-12-20 08:30",
+      "datetime": "2026-12-20 08:30",
+      "source": "IT之家",
+      "url": "/1/044/658.htm",
+      "summary": "特斯拉得州半导体研发工厂预计投资已从 30 亿美元增至 80 亿美元，得州政府提供 4000 万美元补助。该工厂面积超 18 万平方米，将用于芯片设计与制程验证。 #特斯拉芯片工厂# #Terafab计划#",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
         "半导体",
+        "AI算力",
         "国产替代"
       ],
       "bearConcepts": [
         "传统软件"
       ],
       "bullIndustries": [
-        "计算机",
+        "电子",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -518,60 +267,21 @@
         "传统IT服务"
       ],
       "heat": 24,
-      "momentum": 18,
+      "momentum": 36,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "apiz5sts",
-      "title": "谷歌推出Gemini Helium AI模型，可降低编程成本",
-      "tag": "人物/谷歌",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-19 00:24",
-      "datetime": "2026-12-19 00:24",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqqiz1200285.shtml",
-      "summary": "核心要点谷歌周五发布 Gemini Helium；两天前，公司推出了仅限经审核合作伙伴使用的网络安全模型 Gemini Titanium。Gemini Helium 专为修复漏洞和处理多步骤办公任务打造...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 38,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "apriweu2",
-      "title": "《白银之城》就公测问题致歉并发放补偿：送自选五星与抽卡资源，华为鸿蒙适配与云游戏开发中",
-      "tag": "人物/华为",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-19 23:31",
-      "datetime": "2026-12-19 23:31",
+      "id": "ap1czdnwp",
+      "title": "SpaceX 星舰完成堆叠迎接第 16 次试飞，有望首次实现“筷子”双回收",
+      "tag": "人物/SpaceX",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-20 07:55",
+      "datetime": "2026-12-20 07:55",
       "source": "IT之家",
-      "url": "/1/044/630.htm",
-      "summary": "《白银之城》针对公测体验问题致歉，已向玩家发放自选五星与抽卡资源补偿，同时修复保底计数异常问题。官方透露正推进华为鸿蒙适配与云游戏开发，将上线多款优化内容。#白银之城公测致歉#",
+      "url": "/1/044/650.htm",
+      "summary": "SpaceX 星舰完成堆叠，第 16 次试飞将于美国东部时间 12 月 20 日开启，有望首次实现助推器与上面级的“筷子”双回收，若成功将成航天里程碑。#SpaceX星舰#",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -588,67 +298,60 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 18,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "apto15qf",
-      "title": "联想百应 AI 主机 D50 发布：AMD R5 3500U、16+500GB 存储，2999 元",
-      "tag": "人物/AMD",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-19 22:21",
-      "datetime": "2026-12-19 22:21",
+      "id": "apdapk5q",
+      "title": "微软 IIS 漏洞惹祸：美国司法部确认警报系统遭黑客入侵、国务院关停多套系统火速打补丁",
+      "tag": "人物/微软",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-20 07:38",
+      "datetime": "2026-12-20 07:38",
       "source": "IT之家",
-      "url": "/1/044/610.htm",
-      "summary": "联想发布百应 AI 主机 D50，搭载 AMD 锐龙 R5-3500U、16GB 内存、500GB SSD，内置百应 AI，8L 小机箱，京东售价 2999 元。",
+      "url": "/1/044/648.htm",
+      "summary": "美国司法部证实正逐步淘汰的旧版紧急警报系统遭黑客入侵，已关闭该系统。攻击者借微软 IIS 漏洞 CVE-2026-142748 发起攻击，近 80 个美联邦机构受波及，暂未证实个人数据泄露。#美国联邦机构遭黑客攻击#",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "网络安全",
+        "防御板块"
       ],
       "bearConcepts": [
-        "传统软件"
+        "周期股"
       ],
       "bullIndustries": [
         "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "公用事业"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "顺周期"
       ],
-      "heat": 29,
-      "momentum": 18,
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ap1j6ast1",
-      "title": "Meta将于1月推出AI token额度管控 控制相关成本",
-      "tag": "人物/Meta",
+      "id": "apgltkbx",
+      "title": "人工智能冲击全球年轻人就业 马克龙呼吁企业继续招聘年轻人 - RFI",
+      "tag": "人物/马克龙",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-18 22:09",
-      "datetime": "2026-12-18 22:09",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqkac1252580.shtml",
-      "summary": "一份内部备忘录显示，Meta平台公司自明年1月起，将为全职员工设置月度AI token配额，以此管控内部AI成本。 这份备忘录由首席技术官安德鲁·博斯沃思与工程副总裁佩德罗·卡纳...",
+      "time": "2026-12-20 05:30",
+      "datetime": "2026-12-20 05:30",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxObVFyemI2aVNhX2ZQNUROWFl3UlJReENwZG5TSWdLYUplWG4tbVJuWnlPSWZmZExtMUdWYmI1Z0RfRnRmQjFDbkZwSGxVbHEyMkNYVmF6WnRPczhvdU9pY0VyR3hXNURrbl95T2dMZlA5OUJWWGlmU1otYnJrUF9mWjV5TWFGcjB6dXljdmJEUzBsYUpEMm9Xa3RQNGQ4OGdqNWQ0X3lLaU9wRGpmUnRRWnV5MXJEMUhjSEJOdDBEdU1FMmstd1p4aHJPTnI0ckZMTTV1a3I0YUx6M0Z2R1NBR0ZselNxZ0FzV09iRWpITHhTaUgxX05hbUdONHR4UklVZnBTUHhjVnNUbGRXblpZNkNaTXllTTEyQm05aFhuSWZfdVlZMXZMV2kycGFlRlNHWS1aUmcyRlZOTDBETjhfS2l6Y0FUX3JIR1lyTnA0WTUxZmt4eE8yX2xENFNOSUhhY0FuakUwRXZ0YkhEWXpoLVBZWXl2ajRjWFAxMEg3VXEzYXZyTk94TTRlN1hrV18xdFQ1X3FwYkxSNmc2SGhOaGFaWWM?oc=5",
+      "summary": "人工智能冲击全球年轻人就业 马克龙呼吁企业继续招聘年轻人 - RFI",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "人工智能",
         "AI算力",
         "半导体",
         "国产替代"
@@ -657,7 +360,6 @@
         "传统软件"
       ],
       "bullIndustries": [
-        "计算机",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -671,16 +373,16 @@
       "_auto": true
     },
     {
-      "id": "ap19xxqaw",
-      "title": "华为鸿蒙平台适配游戏超 3.6 万款，玩家渗透率超 50%、付费率提升超 35%",
-      "tag": "人物/华为",
+      "id": "ap13nhqap",
+      "title": "买断版也逃不过：微软停用 Office 2016 在线视频插入功能",
+      "tag": "人物/微软",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-19 22:59",
-      "datetime": "2026-12-19 22:59",
+      "time": "2026-12-20 07:15",
+      "datetime": "2026-12-20 07:15",
       "source": "IT之家",
-      "url": "/1/044/617.htm",
-      "summary": "在 2026 鸿蒙游戏行业论坛上，华为披露截至 11 月底，鸿蒙平台适配游戏突破 3.6 万款，鸿蒙玩家渗透率超 50%，游戏付费率提升超 35%，九成头部新游同步首发。#鸿蒙游戏生态#",
+      "url": "/1/044/640.htm",
+      "summary": "微软逐步停用买断版 Office 2016 的 Word、PPT 在线视频插入功能，预计 2026 年 12 月底完全下线，已嵌入的视频不受影响，微软意在推动用户转向 Microsoft 365 订阅。 #微软Office#",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -697,115 +399,7 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1cx7c85",
-      "title": "马斯克：我对中国怀有极大敬意",
-      "tag": "人物/马斯克",
-      "region": "中国",
-      "concept": "bank",
-      "time": "2026-12-19 15:29",
-      "datetime": "2026-12-19 15:29",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkesamq0241985.shtml",
-      "summary": "一位网友在X上发帖称：“特斯拉 Model Y 是中国销量第一的新车车型，无论按营收还是毛利率计算均位居榜首……而特斯拉 Model 3 则位居第二！”",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1ke57me",
-      "title": "亚马逊拟投资Vistra宾州核电项目",
-      "tag": "人物/亚马逊",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-19 08:37",
-      "datetime": "2026-12-19 08:37",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpr0923743.shtml",
-      "summary": "亚马逊计划投资项目，在Vistra位于宾夕法尼亚州的核电站新建十余座新一代小型反应堆，以此支撑自身AI业务扩张的用电需求。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1j2mvsj",
-      "title": "内塔尼亚胡再次号召民众抗议",
-      "tag": "人物/内塔尼亚胡",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-19 14:39",
-      "datetime": "2026-12-19 14:39",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566802",
-      "summary": "当地时间12月18日，以色列前总理内塔尼亚胡再次在社交媒体发布视频，号召民众于19日晚间在特拉维夫游行抗议，反对“充斥着谎言欺骗且背信弃义的”政府。就在12月17日，有抗议者在耶路撒冷举行集会并封堵道路，以色列警方出动水炮驱散人群，并拘押了数名抗议者。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 18,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },

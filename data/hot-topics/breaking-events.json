@@ -1,58 +1,60 @@
 {
-  "generatedAt": "2026-12-20 05:08",
+  "generatedAt": "2026-12-20 08:41",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 7,
+  "sourceCount": 5,
   "autoCount": 18,
   "events": [
     {
-      "id": "ab62h1j",
-      "title": "微软将后量子加密防御目标提前至2027年底",
-      "tag": "科技/量子",
-      "region": "美国",
-      "concept": "quantum",
-      "time": "2026-12-19 05:58",
-      "datetime": "2026-12-19 05:58",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerfft0945559.shtml",
-      "summary": "在美国国家安全局（NSA）发出警示、且人工智能（AI）模型演进日益威胁互联网安全根基的背景下，微软正大幅加快其安全升级步伐，计划将旗下产品和服务具备“抗量子加密攻击”...",
+      "id": "ab1rbigjm",
+      "title": "德国游戏媒体 Retro Gamer 遭遇网络攻击，部分用户支付信息或已泄露",
+      "tag": "科技/AI",
+      "region": "欧洲",
+      "concept": "ai",
+      "time": "2026-12-20 08:12",
+      "datetime": "2026-12-20 08:12",
+      "source": "IT之家",
+      "url": "/1/044/653.htm",
+      "summary": "德国游戏媒体 Retro Gamer 近日遭遇网络攻击，攻击者疑借助 AI 工具通过客服工单系统入侵服务器，植入后门获取管理员权限。目前攻击已得到控制，但因数据加密无法确认具体泄露范围，部分用户支付信息可能外泄。#网络安全#",
       "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "量子科技",
         "网络安全",
         "人工智能",
+        "AI算力",
+        "半导体",
         "国产替代"
       ],
       "bearConcepts": [
-        "传统加密体系"
+        "传统软件"
       ],
       "bullIndustries": [
-        "电子",
         "计算机",
-        "通信"
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
         "传统IT服务"
       ],
       "heat": 24,
-      "momentum": 18,
-      "shockHint": 50,
+      "momentum": 36,
+      "shockHint": 25,
       "_auto": true
     },
     {
-      "id": "ab1f2kdjd",
-      "title": "科乐美 Style 商城遭未授权访问：最多约 224 万条注册信息或外泄，可追溯至 2003 年",
+      "id": "ab77ecb7",
+      "title": "智能家居厂商 Shelly 云端服务遭黑客攻击，平台用户账号数据库遭泄露",
       "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-19 23:33",
-      "datetime": "2026-12-19 23:33",
+      "time": "2026-12-20 07:22",
+      "datetime": "2026-12-20 07:22",
       "source": "IT之家",
-      "url": "/1/044/631.htm",
-      "summary": "事件涉及 2003 年以来客户记录，含姓名、电话、地址及购买记录，密码与信用卡信息未受影响。部分游戏及 DLC 兑换码可能外泄，官方已紧急维护并上报日本个人信息保护委员会。##科乐美## #数据泄露#",
+      "url": "/1/044/642.htm",
+      "summary": "智能家居厂商 Shelly 发布公告称其云服务 Shelly Cloud 于 12 月 17 日遭遇网络攻击，用户电子邮箱及设备 IP 地址或被获取，目前已暂停固件推送，要求用户修改密码并警惕钓鱼邮件。#Shelly Cloud 网络安全#",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -71,38 +73,121 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 18,
+      "momentum": 26,
       "shockHint": 25,
       "_auto": true
     },
     {
-      "id": "abwagsvd",
-      "title": "乌克兰前武装部队总司令辞去驻英大使职务 或有意竞选总统",
-      "tag": "宏观/综合",
-      "region": "欧洲",
-      "concept": "macro",
-      "time": "2026-12-19 22:46",
-      "datetime": "2026-12-19 22:46",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/7x24/2026-12-19/doc-inkestkq9516365.shtml",
-      "summary": "在辞去乌克兰驻英国大使职务后，扎卢日内正准备在条件允许时挑战乌克兰总统泽连斯基。这位深受欢迎的前乌军总司令于周五突然辞职，引发外界猜测...",
+      "id": "abkh59im",
+      "title": "谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-20 07:24",
+      "datetime": "2026-12-20 07:24",
+      "source": "IT之家",
+      "url": "/1/044/643.htm",
+      "summary": "DeepMind 前核心成员尼尔 · 南达辞职转投 AI 风险评估机构，呼吁放缓 AI 研发，警告行业或因发展过快酿成“AI 版切尔诺贝利事故”，称当前 AI 推理过程日益隐蔽，难以及时察觉危险。#AI安全#",
       "relatedStocks": [
-        "宽基指数"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "防御板块"
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "周期股"
+        "传统软件"
       ],
       "bullIndustries": [
-        "公用事业"
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "顺周期"
+        "传统IT服务"
       ],
       "heat": 24,
-      "momentum": 18,
+      "momentum": 26,
+      "shockHint": 18,
+      "_auto": true
+    },
+    {
+      "id": "ab1ys9pnz",
+      "title": "美国《新闻周刊》起诉 OpenAI 擅用其数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-20 07:30",
+      "datetime": "2026-12-20 07:30",
+      "source": "IT之家",
+      "url": "/1/044/646.htm",
+      "summary": "美国《新闻周刊》起诉 OpenAI 未经授权使用其数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元，系新闻机构针对 AI 训练提起的首起集体诉讼，OpenAI 辩称训练数据属合理使用。#新闻周刊起诉OpenAI#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 74,
+      "momentum": 26,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "abhchfzx",
+      "title": "塞尔维亚寻求国际专家协助调查军工厂爆炸事故",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-20 07:26",
+      "datetime": "2026-12-20 07:26",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566896",
+      "summary": "【塞尔维亚寻求国际专家协助调查军工厂爆炸事故】财联社12月20日电，塞尔维亚国家安全委员会19日召开会议，决定应检方请求，寻求国际专家协助调查“第一火花”军工厂爆炸事故。位于贝尔格莱德西南郊巴里奇地区的“第一火花”军工厂12日凌晨发生爆炸。塞尔维亚官方公布的最新数据显示，爆炸造成16人丧生，超过1700人受伤。事故现场明火已于16日扑灭。丘皮奇介绍，军工厂厂区内部勘查工作17…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "国防军工",
+        "航空",
+        "旅游"
+      ],
+      "heat": 46,
+      "momentum": 26,
       "shockHint": 12,
       "_auto": true
     },
@@ -138,16 +223,16 @@
       "_auto": true
     },
     {
-      "id": "ab1fa0niv",
-      "title": "当地时间19日晚，也门胡塞武装发表声明称，沙特吉达港以及沙特在红海沿岸的所有港口都将成为胡塞武装的打击目标，以回应沙特方面对也门拉斯伊萨港的袭击。声明警告上述港口的工作人员、雇员…",
+      "id": "ab1z0lgxf",
+      "title": "也门胡塞武装对沙特吉达港等地发出袭击警告",
       "tag": "贸易/供应链",
       "region": "全球",
       "concept": "trade",
-      "time": "2026-12-20 04:55",
-      "datetime": "2026-12-20 04:55",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inketkhh9299874.d.html",
-      "summary": "当地时间19日晚，也门胡塞武装发表声明称，沙特吉达港以及沙特在红海沿岸的所有港口都将成为胡塞武装的打击目标，以回应沙特方面对也门拉斯伊萨港的袭击。声明警告上述港口的工作人员、雇员以及附近人员立即撤离，并远离相关区域。同时，呼吁所有航运公司立即将船舶撤出上述港口。（央视新闻）",
+      "time": "2026-12-20 05:01",
+      "datetime": "2026-12-20 05:01",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566888",
+      "summary": "财联社12月20日电，当地时间19日晚，也门胡塞武装发表声明称，沙特吉达港以及沙特在红海沿岸的所有港口都将成为胡塞武装的打击目标，以回应沙特方面对也门拉斯伊萨港的袭击。声明警告上述港口的工作人员、雇员以及附近人员立即撤离，并远离相关区域。同时，呼吁所有航运公司立即将船舶撤出上述港口。沙特阿拉伯主导的多国联军发言人图尔基·马利基19日晚称，联军打击了也门胡塞武装控制的也门拉斯伊…",
       "relatedStocks": [
         "跨境电商",
         "航运"
@@ -167,107 +252,104 @@
         "出口制造",
         "航运"
       ],
-      "heat": 47,
-      "momentum": 41,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abt90obq",
-      "title": "历时两年法律博弈 Luigi Mangione枪杀联合健康保险CEO获刑35年",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-19 06:34",
-      "datetime": "2026-12-19 06:34",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerfft0962999.shtml",
-      "summary": "Luigi Mangione因枪杀联合健康保险首席执行官Brian Thompson被判处35年监禁。 Mangione承认自己在2024年跟踪并杀害了Thompson。 周五，联邦法庭对Mangione宣判。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
       "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "absm6p11",
-      "title": "胡塞武装称，过去24小时内，沙特空军使用从哈米斯穆谢特和塔伊夫空军基地起飞的F-15和台风战机，对首都萨那以及焦夫省、塔伊兹省、萨达省、拉赫季省、哈杰省和荷台达省的民用目标实施了…",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-20 00:50",
-      "datetime": "2026-12-20 00:50",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkesxsn9459339.d.html",
-      "summary": "胡塞武装称，过去24小时内，沙特空军使用从哈米斯穆谢特和塔伊夫空军基地起飞的F-15和台风战机，对首都萨那以及焦夫省、塔伊兹省、萨达省、拉赫季省、哈杰省和荷台达省的民用目标实施了130次空袭，造成数十人死亡和受伤，其中大多数是妇女和儿童。胡塞武装称，自针对也门的军事行动升级以来，沙特和美国发动的空袭和导弹袭击总数已达8430次。",
+      "id": "ab1xpc8bv",
+      "title": "酒旅巨头踩雷：Booking.com 平台第三方服务商发生数据泄露，部分旅客身份证件外泄",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-20 08:17",
+      "datetime": "2026-12-20 08:17",
+      "source": "IT之家",
+      "url": "/1/044/655.htm",
+      "summary": "Booking.com 第三方身份核验服务商泄露用户证件信息与验证图片，平台自身系统未受影响，尚未披露涉事方及受害人数。近期已有多家住宿预订平台遭遇数据安全事件，用户需警惕钓鱼诈骗。#Booking.com 数据泄露#",
       "relatedStocks": [
-        "军工",
-        "黄金"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "军工",
-        "避险资产"
+        "网络安全",
+        "防御板块"
       ],
       "bearConcepts": [
-        "风险资产"
+        "周期股"
       ],
       "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
+        "计算机",
+        "公用事业"
       ],
       "bearIndustries": [
-        "航空",
-        "旅游"
+        "顺周期"
       ],
       "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
+      "momentum": 36,
+      "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab7bl69i",
-      "title": "俄罗斯别尔哥罗德州行动指挥部：一架FPV无人机袭击该州一辆汽车，造成一名平民死亡。",
-      "tag": "地缘/政治",
-      "region": "全球",
+      "id": "ab1cu7vgi",
+      "title": "意大利最大独立律所确认数据泄露，黑客声称窃取收购协议草案等机密文件",
+      "tag": "宏观/综合",
+      "region": "欧洲",
       "concept": "macro",
-      "time": "2026-12-20 04:09",
-      "datetime": "2026-12-20 04:09",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inketkex9918232.d.html",
-      "summary": "俄罗斯别尔哥罗德州行动指挥部：一架FPV无人机袭击该州一辆汽车，造成一名平民死亡。",
+      "time": "2026-12-20 08:13",
+      "datetime": "2026-12-20 08:13",
+      "source": "IT之家",
+      "url": "/1/044/654.htm",
+      "summary": "黑客组织“2027 Dataleaks”声称从意大利最大独立律所 Chiomenti 窃取收购协议草案等机密文件，系社会工程学攻击导致，目前事件已被律所遏制。#数据泄露#",
       "relatedStocks": [
-        "军工",
-        "黄金"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "军工",
-        "避险资产"
+        "网络安全",
+        "防御板块"
       ],
       "bearConcepts": [
-        "风险资产"
+        "周期股"
       ],
       "bullIndustries": [
-        "军工",
-        "黄金"
+        "计算机",
+        "公用事业"
       ],
       "bearIndustries": [
-        "航空",
-        "旅游"
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abdapk5q",
+      "title": "微软 IIS 漏洞惹祸：美国司法部确认警报系统遭黑客入侵、国务院关停多套系统火速打补丁",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-20 07:38",
+      "datetime": "2026-12-20 07:38",
+      "source": "IT之家",
+      "url": "/1/044/648.htm",
+      "summary": "美国司法部证实正逐步淘汰的旧版紧急警报系统遭黑客入侵，已关闭该系统。攻击者借微软 IIS 漏洞 CVE-2026-142748 发起攻击，近 80 个美联邦机构受波及，暂未证实个人数据泄露。#美国联邦机构遭黑客攻击#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
       ],
       "heat": 24,
       "momentum": 26,
@@ -275,48 +357,16 @@
       "_auto": true
     },
     {
-      "id": "ab15dgz52",
-      "title": "为 AI Coding 而生：Anthropic 开源类 Rust 语言 Rattle，含 AnTT 定理证明器和 x86 形式化模型",
-      "tag": "科技/科学突破",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-19 22:50",
-      "datetime": "2026-12-19 22:50",
-      "source": "IT之家",
-      "url": "/1/044/616.htm",
-      "summary": "Anthropic 于 12 月 17 日开源类 Rust 依赖类型语言 Rattle，主打端到端形式化验证，含 AnTT 定理证明器与 x86 形式化模型，目前处于预览阶段不建议生产使用。#AI 编程 #开源项目#",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 74,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abija8rn",
-      "title": "法国总理勒科尔尼：对执法人员下达的指示很明确，阻止暴力行为，逮捕肇事者并将其送上法庭。",
+      "id": "abghu7nf",
+      "title": "以军空袭加沙地带南部 致至少3人死亡",
       "tag": "宏观/综合",
-      "region": "欧洲",
+      "region": "全球",
       "concept": "macro",
-      "time": "2026-12-20 02:50",
-      "datetime": "2026-12-20 02:50",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inketcyn3949990.d.html",
-      "summary": "法国总理勒科尔尼：对执法人员下达的指示很明确，阻止暴力行为，逮捕肇事者并将其送上法庭。",
+      "time": "2026-12-20 01:55",
+      "datetime": "2026-12-20 01:55",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566883",
+      "summary": "财联社12月20日电，据加沙地带医疗部门当地时间19日消息，以色列军队当天傍晚空袭加沙地带南部汗尤尼斯马瓦西地区，造成至少3名巴勒斯坦人死亡、另有多人受伤。以色列方面对此暂无回应。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -331,41 +381,6 @@
       ],
       "bearIndustries": [
         "顺周期"
-      ],
-      "heat": 42,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abce8bs7",
-      "title": "乌克兰武装部队总参谋部19日在社交媒体发文说，18日晚至19日凌晨，乌军袭击了位于俄罗斯克拉斯诺达尔边疆区的伊利斯基炼油厂。 乌军总参谋部称，过去一夜，伊利斯基炼油厂所在的谢韦尔…",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-20 01:25",
-      "datetime": "2026-12-20 01:25",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkesxsi8658160.d.html",
-      "summary": "乌克兰武装部队总参谋部19日在社交媒体发文说，18日晚至19日凌晨，乌军袭击了位于俄罗斯克拉斯诺达尔边疆区的伊利斯基炼油厂。 乌军总参谋部称，过去一夜，伊利斯基炼油厂所在的谢韦尔斯基区发生多起爆炸和火灾。该炼油厂是俄南部最大的炼油厂之一，每年加工石油约660万吨，为俄罗斯军队供应燃料。（新华社）",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
       ],
       "heat": 29,
       "momentum": 18,
@@ -373,117 +388,16 @@
       "_auto": true
     },
     {
-      "id": "abq46dc9",
-      "title": "乌克兰武装部队袭击了扎波罗热地区“新俄罗斯”公路上的一辆班车，车上载有11名乘客，有3人受伤。",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-20 02:08",
-      "datetime": "2026-12-20 02:08",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inketcyn3935070.d.html",
-      "summary": "乌克兰武装部队袭击了扎波罗热地区“新俄罗斯”公路上的一辆班车，车上载有11名乘客，有3人受伤。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ablqh3ia",
-      "title": "据加沙地带医疗部门当地时间19日消息，以色列军队当天傍晚空袭加沙地带南部汗尤尼斯马瓦西地区，造成至少3名巴勒斯坦人死亡、另有多人受伤。以色列方面对此暂无回应。（央视新闻）",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-20 01:08",
-      "datetime": "2026-12-20 01:08",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkesxre0106172.d.html",
-      "summary": "据加沙地带医疗部门当地时间19日消息，以色列军队当天傍晚空袭加沙地带南部汗尤尼斯马瓦西地区，造成至少3名巴勒斯坦人死亡、另有多人受伤。以色列方面对此暂无回应。（央视新闻）",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1ia7eec",
-      "title": "沙特领导的联军：袭击了胡塞武装使用的也门拉萨伊萨港。",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-20 02:14",
-      "datetime": "2026-12-20 02:14",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inketcyk9369526.d.html",
-      "summary": "沙特领导的联军：袭击了胡塞武装使用的也门拉萨伊萨港。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 38,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1fzy0d6",
-      "title": "伊朗称霍尔木兹海峡东部两艘“违规”油轮爆炸，涉事油轮增至四艘",
+      "id": "ab1ctyxia",
+      "title": "伊朗称霍尔木兹海峡以东两艘油轮发生爆炸",
       "tag": "能源/资源",
       "region": "全球",
       "concept": "energy",
-      "time": "2026-12-19 23:45",
-      "datetime": "2026-12-19 23:45",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/7x24/2026-12-19/doc-inkesxsi8603750.shtml",
-      "summary": "伊朗革命卫队海军公共关系部表示，过去数小时内，两艘违规油轮在霍尔木兹海峡东部以船对船（STS）方式转运原油时发生爆炸并起火。",
+      "time": "2026-12-20 00:23",
+      "datetime": "2026-12-20 00:23",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566880",
+      "summary": "财联社12月20日电，当地时间19日，伊朗伊斯兰革命卫队海军宣布，在过去几个小时内，两艘正在进行原油“船对船”转运作业的油轮，在霍尔木兹海峡以东海域发生爆炸并起火。加上这两艘船，自当天清晨以来，在霍尔木兹海峡附近发生爆炸的油轮总数已达四艘。",
       "relatedStocks": [
         "中国石油",
         "紫金矿业"
@@ -505,7 +419,7 @@
         "航空运输",
         "化工"
       ],
-      "heat": 33,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
@@ -540,22 +454,55 @@
         "航空",
         "旅游"
       ],
-      "heat": 47,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab1uxh0nx",
-      "title": "市场资讯：美国据称将塞尔维亚工厂爆炸归咎于俄罗斯间谍。",
+      "id": "ab1yc2m80",
+      "title": "法国一军工企业工厂发生火灾 已致3人受伤",
+      "tag": "宏观/综合",
+      "region": "欧洲",
+      "concept": "macro",
+      "time": "2026-12-19 17:57",
+      "datetime": "2026-12-19 17:57",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566848",
+      "summary": "财联社12月19日电，当地时间12月19日，法国下莱茵省政府发布公报称，当天上午，位于该省莫尔塞姆市的军工企业赛峰集团旗下一家工厂发生火灾，已造成3人受伤。据了解，涉事工厂主要生产军用及民用飞机的机轮、制动系统和液压设备等。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "军工",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1vpmn5y",
+      "title": "乌方称袭击俄罗斯南部一处炼油厂",
       "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-20 01:15",
-      "datetime": "2026-12-20 01:15",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkesxsn9475434.d.html",
-      "summary": "市场资讯：美国据称将塞尔维亚工厂爆炸归咎于俄罗斯间谍。",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-20 07:15",
+      "datetime": "2026-12-20 07:15",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566895",
+      "summary": "财联社12月20日电，乌克兰武装部队总参谋部在社交媒体发文称，18日晚至19日凌晨，乌军袭击了位于俄罗斯克拉斯诺达尔边疆区的伊利斯基炼油厂。乌军总参谋部称，过去一夜，伊利斯基炼油厂所在的谢韦尔斯基区发生多起爆炸和火灾。该炼油厂是俄南部最大的炼油厂之一，每年加工石油约660万吨，为俄罗斯军队供应燃料。此外，过去一夜，乌军还袭击了克拉斯诺达尔边疆区滨海阿赫塔尔斯克市一处无人机港。…",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -575,41 +522,111 @@
         "航空",
         "旅游"
       ],
-      "heat": 33,
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab4otxay",
+      "title": "欧盟称将加大投资以加强黑海海上安全",
+      "tag": "地缘/政治",
+      "region": "欧洲",
+      "concept": "macro",
+      "time": "2026-12-20 07:12",
+      "datetime": "2026-12-20 07:12",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566894",
+      "summary": "当地时间19日，欧盟委员会主席冯德莱恩就3艘商船在黑海遭袭发表声明，重申欧盟将额外调动7000万欧元，用于加强罗马尼亚和保加利亚沿海的搜救能力，并加快建立黑海海事安全中心。冯德莱恩称，黑海的安全关系到整个欧盟的安全。她还呼吁，将围绕乌克兰危机提出的停火安排扩大至黑海海域及其沿岸地区。罗马尼亚此前表示，当地时间18日，有3艘商船在罗马尼亚黑海沿岸遭无人机袭击。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "abnevvr1",
+      "title": "苏丹西部遭无人机袭击 造成数十人伤亡",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-20 06:09",
+      "datetime": "2026-12-20 06:09",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566889",
+      "summary": "财联社12月20日电，当地时间12月19日，苏丹西部南达尔富尔州首府尼亚拉市遭遇大规模无人机袭击，造成数十名平民伤亡。目击者表示，当地一处流离失所者营地和一个市场分别遭到袭击。其中，流离失所者营地遇袭造成10名平民死亡、6人受伤；市场遇袭则造成数十人伤亡。尼亚拉市自2023年10月以来一直由快速支援部队控制，也是快速支援部队及其盟友成立的“平行政府”行政中心所在地。近期，尼亚…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ab17kgwkx",
-      "title": "原油：油价震荡但录得两个月来最大单周涨幅 中东石油运输保持韧性",
-      "tag": "金融/宏观",
+      "id": "ab6myt2r",
+      "title": "以军袭击加沙地带多地 致多人伤亡",
+      "tag": "地缘/政治",
       "region": "全球",
-      "concept": "finance",
-      "time": "2026-12-19 04:47",
-      "datetime": "2026-12-19 04:47",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqyyy9031865.shtml",
-      "summary": "原油价格周五走势震荡，但仍录得两个月最大单周涨幅；在市场流动性稀薄之际，投资者在权衡中东船只遇袭与该地区石油出口保持韧性的影响。",
+      "concept": "macro",
+      "time": "2026-12-19 16:47",
+      "datetime": "2026-12-19 16:47",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566834",
+      "summary": "财联社12月19日电，当地时间19日，据加沙地带医疗部门消息，自当天凌晨起，以军对加沙地带中部和南部多地发动袭击。据悉，以军战机19日轰炸加沙地带中部迈加齐难民营一处房屋并引发火灾，造成2名巴勒斯坦人死亡、多人受伤。以军炮兵当天还炮击了加沙地带中部布赖杰难民营北部地区，以军坦克也在汗尤尼斯西北部开火。此外，一名巴勒斯坦人18日晚在以军对加沙地带南部汗尤尼斯的空袭中受伤，于19…",
       "relatedStocks": [
-        "美股科技",
+        "军工",
         "黄金"
       ],
       "bullConcepts": [
-        "石油",
-        "黄金",
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "高估值成长股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "石油石化",
-        "银行",
+        "国防军工",
+        "军工",
         "黄金"
       ],
       "bearIndustries": [
-        "高杠杆地产"
+        "航空",
+        "旅游"
       ],
       "heat": 24,
       "momentum": 18,
