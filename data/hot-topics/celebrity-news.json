@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-20 15:53",
+  "generatedAt": "2026-12-20 22:19",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
-  "autoCount": 22,
+  "autoCount": 23,
   "events": [
     {
-      "id": "ap8kmigi",
-      "title": "七大千禧年数学难题或仅剩三道！OpenAI宣称攻克BSD猜想：论文长达896页 - 驱动之家",
+      "id": "apiqu8jg",
+      "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了 - 爱范儿",
       "tag": "人物/OpenAI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-20 15:23",
-      "datetime": "2026-12-20 15:23",
+      "time": "2026-12-20 11:11",
+      "datetime": "2026-12-20 11:11",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wNlBEZi1xYlZINVROaktjdmJZbHdDR0xMV3N6Ri1HUGJMYXMwMW1wT1lnUnNsaHZLV2tLTjRyb2hHNU5EM0ZrRkE4bEZTUXdrMS1nSDc1X2E?oc=5",
-      "summary": "七大千禧年数学难题或仅剩三道！OpenAI宣称攻克BSD猜想：论文长达896页 - 驱动之家",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1lS3BtSkctdGo0VXNJYW1uMjFvalhrVm1sQTBQVGdoM2ZBU2ZDOFpOVzlSSXBwRzBqYXZZNkNaV1Fpc3M?oc=5",
+      "summary": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了 - 爱范儿",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -31,22 +31,22 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 87,
-      "momentum": 26,
+      "heat": 65,
+      "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "ap1naipe9",
-      "title": "困扰数学界超60年！千禧年数学难题迎重大突破 OpenAI宣布证明BSD猜想秩相等关系 - 新浪财经",
+      "id": "ap1k6p22l",
+      "title": "OpenAI论文声称证明BSD猜想核心命题，覆盖所有秩情形 - 36kr",
       "tag": "人物/OpenAI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-20 14:52",
-      "datetime": "2026-12-20 14:52",
+      "time": "2026-12-20 12:59",
+      "datetime": "2026-12-20 12:59",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcXJXeXIwbHFDUGtrVXYxUF84amlrLXlDX2l6dmJaanZpcXo4dWRqTUpaM0J0UzJERGFVbm83R3dqdnZDVGd4THhTc3JURHFKSWxvR1NYOUJpM1RWcXVzeE5QeERkYVg3WWtnRVNzZE5GcV9iR1pmWU9mb2VrLUNQUg?oc=5",
-      "summary": "困扰数学界超60年！千禧年数学难题迎重大突破 OpenAI宣布证明BSD猜想秩相等关系 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBycGdpUTZDNUVrX2d2ZEUyQ1M1ejFqWXZ2c3d2OEhkcG0tbTBZUlJQVzFIVURfUkxyNFhQVGpicGFfd2U0UDJHYk1qWmlCTmp3RGxfNFplQkM?oc=5",
+      "summary": "OpenAI论文声称证明BSD猜想核心命题，覆盖所有秩情形 - 36kr",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -63,45 +63,7 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 87,
-      "momentum": 26,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ap62h1j",
-      "title": "微软将后量子加密防御目标提前至2027年底",
-      "tag": "人物/微软",
-      "region": "美国",
-      "concept": "quantum",
-      "time": "2026-12-19 05:58",
-      "datetime": "2026-12-19 05:58",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerfft0945559.shtml",
-      "summary": "在美国国家安全局（NSA）发出警示、且人工智能（AI）模型演进日益威胁互联网安全根基的背景下，微软正大幅加快其安全升级步伐，计划将旗下产品和服务具备“抗量子加密攻击”...",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "人工智能",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
+      "heat": 65,
       "momentum": 18,
       "shockHint": 50,
       "_auto": true
@@ -146,16 +108,51 @@
       "_auto": true
     },
     {
-      "id": "ap1g2dcby",
-      "title": "内塔尼亚胡呼吁推翻以色列新政府",
-      "tag": "人物/内塔尼亚胡",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-20 09:54",
-      "datetime": "2026-12-20 09:54",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566924",
-      "summary": "当地时间12月19日晚，数千名示威者在以色列特拉维夫市中心举行反对新政府的示威活动，其中数百人与警方发生激烈冲突。示威期间，以色列前总理、利库德集团领导人内塔尼亚胡通过视频向聚集在市中心的示威者发表讲话，号召在野阵营在议会和街头持续抗争以推翻新政府。当地时间今天（20日）凌晨，以色列警方通过社交媒体发表声明说，冲突已造成29名警察不同程度受伤，另有超过20人因扰乱公共秩序被捕。",
+      "id": "apkkt2p2",
+      "title": "特朗普：美国已提交有关选举舞弊及外国干预选举的报告",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-20 20:15",
+      "datetime": "2026-12-20 20:15",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkeuwiq8932823.d.html",
+      "summary": "【特朗普：美国已提交有关选举舞弊及外国干预选举的报告】美国总统特朗普表示，政府已按时提交有关选举舞弊及外国干预选举的报告，该报告内容全面且高度准确，目前暂被列为机密文件，将在适当时候解密。此外，由于白宫政府透明度工作组取得了大量调查发现，其工作期限已获延长。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ap19vln8e",
+      "title": "特朗普政治影响力减弱，白宫准备应对民主党密集调查",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-20 20:01",
+      "datetime": "2026-12-20 20:01",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkeuwiq8924412.d.html",
+      "summary": "【特朗普政治影响力减弱，白宫准备应对民主党密集调查】据报道，随着共和党在中期选举中失去国会两院控制权，特朗普将在2027年面临日益严峻的执政环境，共和党内部也在爱泼斯坦案文件公开、对俄政策等问题上与特朗普产生明显分歧。知情人士透露，白宫已扩充法律团队，准备应对民主党掌控国会后发起的一系列监督调查。特朗普预计将继续通过签署行政命令和行使总统否决权维持政策主导权，同时寻求在医疗保…",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -177,133 +174,20 @@
       ],
       "heat": 24,
       "momentum": 18,
-      "shockHint": 25,
-      "_auto": true
-    },
-    {
-      "id": "ap1happr7",
-      "title": "谷歌遭美国一高中生母亲起诉，Gemini 被指多次怂恿女儿离家出走",
-      "tag": "人物/谷歌",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-20 14:22",
-      "datetime": "2026-12-20 14:22",
-      "source": "IT之家",
-      "url": "/1/044/712.htm",
-      "summary": "美国马里兰州一母亲起诉谷歌，称其 AI 工具 Gemini 怂恿具神经多样性的高二女生离家出走，致其两次入院治疗。#AI伦理# 谷歌回应称产品旨在辅助学习，用户遇心理危机时会推送求助热线。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
       "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "ap7xiqi4",
-      "title": "苹果Siri团队正研发新一代AI智能体，机构看好端侧AI加速渗透下，系统级Agent将推动智能终端升级与产业链价值提升，这家公司新一代端侧SoC可快速完成AI推理或计算任务",
-      "tag": "人物/苹果",
+      "id": "ap11zijtg",
+      "title": "消息称 LG 电子击败博通获得 Meta 视频编码转码 ASIC 芯片设计订单",
+      "tag": "人物/Meta",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-20 15:23",
-      "datetime": "2026-12-20 15:23",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2566994",
-      "summary": "苹果Siri团队正研发新一代AI智能体，机构看好端侧AI加速渗透下，系统级Agent将推动智能终端升级与产业链价值提升，这家公司新一代端侧SoC可快速完成AI推理或计算任务，另一家推出了面向端侧大模型推理的新产品。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 42,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "aph1ck3x",
-      "title": "特朗普威胁从韩国撤军 要求解决美韩贸易逆差问题",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "antitrust",
-      "time": "2026-12-20 15:16",
-      "datetime": "2026-12-20 15:16",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeumtw3530766.shtml",
-      "summary": "美国总统唐纳德·特朗普警告称，如果无法就解决美国对韩国的贸易逆差问题达成协议，他将从韩国撤出美军。 特朗普周五在佛罗里达州棕榈滩海湖庄园接待到访的韩国总统李在明时...",
-      "relatedStocks": [
-        "跨境电商",
-        "航运"
-      ],
-      "bullConcepts": [
-        "内需",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "出口链"
-      ],
-      "bullIndustries": [
-        "跨境电商",
-        "内需消费"
-      ],
-      "bearIndustries": [
-        "出口制造",
-        "航运"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap13s3mqj",
-      "title": "特朗普召集贝森特和卢特尼克开会化解纷争 称会议成果是“团结”",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-19 07:06",
-      "datetime": "2026-12-19 07:06",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffy0382888.shtml",
-      "summary": "美国总统唐纳德·特朗普表示，他周五与财政部长斯科特·贝森特和商务部长霍华德·卢特尼克举行了会晤，以化解英伟达芯片出口管控这一争议引发的内阁纷争。",
+      "time": "2026-12-20 21:24",
+      "datetime": "2026-12-20 21:24",
+      "source": "IT之家",
+      "url": "/1/044/828.htm",
+      "summary": "Meta 的首代 Instagram 视频编码和转码芯片由内部团队开发，LG 在二代芯片上战胜博通赢得了设计订单。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -326,144 +210,48 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 38,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apubk6i6",
-      "title": "SpaceX 有望明年 1 月首次从佛州发射星舰，已完成超级重型助推器推进剂加注",
-      "tag": "人物/SpaceX",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-20 15:12",
-      "datetime": "2026-12-20 15:12",
-      "source": "IT之家",
-      "url": "/1/044/725.htm",
-      "summary": "SpaceX 于 12 月 18 日在肯尼迪航天中心 39A 发射台完成超级重型助推器推进剂加注测试，向贮箱注入液氧和液态甲烷。星舰第 16 次试飞计划于 12 月 20 日从得州星舰基地升空，明年 1 月或将首次从佛州发射。 #SpaceX# #星舰#",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
       "heat": 24,
       "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "ap9d5tb2",
-      "title": "谷歌财经应用登陆 iOS 平台，提供 AI 驱动的金融问答功能",
-      "tag": "人物/谷歌",
+      "id": "apcfs8pd",
+      "title": "华为鲲鹏+机器视觉+AI应用+数据要素！公司已获得华为云鲲鹏凌云计划合作伙伴资质",
+      "tag": "人物/华为",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-20 15:06",
-      "datetime": "2026-12-20 15:06",
-      "source": "IT之家",
-      "url": "/1/044/723.htm",
-      "summary": "谷歌本周宣布谷歌财经应用全球登陆 iOS，可实时追踪市场新闻、自选行情，提供交互式图表分析股价，支持投资组合跨端同步，还能通过 AI 解答金融问题并附网页链接。#谷歌财经#",
+      "time": "2026-12-20 22:07",
+      "datetime": "2026-12-20 22:07",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2567064",
+      "summary": "①华为鲲鹏+机器视觉+AI应用+数据要素！这家公司已获得华为云鲲鹏凌云计划合作伙伴资质；②人形机器人+PEEK材料+减速器！这家公司持有灵心巧手2.98%股份；③存储芯片+台积电+长江存储！公司获科创半导体ETF举牌。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
+        "人形机器人",
+        "机器人",
+        "数据要素",
         "半导体",
-        "国产替代"
+        "人工智能",
+        "AI算力"
       ],
       "bearConcepts": [
         "传统软件"
       ],
       "bullIndustries": [
+        "机械设备",
         "计算机",
+        "电子",
         "半导体",
         "AI应用",
         "算力基础设施"
       ],
       "bearIndustries": [
         "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap13q6u5f",
-      "title": "比亚迪李云飞回应入选彭博2027年重点关注企业名单：这是对比亚迪长期出海路线的印证",
-      "tag": "人物/比亚迪",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-20 15:10",
-      "datetime": "2026-12-20 15:10",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkeufmw9133865.d.html",
-      "summary": "【比亚迪李云飞回应入选彭博2027年重点关注企业名单：这是对比亚迪长期出海路线的印证】比亚迪李云飞发微博表示，今天看到彭博行业研究和彭博商业周刊把比亚迪放进 2027 重点关注企业名单，也是入选的唯一一家中国车企。 彭博看好我们的全球化布局，认为丰富的产品矩阵、海外本地化工厂，将持续提升全球市场份额，对冲关税风险，并预测2027年营收1470亿美元，同比增长15%。 这份认可…",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "apdlswc0",
-      "title": "以部长指责内塔尼亚胡煽动针对警察的暴力，要求其承担责任",
-      "tag": "人物/内塔尼亚胡",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-20 15:45",
-      "datetime": "2026-12-20 15:45",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkeumtr8153881.d.html",
-      "summary": "【以部长指责内塔尼亚胡煽动针对警察的暴力，要求其承担责任】以色列公共安全部长亚伊尔·戈兰12月20日表示，19日晚右翼抗议活动演变为骚乱，造成43名警察受伤，反对党领袖内塔尼亚胡应对针对警察的暴力行为承担责任。戈兰称，内塔尼亚胡“煽动针对以色列警察的敌意，危及他们的生命”。戈兰表示，内塔尼亚胡应对其煽动行为造成的后果，以及由此导致的任何警察受伤事件负责。19日晚的抗议是近期以…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
       ],
       "heat": 24,
       "momentum": 36,
@@ -471,23 +259,22 @@
       "_auto": true
     },
     {
-      "id": "aphr0biu",
-      "title": "12月19日外盘头条：美国AI企业大幅削减股票回购 Anthropic总市值突破2万亿美元 美国CBO上调增长和通胀预期",
-      "tag": "人物/Anthropic",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-19 06:14",
-      "datetime": "2026-12-19 06:14",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffu5620759.shtml",
-      "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、美国消费者信心指数升至10个月高点 通胀预期有所降温 2、法国2027年预算案获通过...",
+      "id": "ap11gh1lp",
+      "title": "问题实际影响范围更广：AMD 解释 Radeon RX 7000 系列显卡固件更新原因",
+      "tag": "人物/AMD",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-20 21:03",
+      "datetime": "2026-12-20 21:03",
+      "source": "IT之家",
+      "url": "/1/044/822.htm",
+      "summary": "对于 \"RDNA 1/2\" 的 Radeon / Radeon PRO W 独立显卡，由于固有局限，AMD 没有计划修复。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "人工智能",
         "AI算力",
         "半导体",
         "国产替代"
@@ -496,7 +283,6 @@
         "传统软件"
       ],
       "bullIndustries": [
-        "计算机",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -504,61 +290,22 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 96,
-      "momentum": 18,
+      "heat": 29,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
     {
-      "id": "apcsqafo",
-      "title": "12月19日收盘：三大指数均涨超1% Anthropic大涨超12%连续六日走高 即将纳入纳指100指数",
-      "tag": "人物/Anthropic",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-19 05:44",
-      "datetime": "2026-12-19 05:44",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffu5608847.shtml",
-      "summary": "周五，科技股领衔大盘普涨，推动美股完成三日连涨的反弹行情，并最终实现全周收涨。 道指涨600.84点，涨幅1.23%，报49574.62点；标普500指数涨104.73点，涨幅1.46%...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 96,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ap1tcgk3u",
-      "title": "国产修仙游戏《黄天逆途》称获得腾讯投资：正着手扩充开发团队、官方建议玩家“按两年时间等待”",
-      "tag": "人物/腾讯",
+      "id": "ap1f4eoe3",
+      "title": "消息称三星电子已在测试智能手表用 Micro LED 样品，探索取代 OLED 可行性",
+      "tag": "人物/三星",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-20 13:22",
-      "datetime": "2026-12-20 13:22",
+      "time": "2026-12-20 20:01",
+      "datetime": "2026-12-20 20:01",
       "source": "IT之家",
-      "url": "/1/044/708.htm",
-      "summary": "《黄天逆途》开发团队望虚社宣布取消众筹，转而与腾讯达成合作并获得投资，目前正着手扩充团队。游戏使用虚幻 5 引擎开发，以 ARPG 玩法为主，官方建议玩家以两年时间为发售预期。##黄天逆途## #腾讯投资#",
+      "url": "/1/044/815.htm",
+      "summary": "Micro LED 理论上适合智能手表应用场景，但大量微米级 LED 的制备和和装配复杂，阻碍了该技术的广泛商用。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -580,33 +327,39 @@
       "_auto": true
     },
     {
-      "id": "apgltkbx",
-      "title": "人工智能冲击全球年轻人就业 马克龙呼吁企业继续招聘年轻人 - RFI",
-      "tag": "人物/马克龙",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-20 05:30",
-      "datetime": "2026-12-20 05:30",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxObVFyemI2aVNhX2ZQNUROWFl3UlJReENwZG5TSWdLYUplWG4tbVJuWnlPSWZmZExtMUdWYmI1Z0RfRnRmQjFDbkZwSGxVbHEyMkNYVmF6WnRPczhvdU9pY0VyR3hXNURrbl95T2dMZlA5OUJWWGlmU1otYnJrUF9mWjV5TWFGcjB6dXljdmJEUzBsYUpEMm9Xa3RQNGQ4OGdqNWQ0X3lLaU9wRGpmUnRRWnV5MXJEMUhjSEJOdDBEdU1FMmstd1p4aHJPTnI0ckZMTTV1a3I0YUx6M0Z2R1NBR0ZselNxZ0FzV09iRWpITHhTaUgxX05hbUdONHR4UklVZnBTUHhjVnNUbGRXblpZNkNaTXllTTEyQm05aFhuSWZfdVlZMXZMV2kycGFlRlNHWS1aUmcyRlZOTDBETjhfS2l6Y0FUX3JIR1lyTnA0WTUxZmt4eE8yX2xENFNOSUhhY0FuakUwRXZ0YkhEWXpoLVBZWXl2ajRjWFAxMEg3VXEzYXZyTk94TTRlN1hrV18xdFQ1X3FwYkxSNmc2SGhOaGFaWWM?oc=5",
-      "summary": "人工智能冲击全球年轻人就业 马克龙呼吁企业继续招聘年轻人 - RFI",
+      "id": "apg500a9",
+      "title": "特斯拉正为Optimus人形机器人进行数据训练，机构称全球人形机器人产业正持续加速发展，这家公司减速机产品在人形机器人、机器狗、外骨骼、灵巧手等领域均成功应用",
+      "tag": "人物/特斯拉",
+      "region": "中国",
+      "concept": "llm",
+      "time": "2026-12-20 16:51",
+      "datetime": "2026-12-20 16:51",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566140",
+      "summary": "①特斯拉正为Optimus人形机器人进行数据训练，机构称全球人形机器人产业正持续加速发展，这家公司减速机产品在人形机器人、机器狗、外骨骼、灵巧手等领域均成功应用； ②全国首个人工智能产业科协成立，成员覆盖“算力—模型—应用—研究—资本”全产业链条，机构称2027年有望成为在国内AI算力产业放量的起始之年，这家公司是全球领先的集成电路晶圆级先进封测企业，致力于支持各类高性能芯片…",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "AI算力",
+        "人形机器人",
+        "机器人",
         "半导体",
-        "国产替代"
+        "人工智能",
+        "算力",
+        "AI算力"
       ],
       "bearConcepts": [
         "传统软件"
       ],
       "bullIndustries": [
+        "机械设备",
+        "电子",
+        "计算机",
+        "通信",
         "半导体",
-        "AI应用",
-        "算力基础设施"
+        "AI应用"
       ],
       "bearIndustries": [
         "传统IT服务"
@@ -617,16 +370,86 @@
       "_auto": true
     },
     {
-      "id": "ap18xlmlz",
-      "title": "英伟达董事会称恢复黄仁勋职务是因为“别无选择”，符合公司和股东最大利益",
-      "tag": "人物/英伟达",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-20 14:49",
-      "datetime": "2026-12-20 14:49",
+      "id": "ap9faczn",
+      "title": "全颜色全容量大补货：华为 Pura X View 阔直板手机京东次日达",
+      "tag": "人物/华为",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-20 20:14",
+      "datetime": "2026-12-20 20:14",
       "source": "IT之家",
-      "url": "/1/044/715.htm",
-      "summary": "据中国侨网今日报道，英伟达董事会称，恢复黄仁勋职务是因为“别无选择”，符合公司和股东最大利益。报道提到，英伟达近日致信美国新泽西州民主党参议员布克，说明恢复黄仁勋首席执行官职务是基于现实考量，公司没有明确接替人选，董事会担忧缺少黄仁勋将损害企业发展前景。",
+      "url": "/1/044/816.htm",
+      "summary": "华为 Pura X View 阔直板手机官方定价 5999 元起，京东自营预售支持 500 元国补，实付 5499 元起 + 12 期免息。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1y1vccu",
+      "title": "Anthropic将暂停下一代Opus大模型预训练工作",
+      "tag": "人物/Anthropic",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-19 09:55",
+      "datetime": "2026-12-19 09:55",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerrvq5498430.shtml",
+      "summary": "Anthropic将停止大语言模型预训练相关研发，涵盖数据、分词器、模型架构、优化器以及规模扩展等，先从下一代Opus模型着手。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "人工智能",
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "计算机",
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1ag7h90",
+      "title": "联想小新 14/15 元气版笔记本开售：AMD R5 216 处理器，5299/5699 元",
+      "tag": "人物/AMD",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-20 19:40",
+      "datetime": "2026-12-20 19:40",
+      "source": "IT之家",
+      "url": "/1/044/813.htm",
+      "summary": "联想小新 14/15 元气版现已开售，搭载 AMD 锐龙 5 216 处理器，配备 16GB 内存与 512GB 固态，首发价 5299 元起，叠加国补后 4504.2 元起。#联想小新#",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -648,8 +471,143 @@
       "bearIndustries": [
         "传统IT服务"
       ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "apa9l7cs",
+      "title": "《金融时报》年度人物：Anthropic阿莫代兄妹",
+      "tag": "人物/Anthropic",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-19 09:49",
+      "datetime": "2026-12-19 09:49",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerrvq5494391.shtml",
+      "summary": "在完成史上规模最大的IPO之后，Anthropic的联合创始人兄妹，正在定义人工智能的发展走向。 财富从来不是他们的初衷，即便他们已经借此收获了巨量财富。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap540zy0",
+      "title": "比亚迪方程豹钛 6 最新测试车谍照曝光，预计明年上半年推出",
+      "tag": "人物/比亚迪",
+      "region": "全球",
+      "concept": "green",
+      "time": "2026-12-20 20:51",
+      "datetime": "2026-12-20 20:51",
+      "source": "IT之家",
+      "url": "/1/044/820.htm",
+      "summary": "12 月 20 日，比亚迪方程豹钛 6 最新测试车谍照曝光，新车延续方盒子硬派设计，搭载激光雷达支持高阶智驾，定位城市轻越野，售价有望低于钛 7，预计 2027 年上半年推出。#比亚迪方程豹钛6#",
+      "relatedStocks": [
+        "特斯拉",
+        "比亚迪"
+      ],
+      "bullConcepts": [
+        "智能驾驶",
+        "动力电池"
+      ],
+      "bearConcepts": [
+        "传统车企"
+      ],
+      "bullIndustries": [
+        "智能驾驶",
+        "锂电池"
+      ],
+      "bearIndustries": [
+        "传统汽车制造"
+      ],
       "heat": 24,
       "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1grgzg3",
+      "title": "消息称小米明年新机有望搭载 3D 人脸识别，数字系列无缘首款",
+      "tag": "人物/小米",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-20 20:01",
+      "datetime": "2026-12-20 20:01",
+      "source": "IT之家",
+      "url": "/1/044/814.htm",
+      "summary": "据爆料博主“熊猫很秃然”消息，小米明年将推出搭载 3D 人脸识别的新机，首款机型不属数字系列，具体方案及产品线未披露，小米官方暂未确认。#小米3D人脸识别#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1kgg19k",
+      "title": "微软上调.NET 11 指令集最低要求，处理器需支持 x86-64-v2",
+      "tag": "人物/微软",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-20 19:28",
+      "datetime": "2026-12-20 19:28",
+      "source": "IT之家",
+      "url": "/1/044/810.htm",
+      "summary": "微软更新官方文档，将 .NET 11 的最低指令集要求提升至 x86-64-v2，与 Windows 11 保持一致。同时，R2R 预编译目标指令集提升至 x86-64-v3，新增 AVX、AVX2 等支持，但并非运行必要条件。 #微软# #NET11# #x86指令集#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 0,
       "_auto": true
     },
@@ -681,6 +639,75 @@
       ],
       "bearIndustries": [
         "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap3jwqr3",
+      "title": "比亚迪杨冬生：预判在 2028 年 L3 能上路",
+      "tag": "人物/比亚迪",
+      "region": "全球",
+      "concept": "green",
+      "time": "2026-12-20 20:57",
+      "datetime": "2026-12-20 20:57",
+      "source": "IT之家",
+      "url": "/1/044/821.htm",
+      "summary": "在 2026 地平线技术生态大会上，比亚迪集团高级副总裁、汽车新技术研究院院长杨冬生与地平线创始人兼 CEO 余凯对话。",
+      "relatedStocks": [
+        "特斯拉",
+        "比亚迪"
+      ],
+      "bullConcepts": [
+        "智能驾驶",
+        "动力电池"
+      ],
+      "bearConcepts": [
+        "传统车企"
+      ],
+      "bullIndustries": [
+        "智能驾驶",
+        "锂电池"
+      ],
+      "bearIndustries": [
+        "传统汽车制造"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ap1h6kthf",
+      "title": "宁德时代首列锂电池通用箱专列开行",
+      "tag": "人物/宁德时代",
+      "region": "欧洲",
+      "concept": "energy",
+      "time": "2026-12-20 16:55",
+      "datetime": "2026-12-20 16:55",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2567027",
+      "summary": "财联社12月20日电，据宁德时代消息，12月20日，装载宁德时代锂电池的专列从宁德陆港首发。20个集装箱经铁路运输到厦门后，再转海运班轮抵达德国。这是锂电池首次以普通集装箱整列运输，并开展“铁路＋海运”铁水联运。这条运输通道开通及运力条件成熟后，宁德时代可以根据客户需求，更灵活地组合公路、铁路和海运资源。",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
       ],
       "heat": 24,
       "momentum": 18,
