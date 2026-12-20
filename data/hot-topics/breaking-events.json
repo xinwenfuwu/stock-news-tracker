@@ -1,9 +1,73 @@
 {
-  "generatedAt": "2026-12-20 22:19",
+  "generatedAt": "2026-12-21 03:55",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 7,
-  "autoCount": 18,
+  "sourceCount": 5,
+  "autoCount": 14,
   "events": [
+    {
+      "id": "ab13cwv9z",
+      "title": "继黎曼猜想后，OpenAI宣称攻克BSD秩猜想，千禧年7大难题AI或已拿下5个！ - 新浪财经",
+      "tag": "科技/科学突破",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-21 02:43",
+      "datetime": "2026-12-21 02:43",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONzFBWnVmSVB2cVJzLTJ2Qmc5YVlKekRGbHJaR055QklOa1o4ejFIWksyRDlLa0lSUFBxWFhEVktwN3hqZ24tQ1htZTN4di1PeXJ6Smp0UHk0VkVhYkktVmVNTnpvb1B1ckJLTG5PT01LMVRqa3d4bGJIQmg1STdjNDgwTHZLbHV2STl5SkdrVWxJMWhzTGpaQjZR?oc=5",
+      "summary": "继黎曼猜想后，OpenAI宣称攻克BSD秩猜想，千禧年7大难题AI或已拿下5个！ - 新浪财经",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 100,
+      "momentum": 26,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "aboyaxs2",
+      "title": "七大千禧年数学难题又被攻克一道？OpenAI论文声称证明BSD秩猜想 - 财联社",
+      "tag": "科技/科学突破",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-20 10:54",
+      "datetime": "2026-12-20 10:54",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MOFRsYlZ6NHY0ZTdsYnRXQnNxUEhlallPajd1UUFNNWlYUnVJZ3BKaUpDWUIzM24xRkNYSTE1U0JGQWZZZzBaZQ?oc=5",
+      "summary": "七大千禧年数学难题又被攻克一道？OpenAI论文声称证明BSD秩猜想 - 财联社",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 87,
+      "momentum": 18,
+      "shockHint": 50,
+      "_auto": true
+    },
     {
       "id": "abqpdpv4",
       "title": "可控核聚变领域迎来项目与政策双重催化，分析师看好2027年产业有望更进一步，核心环节的景气度有望随项目推进持续提升；底部震荡，科技还是消费占优",
@@ -32,142 +96,8 @@
       ],
       "bearIndustries": [],
       "heat": 24,
-      "momentum": 26,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "abiqu8jg",
-      "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了 - 爱范儿",
-      "tag": "科技/科学突破",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-20 11:11",
-      "datetime": "2026-12-20 11:11",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1lS3BtSkctdGo0VXNJYW1uMjFvalhrVm1sQTBQVGdoM2ZBU2ZDOFpOVzlSSXBwRzBqYXZZNkNaV1Fpc3M?oc=5",
-      "summary": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了 - 爱范儿",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 65,
       "momentum": 18,
       "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab1k6p22l",
-      "title": "OpenAI论文声称证明BSD猜想核心命题，覆盖所有秩情形 - 36kr",
-      "tag": "科技/科学突破",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-20 12:59",
-      "datetime": "2026-12-20 12:59",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBycGdpUTZDNUVrX2d2ZEUyQ1M1ejFqWXZ2c3d2OEhkcG0tbTBZUlJQVzFIVURfUkxyNFhQVGpicGFfd2U0UDJHYk1qWmlCTmp3RGxfNFplQkM?oc=5",
-      "summary": "OpenAI论文声称证明BSD猜想核心命题，覆盖所有秩情形 - 36kr",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 65,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab1usrpb4",
-      "title": "英国海事贸易行动办公室：一艘油轮在伊拉克附近海域遇袭",
-      "tag": "贸易/供应链",
-      "region": "欧洲",
-      "concept": "trade",
-      "time": "2026-12-20 21:45",
-      "datetime": "2026-12-20 21:45",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkeuwim8096063.d.html",
-      "summary": "【英国海事贸易行动办公室：一艘油轮在伊拉克附近海域遇袭】英国海事贸易行动办公室（UKMTO）12月20日发布通报称，一艘油轮在伊拉克法奥以南22.5海里处遭不明抛射物击中，船体受损，目前暂无人员伤亡报告。有关部门正在展开调查，并建议过往船只谨慎航行。",
-      "relatedStocks": [
-        "跨境电商",
-        "航运"
-      ],
-      "bullConcepts": [
-        "内需",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "出口链"
-      ],
-      "bullIndustries": [
-        "跨境电商",
-        "内需消费"
-      ],
-      "bearIndustries": [
-        "出口制造",
-        "航运"
-      ],
-      "heat": 29,
-      "momentum": 31,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ab1uke5h4",
-      "title": "伊朗一科技公司高级专家在德黑兰附近遇袭身亡",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-20 21:22",
-      "datetime": "2026-12-20 21:22",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkeuwis3476546.d.html",
-      "summary": "【伊朗一科技公司高级专家在德黑兰附近遇袭身亡】据伊朗媒体报道，一家伊朗科技公司的高级专家及其司机在德黑兰以西的萨法达什特发生的车辆爆炸事件中死亡。初步报告称，此次事件为一起针对性的暗杀行动，爆炸原因仍在调查中。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 12,
       "_auto": true
     },
     {
@@ -204,295 +134,28 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 69,
+      "heat": 83,
       "momentum": 18,
       "shockHint": 12,
       "_auto": true
     },
     {
-      "id": "aboyiewz",
-      "title": "黑龙江省对哈尔滨市有关企业宰销濒死病猪问题提级调查 60人已被采取刑事强制措施",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-20 16:46",
-      "datetime": "2026-12-20 16:46",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2567024",
-      "summary": "【黑龙江省对哈尔滨市有关企业宰销濒死病猪问题提级调查 60人已被采取刑事强制措施】财联社12月20日电，据黑龙江广播电视台官微消息，黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查，目前公安机关已对涉案人员采取刑事强制措施60人，检察机关已批准逮捕15人，省纪委监委对该事件立案审查调查，其中已对5人采取留置措施。黑龙江省将以“零容忍”态度深挖彻查，严惩犯罪，严肃追…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 46,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "ab3kyqz5",
-      "title": "伊朗德黑兰省发生两辆汽车爆炸事件，造成两人死亡",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-20 20:40",
-      "datetime": "2026-12-20 20:40",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkeuwim8060257.d.html",
-      "summary": "【伊朗德黑兰省发生两辆汽车爆炸事件，造成两人死亡】当地时间12月20日，伊朗德黑兰省马拉德地区发生两辆汽车爆炸事件，造成人员伤亡。据伊朗方面消息，本次事件发生在德黑兰省马拉德县萨法达什特地区。当天上午，一辆汽车发生爆炸并起火，随后，火势蔓延至停放在附近的另一辆汽车。据悉，本次事件造成两人死亡，其中一人为附近一家私营企业经理，另一人为该企业司机。目前，针对事故原因的调查正在进行…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "abwagsvd",
-      "title": "乌克兰前武装部队总司令辞去驻英大使职务 或有意竞选总统",
-      "tag": "宏观/综合",
-      "region": "欧洲",
-      "concept": "macro",
-      "time": "2026-12-19 22:46",
-      "datetime": "2026-12-19 22:46",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/7x24/2026-12-19/doc-inkestkq9516365.shtml",
-      "summary": "在辞去乌克兰驻英国大使职务后，扎卢日内正准备在条件允许时挑战乌克兰总统泽连斯基。这位深受欢迎的前乌军总司令于周五突然辞职，引发外界猜测...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 12,
-      "_auto": true
-    },
-    {
-      "id": "abccqzyp",
-      "title": "据苏丹民间机构和目击者20日消息，该国西南部南达尔富尔州首府尼亚拉市一处收容流离失所者的营地19日晚遭无人机袭击，造成13名平民死亡。 目击者20日告诉新华社记者，19日晚，一架…",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-20 21:33",
-      "datetime": "2026-12-20 21:33",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkeuwiu1605299.d.html",
-      "summary": "据苏丹民间机构和目击者20日消息，该国西南部南达尔富尔州首府尼亚拉市一处收容流离失所者的营地19日晚遭无人机袭击，造成13名平民死亡。 目击者20日告诉新华社记者，19日晚，一架无人机从尼亚拉上空发射两枚导弹，击中德雷吉营地内一处足球场及附近市场，造成13名平民死亡、10人受伤，伤者已被送往医院接受治疗。 民间机构“紧急律师倡议”在社交媒体发表声明说，这起袭击事件系苏丹武装部…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 33,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab17wz0la",
-      "title": "乌克兰国防部今天（12月20日）证实，乌军当天对克里米亚大桥发动新一轮打击。乌方称，大桥拱形结构、桥墩及结构连接部位均遭命中，铁路轨道也受到打击，导致列车暂停通行。克里米亚地区行…",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-20 21:21",
-      "datetime": "2026-12-20 21:21",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkeuwis3475927.d.html",
-      "summary": "乌克兰国防部今天（12月20日）证实，乌军当天对克里米亚大桥发动新一轮打击。乌方称，大桥拱形结构、桥墩及结构连接部位均遭命中，铁路轨道也受到打击，导致列车暂停通行。克里米亚地区行政长官阿克肖诺夫今天早些时候通报，乌军使用无人机和导弹再次袭击克里米亚大桥，大桥交通已中断。此前在18日，阿克肖诺夫也称乌克兰袭击了克里米亚大桥，并导致大桥交通中断。俄乌冲突爆发至今，克里米亚大桥已多…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 51,
-      "momentum": 26,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abbu8j29",
-      "title": "伊拉克安全媒体中心称，一艘油轮在伊拉克领海遭不明无人机袭击，未造成人员伤亡或物质损失。",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-20 21:56",
-      "datetime": "2026-12-20 21:56",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkeuwiu1619439.d.html",
-      "summary": "伊拉克安全媒体中心称，一艘油轮在伊拉克领海遭不明无人机袭击，未造成人员伤亡或物质损失。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 29,
-      "momentum": 41,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab179y9bz",
-      "title": "ST海王拉响“1元退市”警报！",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-20 22:07",
-      "datetime": "2026-12-20 22:07",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkevars1501062.shtml",
-      "summary": "来源：资本秘闻 0.84元/股，ST海王（000078）股价已经连续两个交易日低于1元面值。根据深交所相关规则，如果连续20个交易日股票收盘价均低于1元...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abohqhjc",
-      "title": "002482，退市风险压顶，控股股东拟大手笔增持！公司已回购超1亿股",
-      "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-20 19:29",
-      "datetime": "2026-12-20 19:29",
-      "source": "证券时报",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkeurzp8156361.shtml",
-      "summary": "12月20日晚间，广田集团（002482）公告，控股股东深圳市特区建工集团有限公司（下称“特区建工集团”）计划自本公告披露之日起6个月内以集中竞价方式增持公司股份。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abp6xcmi",
-      "title": "AI放大网络攻击威胁 金融行业警铃大作！加央行官员直呼囤现金 - 财联社",
+      "id": "ab5liywz",
+      "title": "美四州起诉OpenAI等企业要求严管AI模型 - 新浪网",
       "tag": "科技/AI",
-      "region": "中国",
-      "concept": "llm",
-      "time": "2026-12-20 10:56",
-      "datetime": "2026-12-20 10:56",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-20 10:32",
+      "datetime": "2026-12-20 10:32",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91c0VjOVgzUmFMYTdtSm1zNHFTVmVoT1dvd3c3WTg4YUxhVFpCZGpqbFFKZ3BuUjYzZmxTcVlfbG9fd1dsQm5jMA?oc=5",
-      "summary": "AI放大网络攻击威胁 金融行业警铃大作！加央行官员直呼囤现金 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95b0Q3bGpDQ0VnR2ZIelF3UWhVdXR5SDhraWdUaXhXb3k4LUJ6OTgyRUpZTXQtc0tKQUNTTWRGMlhILVVnS1JMSFRvVV9FYVc3RGE3RU1qN3E1N3UtQ0twR0hDMS1SUUZ5REN0QXhNMEVWVUNoamtkVHhIb2xOQQ?oc=5",
+      "summary": "美四州起诉OpenAI等企业要求严管AI模型 - 新浪网",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "网络安全",
         "人工智能",
         "AI算力",
         "半导体",
@@ -510,9 +173,114 @@
       "bearIndustries": [
         "传统IT服务"
       ],
+      "heat": 87,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ab1mvflpa",
+      "title": "Anthropic 宣布限制 AI 研究后，英伟达官号发文称“试图限制研究让我们感到困惑”",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-20 22:45",
+      "datetime": "2026-12-20 22:45",
+      "source": "IT之家",
+      "url": "/1/044/836.htm",
+      "summary": "英伟达官方发文“试图限制研究让我们感到困惑”，附黄仁勋受访视频呼吁开源普及 AI 技术，马斯克等业界大佬纷纷反对 AI 研究安全限制措施。#黄仁勋谈开源AI的必要性#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ab1irul12",
+      "title": "会稽山：董事兼总经理唐桂江辞职 易文新接任总经理",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-20 22:44",
+      "datetime": "2026-12-20 22:44",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2567097",
+      "summary": "【会稽山：董事兼总经理唐桂江辞职 易文新接任总经理】财联社12月20日电，会稽山(601579.SH)公告称，公司近日收到董事、总经理唐桂江的书面辞职报告，因个人原因申请辞去董事、总经理及董事会战略委员会委员职务，辞职后不再担任公司任何职务。经董事长提名及董事会审议，决定聘任易文新为公司总经理，任期至第七届董事会届满。同时，公司提名易文新为第七届董事会非独立董事候选人，该议案…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
       "heat": 24,
       "momentum": 18,
-      "shockHint": 0,
+      "shockHint": 12,
+      "_auto": true
+    },
+    {
+      "id": "ab3adluu",
+      "title": "伊朗汽车爆炸致2人死亡 疑为暗杀事件",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-20 23:46",
+      "datetime": "2026-12-20 23:46",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2567117",
+      "summary": "财联社12月20日电，据伊朗法尔斯通讯社20日报道，伊朗首都德黑兰以西的马拉德县当天发生两辆汽车爆炸事件，造成2人死亡。初步调查显示，这是一起疑似“定点暗杀”事件。报道说，死者为事发地附近一私营科技企业的负责人及其司机。事件仍在进一步调查中。另据伊朗塔斯尼姆通讯社报道，该事件涉及安全问题，并非普通事故。报道援引德黑兰省司法部门负责人纳赛尔·阿塔巴蒂的话说，司法部门已要求对该事…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 12,
       "_auto": true
     },
     {
@@ -521,8 +289,8 @@
       "tag": "科技/AI",
       "region": "中国",
       "concept": "llm",
-      "time": "2026-12-20 16:22",
-      "datetime": "2026-12-20 16:22",
+      "time": "2026-12-20 16:26",
+      "datetime": "2026-12-20 16:26",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNcmh0VjBOc0J6emhMN0VnZlVqRVM4emFieTNDdkdHX3piVVNvWm4tTzl1X09vSG5xMVBTY2VGZnRmdWdCLVhmQ1JWdG16QW02SEgwU1E2TTRhYjdDX3FXTVpjTWdIQmN4UnlsUGtaZ041b3dxUWM2NjdhLVNSNnp2Z3MtZEZTVlZ0UHdfTXpRNXlSMTJsR1BvWFJiM2N6MlZ1QVN6SGJ5TkoyVlpqakNVWHRURXJvNDEzNHgyY2d5VHktV250TjJscy1rTEdGNE11NGxiWGtvRy16YXRRWnRicS1CQ01HWTBoRmsyQkxGcFlSZWZidjFFRDBDb3h3LThSRndhU0I5ODRaRTZhT1lQcDRIemd2dHYxVVBrQzZEUTJaRWJSNEVvZ0NDM0wxV2U20gGwAkFVX3lxTFBocTRsR0xRT2xpNTM0NGp3YlV1THhja3dhaE91WmV4V1BOQ3JVU2xwNnl2Vm9NMHZPNzFSU2xzQ1RCbnJEdThTVWdoOFJrelJ4Si1KS2cyR2NlVGFYbzVYakN2TWp6NjFncElPOFpTOTFNZThiVXFUdDlsaWltaDRBOGxSZExEcVMweUp0V0ZfSXpFbV9HdW5rNVpuRUtTdWlRdDZtRG1fT3Q3M3R5WGVMVmFRcGhkQkNhR0FuS1VoeDhTcUtjS1pFejJkdHpWT2MtVExBXzZuMktjSktRM1M5RmFzemNlSDhUN3prdy1MQTdOVmpSX25hYVk5VlJPbW9ld3d1TjhIZ2daS1lKLUJjWnAwM3lhY2dDbDE5cy1lRklFUHFQRUhEZ1ZZeFNXei0?oc=5",
       "summary": "上半年飙涨 下半年暴跌——中国AI热潮走到十字路口 - DW.com",
@@ -555,33 +323,37 @@
       "_auto": true
     },
     {
-      "id": "abip3bvw",
-      "title": "*ST晶华连吃跌停背后：涉嫌欺诈发行亿元罚单压顶，重大违法退市风险高悬",
-      "tag": "宏观/综合",
+      "id": "ab1k6s0xa",
+      "title": "也门胡塞武装称袭击沙特天然气公司、港口及输油泵站",
+      "tag": "能源/资源",
       "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-20 15:00",
-      "datetime": "2026-12-20 15:00",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkeumsm9688324.shtml",
-      "summary": "来源：证券之星 12月15日复牌后，晶华微（688130.SH）变身为*ST晶华，披星戴帽后连“吃”四个“20CM”跌停，最新收盘价较停牌前已经“腰斩”。",
+      "concept": "energy",
+      "time": "2026-12-21 02:37",
+      "datetime": "2026-12-21 02:37",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2567124",
+      "summary": "【也门胡塞武装称袭击沙特天然气公司、港口及输油泵站】财联社12月21日电，也门胡塞武装当地时间20日晚间发表声明称，胡塞武装实施了三次军事行动，分别打击了沙特阿拉伯的多个目标。声明称，第一次行动以沙特天然气公司、民用工业设施和吉达港为目标，打击直接命中目标地点，造成设施受损并引发火灾。第二次行动针对吉赞港，打击精准命中目标，对港口造成破坏。第三次行动以沙特首都利雅得的东西输油…",
       "relatedStocks": [
-        "宽基指数"
+        "中国石油",
+        "紫金矿业"
       ],
       "bullConcepts": [
-        "防御板块"
+        "油气",
+        "贵金属"
       ],
       "bearConcepts": [
-        "周期股"
+        "高耗能制造"
       ],
       "bullIndustries": [
-        "公用事业"
+        "石油开采",
+        "贵金属"
       ],
       "bearIndustries": [
-        "顺周期"
+        "航空运输",
+        "化工"
       ],
       "heat": 24,
-      "momentum": 18,
+      "momentum": 26,
       "shockHint": 0,
       "_auto": true
     },
@@ -614,7 +386,112 @@
       "bearIndustries": [
         "高杠杆地产"
       ],
-      "heat": 29,
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1vymbao",
+      "title": "黎首都大规模集会抗议政府措施并要求驱逐美驻黎大使",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-21 02:40",
+      "datetime": "2026-12-21 02:40",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2567126",
+      "summary": "【黎首都大规模集会抗议政府措施并要求驱逐美驻黎大使】财联社12月21日电，数万名黎巴嫩真主党支持者在黎首都贝鲁特市中心举行大规模集会，抗议黎政府近期针对该组织采取的一系列措施，包括将一起涉及真主党的爆炸物运输案移交司法委员会审理。集会期间，真主党领导人还呼吁驱逐美国驻黎大使。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1fp1d4v",
+      "title": "巴基斯坦外交部：4名巴公民在伊朗遇袭身亡",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-21 01:21",
+      "datetime": "2026-12-21 01:21",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2567121",
+      "summary": "财联社12月21日电，巴基斯坦外交部20日发表声明说，伊朗锡斯坦-俾路支斯坦省19日发生一起袭击事件，造成4名巴公民死亡，另有2人重伤。声明说，巴方强烈谴责此次袭击事件，巴驻伊朗外交使团已与伊朗政府取得联系，寻求对伤者进行领事探视，协调伤者治疗事宜以及将遇难者遗体运回巴基斯坦。声明表示，巴方希望伊朗政府给予全力配合，呼吁彻查该事件并将凶手绳之以法。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 0,
+      "_auto": true
+    },
+    {
+      "id": "ab1ttgd1o",
+      "title": "伊朗称霍尔木兹海峡附近海域发生两起油轮爆炸事件",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-21 01:16",
+      "datetime": "2026-12-21 01:16",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2567120",
+      "summary": "【伊朗称霍尔木兹海峡附近海域发生两起油轮爆炸事件】财联社12月21日电，伊朗伊斯兰革命卫队海军当地时间20日宣布，当晚有两艘油轮在触雷后发生爆炸并起火。其中一艘油轮在霍尔木兹海峡盖奈姆岛以北海域发生爆炸，另一艘则在霍尔木兹海峡以西海域发生爆炸。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
       "momentum": 18,
       "shockHint": 0,
       "_auto": true
@@ -856,44 +733,6 @@
       ],
       "heat": 95,
       "momentum": 92
-    },
-    {
-      "id": "b8",
-      "title": "霍尔木兹海峡三艘油轮爆炸起火，伊朗多地遭袭",
-      "tag": "地缘/能源",
-      "region": "全球",
-      "concept": "energy",
-      "time": "2026-11-08",
-      "datetime": "2026-11-08 11:20",
-      "source": "央视/塔斯尼姆通讯社",
-      "summary": "伊朗革命卫队称11月8日当天已有三艘违规油轮在霍尔木兹海峡东部禁航区触雷爆炸起火；同日格什姆岛等地传出爆炸声，伊朗称遭美军袭击。特朗普宣布针对伊朗的\"铁门\"特遣行动全面展开。海峡通航风险推升原油与航运溢价。",
-      "relatedStocks": [
-        "中国海油",
-        "山东黄金",
-        "航运"
-      ],
-      "bullConcepts": [
-        "石油",
-        "黄金",
-        "油运",
-        "军工"
-      ],
-      "bearConcepts": [
-        "航空",
-        "化工(成本端)"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "航运",
-        "黄金",
-        "军工"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 90,
-      "momentum": 88
     },
     {
       "id": "b9",
