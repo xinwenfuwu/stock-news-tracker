@@ -10591,6 +10591,10 @@ const app = createApp({
      * 不应套用整个概念板块的人群基数（如安乃达公告被算成「银行/流动性」→ 6.34 亿人 / 1.70 亿股民）。
      * 改为按个股自身量级估算；行业头部上市公司不降权（大模型判断为准，白名单仅无 Key 兜底）。 */
     const NAT_STOCK_AFFAIR_RE = /公告|董事会|监事会|股东大会|募集资金|闲置.*(资金|理财)|股权激励|回购|减持|增持|质押|业绩预告|业绩快报|季报|半年报|年报|分红|派息|诉讼|仲裁|担保|更正|澄清/;
+    // 20261221b：个股交易风险事件（退市 / ST / 面值退市 / 终止上市 / 连续跌停 / 立案调查 / 股价异动 …）。
+    // 用户口径：这类事件只影响该股投资者与利益相关人群，不得套用所属概念板块的全体基数
+    // （如 ST海王退市被算成 50亿影响人数 / 1.8亿影响股民）。
+    const NAT_STOCK_RISK_RE = /退市|ST|风险警示|面值退市|终止上市|强制退市|连续.{0,8}跌停|跌停|立案调查|立案侦查|股价异动|异常波动|停牌核查|披星戴帽|摘帽|退市风险/;
     const NAT_MACRO_RE = /国常会|国务院常务|中央经济工作会议|政治局|五年规划|全会|习近平|李强|国务院|中共中央|发改委|工信部|财政部|央行|人民银行|证监会|国资委|科技部|商务部|部委|立法|法案|条例|规划|改革|试点|部署|指导意见|美联储|全球|全世界|G20|WTO|IMF|关税|贸易战|中东|俄乌|原油|OPEC/;
     const NAT_HEAD_COMPANY_RE = /宁德时代|贵州茅台|比亚迪|华为|中芯国际|寒武纪|工业富联|立讯精密|招商银行|中国平安|中国石油|中国移动|美的|格力|隆基|通威|紫金矿业|万华化学|海康威视|中兴通讯|京东方|TCL|三一重工|迈瑞医疗|药明康德|恒瑞医药|台积电|三星|英伟达|苹果|特斯拉|微软|谷歌|亚马逊|Meta|OpenAI|Anthropic|阿里巴巴|腾讯|京东|美团|小米/;
     /** 是否个股专属新闻（本地规则；大模型 isStockOnly 优先在 natImp 层判断） */
@@ -10598,13 +10602,27 @@ const app = createApp({
       const ev = e || {};
       const t = [ev.title, ev.originTitle, ev.summary].filter(Boolean).join(' ');
       if (NAT_MACRO_RE.test(t)) return false;              // 宏观/政策/全球事件不降权
-      if (!NAT_STOCK_AFFAIR_RE.test(t)) return false;      // 无公司事务特征不降权
+      if (!NAT_STOCK_AFFAIR_RE.test(t) && !NAT_STOCK_RISK_RE.test(t)) return false;  // 无公司事务/交易风险特征不降权
       if (NAT_HEAD_COMPANY_RE.test(t)) return false;       // 行业头部公司不降权
       return true;
     }
     // 个股自身量级估算：A 股普通上市公司股民约 3~20 万；影响人群含员工/上下游/家属约 50~200 万
-    const INDIV_STOCK_S = 80000;    // 影响股民数：8 万
-    const INDIV_STOCK_A = 800000;   // 影响人数：80 万
+    const INDIV_STOCK_S = 80000;    // 影响股民数（普通个股公告）：8 万
+    const INDIV_STOCK_A = 800000;   // 影响人数（普通个股公告）：80 万
+    // 20261221b：退市 / ST 风险警示类单独一档——持有人更集中，但债权、员工、家属与退市关注人群更广
+    const INDIV_RISK_S = 100000;    // 影响股民数（退市/ST 风险类）：10 万
+    const INDIV_RISK_A = 1000000;   // 影响人数（退市/ST 风险类）：100 万
+    /** 个股专属新闻分档量级：risk=退市/ST 风险类，affair=普通公司事务 */
+    function individualStockScaleOf(e) {
+      const ev = e || {};
+      const t = [ev.title, ev.originTitle, ev.summary].filter(Boolean).join(' ');
+      const isRisk = NAT_STOCK_RISK_RE.test(t);
+      return {
+        S: isRisk ? INDIV_RISK_S : INDIV_STOCK_S,
+        A: isRisk ? INDIV_RISK_A : INDIV_STOCK_A,
+        tier: isRisk ? 'risk' : 'affair'
+      };
+    }
     // 归一双指标：affected=影响股民数 S，affectedPeople=影响人数 A(含 S)，investorShare=股民占比(%)
     // ⚠️ 本函数不得读取 e.region：cn/us/world 只是分类，不是影响人数的计算依据。
     function resolveInfluence(e) {
@@ -10613,18 +10631,21 @@ const app = createApp({
       let base = c ? (SCOPE_POP[c.scope] || 0) : 0;
       let A = Math.max(S, Math.round(base * (c ? c.r : 0)));   // A = max(概念影响范围人口 × r, S)，保证 S ⊆ A
       let indivDowngraded = false;
-      // 20261215c：个股专属新闻（非行业头部）按个股自身量级降权，不套概念板块基数
+      let indivTier = '';
+      // 20261215c + 20261221b：个股专属新闻（非行业头部）按个股自身量级分档降权，不套概念板块基数
       if (isIndividualStockNews(e)) {
-        S = INDIV_STOCK_S; A = INDIV_STOCK_A; indivDowngraded = true;
+        const scale = individualStockScaleOf(e);
+        S = scale.S; A = scale.A; indivDowngraded = true; indivTier = scale.tier;
       }
       return {
         ...e,
-        affected: S,                                                  // 影响股民数（默认排序口径）
-        affectedPeople: A,                                           // 影响人数（生产生活全部相关人数，含股民）
+        affected: S,                                                  // 影响股民数（该事件所涉股票/板块投资盈亏的股民）
+        affectedPeople: A,                                           // 影响人数（事件对人类生产生活的影响，含股民）
         investorShare: A > 0 ? Math.round(S / A * 1000) / 10 : 0,   // 股民占影响人数的比例
         conceptName: c ? c.name : '综合',
         impactScope: c ? c.scope : 'global',                          // 便于界面/排查说明口径
-        _indivDowngraded: indivDowngraded                             // 20261215c：供悬停说明来源
+        _indivDowngraded: indivDowngraded,                            // 20261215c：供悬停说明来源
+        _indivTier: indivTier                                         // 20261221b：risk=退市/ST，affair=普通个股事务
       };
     }
     const INFLUENCE_EVENTS_SEED = [
@@ -14177,6 +14198,33 @@ const app = createApp({
         inflError.value = (e && e.message) || '影响力事件获取失败';
         showToast('影响力事件获取失败：' + (e && e.message || e), 'error');
       } finally { inflLoading.value = false; }
+    }
+    // ===== 20261221b：一键刷新新闻池 =====
+    // 用户口径：一键重抓四源（今日头条/同花顺/东财/格隆汇）实时快讯 + 热榜、重建 30 天新闻池，
+    // 让影响力事件与未来事件两板块拿到更多新闻做判断。inflEnsureNews 已含四源落盘 + 实时抓取 + 热榜全量逻辑，
+    // 这里只需清空缓存强制其真正重抓，再重算两个板块（不碰已冻结的冲击度/方向/筛选算法）。
+    const newsPoolLoading = ref(false);
+    async function refreshNewsPool() {
+      if (newsPoolLoading.value) return;
+      newsPoolLoading.value = true;
+      try {
+        _inflNewsAllLoaded = false;
+        _inflNewsFlat = [];
+        _inflHotBoard = [];
+        _inflNewsPromise = null;                     // 清空旧加载 Promise，确保强制重抓真正发起新请求
+        _inflAutoCache = { key: null, list: [] };    // 自动聚合缓存一并失效
+        _inflSeedRepVer++;                           // seed 首报缓存失效
+        await inflEnsureNews();                      // 四源落盘 + 实时快讯 + 热榜全量重建
+        const n = (_inflNewsFlat || []).length;
+        // 重算两个板块：影响力事件（中国/美国/世界）+ 未来事件（突发/未来/人物）
+        loadInfluence();
+        await loadFutureData();
+        showToast(`新闻池已刷新：${n} 条（四源+热榜），影响力事件与未来事件已重算`, 'success');
+      } catch (e) {
+        showToast('刷新新闻池失败：' + ((e && e.message) || e), 'error');
+      } finally {
+        newsPoolLoading.value = false;
+      }
     }
     // 20261112a：影响范围（由概念性质决定，不是事件所属页签）
     function impactScopeLabel(s) {
@@ -21165,12 +21213,13 @@ const app = createApp({
       emHotStocks, emHotLoading, refreshEmHotOnly,
       hotRankTab, setHotRankTab,
       inflRegion, inflEvents, inflLoading, inflError, inflDate, inflSortBy, setInflRegion, setInflSort, sortLabel, refreshInfluence, regionLabel, fmtAffected, impactScopeLabel,
+      refreshNewsPool, newsPoolLoading, resolveInfluence,
       // 20261128b/c：地域判定与「重要程度」计算纯函数，暴露供验证/排查（只读、无副作用）
       inflAutoRegionOf, inflStrictRegionOf, computeChinaImpact, computeImpactDays, computeImpactDaysDetailed, inflImportanceScopeOf,
       // 20261202c：影响对象 + 长周期影响天数（本地量化 + 大模型精修）
       computeImpactTargetDetailed, computeImpactTarget, impactTargetInfoOf, inferOneImpactTarget, scheduleInferImpactTargets, inflAiVersion,
       // 20261215c：重要程度（对全国，大模型判断）+ 个股新闻降权
-      localNationalImportance, natImportanceInfoOf, inferOneNatImportance, scheduleInferNatImportance, natImpAiVersion, isIndividualStockNews,
+      localNationalImportance, natImportanceInfoOf, inferOneNatImportance, scheduleInferNatImportance, natImpAiVersion, isIndividualStockNews, individualStockScaleOf,
       // 20261221a：冲击度重构（根本性动摇 + 报道密度/社会反应独立计分 + 大模型深层精修）
       localFundamentalShock, shockInfoOf, computeDensity, computeReaction, inferOneShock, scheduleInferShock, shockAiVersion,
       inflSubjectTags, inflApplySubject, inflWithBullBear,
