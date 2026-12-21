@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-21 13:09",
+  "generatedAt": "2026-12-21 22:52",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
-  "autoCount": 13,
+  "autoCount": 18,
   "events": [
     {
-      "id": "ab1udbsj5",
-      "title": "困扰数学界超60年！千禧年数学难题迎重大突破 OpenAI宣布证明BSD猜想秩相等关系 - 新浪网",
+      "id": "ab5t757s",
+      "title": "「大睡理论」火到数学界，OpenAI 896页攻克BSD猜想 - 36Kr",
       "tag": "科技/科学突破",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-21 12:35",
-      "datetime": "2026-12-21 12:35",
+      "time": "2026-12-21 17:15",
+      "datetime": "2026-12-21 17:15",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZzhibkVCZ0NCM1pyUG5LV1RyMzhicmY1cTNNWHhvM2R3N3dTS21IQktpbktobjhsQmhsR21FRnpNLTVBemRCbGZuVmJvUy1vWDV2ZDJkSS1IVThpdEJCTHFIYU5EclJzRlIxS3ZjamFMQnhsR254NHZwQjltcXM3OWFGbw?oc=5",
-      "summary": "困扰数学界超60年！千禧年数学难题迎重大突破 OpenAI宣布证明BSD猜想秩相等关系 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42eWlTNFREQnBvckd3UjlHOUNBVzMtdnNKdTJCWU9ORFZRZ3NPOWpDSEFROXExeTBjV3Q5dWdTOXI2SWpudjl3THF1X004REU0?oc=5",
+      "summary": "「大睡理论」火到数学界，OpenAI 896页攻克BSD猜想 - 36Kr",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -32,74 +32,36 @@
       ],
       "bearIndustries": [],
       "heat": 87,
-      "momentum": 46,
-      "shockHint": 50,
+      "momentum": 48,
+      "shockHint": 38,
       "_auto": true
     },
     {
-      "id": "ab1pxexs8",
-      "title": "国民技术盘中大涨逾13% 机构看好2027年行业景气改善",
-      "tag": "科技/量子",
-      "region": "全球",
-      "concept": "quantum",
-      "time": "2026-12-21 10:41",
-      "datetime": "2026-12-21 10:41",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-21/doc-inkeweca3107126.shtml",
-      "summary": "国民技术（02701）今早高见7.08港元，大涨12.74%，截至发稿，股价上涨7.09%，现报6.73港元，成交额8012.68万港元。 12月19日，微软正式宣布将关键产品及服务的抗量子迁移目...",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "ab4u5yvc",
-      "title": "美国参议院通过先进AI芯片出口管制法案 众议院料于周一表决",
+      "id": "ab9ac0bs",
+      "title": "苹果请求驳回 OpenAI 反诉，称其观点站不住脚、只是在转移法院的注意力",
       "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-21 01:04",
-      "datetime": "2026-12-21 01:04",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevhxn3317072.shtml",
-      "summary": "在围绕英伟达首席执行官黄仁勋的争议发生后，美国参议院通过了针对先进人工智能（AI）芯片及设备的新出口管制法案。 一名参议院助手表示...",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-21 22:13",
+      "datetime": "2026-12-21 22:13",
+      "source": "IT之家",
+      "url": "/1/045/394.htm",
+      "summary": "苹果向加州北区联邦法院提交动议，要求驳回 OpenAI 的全部反诉请求，并称对方回避了原始诉讼的实质问题。OpenAI 于 11 月 27 日起诉苹果窃取商业机密后，苹果认为其反诉只是转移注意力，且缺乏可信法律主张。##苹果OpenAI法庭交锋# #商业机密诉讼#",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "半导体",
         "人工智能",
         "AI算力",
+        "半导体",
         "国产替代"
       ],
       "bearConcepts": [
         "传统软件"
       ],
       "bullIndustries": [
-        "电子",
         "计算机",
         "半导体",
         "AI应用",
@@ -108,193 +70,53 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 31,
+      "heat": 87,
+      "momentum": 81,
+      "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab12zzoj3",
-      "title": "加拿大存款保险公司CEO就“网络攻击不保”言论道歉",
+      "id": "ab1x9nm8v",
+      "title": "绿地控股：股票交易异常波动 存终止上市风险",
       "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-21 12:55",
-      "datetime": "2026-12-21 12:55",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewkky3082343.shtml",
-      "summary": "加拿大存款保险机构负责人为该机构近日发表的言论道歉，因其之前称，如果银行客户的资金在网络攻击中被盗，不会获得保险的保障。",
+      "time": "2026-12-21 22:23",
+      "datetime": "2026-12-21 22:23",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkexfqs1207033.d.html",
+      "summary": "【绿地控股：股票交易异常波动 存终止上市风险】绿地控股公告称，公司股票于2026年12月17日、12月18日、12月21日连续3个交易日内日收盘价格涨跌幅偏离值累计达20%，属于股票交易异常波动。截至2026年12月21日，公司股票收盘价0.88元/股，已连续2个交易日收盘价低于1元/股，若连续20个交易日每日收盘价均低于1元/股，将触及交易类强制退市情形，存在可能被终止上市…",
       "relatedStocks": [
         "宽基指数"
       ],
       "bullConcepts": [
-        "网络安全",
         "防御板块"
       ],
       "bearConcepts": [
         "周期股"
       ],
       "bullIndustries": [
-        "计算机",
         "公用事业"
       ],
       "bearIndustries": [
         "顺周期"
       ],
       "heat": 47,
-      "momentum": 46,
-      "shockHint": 0,
+      "momentum": 61,
+      "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1w87d28",
-      "title": "修漏洞速度跑不过黑客：日本金融科技系统商 SBI Neo Banking 系统遭非法访问，13 家合作银行紧急关停 App",
+      "id": "abd8zs0s",
+      "title": "Viking Therapeutics股价暴跌19%，创下自2025年8月以来最大单日跌幅。",
       "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-21 12:50",
-      "datetime": "2026-12-21 12:50",
-      "source": "IT之家",
-      "url": "/1/044/990.htm",
-      "summary": "IT之家 12 月 21 日消息，日本金融科技系统商 SBI Neo Banking Systems 因所用开发平台漏洞未及时修复，遭黑客非法访问，13 家合作银行手机 App 已连续停运 3 天，部分客户信息已泄露。##网络安全##",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1kdcd9h",
-      "title": "也门胡塞武装军事发言人叶海亚·萨雷亚12月20日晚在社交媒体上发文称，胡塞武装对沙特阿拉伯发起了三次军事行动。萨雷亚称，为回应沙特对也门港口的袭击，胡塞武装打击了沙特的天然气公司…",
-      "tag": "能源/资源",
-      "region": "全球",
-      "concept": "energy",
-      "time": "2026-12-21 12:43",
-      "datetime": "2026-12-21 12:43",
+      "time": "2026-12-21 22:31",
+      "datetime": "2026-12-21 22:31",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewkkw8633074.d.html",
-      "summary": "也门胡塞武装军事发言人叶海亚·萨雷亚12月20日晚在社交媒体上发文称，胡塞武装对沙特阿拉伯发起了三次军事行动。萨雷亚称，为回应沙特对也门港口的袭击，胡塞武装打击了沙特的天然气公司、吉达港、吉赞港、以及沙特首都利雅得的东西输油管道5号泵站。 沙特阿拉伯主导的多国联军发言人图尔基·马利基12月21日凌晨在社交媒体上发文称，沙特西南部吉赞一处工业城的海上平台遭到胡塞武装的袭击。马利…",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "abxqktov",
-      "title": "90天！以防长下“最后通牒”！胡塞武装称袭击沙特天然气公司、港口及输油泵站！霍尔木兹海峡，最新消息→",
-      "tag": "能源/资源",
-      "region": "美国",
-      "concept": "shale",
-      "time": "2026-12-21 07:22",
-      "datetime": "2026-12-21 07:22",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-21/doc-inkevxux7694529.shtml",
-      "summary": "来源：期货日报 早上好，先来关注下地缘局势。 以防长：若90天内哈马斯未能解除武装以方将自行采取行动 当地时间20日，以色列国防部长利伯曼在耶路撒冷会见由美国主导的所...",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "军工",
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab1pwhnde",
-      "title": "贝森特抨击伊朗：把核野心置于民众取暖之上，天然气短缺已致学校停课、家庭断电",
-      "tag": "能源/资源",
-      "region": "美国",
-      "concept": "shale",
-      "time": "2026-12-21 05:14",
-      "datetime": "2026-12-21 05:14",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevtpe8664508.shtml",
-      "summary": "美国财长贝森特周日在社交媒体平台发帖称，伊朗领导层将核野心和代理人战争置于民众需求之上，与此同时，日益恶化的天然气短缺正迫使全国多地学校停课、电力中断。",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
-      "_auto": true
-    },
-    {
-      "id": "ab17gxq9p",
-      "title": "环球战略集团公布于12月21日上午起停牌",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-21 09:09",
-      "datetime": "2026-12-21 09:09",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-21/doc-inkevxve3148359.shtml",
-      "summary": "环球战略集团（08007）发布公告，该公司的股份（证券代号：08007）将于2026年12月21日上午九时正起暂停买卖。",
+      "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkexfqs1210791.d.html",
+      "summary": "Viking Therapeutics股价暴跌19%，创下自2025年8月以来最大单日跌幅。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -311,27 +133,67 @@
         "顺周期"
       ],
       "heat": 33,
-      "momentum": 18,
-      "shockHint": 0,
+      "momentum": 46,
+      "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1hggdt7",
-      "title": "油价延续涨势 伊朗在中东地区加大对油轮袭击力度",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-21 08:11",
-      "datetime": "2026-12-21 08:11",
+      "id": "ab15lom76",
+      "title": "微软CEO警告：AI可能给企业网络防御带来“永久性税负”",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-21 22:24",
+      "datetime": "2026-12-21 22:24",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxvh1248858.shtml",
-      "summary": "油价上涨，伊朗在中东地区加大对船只的袭击力度，德黑兰支持的胡塞武装袭击了沙特一个港口。 布伦特原油期货升向每桶91美元，上周累计上涨超过6%...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkexfqi7571101.shtml",
+      "summary": "核心要点微软首席执行官萨提亚・纳德拉周日警告称，AI 驱动的网络攻击速度更快，可能给努力维持安全的企业带来 “永久性税负”。纳德拉将 AI 攻击比作 “点火成本低...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1gup37l",
+      "title": "招商证券： 我们觉得随着内外流动性逐步走向宽松，港股有望触底回升",
+      "tag": "金融/宏观",
+      "region": "中国",
+      "concept": "bank",
+      "time": "2026-12-21 22:22",
+      "datetime": "2026-12-21 22:22",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkexfqn8582169.d.html",
+      "summary": "【招商证券： 我们觉得随着内外流动性逐步走向宽松，港股有望触底回升 】招商证券发布研报指出，近期港股出现了震荡筑底的迹象，往后看去，我们觉得随着内外流动性逐步走向宽松，港股有望触底回升。具体来看，港股自身的IPO已明显放缓，解禁带来的实际卖出规模远小于表观解禁数字，海外加息对于港股的影响也逐渐消散。我们建议关注消费、创新药与互联网三个方向。",
       "relatedStocks": [
         "美股科技",
         "黄金"
       ],
       "bullConcepts": [
-        "石油",
+        "创新药",
         "黄金",
         "防御板块"
       ],
@@ -339,7 +201,7 @@
         "高估值成长股"
       ],
       "bullIndustries": [
-        "石油石化",
+        "医药生物",
         "银行",
         "黄金"
       ],
@@ -347,21 +209,83 @@
         "高杠杆地产"
       ],
       "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
+      "momentum": 26,
+      "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "abgpb70u",
-      "title": "沙特领导的联军：胡塞武装袭击吉赞港",
+      "id": "abm10j1w",
+      "title": "日本最大信托银行三井住友信托银行：850 份包含银行卡密码的信息记录可能泄露",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-21 21:56",
+      "datetime": "2026-12-21 21:56",
+      "source": "IT之家",
+      "url": "/1/045/389.htm",
+      "summary": "该银行的 \"Life Guide\" 及相关系统遭遇非法访问，可能有多达 377 万条信息出现泄露，其中少部分涉及银行卡密码。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1f4cic1",
+      "title": "股价首次跌破1元！002024，紧急宣布大额回购计划",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-21 22:33",
+      "datetime": "2026-12-21 22:33",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/china/2026-12-21/doc-inkexfqn8592580.shtml",
+      "summary": "ST易购（002024）12月21日晚间公告，当日，公司股票收盘价为0.92元/股，首次低于1元，公司股票存在可能因股价低于面值被终止上市的风险。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1yb6qqo",
+      "title": "塞尔维亚军工厂爆炸事故遇难人数升至17人",
       "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-21 07:11",
-      "datetime": "2026-12-21 07:11",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxve3064993.shtml",
-      "summary": "沙特领导的军事联盟的一位发言人在 X 网站上发帖称，也门胡塞武装袭击了吉赞市初级和下游工业海港。 声明称，将对胡塞武装袭击平民和民用设施的行为作出回应。",
+      "time": "2026-12-21 22:17",
+      "datetime": "2026-12-21 22:17",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2568204",
+      "summary": "财联社12月21日电，据塞尔维亚方面21日消息，塞首都贝尔格莱德附近巴里奇地区军工厂爆炸事故中的一名重症伤者于20日在医院不治身亡，事故遇难人数升至17人。消息说，首批工程师小组已抵达事故现场，对爆炸中受损建筑物的结构状况进行检查和评估。目前，相关部门已陆续收到建筑物受损情况报告，并着手开展评估工作。位于贝尔格莱德西南郊巴里奇地区的“第一火花”军工厂12日凌晨发生爆炸。据塞官…",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -374,6 +298,7 @@
         "风险资产"
       ],
       "bullIndustries": [
+        "国防军工",
         "军工",
         "黄金"
       ],
@@ -382,21 +307,60 @@
         "旅游"
       ],
       "heat": 24,
-      "momentum": 18,
-      "shockHint": 0,
+      "momentum": 26,
+      "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab179y9bz",
-      "title": "ST海王拉响“1元退市”警报！",
-      "tag": "宏观/综合",
+      "id": "ab1qhmein",
+      "title": "Anthropic新版Claude限制科研用途 引发黄仁勋、马斯克强烈反对",
+      "tag": "科技/AI",
       "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-20 22:07",
-      "datetime": "2026-12-20 22:07",
+      "concept": "ai",
+      "time": "2026-12-21 18:43",
+      "datetime": "2026-12-21 18:43",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewzhm7558637.shtml",
+      "summary": "英伟达CEO黄仁勋近日公开就他人的举措发声，含蓄批评Anthropic限制Claude用于科研的做法。 越来越多业内人士对此表达不满。 Anthropic一位联合创始人上周五晚间发布的帖子...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 74,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab16m42h",
+      "title": "光迅科技董事长黄宣泽卸任：总经理胡强高接任 副总经理田宇兴辞职 市值跌破千亿",
+      "tag": "宏观/综合",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-21 20:47",
+      "datetime": "2026-12-21 20:47",
       "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkevars1501062.shtml",
-      "summary": "来源：资本秘闻 0.84元/股，ST海王（000078）股价已经连续两个交易日低于1元面值。根据深交所相关规则，如果连续20个交易日股票收盘价均低于1元...",
+      "url": "https://finance.sina.com.cn/china/2026-12-21/doc-inkexfqn8514119.shtml",
+      "summary": "来源：雷递 雷递网 乐天 12月21日 武汉光迅科技股份有限公司（证券代码：002281 证券简称：光迅科技）日前发布公告，宣布董事会于近日收到董事长黄宣泽的书面辞职报告。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -414,42 +378,244 @@
       ],
       "heat": 24,
       "momentum": 18,
-      "shockHint": 0,
+      "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "abbcj9k",
-      "title": "伊朗称已补足弹药",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-21 10:40",
-      "datetime": "2026-12-21 10:40",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2567430",
-      "summary": "当地时间12月20日，伊朗武装部队总参谋长阿卜杜拉希在参观伊朗伊斯兰共和国广播电视台时表示，伊朗的“战时生产能力非常出色”，目前已经补足了所有此前战争中使用的弹药装备。",
+      "id": "ab146uiks",
+      "title": "香港券商疑遭黑客攻击，一“仙股”成交激增逾2000倍后停牌，香港证监会、港交所回应",
+      "tag": "宏观/综合",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-21 19:19",
+      "datetime": "2026-12-21 19:19",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/china/2026-12-21/doc-inkewzhm7585856.shtml",
+      "summary": "来源：中国基金报 【导读】“仙股”环球战略集团成交暴增超2000倍后停牌，此次异动疑与券商系统遭黑客入侵有关，香港证监会、港交所回应来了 中国基金报记者 叶诗婕 近期...",
       "relatedStocks": [
-        "军工",
-        "黄金"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "军工",
-        "避险资产"
+        "网络安全",
+        "防御板块"
       ],
       "bearConcepts": [
-        "风险资产"
+        "周期股"
       ],
       "bullIndustries": [
-        "军工",
-        "黄金"
+        "计算机",
+        "公用事业"
       ],
       "bearIndustries": [
-        "航空",
-        "旅游"
+        "顺周期"
       ],
       "heat": 24,
       "momentum": 18,
-      "shockHint": 0,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abgp2ltb",
+      "title": "31年“国民休闲服” 退市警报！61岁前浙江首富出山自救，亲女儿掌舵翻车了",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-21 17:24",
+      "datetime": "2026-12-21 17:24",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-21/doc-inkewuyp7629763.shtml",
+      "summary": "来源：南财社 “美特斯邦威，不走寻常路”曾经是一代人的青春记忆。周杰伦代言、步行街门店、明星广告和 “国民休闲服” 的品牌定位，让美邦服饰（002269...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1xzoqnb",
+      "title": "鲁比奥确认：随着霍尔木兹海峡袭击持续，美国距离解决伊朗战争仍很遥远",
+      "tag": "贸易/供应链",
+      "region": "美国",
+      "concept": "antitrust",
+      "time": "2026-12-21 17:01",
+      "datetime": "2026-12-21 17:01",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewuyu3001386.shtml",
+      "summary": "核心要点鲁比奥在周六播出的福克斯新闻采访中，被问及美国是否更接近解决冲突时回答：“没有。”鲁比奥重申其说法：只有伊朗石油未能从中东出口...",
+      "relatedStocks": [
+        "跨境电商",
+        "航运"
+      ],
+      "bullConcepts": [
+        "内需",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "出口链"
+      ],
+      "bullIndustries": [
+        "跨境电商",
+        "内需消费"
+      ],
+      "bearIndustries": [
+        "出口制造",
+        "航运"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1yu417i",
+      "title": "胡塞武装加大对关键设施的袭击力度 沙特重要港口遇袭",
+      "tag": "能源/资源",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2026-12-21 18:15",
+      "datetime": "2026-12-21 18:15",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewuyp7668545.shtml",
+      "summary": "胡塞武装袭击了沙特阿拉伯红海沿岸的吉赞港。周末期间，包括一座发电厂和一处液化天然气设施在内的基础设施接连遭到袭击。",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab14cksqz",
+      "title": "战争、意外与剧变：定义 2026 年的地缘政治时刻",
+      "tag": "能源/资源",
+      "region": "美国",
+      "concept": "shale",
+      "time": "2026-12-21 17:09",
+      "datetime": "2026-12-21 17:09",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewuys8596021.shtml",
+      "summary": "核心要点美国和以色列对伊朗的打击导致最高领袖阿亚图拉・阿里・哈梅内伊死亡。伊朗封锁霍尔木兹海峡，推动能源价格上涨。美国在委内瑞拉抓获尼古拉斯・马杜罗；副总统德尔...",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abtrerzl",
+      "title": "无人机袭击伊拉克近海两艘油轮，霍尔木兹出口再受扰动",
+      "tag": "能源/资源",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2026-12-21 16:46",
+      "datetime": "2026-12-21 16:46",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-21/doc-inkewuyp7599113.shtml",
+      "summary": "文章来源：汇通财经 伊拉克近海两艘油轮遭无人机袭击受损，霍尔木兹海峡另有一艘散货船遇袭。伊拉克原油出口几乎全部依赖这条水道，袭击令其外运环节再添不确定性...",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "石油",
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油石化",
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab12b6qbe",
+      "title": "韩国拟简化单一股票杠杆产品退市流程 监管负责人坦言后悔放行",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-21 15:52",
+      "datetime": "2026-12-21 15:52",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewqsy1284541.shtml",
+      "summary": "金融监管机构正在研讨简化标的单一股票的小型杠杆ETF的退市流程，这类产品交易规模已经大幅萎缩。 韩国金融监督院（FSS）院长Lee...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
       "_auto": true
     },
     {
