@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21 07:19",
+  "generatedAt": "2026-12-21 13:09",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
-  "sourceCount": 5,
+  "sourceCount": 7,
   "calendarCount": 22,
   "seedCount": 7,
-  "autoCount": 9,
+  "autoCount": 8,
   "events": [
     {
       "id": "au1imstc4",
@@ -39,23 +39,6 @@
       "_auto": true
     },
     {
-      "id": "aum9k706",
-      "title": "黎首都大规模集会抗议政府措施并要求驱逐美驻黎大使",
-      "tag": "地缘/政治/日程",
-      "date": "2026-12-21",
-      "region": "美国",
-      "scope": "us",
-      "concept": "defense",
-      "source": "财联社",
-      "summary": "【黎首都大规模集会抗议政府措施并要求驱逐美驻黎大使】财联社12月21日电，数万名黎巴嫩真主党支持者在黎首都贝鲁特市中心举行大规模集会，抗议黎政府近期针对该组织采取的一系列措施，包括将一起涉及真主党的爆炸物运输案移交司法委员会审理。集会期间，真主党领导人还呼吁驱逐美国驻黎大使。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
       "id": "aub94sjh",
       "title": "2026中华老字号中医药发展大会",
       "tag": "医药/医疗/日程",
@@ -70,6 +53,22 @@
         "医药"
       ],
       "importance": 69,
+      "_auto": true
+    },
+    {
+      "id": "aujmv2p2",
+      "title": "2026年度字词公布：国内字为“智”国内词为“词元（Token）”",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-21",
+      "region": "中国",
+      "scope": "cn",
+      "concept": "broker",
+      "source": "每日经济新闻",
+      "summary": "由国家语言资源监测与研究中心、商务印书馆联合主办的“汉语盘点2026”活动，12月21日在京揭晓2026年度字词。经语料库大数据推荐、专家评议和网友投票，2026国内字为“智”...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 67,
       "_auto": true
     },
     {
@@ -209,24 +208,6 @@
       "relatedStocks": [
         "全球宏观"
       ]
-    },
-    {
-      "id": "au1t0iavf",
-      "title": "一边大力拥抱 AI、一边禁止用自家游戏训练 AI",
-      "tag": "科技/AI/日程",
-      "date": "2027-01-21",
-      "region": "全球",
-      "scope": "world",
-      "concept": "ai",
-      "source": "IT之家",
-      "summary": "新版条款将于 2027 年 1 月 21 日生效，明确禁止将授权产品的代码或内容用作生成式 AI 训练数据，同时要求监护人承担未成年人账号的一切行为责任。玩家指出 Epic 自己大量使用 AI 开发产品，质疑其前后立场矛盾。#Epic# #生成式AI#",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "importance": 51,
-      "_auto": true
     },
     {
       "id": "uc48",
