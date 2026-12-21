@@ -1,93 +1,11 @@
 {
-  "generatedAt": "2026-12-21 22:52",
+  "generatedAt": "2026-12-22 06:56",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
   "sourceCount": 7,
-  "calendarCount": 82,
+  "calendarCount": 66,
   "seedCount": 7,
-  "autoCount": 27,
+  "autoCount": 24,
   "events": [
-    {
-      "id": "au1imstc4",
-      "title": "2026第五届热塑性复合材料产业大会",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-21",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "broker",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-21 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "auwmu017",
-      "title": "第五届中国机器人产业大会暨2026深圳湾具身智能生态大会",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-21",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "broker",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-21 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "aub94sjh",
-      "title": "2026中华老字号中医药发展大会",
-      "tag": "医药/医疗/日程",
-      "date": "2026-12-21",
-      "region": "全球",
-      "scope": "world",
-      "concept": "pharma",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-21 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "创新药",
-        "医药"
-      ],
-      "importance": 69,
-      "_auto": true
-    },
-    {
-      "id": "au10jpztz",
-      "title": "中国12月一年、五年期贷款市场报价利率(LPR)公布",
-      "tag": "金融/宏观/日程",
-      "date": "2026-12-21",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "bank",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-21 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "importance": 62,
-      "_auto": true
-    },
-    {
-      "id": "au15lciac",
-      "title": "诺和诺德宣布上市",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-21",
-      "region": "全球",
-      "scope": "world",
-      "concept": "macro",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-21 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 59,
-      "_auto": true
-    },
     {
       "id": "aulf722x",
       "title": "第三届中国具身智能与人形机器人创新峰会",
@@ -153,6 +71,22 @@
         "宽基指数"
       ],
       "importance": 72,
+      "_auto": true
+    },
+    {
+      "id": "aunzhdu8",
+      "title": "美星舰尝试一塔双捕",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-22",
+      "region": "美国",
+      "scope": "us",
+      "concept": "usMacro",
+      "source": "财联社",
+      "summary": "美国中部时间12月21日下午，美国太空探索技术公司（SpaceX）的重型运载火箭“星舰”从得克萨斯州发射升空，进行第16次试飞。升空6分多钟后，分离后的“超级重型”助推器返回发射场，并由发射塔机械臂成功“捕获”回收。按计划，约22个小时后，也就是飞船绕地14 圈后，二级飞船也将尝试返回发射场并由发射塔机械臂实施“捕获”回收。在一个多月前的第15次试飞中，…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 67,
       "_auto": true
     },
     {
@@ -386,7 +320,7 @@
       "relatedStocks": [
         "宽基指数"
       ],
-      "importance": 68,
+      "importance": 72,
       "_auto": true
     },
     {
@@ -403,7 +337,7 @@
         "跨境电商",
         "航运"
       ],
-      "importance": 48,
+      "importance": 52,
       "_auto": true
     },
     {
@@ -472,6 +406,22 @@
         "医药"
       ],
       "importance": 58,
+      "_auto": true
+    },
+    {
+      "id": "au1liz53g",
+      "title": "安理会通过决议 推荐波拉德担任联合国代理秘书长",
+      "tag": "宏观/综合/日程",
+      "date": "2027-01-01",
+      "region": "全球",
+      "scope": "world",
+      "concept": "macro",
+      "source": "财联社",
+      "summary": "【安理会通过决议 推荐波拉德担任联合国代理秘书长】财联社12月22日电，联合国安理会通过决议，建议联合国大会任命凯瑟琳·波拉德为联合国代理秘书长，任期自2027年1月1日起至2月28日止，为期两个月。决议同时明确，在此情况下，不考虑任命代理秘书长为下一任联合国秘书长。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 55,
       "_auto": true
     },
     {
