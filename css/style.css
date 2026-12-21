@@ -990,6 +990,8 @@ body {
 .infl-share { color: var(--text-muted, #64748b); }
 /* 20261109c：飙升度标签（🔥飙升度 N）配色：≥80 红(火爆) / ≥60 橙(升温) / 其余 蓝(平稳) */
 .infl-surge { padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; border: 1px solid transparent; }
+/* 20261221a：报道密度 / 社会反应——独立计分项（中性灰蓝，区别于冲击度红橙） */
+.infl-density, .infl-reaction { padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; border: 1px solid #e2e8f0; color: #475569; background: #f8fafc; }
 /* 20261117a：对中影响度 chip——利好影响=红 / 利空影响=绿（中国股市惯例） */
 .infl-cnimp { padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; border: 1px solid transparent; }
 .infl-cnimp.bull { color: #b91c1c; background: #fef2f2; border-color: #fecaca; }

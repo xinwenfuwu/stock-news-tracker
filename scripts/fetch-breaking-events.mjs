@@ -412,14 +412,25 @@ const SHOCK_CRITICAL_RE = /(抗量子|后量子|量子加密|量子密码|量子
 const SHOCK_STRONG_RE = /(推翻|颠覆|废止|废除|取缔|政变|修宪|退群|协议破裂|制度变革|标准更替|替代现有|淘汰现有|解禁|禁令|制裁|脱钩|断供|出口管制|量子|加密|密码|quantum|后量子)/i;
 const SHOCK_MID_RE = /(改革|重构|重写|新规|监管|立法|限制|审查|调查|起诉|下台|辞职|调整|新标准|问责)/i;
 const SHOCK_WEAK_RE = /(变化|变动|升级|表态|警告|争议|博弈)/i;
-function shockWeight(text) {
-  const s = String(text || '');
-  if (SHOCK_CRITICAL_RE.test(s)) return 50;
-  let w = 0;
-  if (SHOCK_STRONG_RE.test(s)) w += 25;
-  if (SHOCK_MID_RE.test(s)) w += 12;
-  if (SHOCK_WEAK_RE.test(s)) w += 6;
-  return Math.min(50, w);
+/* 20261221a：冲击度重构——「根本性动摇」口径（与前端 computeShock 对齐，保持 0~50 量级供入池排序）。
+ * 标题主体命中根本性词典 + 现实印证动作词 → 满档；仅摘要背景提及 → 降档；
+ * 个股大涨/机构言论等表象 → 封顶极低。避免肤浅新闻靠蹭词刷高、挤占根本性事件位次。 */
+const FUND_CORE_RE = /(抗量子|后量子|量子加密|量子密码|量子安全|格密码|post[- ]?quantum|PQC|NIST.*(密码|加密)|quantum.*(crypt|encrypt|secur)|加密体系|密码体系|RSA-?\d{3,4}|破解.{0,10}(密码|加密|RSA)|攻破.{0,10}(密码|加密|RSA)|量子.{0,10}(破解|攻破|威胁|终结).{0,10}(密码|加密|RSA)|加密.{0,10}(被破解|被攻破|崩塌|失效)|猜想|证伪|数学突破|数学证明|庞加莱|哥德巴赫|黎曼猜想|BSD猜想|诺贝尔奖|菲尔兹奖|科学突破|攻克.{0,12}(猜想|难题|世纪难题)|首次证明|核聚变|常温超导|室温超导|引力波|暗物质|外星生命|AGI|超级智能)/i;
+const FUND_REALITY_RE = /(破解|破译|替代|取代|淘汰|废止|终结|迁移|落地|实测|实证|首次|宣布|发布|通过|生效|实施|启用|泄露|被攻击|被攻陷|被入侵|网络攻击|数据泄露|漏洞|零日|勒索|攻陷|入侵|标准|量产|商用|部署)/i;
+const FUND_STOCK_HYPE_RE = /(大涨|涨停|暴涨|盘中|股价|市值|涨超|拉升|创新高|机构看好|机构称|分析师|研报|目标价|评级|看好|概念股|成交额)/i;
+function shockWeight(title, summary) {
+  const t = String(title || '');
+  const s = String(summary || '');
+  const titleHit = FUND_CORE_RE.test(t);
+  const reality = FUND_REALITY_RE.test(t + ' ' + s);
+  const hype = FUND_STOCK_HYPE_RE.test(t);
+  let w;
+  if (titleHit && reality) w = 50;
+  else if (titleHit) w = 38;
+  else if (FUND_CORE_RE.test(s)) w = 16;      // 仅摘要背景提及 → 降档
+  else w = 6;
+  if (hype && !titleHit) w = Math.min(w, 8);   // 个股/机构表象 → 封顶
+  return w;
 }
 
 /** 明显不是「突发新闻」的科普 / 盘点 / 常识 / 观点类 */
@@ -911,7 +922,7 @@ function buildEvent(it, kind, signals) {
     bullIndustries: bullI,
     bearIndustries: bearI,
     heat, momentum,
-    shockHint: shockWeight(it.title + ' ' + it.summary),   // 20261203c：制度冲击分，供前端透明展示/排序参考
+    shockHint: shockWeight(it.title, it.summary),   // 20261203c：制度冲击分，供前端透明展示/排序参考
     _auto: true
   };
 }
@@ -1007,7 +1018,7 @@ export async function main() {
 
   // 20261203c：制度冲击权重优先于「近 1 小时 + 关键词重复」——
   // 后量子密码迁移这类全网大热但词频分散的制度级事件不会被地缘/灾害快讯挤出候选池。
-  const score = it => shockWeight(it.title + ' ' + it.summary) * 4
+  const score = it => shockWeight(it.title, it.summary) * 4
     + (Date.now() - it.tsMs < 3600000 ? 14 : 0)
     + keywords(it.title).reduce((s, kw) => s + Math.min(byKw.get(kw) || 0, 5), 0);
   const pick = (cand, max, kind) => {

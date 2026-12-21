@@ -76,6 +76,7 @@ const Store = {
       inflSortBy: 'investors',// 影响力事件：排序口径（'investors'按影响股民数 | 'people'按影响人数）
       inflInfoHidden: false,  // 影响力事件：口径说明是否已隐藏（20261108b，按钮在说明文字左侧）
       inflNatImpAi: {},       // 20261215c：重要程度（对全国）大模型判断缓存，按事件 id 键，随 Store 落盘/云同步
+      inflShockAi: {},        // 20261221a：冲击度（根本性动摇）大模型深层判断缓存，按事件 id 键，随 Store 落盘/云同步
       inflImpactAi: {},       // 20261202c：影响对象/天数大模型判断缓存（补显式默认值，兼容旧存档）
       // 20261110c：新闻范围（近 N 日）拆成两个独立设置，两个面板互不影响。
       //   inflRangeDays   = 影响力事件面板的近 N 日（null=不选，用默认 10 日窗口）

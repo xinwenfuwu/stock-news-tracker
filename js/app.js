@@ -12048,6 +12048,8 @@ const app = createApp({
       if (k === 'time') return '时间';
       if (k === 'surge') return '冲击度';
       if (k === 'cnimp') return '对中国';
+      if (k === 'density') return '报道密度';
+      if (k === 'reaction') return '社会反应';
       return (k === 'people') ? '影响人数' : '影响股民数';
     }
     // 20261203b：飙升度 → 冲击度。口径（用户 2026-12-03 明确）：
@@ -12111,28 +12113,84 @@ const app = createApp({
       }
       return n;
     }
+    /* ===== 20261221a：冲击度重构——「冲击度 = 对旧秩序/旧体系的根本性动摇程度」 =====
+     * 用户口径：个股大涨、机构言论都是肤浅表象；真正的高冲击是「现实发生的重大事件印证新技术
+     * 动摇了旧秩序」——如量子/AI 对现有密码体系的实质冲击、重大网络安全事件、重大科学突破。
+     * 结构（三项互相独立、各自可计分排序）：
+     *   ① 冲击度 shock = 根本性动摇（0~100）：标题主体判定 + 现实印证动作词 + 大模型深层精修；
+     *   ② 报道密度 density = 全球新闻池同题 + 今日头条热榜（0~100），独立计分、独立排序；
+     *   ③ 社会反应 reaction = 国家/机构/资本/市场/专家四类反应（0~100），独立计分、独立排序。
+     * ①②③ 不再相加——避免肤浅新闻靠「蹭词 + 热度 + 市场反应」刷高冲击度。 */
+    // 根本性动摇的「深层」词典：旧体系被实质动摇（量子/AI 破解密码、安全事件、科学突破）
+    const FUND_CORE_RE = /抗量子|后量子|量子加密|量子密码|量子安全|格密码|post[- ]?quantum|PQC|NIST.*(密码|加密)|quantum.*(crypt|encrypt|secur)|加密体系|密码体系|RSA-?\d{3,4}|破解.{0,10}(密码|加密|RSA)|攻破.{0,10}(密码|加密|RSA)|量子.{0,10}(破解|攻破|威胁|终结).{0,10}(密码|加密|RSA)|加密.{0,10}(被破解|被攻破|崩塌|失效)|猜想|证伪|数学突破|数学证明|庞加莱|哥德巴赫|黎曼猜想|BSD猜想|诺贝尔奖|菲尔兹奖|科学突破|攻克.{0,12}(猜想|难题|世纪难题)|首次证明|核聚变|常温超导|室温超导|引力波|暗物质|外星生命|AGI|超级智能/i;
+    // 现实印证动作词：说明「现实发生」而非概念炒作（动摇旧秩序的事件动词）
+    const FUND_REALITY_RE = /破解|攻破|破解|破译|替代|取代|淘汰|废止|废止|终结|迁移|落地|实测|实证|首次|宣布|发布|通过|生效|实施|启用|泄露|被攻击|被攻陷|被入侵|网络攻击|数据泄露|漏洞|零日|勒索|攻陷|入侵|标准|量产|商用|部署/i;
+    // 个股炒作 / 机构言论信号（肤浅表象，需降权）
+    const FUND_STOCK_HYPE_RE = /大涨|涨停|暴涨|盘中|股价|市值|涨超|拉升|创新高|机构看好|机构称|分析师|研报|目标价|评级|看好|C位|龙头股|概念股|涨\d|涨\.\d|成交额/i;
+    // 根本性主体：标题必须为「事件主体」，摘要仅作背景参考（避免摘要蹭词刷满）
+    function _fundText(e) {
+      const ev = e || {};
+      return {
+        title: String(ev.title || ev.originTitle || ''),
+        summary: String(ev.summary || ''),
+        labels: [ev.conceptName].concat(ev.bullIndustries || [], ev.bearIndustries || []).filter(Boolean).join(' ')
+      };
+    }
+    /** 本地规则兜底：根本性动摇分（纯函数、可解释），无 Key 时即时生效 */
+    function localFundamentalShock(e) {
+      const { title, summary, labels } = _fundText(e);
+      // 主体判定：标题命中根本词典才算「事件动摇旧体系」；仅摘要命中视为背景蹭词
+      const titleHit = FUND_CORE_RE.test(title);
+      const summaryOnlyHit = !titleHit && FUND_CORE_RE.test(summary);
+      const reality = FUND_REALITY_RE.test(title + ' ' + summary);
+      const hype = FUND_STOCK_HYPE_RE.test(title);
+      let score, why;
+      if (titleHit && reality) {
+        score = 88; why = '本地规则｜标题主体命中根本性词典 + 现实印证动作词 → 动摇旧体系的重大事件';
+      } else if (titleHit) {
+        score = 68; why = '本地规则｜标题主体命中根本性词典（缺现实印证动作词）';
+      } else if (summaryOnlyHit) {
+        score = 28; why = '本地规则｜仅摘要背景提及根本性主题（非标题主体）→ 降档，避免蹭词刷高';
+      } else if (FUND_CORE_RE.test(labels)) {
+        score = 20; why = '本地规则｜仅概念标签命中根本性主题（标题为个股/市场表象）→ 低分';
+      } else {
+        score = 12; why = '本地规则｜标题未命中根本性动摇主题';
+      }
+      // 个股炒作 / 机构言论压顶：无根本性主体时封顶极低，杜绝「个股大涨/机构看好」刷高
+      if (hype && !titleHit) { score = Math.min(score, 16); why += '；个股涨跌/机构言论为肤浅表象 → 封顶16'; }
+      return { score: Math.max(5, Math.min(100, Math.round(score))), titleHit, summaryOnlyHit, reality, hype, source: 'local', why };
+    }
+    /** 报道密度（0~100）：全球新闻池同题 + 今日头条热榜，独立计分排序 */
+    function computeDensity(e) {
+      const n = _shockSameNewsCount(e) + Math.min(3, _shockHotBoardCount(e));
+      return n >= 12 ? 100 : n >= 8 ? 86 : n >= 5 ? 68 : n >= 3 ? 48 : n >= 2 ? 32 : n >= 1 ? 16 : 0;
+    }
+    /** 社会反应（0~100）：国家/机构/资本/市场/专家四类反应，独立计分排序 */
+    function computeReaction(e) {
+      const text = String(e && e.title || '') + ' ' + String(e && e.summary || '');
+      let r = 0;
+      if (SHOCK_STATE_RE.test(text)) r += 25;
+      if (SHOCK_MARKET_RE.test(text)) r += 25;
+      if (SHOCK_CAPITAL_RE.test(text)) r += 25;
+      if (SHOCK_EXPERT_RE.test(text)) r += 25;
+      return r;
+    }
+    /** 冲击度信息：优先大模型缓存（根本性动摇分），回退本地规则 */
+    function shockInfoOf(e) {
+      const ev = e || {};
+      const cached = (D && D.inflShockAi || {})[inflImpactKey(ev)];
+      if (cached && Number(cached.score) >= 0 && Number(cached.score) <= 100) {
+        return {
+          score: Math.round(Number(cached.score)), source: 'ai',
+          why: '大模型推理｜根本性动摇 ' + cached.score + '/100' + (cached.reason ? ' · ' + String(cached.reason).slice(0, 60) : '')
+        };
+      }
+      return localFundamentalShock(ev);
+    }
+    /** 冲击度 = 根本性动摇分（0~100），不再由报道密度/社会反应相加 */
     function computeShock(e) {
       if (!e) return 0;
-      const text = String(e.title || '') + ' ' + String(e.summary || '');
-      // ① 制度冲击（0~50）：临界主题（后量子密码迁移等）取满，其它按强/中/弱累计。
-      let institution = 0;
-      if (SHOCK_CRITICAL_RE.test(text)) institution = 50;
-      else {
-        if (SHOCK_STRONG_RE.test(text)) institution += 25;
-        if (SHOCK_MID_RE.test(text)) institution += 12;
-        if (SHOCK_WEAK_RE.test(text)) institution += 6;
-        institution = Math.min(50, institution);
-      }
-      // ② 全球报道密度（0~30）：全球新闻池同题报道 + 今日头条前 50 热榜同题条数（最多折算 3 条）
-      const n = _shockSameNewsCount(e) + Math.min(3, _shockHotBoardCount(e));
-      const density = n >= 8 ? 30 : n >= 4 ? 22 : n >= 2 ? 14 : n >= 1 ? 8 : 0;
-      // ③ 社会反应（0~20）
-      let reaction = 0;
-      if (SHOCK_STATE_RE.test(text)) reaction += 5;
-      if (SHOCK_MARKET_RE.test(text)) reaction += 5;
-      if (SHOCK_CAPITAL_RE.test(text)) reaction += 5;
-      if (SHOCK_EXPERT_RE.test(text)) reaction += 5;
-      return Math.max(5, Math.min(100, Math.round(institution + density + reaction)));
+      return shockInfoOf(e).score;
     }
     /** 兼容旧字段名：surge 继续写入，供既有模板 / 旧测试读取，数值与冲击度一致 */
     function computeSurge(e) { return computeShock(e); }
@@ -12156,6 +12214,9 @@ const app = createApp({
       if (k === 'time') return arr.sort((a, b) => _evtSortTime(b) - _evtSortTime(a));   // 离现在最近在前
       if (k === 'surge') return arr.sort((a, b) => (Number(b.surge) || 0) - (Number(a.surge) || 0));
       if (k === 'cnimp') return arr.sort((a, b) => (Number(b.cnImp && b.cnImp.score) || 0) - (Number(a.cnImp && a.cnImp.score) || 0));
+      // 20261221a：报道密度 / 社会反应拆为独立计分排序项
+      if (k === 'density') return arr.sort((a, b) => (Number(b.density) || 0) - (Number(a.density) || 0));
+      if (k === 'reaction') return arr.sort((a, b) => (Number(b.reaction) || 0) - (Number(a.reaction) || 0));
       const key = (k === 'people') ? 'affectedPeople' : 'affected';
       return arr.sort((a, b) => (Number(b[key]) || 0) - (Number(a[key]) || 0));
     }
@@ -12264,7 +12325,7 @@ const app = createApp({
         // 20261204b：突发卡片的利好/利空也走主体校正——新闻主体所属子概念（如后量子加密→量子科技）
         //   必须排在第一位，抓取快照里的粗粒度主题模板不再顶掉真正的主体受益方。
         list = src.map(e => inflWithBullBear(withCnImp(resolveFutureImpact(e))));
-        list.forEach(e => { e.shock = computeShock(e); e.surge = e.shock; e._new = !futureSeenIds.value.has(e.id); });
+        list.forEach(e => { e.shockInfo = shockInfoOf(e); e.shock = e.shockInfo.score; e.surge = e.shock; e.density = computeDensity(e); e.reaction = computeReaction(e); e._new = !futureSeenIds.value.has(e.id); });
         list = sortFuture(list);
         if (!initial) {
           setTimeout(() => { src0.forEach(e => futureSeenIds.value.add(e.id)); persistFutureSeen(); }, 80);
@@ -12277,7 +12338,7 @@ const app = createApp({
         const src0 = futureAnchorFirstReport(raw);
         const src = Number(futureRangeDays.value) ? src0.filter(e => newsInRange(e, futureRangeDays.value)) : src0;
         list = src.map(e => inflWithBullBear(withCnImp(resolveFutureImpact(e))));
-        list.forEach(e => { e.shock = computeShock(e); e.surge = e.shock; e._new = false; });   // 人物为静态榜单，不标红
+        list.forEach(e => { e.shockInfo = shockInfoOf(e); e.shock = e.shockInfo.score; e.surge = e.shock; e.density = computeDensity(e); e.reaction = computeReaction(e); e._new = false; });   // 人物为静态榜单，不标红
         list = sortFuture(list);
       } else {
         // 20261109e：优先用多源聚合快照；失败回退内嵌精选底库（同样覆盖中美及全球重大事件）
@@ -12288,7 +12349,7 @@ const app = createApp({
         // 统一按「今天」过滤：已结束剔除，今日举行与会期进行中的一律保留
         // 20261110k：若设置了「近 N 日」范围，「未来」子版块只保留距今不超过 N 天的事件
         const all = src.filter(isUpcoming).filter(e => futureWithinDays(e, futureRangeDays.value)).map(e => withCnImp(resolveFutureImpact(e)));
-        all.forEach(e => { e._scope = upcomingScope(e); e.shock = computeShock(e); e.surge = e.shock; });
+        all.forEach(e => { e._scope = upcomingScope(e); e.shockInfo = shockInfoOf(e); e.shock = e.shockInfo.score; e.surge = e.shock; e.density = computeDensity(e); e.reaction = computeReaction(e); });
         allUpcoming = all;
         list = (scopeAtStart === 'all') ? [...all] : all.filter(e => e._scope === scopeAtStart);
         list = sortFuture(list);
@@ -12305,6 +12366,8 @@ const app = createApp({
         : '实时整理';
       futureError.value = '';
       futureLastRefresh.value = new Date().toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' });
+      // 20261221a：配置大模型时异步深层精修「根本性动摇」冲击度（3 并发 + 缓存，完成后重算本面板）
+      scheduleInferShock(list);
     }
     function setFutureRegion(r) {
       futureRegion.value = r;
@@ -12320,7 +12383,7 @@ const app = createApp({
       loadFutureData();
     }
     function setFutureSort(k) {
-      if (k !== 'date' && k !== 'people' && k !== 'investors' && k !== 'surge' && k !== 'time' && k !== 'cnimp') k = 'investors';
+      if (k !== 'date' && k !== 'people' && k !== 'investors' && k !== 'surge' && k !== 'time' && k !== 'cnimp' && k !== 'density' && k !== 'reaction') k = 'investors';
       futureSortBy.value = k;
       if (D && D.futureSortBy !== undefined) D.futureSortBy = k;
       loadFutureData();
@@ -12669,6 +12732,57 @@ const app = createApp({
       if (natImpAiVer > 0) loadInfluence();
     }
     function natImpAiVersion() { return natImpAiVer; }
+
+    /* ===== 20261221a：冲击度「根本性动摇」大模型深层精修 =====
+     * 深层判断交给大模型：新闻是否反映「现实发生的重大事件动摇了旧秩序/旧体系」，
+     * 而非个股涨跌、机构言论等表象。一次调用输出 score + reason，按事件 id 缓存 D.inflShockAi，
+     * 3 并发、完成后重算未来面板（突发/未来/人物共用）。未配 Key/失败回退本地规则。 */
+    const shockAiBusy = new Set();
+    let shockAiVer = 0;
+    async function inferOneShock(ev) {
+      const key = inflImpactKey(ev);
+      if (!key || !aiConfigured.value || shockAiBusy.has(key)) return false;
+      shockAiBusy.add(key);
+      try {
+        const { title, summary, labels } = _fundText(ev);
+        const t = [title, summary, labels].filter(Boolean).join(' ').slice(0, 600);
+        const sys = '你是资深宏观策略与科技安全分析师。判断这条新闻反映的事件，对「旧秩序/旧体系」的「根本性动摇程度」（0~100）。'
+          + '高分（≥70）只给「现实发生的重大事件实质动摇旧体系根基」：如量子计算/AI 实质破解或威胁替代现有密码加密体系、'
+          + '后量子密码标准或迁移落地、重大网络安全事件（大规模数据泄露/关键系统被攻破/零日漏洞）、国家间网络战、重大科学突破（猜想证明/诺奖级）。'
+          + '低分（≤25）必须给：个股盘中大涨、股价市值变化、机构看好/研报/目标价、概念股炒作——这些只是表象，不是动摇旧秩序的根本事件。'
+          + '若新闻主体只是某只股票行情或机构观点，即便摘要提到抗量子/加密等词，也应判低分。'
+          + '只输出 JSON，不要 Markdown 代码块、不要解释。';
+        const user = '新闻：' + t + '\n'
+          + '请输出 JSON：{"score":整数(0~100),"reason":"一句话理由(30字内)"}\n'
+          + '说明：score=对旧体系的根本性动摇程度，务必区分「现实重大事件动摇旧秩序」与「个股/机构表象」。';
+        const res = await callOpenAICompat([{ role: 'system', content: sys }, { role: 'user', content: user }],
+          { maxTokens: 120, timeoutMs: 60000 });
+        if (!res.ok) return false;
+        const mm = res.content.match(/\{[\s\S]*\}/);
+        if (!mm) return false;
+        let j = null; try { j = JSON.parse(mm[0]); } catch (err) { return false; }
+        const score = Number(j.score);
+        if (!isFinite(score) || score < 0 || score > 100) return false;
+        if (!D.inflShockAi || typeof D.inflShockAi !== 'object') D.inflShockAi = {};
+        D.inflShockAi[key] = {
+          score: Math.round(score), reason: String(j.reason || '').slice(0, 80), at: Date.now(),
+          model: D.settings.aiModel || 'AI'
+        };
+        shockAiVer++;
+        return true;
+      } catch (err) { return false; }
+      finally { shockAiBusy.delete(key); }
+    }
+    async function scheduleInferShock(list) {
+      if (!aiConfigured.value || !(list || []).length) return;
+      const todo = (list || []).filter(e => !(D.inflShockAi || {})[inflImpactKey(e)]);
+      if (!todo.length) return;
+      let i = 0;
+      const worker = async () => { while (i < todo.length) { await inferOneShock(todo[i++]); } };
+      await Promise.all([0, 1, 2].map(worker));
+      if (shockAiVer > 0) loadFutureData();
+    }
+    function shockAiVersion() { return shockAiVer; }
 
     /** 20261128e：影响天数 = DeepSeek 式量化多因子预测的「该新闻驱动的相关概念预计上涨交易日数」。
      *  量化假设（事件 alpha 衰减模型）：题材持续天数 = 催化层级 × 叙事想象空间 × 板块接力容量 × 市场热度
@@ -21057,6 +21171,8 @@ const app = createApp({
       computeImpactTargetDetailed, computeImpactTarget, impactTargetInfoOf, inferOneImpactTarget, scheduleInferImpactTargets, inflAiVersion,
       // 20261215c：重要程度（对全国，大模型判断）+ 个股新闻降权
       localNationalImportance, natImportanceInfoOf, inferOneNatImportance, scheduleInferNatImportance, natImpAiVersion, isIndividualStockNews,
+      // 20261221a：冲击度重构（根本性动摇 + 报道密度/社会反应独立计分 + 大模型深层精修）
+      localFundamentalShock, shockInfoOf, computeDensity, computeReaction, inferOneShock, scheduleInferShock, shockAiVersion,
       inflSubjectTags, inflApplySubject, inflWithBullBear,
       // 20261109i：影响力事件只统计距今 10 日内（含今天），窗口标签用于面板展示
       INFL_WINDOW_DAYS, inflWindowLabel, inflWindowDays,
