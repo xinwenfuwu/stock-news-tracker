@@ -13203,6 +13203,20 @@ const app = createApp({
     //   导致 loadInfluenceAsync 的第二次 loadInfluence 仍拿到空快照 → 面板显示「暂无影响力事件」，
     //   而后台加载完成后不再重算，列表永远空。改为 Promise 复用：并发调用 await 同一个加载任务。
     let _inflNewsPromise = null;
+    // 20261222a：超时保护（只限制最长等待，绝不改变数据源/评分/排序/口径）。
+    // 慢网或限流时，外部实时源（同花顺 12 页 / 东财 JSONP 12 页 / 格隆汇 20 页串行翻页，每页 12s 超时）
+    // 会累积拖到数分钟，使 Promise.all 迟迟不 settle → 「📰 刷新新闻池」按钮一直卡在「抓取中…」。
+    // 逐个加超时上限：某源超时即以空结果让整体继续，功能仍由四源 30 天落盘快照完整保障。
+    function _inflWithCap(p, ms, fallback) {
+      return new Promise(resolve => {
+        let done = false;
+        const timer = setTimeout(() => { if (!done) { done = true; resolve(fallback); } }, ms);
+        Promise.resolve(p).then(
+          v => { if (!done) { done = true; clearTimeout(timer); resolve(v); } },
+          () => { if (!done) { done = true; clearTimeout(timer); resolve(fallback); } }
+        );
+      });
+    }
     async function inflEnsureNews() {
       if (_inflNewsAllLoaded) return;
       if (_inflNewsPromise) { await _inflNewsPromise; return; }   // 已有加载在跑 → 等它完成
@@ -13271,9 +13285,18 @@ const app = createApp({
         // 快照由 scripts/fetch-breaking-events.mjs 落盘，随 GitHub Pages 一起发布；失败不影响原新闻池。
         const hotBoardPromise = fetch('./data/hot-topics/toutiao-hotboard.json', { cache: 'no-store' })
           .then(r => r.ok ? r.json() : null).catch(() => null);
+        // 20261222a：同源落盘快照给 15s 上限（本地快速、缓存命中更快），
+        // 三路浏览器直连外部实时源给 8s 上限——超时静默放弃该路补充，不影响四源 30 天落盘快照口径。
         const [snaps, toutiaoSnaps, thsLive, hotBoard, thsSnaps, emSnaps, ghSnaps, emLive, ghLive] = await Promise.all([
-          dailyPromise, toutiaoPromise, thsPromise, hotBoardPromise, thsBriefPromise, emBriefPromise, ghBriefPromise,
-          emLivePromise, ghLivePromise
+          _inflWithCap(dailyPromise, 15000, []),
+          _inflWithCap(toutiaoPromise, 15000, []),
+          _inflWithCap(thsPromise, 8000, []),
+          _inflWithCap(hotBoardPromise, 8000, null),
+          _inflWithCap(thsBriefPromise, 15000, []),
+          _inflWithCap(emBriefPromise, 15000, []),
+          _inflWithCap(ghBriefPromise, 15000, []),
+          _inflWithCap(emLivePromise, 8000, []),
+          _inflWithCap(ghLivePromise, 8000, [])
         ]);
         snaps.forEach(s => {
           if (!s || !s.sources) return;
@@ -14207,22 +14230,39 @@ const app = createApp({
     async function refreshNewsPool() {
       if (newsPoolLoading.value) return;
       newsPoolLoading.value = true;
-      try {
+      // 20261222a：看门狗兜底——inflEnsureNews 已逐源加超时（最长 15s），这里再加 22s 总闸，
+      // 确保即便下游异常挂起，「抓取中…」也必定释放、按钮可再次点击，不影响任何功能。
+      let wdTimer = null;
+      const watchdog = new Promise(r => { wdTimer = setTimeout(() => r('__timeout__'), 22000); });
+      const job = (async () => {
         _inflNewsAllLoaded = false;
         _inflNewsFlat = [];
         _inflHotBoard = [];
         _inflNewsPromise = null;                     // 清空旧加载 Promise，确保强制重抓真正发起新请求
         _inflAutoCache = { key: null, list: [] };    // 自动聚合缓存一并失效
         _inflSeedRepVer++;                           // seed 首报缓存失效
-        await inflEnsureNews();                      // 四源落盘 + 实时快讯 + 热榜全量重建
+        await inflEnsureNews();                      // 四源落盘 + 实时快讯 + 热榜全量重建（含逐源超时）
         const n = (_inflNewsFlat || []).length;
         // 重算两个板块：影响力事件（中国/美国/世界）+ 未来事件（突发/未来/人物）
         loadInfluence();
         await loadFutureData();
-        showToast(`新闻池已刷新：${n} 条（四源+热榜），影响力事件与未来事件已重算`, 'success');
+        return n;
+      })();
+      try {
+        const res = await Promise.race([job, watchdog]);
+        if (res === '__timeout__') {
+          // 超时：不阻塞用户，用当前已加载到的新闻池重算一次两板块（不 await，避免二次卡住）
+          job.catch(() => {});   // 后台任务后续若失败不再产生未捕获异常
+          loadInfluence();
+          loadFutureData();
+          showToast('部分实时源响应较慢，已用当前新闻池完成刷新', 'info');
+        } else {
+          showToast(`新闻池已刷新：${res} 条（四源+热榜），影响力事件与未来事件已重算`, 'success');
+        }
       } catch (e) {
         showToast('刷新新闻池失败：' + ((e && e.message) || e), 'error');
       } finally {
+        clearTimeout(wdTimer);
         newsPoolLoading.value = false;
       }
     }
@@ -21213,7 +21253,7 @@ const app = createApp({
       emHotStocks, emHotLoading, refreshEmHotOnly,
       hotRankTab, setHotRankTab,
       inflRegion, inflEvents, inflLoading, inflError, inflDate, inflSortBy, setInflRegion, setInflSort, sortLabel, refreshInfluence, regionLabel, fmtAffected, impactScopeLabel,
-      refreshNewsPool, newsPoolLoading, resolveInfluence,
+      refreshNewsPool, newsPoolLoading, resolveInfluence, _inflWithCap,
       // 20261128b/c：地域判定与「重要程度」计算纯函数，暴露供验证/排查（只读、无副作用）
       inflAutoRegionOf, inflStrictRegionOf, computeChinaImpact, computeImpactDays, computeImpactDaysDetailed, inflImportanceScopeOf,
       // 20261202c：影响对象 + 长周期影响天数（本地量化 + 大模型精修）
