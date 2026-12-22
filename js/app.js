@@ -13536,11 +13536,16 @@ const app = createApp({
     //       ≥2 条报道的语义簇视为一个「事件」，首报时间 = 簇内最早 time，标题取簇内最长报道。
     //       seed 与自动事件语义重复时保留 seed（字段更全）。中国/美国/全世界按关键词分区，
     //       概念映射到 CONCEPT_INDEX 词表，保证双指标（影响人数/股民数）照常计算。
+    // 20261222c：四源 30 天落盘后真实新闻池达数万条，旧上限 20000 会导致缓存反复淘汰、
+    // 同一批文本在多次 loadInfluence / computeDensity / _shockSameNewsCount 间被重复分词
+    // （实测单次同步长任务 98~114s，触发浏览器「此页面没有响应」）。提高到 120000 覆盖全池，
+    // 仅影响缓存命中率，分词/聚类/评分/排序口径完全等价。
     const _semTokCache = new Map();
+    const _SEM_TOK_CACHE_MAX = 120000;
     function semTokensMemo(text) {
       const k = String(text || '');
       let t = _semTokCache.get(k);
-      if (!t) { t = semTokens(k); if (_semTokCache.size < 20000) _semTokCache.set(k, t); }
+      if (!t) { t = semTokens(k); if (_semTokCache.size < _SEM_TOK_CACHE_MAX) _semTokCache.set(k, t); }
       return t;
     }
     // 自动事件概念映射：按特异性从高到低排列，第一个命中的生效；未命中用区域默认概念
@@ -13774,10 +13779,12 @@ const app = createApp({
           if (arr) arr.forEach(i => cand.set(i, (cand.get(i) || 0) + 1));
         });
         let best = -1, bestSim = 0;
-        cand.forEach((_, i) => {
-          const c = clusters[i];
-          const B = c.tokens;
-          let inter = 0; toks.forEach(x => { if (B.has(x)) inter++; });
+        // 20261222c：等价优化——cand.get(i) 已是当前 toks 与簇 i 词集的交集大小
+        //   （倒排索引对每个「簇 × 2-gram」只登记一次，inverted 覆盖 toks 全部元素），
+        //   无需再对每个候选簇重跑一遍 toks.forEach(x => B.has(x))。
+        //   聚类阈值/结果完全一致，仅消除真实规模下的内层重复遍历（CPU 剖析最大热点）。
+        cand.forEach((inter, i) => {
+          const B = clusters[i].tokens;
           const sim = inter / Math.min(toks.size, B.size);
           if (sim >= AUTO_THRESHOLD && sim > bestSim) { best = i; bestSim = sim; }
         });
@@ -21303,6 +21310,8 @@ const app = createApp({
       hotRankTab, setHotRankTab,
       inflRegion, inflEvents, inflLoading, inflError, inflDate, inflSortBy, setInflRegion, setInflSort, sortLabel, refreshInfluence, regionLabel, fmtAffected, impactScopeLabel,
       refreshNewsPool, newsPoolLoading, resolveInfluence, _inflWithCap,
+      // 20261222c：语义聚类/分词只读函数与缓存上限，暴露供等价性与性能验证（无副作用）
+      buildAutoInflEvents, semTokens, semTokensMemo, _semTokCache, _SEM_TOK_CACHE_MAX,
       aiAutoBreakerOpen, aiAutoNoteFail, aiAutoNoteSuccess, _aiAutoBreaker,
       // 20261128b/c：地域判定与「重要程度」计算纯函数，暴露供验证/排查（只读、无副作用）
       inflAutoRegionOf, inflStrictRegionOf, computeChinaImpact, computeImpactDays, computeImpactDaysDetailed, inflImportanceScopeOf,
