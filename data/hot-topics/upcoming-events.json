@@ -1,95 +1,11 @@
 {
-  "generatedAt": "2026-12-22 23:45",
+  "generatedAt": "2026-12-23 05:22",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
   "sourceCount": 7,
-  "calendarCount": 66,
+  "calendarCount": 56,
   "seedCount": 7,
-  "autoCount": 24,
+  "autoCount": 17,
   "events": [
-    {
-      "id": "au1gt6qpq",
-      "title": "金价跌破3600美元，PCE公布前加息预期仍主导盘面",
-      "tag": "金融/宏观/日程",
-      "date": "2026-12-22",
-      "region": "美国",
-      "scope": "us",
-      "concept": "usFinance",
-      "source": "市场资讯",
-      "summary": "文章来源：汇通财经 周二（12月22日）目前现货黄金交投于3599.63美元/盎司，日内跌0.76%。13：00前后流动性切换至欧洲后金价未能收复早间跌幅...",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "importance": 82,
-      "_auto": true
-    },
-    {
-      "id": "aulf722x",
-      "title": "第三届中国具身智能与人形机器人创新峰会",
-      "tag": "地缘/政治/日程",
-      "date": "2026-12-22",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "core",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-22 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "au14iwu1p",
-      "title": "GAIC全球人工智能大会·深圳",
-      "tag": "科技/AI/日程",
-      "date": "2026-12-22",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "llm",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-22 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "auk8rx46",
-      "title": "第八届全球医美前沿产业大会暨星尚大赏",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-22",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "broker",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-22 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "au134i9vc",
-      "title": "2026气候行动大会",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-22",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "broker",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-22 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 72,
-      "_auto": true
-    },
     {
       "id": "uc43",
       "title": "美国11月PCE与Q3 GDP终值",
@@ -342,6 +258,23 @@
       "_auto": true
     },
     {
+      "id": "au109rznw",
+      "title": "2026中国数字资产生态共建发展峰会",
+      "tag": "地缘/政治/日程",
+      "date": "2026-12-30",
+      "region": "中国",
+      "scope": "cn",
+      "concept": "core",
+      "source": "每日经济新闻·财经日历",
+      "summary": "计划于 2026-12-30 举行或公布，来源：每日经济新闻·财经日历。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "importance": 72,
+      "_auto": true
+    },
+    {
       "id": "uc44",
       "title": "美联储12月FOMC会议纪要",
       "tag": "会议/纪要",
@@ -358,23 +291,6 @@
         "美股",
         "黄金"
       ]
-    },
-    {
-      "id": "au109rznw",
-      "title": "2026中国数字资产生态共建发展峰会",
-      "tag": "地缘/政治/日程",
-      "date": "2026-12-30",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "core",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-30 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "importance": 68,
-      "_auto": true
     },
     {
       "id": "au1jxhqz7",
@@ -409,22 +325,6 @@
       "_auto": true
     },
     {
-      "id": "audfu0p2",
-      "title": "三星将于CES 2027开幕前发布新款条形音响系列",
-      "tag": "消费/零售/日程",
-      "date": "2027-01-04",
-      "region": "美国",
-      "scope": "us",
-      "concept": "retail",
-      "source": "环球市场播报",
-      "summary": "三星电子周二表示，将在明年国际消费电子展（CES）开幕前展示新款条形音响系列，为用户带来三层立体声场体验。 三星表示，将于1月4日在拉斯维加斯发布上述产品。",
-      "relatedStocks": [
-        "消费龙头"
-      ],
-      "importance": 68,
-      "_auto": true
-    },
-    {
       "id": "uc45",
       "title": "CES 2027（国际消费电子展）",
       "tag": "展会/科技",
@@ -441,24 +341,6 @@
         "AI终端",
         "机器人"
       ]
-    },
-    {
-      "id": "audcejfl",
-      "title": "财跃星辰参编两项金融AI团体标准",
-      "tag": "科技/AI/日程",
-      "date": "2027-01-16",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "llm",
-      "source": "财联社",
-      "summary": "【财跃星辰参编两项金融AI团体标准，聚焦金融知识建模与智能体可信运行】中国互联网协会正式发布《金融领域本体模型构建与应用规范》（T/ISC 0204—2026）和《金融智能体系统可观测性技术规范》（T/ISC 0203—2026）两项团体标准，将于2027年1月16日正式实施。两项标准均由国金证券作为第一起草单位，联合中国信息通信研究院、国泰海通证券、兴业…",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "importance": 58,
-      "_auto": true
     },
     {
       "id": "uc46",

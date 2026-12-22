@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22 23:45",
+  "generatedAt": "2026-12-23 05:22",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
@@ -42,16 +42,16 @@
       "_auto": true
     },
     {
-      "id": "ab1ez2oqt",
-      "title": "迈威尔科技表示Liquid Security2硬件安全模块获得NIST后量子密码算法认证。",
+      "id": "abj4etdf",
+      "title": "美国议员要求金融服务业采用后量子密码技术。",
       "tag": "科技/量子",
-      "region": "全球",
+      "region": "美国",
       "concept": "quantum",
-      "time": "2026-12-22 22:01",
-      "datetime": "2026-12-22 22:01",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2569439",
-      "summary": "迈威尔科技表示Liquid Security2硬件安全模块获得NIST后量子密码算法认证。",
+      "time": "2026-12-23 04:14",
+      "datetime": "2026-12-23 04:14",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkezzkz6963242.d.html",
+      "summary": "美国议员要求金融服务业采用后量子密码技术。",
       "relatedStocks": [
         "国盾量子",
         "光迅科技",
@@ -73,63 +73,30 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 29,
+      "heat": 24,
       "momentum": 26,
       "shockHint": 38,
       "_auto": true
     },
     {
-      "id": "ab1kndww4",
-      "title": "乌克兰总统泽连斯基表示，确保圣诞节停火得以落实至关重要，准备继续进行战俘交换。",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-22 23:01",
-      "datetime": "2026-12-22 23:01",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2569474",
-      "summary": "乌克兰总统泽连斯基表示，确保圣诞节停火得以落实至关重要，准备继续进行战俘交换。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 60,
-      "momentum": 66,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab4d4nel",
-      "title": "黄仁勋：已将英伟达接班人规划写成文件，为董事会选出下一任 CEO 创造条件",
+      "id": "ab34brso",
+      "title": "美银CEO：每季度增加2亿美元AI防御支出",
       "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-22 23:40",
-      "datetime": "2026-12-22 23:40",
-      "source": "IT之家",
-      "url": "/1/045/993.htm",
-      "summary": "黄仁勋复任英伟达 CEO 后首次接受专访，透露接班人计划已写成书面文件并与管理层和董事会分享。他强调计划核心是为董事会创造条件，在时机成熟时选出能领导英伟达 10 至 20 年的最佳人选，而非提前指定接班人。##英伟达##黄仁勋##",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-23 04:47",
+      "datetime": "2026-12-23 04:47",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfafsx6844077.d.html",
+      "summary": "【美银CEO：每季度增加2亿美元AI防御支出】美国银行首席执行官布莱恩·莫伊尼汉表示，面对高级人工智能模型降低漏洞利用门槛，各家银行正争相修补安全漏洞。该行当前每季度用于抵御网络攻击的支出，较仅两个季度前增加了2亿美元。莫伊尼汉周二在采访中称：“眼下相关工作量十分繁重。”他还表示：“此外，明年我们还要处理如今备受关注的加密相关问题，这项工作我们也会落地完成。”他所指的是市场的…",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
+        "网络安全",
+        "人工智能",
         "AI算力",
         "半导体",
         "国产替代"
@@ -138,6 +105,7 @@
         "传统软件"
       ],
       "bullIndustries": [
+        "计算机",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -145,53 +113,22 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 33,
+      "heat": 87,
       "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1lte9xb",
-      "title": "美国商品期货交易委员会（CFTC）起诉加利福尼亚州，试图阻止该州禁止预测市场平台Kalshi提供事件合约。",
-      "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-22 23:07",
-      "datetime": "2026-12-22 23:07",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2569477",
-      "summary": "美国商品期货交易委员会（CFTC）起诉加利福尼亚州，试图阻止该州禁止预测市场平台Kalshi提供事件合约。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 31,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abwa7m4x",
-      "title": "泽连斯基表示，他与美国总统特朗普通了话，各方正为继续推进在美国团队协助下商定的换俘工作做准备，非常希望能在不久的将来让另外700名乌克兰人回家。他还表示，正为圣诞和新年假期期间的…",
+      "id": "ab1tpvkcm",
+      "title": "伊朗革命卫队：（谴责造成四名伊朗公民身亡的美国伊拉克袭击事件）美国无论以何种借口、何种伪装，在该地区部署陆上、海上、空中力量，都是不安全因素与犯罪的源头。对地区各国国家主权与领土…",
       "tag": "地缘/政治",
       "region": "美国",
       "concept": "defense",
-      "time": "2026-12-22 22:55",
-      "datetime": "2026-12-22 22:55",
+      "time": "2026-12-23 04:26",
+      "datetime": "2026-12-23 04:26",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezqvt4926168.d.html",
-      "summary": "泽连斯基表示，他与美国总统特朗普通了话，各方正为继续推进在美国团队协助下商定的换俘工作做准备，非常希望能在不久的将来让另外700名乌克兰人回家。他还表示，正为圣诞和新年假期期间的停火做准备，这件事能否顺利实现非常重要。",
+      "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkezzmk1702384.d.html",
+      "summary": "伊朗革命卫队：（谴责造成四名伊朗公民身亡的美国伊拉克袭击事件）美国无论以何种借口、何种伪装，在该地区部署陆上、海上、空中力量，都是不安全因素与犯罪的源头。对地区各国国家主权与领土完整的屡屡侵犯，凸显必须尽快将美国军事势力逐出西亚。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -217,21 +154,53 @@
       "_auto": true
     },
     {
-      "id": "abdyp2wy",
-      "title": "美国金融业监管局：对富途清算处以 1000 万美元罚款，因其存在监督失职及交易操纵违规行为。",
+      "id": "ab1n21plp",
+      "title": "冰岛气象局22日发布公告说，位于冰岛中部的巴达本加火山区域当天发生5.4级地震。（央视新闻）",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-23 04:45",
+      "datetime": "2026-12-23 04:45",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfafth0648680.d.html",
+      "summary": "冰岛气象局22日发布公告说，位于冰岛中部的巴达本加火山区域当天发生5.4级地震。（央视新闻）",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1u40gey",
+      "title": "原油：油价大涨逾3% 波斯湾附近油轮遇袭事件升级",
       "tag": "金融/宏观",
       "region": "美国",
       "concept": "usFinance",
-      "time": "2026-12-22 23:02",
-      "datetime": "2026-12-22 23:02",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezqvq0877990.d.html",
-      "summary": "美国金融业监管局：对富途清算处以 1000 万美元罚款，因其存在监督失职及交易操纵违规行为。",
+      "time": "2026-12-23 05:14",
+      "datetime": "2026-12-23 05:14",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfafth1593554.shtml",
+      "summary": "圣诞假期前市场交投清淡，霍尔木兹海峡附近针对油轮的袭击愈演愈烈，推动油价上涨逾3%。 WTI原油周二结算价升至每桶84美元上方。",
       "relatedStocks": [
         "美股科技",
         "黄金"
       ],
       "bullConcepts": [
+        "石油",
         "黄金",
         "防御板块"
       ],
@@ -239,6 +208,7 @@
         "高估值成长股"
       ],
       "bullIndustries": [
+        "石油石化",
         "银行",
         "黄金"
       ],
@@ -246,92 +216,21 @@
         "高杠杆地产"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1tn4mw3",
-      "title": "俄罗斯国防部通报，俄军袭击了哈尔科夫的“洛谢沃”330千伏变电站。",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-22 23:07",
-      "datetime": "2026-12-22 23:07",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezqvq0881488.d.html",
-      "summary": "俄罗斯国防部通报，俄军袭击了哈尔科夫的“洛谢沃”330千伏变电站。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 29,
-      "momentum": 31,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab4ndm06",
-      "title": "也门胡塞武装：沙特空袭致18死 已发动袭击回应",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-22 23:42",
-      "datetime": "2026-12-22 23:42",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2569486",
-      "summary": "【也门胡塞武装：沙特空袭致18死 已发动袭击回应】财联社12月22日电，也门胡塞武装控制的马西拉电视台22日报道，沙特阿拉伯当日凌晨对也门首都萨那发动的空袭已造成至少18人死亡、34人受伤。胡塞武装军事发言人叶海亚·萨雷亚同日称，该组织已发动3次袭击作为对沙特空袭的回应。马西拉电视台报道说，萨那北部巴尼哈里斯区哈米斯地区的也门流离失所者营地遭袭，造成至少17人死亡、30人受伤…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 33,
-      "momentum": 41,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abjx5yu",
-      "title": "泽连斯基：已与特朗普通话 讨论俄乌停火及被俘人员交换",
+      "id": "abbbcf8h",
+      "title": "伊朗军方称将就美在伊拉克袭击伊朗公民事件采取果断且严厉的回击",
       "tag": "地缘/政治",
       "region": "美国",
       "concept": "defense",
-      "time": "2026-12-22 23:06",
-      "datetime": "2026-12-22 23:06",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezqvt4931936.d.html",
-      "summary": "【泽连斯基：已与特朗普通话 讨论俄乌停火及被俘人员交换】乌克兰总统泽连斯基当地时间12月22日表示，他已与美国总统特朗普通电话，双方讨论了继续开展俄乌被俘人员交换、岁末年初停火的可能性。泽连斯基说，双方特别讨论了让另外700名乌克兰人返回家园的可能性。（央视新闻）",
+      "time": "2026-12-23 04:37",
+      "datetime": "2026-12-23 04:37",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2569554",
+      "summary": "【伊朗军方称将就美在伊拉克袭击伊朗公民事件采取果断且严厉的回击】财联社12月23日电，伊朗伊斯兰革命卫队当地时间22日发表声明，强调将依据“合法自卫权”，针对美国所实施的恐怖行径采取果断且严厉的回击。声明指出，美方针对伊朗公民犯下的非人道罪行，使伊拉克政府承担起重大责任，即必须采取法律行动，追查并惩处这一恐怖行径的肇事者。声明指出，美国在伊拉克领土上针对伊朗公民的侵略行径，不…",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -357,16 +256,16 @@
       "_auto": true
     },
     {
-      "id": "ab1b9xphn",
-      "title": "山鹰国际：股价连续13个交易日低于1元 或终止上市",
+      "id": "ab1i0am4h",
+      "title": "也门胡塞武装：沙特空袭致18死",
       "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-22 22:49",
-      "datetime": "2026-12-22 22:49",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezqvf7087037.d.html",
-      "summary": "【山鹰国际：股价连续13个交易日低于1元 或终止上市】山鹰国际公告称，公司股票2026年12月22日收盘价为0.71元/股，已连续13个交易日低于1元，若连续20个交易日收盘价均低于1元，公司股票可能被上交所终止上市交易，触及该情形后上交所将在15个交易日内作出决定，且交易类强制退市公司股票不进入退市整理期交易。此外，收购人程俊正实施部分要约收购，要约价格1.18元/股，收购…",
+      "time": "2026-12-23 04:49",
+      "datetime": "2026-12-23 04:49",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2569555",
+      "summary": "财联社12月23日电，也门胡塞武装控制的马西拉电视台22日报道，沙特阿拉伯当日凌晨对也门首都萨那发动的空袭已造成至少18人死亡、34人受伤。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -381,76 +280,6 @@
       ],
       "bearIndustries": [
         "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "aby00ly5",
-      "title": "驻尼日利亚大使馆提醒在尼中国公民加强安全防范",
-      "tag": "地缘/政治",
-      "region": "中国",
-      "concept": "core",
-      "time": "2026-12-22 23:13",
-      "datetime": "2026-12-22 23:13",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.com.cn/7x24/",
-      "summary": "【驻尼日利亚大使馆提醒在尼中国公民加强安全防范】驻尼日利亚使馆提醒在尼日利亚中国公民加强安全防范。圣诞新年假期将至，尼日利亚总统大选日益临近，近期尼各地针对社区、选举活动等人员密集场所袭击活动频发，涉我人员全风险恐将进一步高企。驻尼日利亚使馆、驻拉各斯总领馆提醒在尼中资机构、公民提高安全防范意识，全面排查安全风险隐患，加强安全防范能力，减少非必要出行。出行时做好安全防护，避免…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1c95vxn",
-      "title": "俄罗斯称其袭击了乔尔诺莫尔斯克港的一艘货船。",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-22 23:05",
-      "datetime": "2026-12-22 23:05",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezqvt4931591.d.html",
-      "summary": "俄罗斯称其袭击了乔尔诺莫尔斯克港的一艘货船。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
       ],
       "heat": 24,
       "momentum": 26,
@@ -491,7 +320,7 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 65,
+      "heat": 56,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -531,8 +360,117 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 78,
+      "heat": 74,
       "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab4d4nel",
+      "title": "黄仁勋：已将英伟达接班人规划写成文件，为董事会选出下一任 CEO 创造条件",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-22 23:40",
+      "datetime": "2026-12-22 23:40",
+      "source": "IT之家",
+      "url": "/1/045/993.htm",
+      "summary": "黄仁勋复任英伟达 CEO 后首次接受专访，透露接班人计划已写成书面文件并与管理层和董事会分享。他强调计划核心是为董事会创造条件，在时机成熟时选出能领导英伟达 10 至 20 年的最佳人选，而非提前指定接班人。##英伟达##黄仁勋##",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 38,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1cyybqu",
+      "title": "英伟达、Alphabet与SpaceX把2026年变成一场万亿美元肥皂剧",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-23 01:00",
+      "datetime": "2026-12-23 01:00",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkezvcc7023691.shtml",
+      "summary": "每部肥皂剧都需要一场破裂的婚约、一次疯狂挥霍和一段婚外情。2026 年，华尔街三样都有。 SpaceX、Alphabet 和英伟达的股价今年均创下历史新高。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 47,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abowytme",
+      "title": "伊朗副外长：仅靠伊拉克官方谴责美国袭击是不够的，巴格达应将此事提交联合国安理会跟进。",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-23 03:54",
+      "datetime": "2026-12-23 03:54",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkezzmk1689718.d.html",
+      "summary": "伊朗副外长：仅靠伊拉克官方谴责美国袭击是不够的，巴格达应将此事提交联合国安理会跟进。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 29,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
@@ -568,28 +506,29 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 38,
-      "momentum": 26,
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab193ubje",
-      "title": "微软CEO抨击AI公司破坏网络安全：放火以后逼我们买灭火器",
+      "id": "ab145dqe2",
+      "title": "借助AI的网络攻击呈指数级增长 网络安全公司和受害机构不堪重负",
       "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-22 14:39",
-      "datetime": "2026-12-22 14:39",
+      "region": "中国",
+      "concept": "llm",
+      "time": "2026-12-23 02:56",
+      "datetime": "2026-12-23 02:56",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeytrw2646882.shtml",
-      "summary": "无论人工智能大语言模型带来了多少技术进步，不可否认的是，它们也已成为全球能力最强的黑客。这些模型带来的威胁正让企业首席安全官们疲于应对...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkezzmk0736097.shtml",
+      "summary": "派拓网络（Palo Alto Networks Inc．）的网络安全事件响应部门每天接到50多个涉及人工智能（AI）工具的黑客攻击求助电话。台湾安全研究机构TeamT5忙得不得不拒绝潜在客户。...",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
+        "网络安全",
         "人工智能",
         "AI算力",
         "半导体",
@@ -607,42 +546,120 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 47,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1bukpno",
-      "title": "美国国会通过法案 禁止Kalshi、Polymarket等平台开展战争、死亡类投注",
-      "tag": "地缘/政治",
+      "id": "ab1yqt3ur",
+      "title": "黄仁勋复职后首次受访：为婚外情感到羞耻，个人错误已不再只是私事",
+      "tag": "科技/AI",
       "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-22 15:02",
-      "datetime": "2026-12-22 15:02",
+      "concept": "aiCapex",
+      "time": "2026-12-22 15:46",
+      "datetime": "2026-12-22 15:46",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeyxxw1816697.shtml",
-      "summary": "美国国会已通过《死亡投注法案》（Death Bets Act），该法案旨在禁止Kalshi、Polymarket等预测市场平台开展与战争、恐怖主义以及人员死亡相关的投注业务。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeyxxp7179869.shtml",
+      "summary": "当地时间12月21日，美国科技播客节目《No Priors》在社交平台上发布了英伟达首席执行官黄仁勋复职后首次专访的片段。 据流传的采访内容...",
       "relatedStocks": [
-        "军工",
-        "黄金"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "军工",
-        "避险资产"
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "风险资产"
+        "传统软件"
       ],
       "bullIndustries": [
-        "军工",
-        "黄金"
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "航空",
-        "旅游"
+        "传统IT服务"
       ],
-      "heat": 38,
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1lak5qf",
+      "title": "标普将英伟达信用评级下至AA-，直指内控存在重大缺陷",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-23 03:51",
+      "datetime": "2026-12-23 03:51",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkezzmk0758361.shtml",
+      "summary": "标普全球评级周二将英伟达的信用评级从AA下调至一档至AA-。 上个月，由于英伟达芯片出口管制调查以及黄仁勋事件，标普将该公司的评级列入观察名单。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "电子",
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abfv4w39",
+      "title": "标普下调英伟达信用评级 直指高层管理人员失职",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-23 02:57",
+      "datetime": "2026-12-23 02:57",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkezzmk1667148.shtml",
+      "summary": "标普全球评级周二将英伟达的信用评级从AA下调至一档至AA-。 上个月，由于英伟达芯片出口管制调查以及黄仁勋的多段婚外情，标普将该公司的评级列入观察名单。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "电子",
+        "传统IT服务"
+      ],
+      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
