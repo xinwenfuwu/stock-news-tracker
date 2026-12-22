@@ -12151,19 +12151,35 @@ const app = createApp({
     const SHOCK_MARKET_RE = /股价|涨停|跌停|暴跌|大涨|市值|A股|美股|港股|板块异动|概念股|期货|金价|油价/i;
     const SHOCK_CAPITAL_RE = /融资|估值|收购|并购|基金|风投|资本|投资|上市|IPO/i;
     const SHOCK_EXPERT_RE = /专家|分析师|学者|研究|警告|报告|机构/i;
-    /** 全球新闻池里与该事件语义同题的报道条数（复用影响力事件的语义词集，口径一致） */
+    /** 全球新闻池里与该事件语义同题的报道条数（复用影响力事件的语义词集，口径一致）
+     *  20261222e：改用新闻池倒排索引 + 预存词集大小做**精确**计数——
+     *   旧实现对每条事件把全池 1.8 万条逐条做集合交集（事件数 × 池大小 × 标题词集大小），
+     *   CPU 剖析 self-time 1485ms。改后按「标题 2-gram → 池内下标」倒排定位候选并统计
+     *   共享 2-gram 数（= |A∩B|，因 2-gram 在 A、B 内各自唯一），
+     *   判定式 inter/min(|A|,|B|) ≥ SEM_SAME_THRESHOLD 与阈值完全不变。 */
     function _shockSameNewsCount(e) {
       const title = String(e && (e.title || e.originTitle) || '');
       if (!title || !Array.isArray(_inflNewsFlat) || !_inflNewsFlat.length) return 0;
       const A = semTokensMemo(title);
       if (!A.size) return 0;
+      const pool = _cnImpEnsurePool();
+      const inv = pool.inverted, sizes = pool.sizes, cnt = pool.cnt, stamp = pool.stamp;
+      const sid = (pool.stampId || 0) + 1;
+      pool.stampId = sid;
+      A.forEach(g => {
+        const arr = inv.get(g);
+        if (!arr) return;
+        for (let k = 0; k < arr.length; k++) {
+          const i = arr[k];
+          if (stamp[i] === sid) cnt[i]++; else { stamp[i] = sid; cnt[i] = 1; }
+        }
+      });
       let n = 0;
-      for (const it of _inflNewsFlat) {
-        const B = semTokensMemo(String(it && it.text || ''));
-        if (!B.size) continue;
-        let inter = 0;
-        A.forEach(x => { if (B.has(x)) inter++; });
-        if (inter / Math.min(A.size, B.size) >= SEM_SAME_THRESHOLD) n++;
+      for (let i = 0; i < pool.len; i++) {
+        if (stamp[i] !== sid) continue;         // 无共享 2-gram → 相似度 0，不可能命中
+        const bs = sizes[i] || 0;
+        if (!bs) continue;                      // 空词集 → 与旧实现一致，跳过
+        if (cnt[i] / Math.min(A.size, bs) >= SEM_SAME_THRESHOLD) n++;
       }
       return n;
     }
@@ -12541,9 +12557,23 @@ const app = createApp({
         ? { ind: CN_INDUSTRY_WORDS, mkt: CN_STOCK_WORDS, iBit: 1, mBit: 2 }
         : { ind: WORLD_INDUSTRY_WORDS, mkt: WORLD_MARKET_WORDS, iBit: 4, mBit: 8 };
     }
-    /** 统计文本命中的不同词个数（同词只计一次，封顶 cap） */
+    /** 统计文本命中的不同词个数（同词只计一次，封顶 cap）
+     *  20261222e：cap===1 时（「命中任一词即算 1」）改用预编译正则一次判定——
+     *   旧实现对每条文本逐词 indexOf 扫 4 套词表（全池 1.8 万条 → 上百万次字符串查找，
+     *   CPU 剖析 self-time 1109ms）。正则单次 test 与逐词扫描判定结果完全等价。 */
+    const _cnAnyWordReCache = new Map();
+    function _cnAnyWordRe(words) {
+      let re = _cnAnyWordReCache.get(words);
+      if (!re) {
+        const esc = words.map(w => String(w).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+        re = new RegExp(esc.join('|'));   // 任一词出现即为命中 —— 与 cap=1 的逐词 indexOf 完全等价
+        _cnAnyWordReCache.set(words, re);
+      }
+      return re;
+    }
     function _cnCountHits(text, words, cap) {
       const s = String(text || '');
+      if (cap === 1) return _cnAnyWordRe(words).test(s) ? 1 : 0;
       let n = 0;
       for (const w of words) if (s.indexOf(w) >= 0 && ++n >= cap) break;
       return n;
@@ -12554,30 +12584,60 @@ const app = createApp({
       return n;
     }
     // 新闻池佐证索引：按全网新闻版本号 + 条数缓存一次，避免每条事件重复遍历上万条新闻。
-    // 倒排索引只收长度 <=600 的 2-gram，避免「中国/市场」等泛词把候选集撑爆。
-    let _cnImpPoolCache = { ver: -1, len: -1, texts: [], flags: [], inverted: new Map() };
-    function _cnImpEnsurePool() {
-      const ver = Number(_inflSeedRepVer) || 0;
-      const len = _inflNewsFlat.length;
-      if (_cnImpPoolCache.ver === ver && _cnImpPoolCache.len === len) return _cnImpPoolCache;
-      const texts = [], flags = [], inverted = new Map();
+    // 20261222e：倒排索引改为**不截断**收录（每个 2-gram 记录全部命中下标），
+    //   并额外缓存每条新闻的词集大小 sizes[]：
+    //   ① _cnPoolCorroboration 的候选集仍按「每个 2-gram 取前 600 条」取用（见下方 CAP），
+    //      与旧的「登记时截断 600」完全等价；
+    //   ② _shockSameNewsCount（报道密度）借此用倒排定位候选 + 精确统计共享 2-gram 数，
+    //      不再对全池逐条做集合交集（CPU 剖析 self-time 1485ms）。
+    //   共享 2-gram 数 = |A∩B|（2-gram 在 A、B 内各自唯一），判定式与阈值完全不变。
+    const _CN_INV_CAP = 600;                 // 与旧「登记时截断 600」等价的上限
+    let _cnImpPoolCache = { ver: -1, len: -1, texts: [], flags: [], sizes: [], inverted: new Map(), cnt: null, stamp: null, stampId: 0 };
+    /** 20261222e：倒排索引构建核心（生成器）——同步/分片两种驱动共用同一份逻辑，结果一致。 */
+    function* _cnImpEnsurePoolCore(ver, len) {
+      const texts = [], flags = [], sizes = [], inverted = new Map();
+      let last = _heavyNow(), tick = 0;
       for (let i = 0; i < len; i++) {
         const txt = String((_inflNewsFlat[i] && _inflNewsFlat[i].text) || '');
         texts.push(txt);
-        if (!txt) { flags.push(0); continue; }
+        if (!txt) { flags.push(0); sizes.push(0); continue; }
         const f = (_cnCountHits(txt, CN_INDUSTRY_WORDS, 1) ? 1 : 0)
           | (_cnCountHits(txt, CN_STOCK_WORDS, 1) ? 2 : 0)
           | (_cnCountHits(txt, WORLD_INDUSTRY_WORDS, 1) ? 4 : 0)
           | (_cnCountHits(txt, WORLD_MARKET_WORDS, 1) ? 8 : 0);
         flags.push(f);
         const toks = semTokensMemo(txt);
-        toks.forEach(g => {
-          let arr = inverted.get(g);
-          if (!arr) { arr = []; inverted.set(g, arr); }
-          if (arr.length < 600) arr.push(i);
-        });
+        sizes.push(toks.size);
+        for (const g of toks) {
+          const arr = inverted.get(g);
+          if (arr) arr.push(i); else inverted.set(g, [i]);
+        }
+        // 分片：每 256 条检查一次时间，单片超过 _HEAVY_SLICE_MS 就让出主线程
+        if ((++tick & 255) === 0) {
+          const now = _heavyNow();
+          if (now - last > _HEAVY_SLICE_MS) { last = now; yield; }
+        }
       }
-      _cnImpPoolCache = { ver, len, texts, flags, inverted };
+      return {
+        ver, len, texts, flags, sizes, inverted,
+        cnt: new Int32Array(len), stamp: new Int32Array(len), stampId: 0
+      };
+    }
+    function _cnImpEnsurePool() {
+      const ver = Number(_inflSeedRepVer) || 0;
+      const len = _inflNewsFlat.length;
+      if (_cnImpPoolCache.ver === ver && _cnImpPoolCache.len === len) return _cnImpPoolCache;
+      _cnImpPoolCache = _runGenSync(_cnImpEnsurePoolCore(ver, len));
+      return _cnImpPoolCache;
+    }
+    /** 分片构建（供预热使用）；池版本在构建期间变化时丢弃结果，避免写入过期索引。 */
+    async function _cnImpEnsurePoolAsync() {
+      const ver = Number(_inflSeedRepVer) || 0;
+      const len = _inflNewsFlat.length;
+      if (_cnImpPoolCache.ver === ver && _cnImpPoolCache.len === len) return _cnImpPoolCache;
+      const built = await _runGenChunked(_cnImpEnsurePoolCore(ver, len));
+      if ((Number(_inflSeedRepVer) || 0) !== ver || _inflNewsFlat.length !== len) return _cnImpPoolCache;
+      _cnImpPoolCache = built;
       return _cnImpPoolCache;
     }
     /** 新闻池中同题报道及其在所属子版块范围内（中国境内 / 世界境内）的命中情况；
@@ -12600,7 +12660,11 @@ const app = createApp({
       const cand = new Map();
       A.forEach(g => {
         const arr = pool.inverted.get(g);
-        if (arr) arr.forEach(i => cand.set(i, (cand.get(i) || 0) + 1));
+        if (!arr) return;
+        // 20261222e：倒排索引改为不截断收录后，这里显式取「每个 2-gram 前 600 条」，
+        //   与旧的「登记时截断 600」候选集完全一致（见 _CN_INV_CAP）。
+        const n = Math.min(arr.length, _CN_INV_CAP);
+        for (let k = 0; k < n; k++) { const i = arr[k]; cand.set(i, (cand.get(i) || 0) + 1); }
       });
       cand.forEach((shared, i) => {
         if (out.related >= 10 || shared < 2) return;
@@ -13124,9 +13188,14 @@ const app = createApp({
       for (const k in SEM_SYNONYM) { if (t.indexOf(k) >= 0) s.add('@' + SEM_SYNONYM[k]); }
       return s;
     }
-    /** 语义包含度：交集 / 较小词集大小（短新闻被长标题覆盖的比例） */
+    /** 语义包含度：交集 / 较小词集大小（短新闻被长标题覆盖的比例）
+     *  20261222e：改走 semTokensMemo 分词缓存——
+     *   旧实现直接调 semTokens(a)/semTokens(b)，**完全绕过缓存**，同一批标题被反复
+     *   正则归一化 + 2-gram 切片（CDP CPU 剖析第一热点：self-time 5119ms / 22.2%）。
+     *   semTokensMemo 与 semTokens 返回完全相同的 Set（仅是否命中缓存不同），
+     *   交集数与相似度数值完全等价，只是不再重复计算。 */
     function semSimilarity(a, b) {
-      const A = semTokens(a), B = semTokens(b);
+      const A = semTokensMemo(a), B = semTokensMemo(b);
       if (!A.size || !B.size) return 0;
       let inter = 0; A.forEach(x => { if (B.has(x)) inter++; });
       return inter / Math.min(A.size, B.size);
@@ -13183,13 +13252,15 @@ const app = createApp({
     // 20261110k：窗口改为股市收盘窗口（tradingDayOffsetISO / rangeStartISO），按交易日而非自然日。
     const INFL_WINDOW_DAYS = 10;
     /** 影响力事件当前生效的窗口天数：选了「近 N 日」用它，未选则用默认 10 日 */
-    /** 20261222d：新闻池保留窗口（自然日，含今天）。
+    /** 20261222e：新闻池保留窗口（自然日，含今天）。
      *  原为 30 天（dateOffsetISO(30) 起算共 31 天），四源快讯落盘后真实新闻池达 3.7 万条、
      *  唯一文本 3.2 万条 → 分词缓存反复淘汰、点击按钮产生 98~114s 同步长任务。
-     *  用户明确要求：只保留距离今日最近的 10 天。改为 10 天后池内 1.6 万条 / 唯一文本 1.4 万条。
+     *  20261222d 先收窄为 10 天；20261222e 按用户明确要求进一步收窄为 9 天。
+     *  语义：含今天共 9 个自然日，**按自然日计算、含非交易日**（周末/节假日同样计入这 9 天），
+     *  距今超过 9 天的新闻既不加载也不入池（池内时间闸再卡一道）。
      *  仅改「加载哪些天」这一条，不动评分/排序/口径/分类/方向红绿/账号规则。 */
-    const NEWS_POOL_DAYS = 10;
-    /** 新闻池起点：今天往前 (NEWS_POOL_DAYS - 1) 天，与 NEWS_POOL_DAYS 天窗口对齐（含今天共 10 天） */
+    const NEWS_POOL_DAYS = 9;
+    /** 新闻池起点：今天往前 (NEWS_POOL_DAYS - 1) 天，与 NEWS_POOL_DAYS 天窗口对齐（含今天共 9 天） */
     function newsPoolStartISO() { return dateOffsetISO(NEWS_POOL_DAYS - 1); }
     function inflDays() { return Number(inflRangeDays.value) || INFL_WINDOW_DAYS; }
     /** 取「今天往前 daysAgo 天」的 YYYY-MM-DD（用正午时刻，规避时区/夏令时跨日） */
@@ -13435,6 +13506,11 @@ const app = createApp({
       } finally {
         _inflNewsLoading = false;
       }
+      // 20261222e：新闻池就绪后，把最重的两块计算（语义聚类 + 新闻池倒排索引）
+      //   提前分片算好并写入缓存。同步执行时这两块会产生 3~4 秒的单个长任务冻结主线程
+      //   （页面一直转圈 / 按钮无响应）；分片后浏览器全程可响应，计算结果完全一致。
+      //   放在 try/catch 之外：预热失败绝不能影响新闻池本身的加载结果。
+      await _warmHeavyIndexes();
       })();
       await _inflNewsPromise;
     }
@@ -13581,16 +13657,38 @@ const app = createApp({
     //       ≥2 条报道的语义簇视为一个「事件」，首报时间 = 簇内最早 time，标题取簇内最长报道。
     //       seed 与自动事件语义重复时保留 seed（字段更全）。中国/美国/全世界按关键词分区，
     //       概念映射到 CONCEPT_INDEX 词表，保证双指标（影响人数/股民数）照常计算。
-    // 20261222c：四源 30 天落盘后真实新闻池达数万条，旧上限 20000 会导致缓存反复淘汰、
-    // 同一批文本在多次 loadInfluence / computeDensity / _shockSameNewsCount 间被重复分词
-    // （实测单次同步长任务 98~114s，触发浏览器「此页面没有响应」）。提高到 120000 覆盖全池，
-    // 仅影响缓存命中率，分词/聚类/评分/排序口径完全等价。
+    // 20261222e：分词缓存改为「受控删除（LRU 淘汰）」。
+    //   旧策略：上限满后**直接停止写入**（不淘汰），满后的同批文本每次调用都重新分词，
+    //   这正是 20261222c 把上限从 20000 提到 120000 的根因——上限只挡住写入、不减少重算。
+    //   新策略：容量上限 70000（用户口径「六七万」仍不卡）；超出时按「最久未使用优先」
+    //   批量淘汰到 _SEM_TOK_CACHE_KEEP，腾出余量后继续写入：
+    //     ① 缓存不再无限膨胀（内存可控，6~7 万条规模下不卡）；
+    //     ② 不会退化成「停止写入 → 同一批文本反复重算」；
+    //     ③ 淘汰是批量进行（一次删多条），摊销开销可忽略。
+    //   分词结果与旧实现完全一致（同一 semTokens + 同一命中即复用），不影响任何判定。
     const _semTokCache = new Map();
-    const _SEM_TOK_CACHE_MAX = 120000;
+    const _SEM_TOK_CACHE_MAX = 70000;      // 硬上限：用户口径「六七万」
+    const _SEM_TOK_CACHE_KEEP = 52000;     // 淘汰后保留规模（一次腾出约 26% 余量）
+    /** 批量淘汰最久未使用的条目（Map 迭代序 = 插入序 = LRU 序，命中时会被移到队尾） */
+    function _semTokCacheTrim(keep) {
+      const target = Math.max(0, Math.min(keep == null ? _SEM_TOK_CACHE_KEEP : keep, _semTokCache.size));
+      let n = _semTokCache.size - target;
+      if (n <= 0) return;
+      for (const k of _semTokCache.keys()) { _semTokCache.delete(k); if (--n <= 0) break; }
+    }
     function semTokensMemo(text) {
       const k = String(text || '');
       let t = _semTokCache.get(k);
-      if (!t) { t = semTokens(k); if (_semTokCache.size < _SEM_TOK_CACHE_MAX) _semTokCache.set(k, t); }
+      if (t) {
+        // 命中：刷新 LRU 位置（删除后重插即移到队尾，淘汰时最后被删）
+        _semTokCache.delete(k);
+        _semTokCache.set(k, t);
+        return t;
+      }
+      t = semTokens(k);
+      // 容量控制：超上限时先腾余量再写入（受控删除，不是「满了就停止写入」）
+      if (_semTokCache.size >= _SEM_TOK_CACHE_MAX) _semTokCacheTrim(_SEM_TOK_CACHE_KEEP);
+      _semTokCache.set(k, t);
       return t;
     }
     // 自动事件概念映射：按特异性从高到低排列，第一个命中的生效；未命中用区域默认概念
@@ -13798,13 +13896,9 @@ const app = createApp({
     }
     function inflHasMajorSignal(text) { return INFL_MAJOR_SIGNAL_RE.test(String(text || '')); }
     let _inflAutoCache = { key: null, list: [] };
-    /** 对指定（或当前）交易日窗口内的全网新闻做语义聚类 + 主题聚合，生成新鲜事件。
-     *  20261125e：winOverride 供合肥模式传入自己的目标日窗口，与面板同源但不受面板选择影响。 */
-    function buildAutoInflEvents(winOverride) {
-      if (!_inflNewsAllLoaded || !_inflNewsFlat.length) return [];
-      const w = winOverride || rangeWindow(inflDays());
-      const key = winOverride ? ('w:' + w.startMs + '-' + w.endMs) : inflDays();
-      if (_inflAutoCache.key === key) return _inflAutoCache.list;
+    /** 20261222e：语义聚类核心（生成器）——同步驱动与分片驱动共用同一份逻辑，结果逐字节一致。
+     *  winOverride 供合肥模式传入自己的目标日窗口，与面板同源但不受面板选择影响。 */
+    function* _buildAutoInflEventsCore(w, key) {
       // 20261120c：先剔除纯行情播报（股指/概念涨跌/涨停连板），只让「具体大事件」进入聚类；
       // 20261125e：窗口改为分钟级 [15:00,15:00]，不再只看日期，杜绝边界日早盘新闻混入。
       const news = _inflNewsFlat.filter(it => {
@@ -13813,38 +13907,66 @@ const app = createApp({
       });  // 已按 time 升序
       const clusters = [];
       const inverted = new Map();     // 2-gram → 簇下标列表（倒排索引，避免两两比对）
+      // 20261222e：候选簇计数由「Map<簇下标, 共享数>」改为「数组 + 标记戳」稀疏计数——
+      //   旧实现每命中一个 2-gram 就要做 2 次 Map 读写 + 1 次闭包调用，
+      //   全池 1.8 万条新闻时累计上千万次 Map 操作（CPU 剖析 2169ms + 1442ms）。
+      //   候选顺序（首次出现顺序）与共享计数完全一致，最优簇选择规则不变，结果完全等价。
+      const candIdx = [];            // 本条新闻的候选簇下标
+      const candCnt = [];            // 本条新闻与候选簇共享的 2-gram 数
+      const candSlot = [];           // 簇下标 → candIdx 槽位
+      const candStamp = [];          // 簇下标 → 槽位有效性标记
+      let candStampId = 0;
+      let lastYield = _heavyNow(), tick = 0;
       const AUTO_THRESHOLD = 0.35;
       for (const it of news) {
         const toks = semTokensMemo(it.text);
         if (!toks.size) continue;
         // 候选簇：与该新闻共享任一 2-gram 的簇（中文 2-gram 区分度高，候选通常极少）
-        const cand = new Map();
-        toks.forEach(g => {
+        candIdx.length = 0; candCnt.length = 0;
+        candStampId++;
+        const sid = candStampId;
+        for (const g of toks) {
           const arr = inverted.get(g);
-          if (arr) arr.forEach(i => cand.set(i, (cand.get(i) || 0) + 1));
-        });
+          if (!arr) continue;
+          for (let k = 0; k < arr.length; k++) {
+            const i = arr[k];
+            if (candStamp[i] === sid) { candCnt[candSlot[i]]++; }
+            else {
+              candStamp[i] = sid; candSlot[i] = candIdx.length;
+              candIdx.push(i); candCnt.push(1);
+            }
+          }
+        }
         let best = -1, bestSim = 0;
-        // 20261222c：等价优化——cand.get(i) 已是当前 toks 与簇 i 词集的交集大小
+        // 20261222c：等价优化——candCnt 已是当前 toks 与簇 i 词集的交集大小
         //   （倒排索引对每个「簇 × 2-gram」只登记一次，inverted 覆盖 toks 全部元素），
         //   无需再对每个候选簇重跑一遍 toks.forEach(x => B.has(x))。
         //   聚类阈值/结果完全一致，仅消除真实规模下的内层重复遍历（CPU 剖析最大热点）。
-        cand.forEach((inter, i) => {
-          const B = clusters[i].tokens;
-          const sim = inter / Math.min(toks.size, B.size);
-          if (sim >= AUTO_THRESHOLD && sim > bestSim) { best = i; bestSim = sim; }
-        });
+        const ts = toks.size;
+        for (let c = 0; c < candIdx.length; c++) {
+          const cl = clusters[candIdx[c]];
+          const bs = cl.size;
+          const sim = candCnt[c] / (bs < ts ? bs : ts);
+          if (sim >= AUTO_THRESHOLD && sim > bestSim) { best = candIdx[c]; bestSim = sim; }
+        }
         if (best >= 0) {
           const c = clusters[best];
           c.count++; c.sources.add(String(it.src || ''));
           if (it.text.length > c.repText.length) c.repText = it.text;
           c.lastTime = it.time;
         } else {
-          clusters.push({ tokens: new Set(toks), repText: it.text, firstTime: it.time, lastTime: it.time, count: 1, sources: new Set([String(it.src || '')]) });
+          // 20261222e：簇内词集只保留 size（原 tokens 副本已无任何读取方，复制上万次纯属浪费）
+          clusters.push({ size: toks.size, repText: it.text, firstTime: it.time, lastTime: it.time, count: 1, sources: new Set([String(it.src || '')]) });
           const idx = clusters.length - 1;
-          toks.forEach(g => {
-            if (!inverted.has(g)) inverted.set(g, []);
-            inverted.get(g).push(idx);
-          });
+          for (const g of toks) {
+            const arr = inverted.get(g);
+            if (arr) arr.push(idx); else inverted.set(g, [idx]);
+          }
+        }
+        // 分片：每 256 条检查一次时间，单片超过 _HEAVY_SLICE_MS 就让出主线程
+        if ((++tick & 255) === 0) {
+          const now = _heavyNow();
+          if (now - lastYield > _HEAVY_SLICE_MS) { lastYield = now; yield; }
         }
       }
       // ① 语义簇事件：≥2 条措辞近似报道，按首报时间升序输出
@@ -13935,8 +14057,83 @@ const app = createApp({
         });
       }
       const out = base.concat(topicEvents).sort((a, b) => String(a._timeKey).localeCompare(String(b._timeKey)));
+      return out;
+    }
+    /** 同步驱动：一次性跑完聚类核心（既有调用点行为不变）。 */
+    function buildAutoInflEvents(winOverride) {
+      if (!_inflNewsAllLoaded || !_inflNewsFlat.length) return [];
+      const w = winOverride || rangeWindow(inflDays());
+      const key = winOverride ? ('w:' + w.startMs + '-' + w.endMs) : inflDays();
+      if (_inflAutoCache.key === key) return _inflAutoCache.list;
+      const out = _runGenSync(_buildAutoInflEventsCore(w, key));
       _inflAutoCache = { key, list: out };
       return out;
+    }
+    /** 分片驱动：每片 <150ms 就让出主线程，避免 3 秒级长任务冻结页面；结果与同步驱动一致。 */
+    async function buildAutoInflEventsAsync(winOverride) {
+      if (!_inflNewsAllLoaded || !_inflNewsFlat.length) return [];
+      const w = winOverride || rangeWindow(inflDays());
+      const key = winOverride ? ('w:' + w.startMs + '-' + w.endMs) : inflDays();
+      if (_inflAutoCache.key === key) return _inflAutoCache.list;
+      const ver = Number(_inflSeedRepVer) || 0;
+      const out = await _runGenChunked(_buildAutoInflEventsCore(w, key));
+      if ((Number(_inflSeedRepVer) || 0) !== ver) return _inflAutoCache.list;  // 池已重建 → 丢弃过期结果
+      _inflAutoCache = { key, list: out };
+      return out;
+    }
+    /** 20261222e：重计算预热（分片执行）——
+     *   语义聚类 + 新闻池倒排索引是首屏最重的两块，同步执行会产生 3~4 秒长任务冻结主线程。
+     *   新闻池就绪后先分片算好并写入缓存，后续 loadInfluence / computeChinaImpact 直接命中缓存。
+     *   结果与同步实现完全一致（同一份核心逻辑），只改变让出主线程的时机。 */
+    async function _warmHeavyIndexes() {
+      try {
+        await buildAutoInflEventsAsync();
+        await _cnImpEnsurePoolAsync();
+      } catch (e) { /* 预热失败不影响功能：后续同步调用会照常算出 */ }
+    }
+    /** 20261222e：同步驱动 vs 分片驱动的等价性自检（只读、无副作用，供 E2E 验证）。
+     *  同一份聚类核心分别用「一次性跑完」和「分片让出主线程」两种方式算，结果必须逐字节一致。 */
+    async function _verifyChunkedEquivalence() {
+      if (!_inflNewsAllLoaded || !_inflNewsFlat.length) return { same: true, len: 0, reason: 'pool-empty' };
+      const w = rangeWindow(inflDays());
+      const key = 'eq:' + w.startMs + '-' + w.endMs;
+      const syncOut = _runGenSync(_buildAutoInflEventsCore(w, key));
+      const asyncOut = await _runGenChunked(_buildAutoInflEventsCore(w, key));
+      return { same: JSON.stringify(syncOut) === JSON.stringify(asyncOut), len: syncOut.length };
+    }
+    // ===== 20261222e：长任务分片执行（解决「浏览器端很难加载页面」）=====
+    // 根因：新闻池装载后，语义聚类（buildAutoInflEvents）+ 新闻池倒排索引（_cnImpEnsurePool）
+    //   + 每条事件的佐证/重要度计算，全部在**同一个同步调用栈**里跑完，
+    //   实测产生一个 3~4 秒的同步长任务（优化前更是 11.9 秒），浏览器主线程被冻结 →
+    //   页面一直转圈、按钮点了没反应、刷新不出来。
+    // 办法：把这两块最重的计算改成「生成器核心 + 两种驱动」——
+    //   ① 同步驱动（_runGenSync）：一次性跑完，供既有同步调用点使用，行为完全不变；
+    //   ② 分片驱动（_runGenChunked）：每片最多 _HEAVY_SLICE_MS 毫秒就让出一次主线程，
+    //      把 3 秒级长任务拆成十几段 <150ms 的小任务，浏览器全程可响应、不再冻结。
+    // 计算核心是同一份代码，结果与同步实现逐字节一致，只改变「让出主线程的时机」。
+    const _HEAVY_SLICE_MS = 120;     // 单片最长执行时间
+    function _heavyNow() {
+      return (typeof performance !== 'undefined' && performance.now) ? performance.now() : Date.now();
+    }
+    /** 让出一次主线程。优先 MessageChannel（后台标签页不会被定时器节流），回落 setTimeout。 */
+    function _yieldMain() {
+      return new Promise(resolve => {
+        try {
+          if (typeof MessageChannel !== 'undefined') {
+            const ch = new MessageChannel();
+            ch.port1.onmessage = () => { try { ch.port1.close(); } catch (e) {} resolve(); };
+            ch.port2.postMessage(0);
+            return;
+          }
+        } catch (e) { /* 回落 setTimeout */ }
+        setTimeout(resolve, 0);
+      });
+    }
+    function _runGenSync(gen) { let r = gen.next(); while (!r.done) r = gen.next(); return r.value; }
+    async function _runGenChunked(gen) {
+      let r = gen.next();
+      while (!r.done) { await _yieldMain(); r = gen.next(); }
+      return r.value;
     }
     // 样例数据的事件原始日期跨度数月（最早 2026-02），若直接按窗口过滤会只剩 1~2 条。
     // 故加载时把「同一区域」的事件按原时间先后重锚到最近 N 个自然日内（每天约 2 条），
@@ -21357,6 +21554,8 @@ const app = createApp({
       refreshNewsPool, newsPoolLoading, resolveInfluence, _inflWithCap,
       // 20261222c：语义聚类/分词只读函数与缓存上限，暴露供等价性与性能验证（无副作用）
       buildAutoInflEvents, semTokens, semTokensMemo, _semTokCache, _SEM_TOK_CACHE_MAX,
+      // 20261222e：长任务分片驱动的只读入口 + 缓存淘汰器 + 同步/分片等价性自检（均无副作用）
+      buildAutoInflEventsAsync, _inflAutoCache, _cnImpPoolCache, _semTokCacheTrim, _verifyChunkedEquivalence,
       // 20261222d：新闻池只读统计（条目数 / 唯一文本数 / 日期跨度），暴露供 10 天窗口验证（无副作用）
       inflPoolStats,
       aiAutoBreakerOpen, aiAutoNoteFail, aiAutoNoteSuccess, _aiAutoBreaker,

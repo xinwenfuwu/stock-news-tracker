@@ -57,8 +57,11 @@ const authBoot = fs.readFileSync(path.join(ROOT, 'js', 'auth-boot.js'), 'utf8');
 console.log('1) 静态接线');
 check('版本戳 index.html ' + VER, (idxHtml.match(new RegExp(VER, 'g')) || []).length >= 16, 'n=' + (idxHtml.match(new RegExp(VER, 'g')) || []).length);
 check('版本戳 auth-boot ASSET_V=' + VER, authBoot.includes("ASSET_V = '" + VER + "'"));
-check('分词缓存上限提升到 120000', appSrc.includes('const _SEM_TOK_CACHE_MAX = 120000;') && appSrc.includes('_semTokCache.size < _SEM_TOK_CACHE_MAX'));
-check('聚类内层用 cand.get(i) 复用交集', appSrc.includes('cand.forEach((inter, i) => {') && appSrc.includes('const sim = inter / Math.min(toks.size, B.size);'));
+// 20261222e：分词缓存策略已按用户明确要求改为「受控删除」——上限 70000（用户口径「六七万」），
+//   超限按「最久未使用优先」批量淘汰到 52000；不再是「满了就停止写入」（旧上限 120000 + 满即停写）。
+check('分词缓存上限 70000 且为「受控淘汰」', appSrc.includes('const _SEM_TOK_CACHE_MAX = 70000;') && appSrc.includes('const _SEM_TOK_CACHE_KEEP = 52000;') && appSrc.includes('function _semTokCacheTrim('));
+check('分词缓存不再是「满即停写」', !appSrc.includes('_semTokCache.size < _SEM_TOK_CACHE_MAX') && appSrc.includes('if (_semTokCache.size >= _SEM_TOK_CACHE_MAX) _semTokCacheTrim(_SEM_TOK_CACHE_KEEP);'));
+check('聚类内层用 candCnt 复用交集（20261222e 改为数组+标记戳稀疏计数）', appSrc.includes('const sim = candCnt[c] / (bs < ts ? bs : ts);'));
 check('旧的重复交集遍历已移除', !appSrc.includes('let inter = 0; toks.forEach(x => { if (B.has(x)) inter++; });'));
 check('只读验证函数已暴露', appSrc.includes('buildAutoInflEvents, semTokens, semTokensMemo, _semTokCache, _SEM_TOK_CACHE_MAX'));
 
@@ -210,8 +213,9 @@ console.log('\n2) 浏览器：等价性 + 真实规模点击防卡死');
   });
   check('影响力事件板块仍有数据', after.infl > 0, JSON.stringify(after));
   check('未来事件板块仍有数据', after.future > 0, JSON.stringify(after));
-  check('真实新闻池已加载（3万条）', after.newsFlat >= 30000, 'newsFlat=' + after.newsFlat);
-  check('分词缓存上限=120000 且未溢出', after.cacheMax === 120000 && after.cacheSize <= 120000, JSON.stringify(after));
+  // 20261222e：新闻池窗口 30 天 → 9 天后池规模约 1.7 万条（原断言 >=30000 是 30 天口径）
+  check('真实新闻池已加载（万级）', after.newsFlat >= 9000, 'newsFlat=' + after.newsFlat);
+  check('分词缓存上限=70000 且未溢出', after.cacheMax === 70000 && after.cacheSize <= 70000, JSON.stringify(after));
   check('无未捕获 JS 错误', errors.length === 0, errors.join(' | '));
 
   console.log('\n结果：PASS=' + pass + ' FAIL=' + fail + (fail === 0 ? '  ALL GREEN' : '  HAS FAILURES'));
