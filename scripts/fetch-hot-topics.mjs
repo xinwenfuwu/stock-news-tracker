@@ -4,7 +4,7 @@
  * 复用 js/hot-topics.js 的分类与来源配置（单一数据源）。
  * 用法：node scripts/fetch-hot-topics.mjs [YYYY-MM-DD]
  * ============================================================ */
-import { writeFileSync, readFileSync, mkdirSync, unlinkSync, existsSync } from 'node:fs';
+import { writeFileSync, readFileSync, mkdirSync, unlinkSync, existsSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import ht from '../js/hot-topics.js';
@@ -13,8 +13,10 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
 /** 快照保留天数（与前端 HT_SNAPSHOT_KEEP_DAYS 保持一致） */
 const HT_SNAPSHOT_KEEP_DAYS = 60;
-/** 格隆汇快讯保留天数：单日约 0.45MB，比热点快照大，单独控制以约束仓库体积 */
-const BRIEF_KEEP_DAYS = 30;
+/** 格隆汇快讯保留天数：单日约 0.45MB，比热点快照大，单独控制以约束仓库体积。
+ *  20261222d：用户明确要求「四源只保留距离今日最近的 10 天」——30 天 → 10 天。
+ *  与前端 js/app.js 的 NEWS_POOL_DAYS 保持一致（两者同为「含今天共 10 天」）。 */
+const BRIEF_KEEP_DAYS = 10;
 /** 每个站点抓取并保留的热点条数。
  * batch16：以前固定 10 条，用户反馈「统计的还是前 10 个」；
  * 现在提高到 50 条，让跨站重合榜 / 主题分类统计能覆盖时间段内的更多实时快讯。
@@ -953,15 +955,23 @@ async function main() {
   if (briefs.length && briefsDates.indexOf(DATE) < 0) briefsDates.push(DATE);
   briefsDates.sort().reverse();
   const keepBriefs = briefsDates.slice(0, BRIEF_KEEP_DAYS);
+  // 20261222d: keep only the nearest 10 days (today-9 .. today), aligned with
+  //   frontend js/app.js NEWS_POOL_DAYS. Calendar window, not "10 available dates".
+  const briefCutoffISO = (() => {
+    const d = new Date(DATE + 'T00:00:00Z');
+    d.setUTCDate(d.getUTCDate() - (BRIEF_KEEP_DAYS - 1));
+    return d.toISOString().slice(0, 10);
+  })();
+  const briefsInWindow = keepBriefs.filter(d => d >= briefCutoffISO);
 
   writeFileSync(idxPath, JSON.stringify({
     updatedAt: new Date().toISOString(),
     latest: keep[0] || (isToday ? DATE : ''),
-    latestBriefs: keepBriefs[0] || '',
+    latestBriefs: briefsInWindow[0] || keepBriefs[0] || '',
     keepDays: HT_SNAPSHOT_KEEP_DAYS,
     briefKeepDays: BRIEF_KEEP_DAYS,
     dates: keep,
-    briefsDates: keepBriefs
+    briefsDates: briefsInWindow
   }, null, 2), 'utf8');
   console.log(`已更新清单 ${idxPath}（快照 ${keep.length} 天，快讯 ${keepBriefs.length} 天，最新快讯 ${keepBriefs[0] || '-'}）`);
 
@@ -983,6 +993,20 @@ async function main() {
     const emf = join(dir, `briefs-${EM_SOURCE_NAME}-${d}.json`);
     if (existsSync(emf)) { try { unlinkSync(emf); console.log(`  清理过期快讯 briefs-${EM_SOURCE_NAME}-${d}.json`); } catch (e) { /* ignore */ } }
   }
+  // 20261222d：补一次「按目录实际文件名日期」的全量清理。
+  //   旧实现只遍历 index.json 清单登记过的日期，若某天格隆汇没抓成功、而当天同花顺/东财
+  //   有文件，该日期未进清单 → 旧文件永远留在仓库里。改为扫描目录里真实存在的 briefs-*.json，
+  //   按文件名日期判定是否超出最近 10 天窗口，任何来源都只保留最近 10 天。
+  let cleanedBriefs = 0;
+  try {
+    for (const fname of readdirSync(dir)) {
+      const m = /^briefs-(?:.*-)?(\d{4}-\d{2}-\d{2})\.json$/.exec(fname);
+      if (!m) continue;
+      if (m[1] >= briefCutoffISO) continue;
+      try { unlinkSync(join(dir, fname)); cleanedBriefs++; } catch (e) { /* ignore */ }
+    }
+  } catch (e) { /* ignore */ }
+  if (cleanedBriefs) console.log(`  清理过期快讯 ${cleanedBriefs} 个（早于 ${briefCutoffISO}）`);
 
   // 20261109d：顺带生成「突发 / 人物」实时数据。输出落在 data/hot-topics/ 下，
   // 随本 workflow 的 `git add -A data/hot-topics` 一起提交；Pages 为 legacy(main 根目录)，push 即发布。

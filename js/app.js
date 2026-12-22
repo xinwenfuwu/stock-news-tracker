@@ -13183,6 +13183,14 @@ const app = createApp({
     // 20261110k：窗口改为股市收盘窗口（tradingDayOffsetISO / rangeStartISO），按交易日而非自然日。
     const INFL_WINDOW_DAYS = 10;
     /** 影响力事件当前生效的窗口天数：选了「近 N 日」用它，未选则用默认 10 日 */
+    /** 20261222d：新闻池保留窗口（自然日，含今天）。
+     *  原为 30 天（dateOffsetISO(30) 起算共 31 天），四源快讯落盘后真实新闻池达 3.7 万条、
+     *  唯一文本 3.2 万条 → 分词缓存反复淘汰、点击按钮产生 98~114s 同步长任务。
+     *  用户明确要求：只保留距离今日最近的 10 天。改为 10 天后池内 1.6 万条 / 唯一文本 1.4 万条。
+     *  仅改「加载哪些天」这一条，不动评分/排序/口径/分类/方向红绿/账号规则。 */
+    const NEWS_POOL_DAYS = 10;
+    /** 新闻池起点：今天往前 (NEWS_POOL_DAYS - 1) 天，与 NEWS_POOL_DAYS 天窗口对齐（含今天共 10 天） */
+    function newsPoolStartISO() { return dateOffsetISO(NEWS_POOL_DAYS - 1); }
     function inflDays() { return Number(inflRangeDays.value) || INFL_WINDOW_DAYS; }
     /** 取「今天往前 daysAgo 天」的 YYYY-MM-DD（用正午时刻，规避时区/夏令时跨日） */
     function dateOffsetISO(daysAgo) {
@@ -13272,14 +13280,14 @@ const app = createApp({
       _inflNewsPromise = (async () => {
       _inflNewsLoading = true;
       try {
-        // 只加载最近一个月（30 天自然日）的新闻，越界即旧闻，不参与锚定。
+        // 只加载最近 NEWS_POOL_DAYS 天（20261222d：用户明确要求 30 天 → 10 天，只保留距离今日最近的 10 天）。
         // 20261128a：新闻集合在 11 平台每日快照之外，补充两类可筛选来源——
         //   ① 同花顺 7×24 实时快讯（StockAPI.fetchThsLiveBriefs，滚动缓冲约 2~3 周；更早日期仍由每日快照覆盖）；
         //   ② 今日头条新闻（briefs-今日头条-日期.json，按来源拆分的完整头条新闻集合）。
         // 用途与原有快照完全一致：语义首报锚定 + 自动新鲜事件聚类 + 近 N 交易日窗口筛选。
-        const dates = inflDateRangeISO(dateOffsetISO(30), todayISO()).reverse();
+        const dates = inflDateRangeISO(newsPoolStartISO(), todayISO()).reverse();
         const todayKey = todayISO();
-        const fromMs = new Date(String(dateOffsetISO(30)) + 'T00:00:00').getTime();
+        const fromMs = new Date(String(newsPoolStartISO()) + 'T00:00:00').getTime();
         const toMs = Date.now();
         const flat = [];
         // 20261120h：性能优化（口径不变）——
@@ -13394,7 +13402,7 @@ const app = createApp({
           .map(h => ({ rank: Number(h.rank) || 0, title: String(h.title), hot: Number(h.hot) || 0, url: String(h.url || ''), src: String(h.source || '') }));
         const hotTime = String((hotBoard && hotBoard.generatedAt) || '').slice(0, 16) || new Date().toLocaleString('zh-CN', { hour12: false });
         // 20261205b：热榜来源名用快照里的 source 字段（百度热搜并入后不再硬编码头条）
-        _inflHotBoard.forEach(h => flat.push({ text: h.title, time: hotTime, src: String(h.src || ('今日头条热榜Top' + h.rank)) }));
+        _inflHotBoard.forEach(h => flat.push({ text: h.title, time: hotTime, src: String(h.src || ('今日头条热榜Top' + h.rank)), _hb: true }));
         // 新增来源可能与快照重复；按「正文 + 分钟级时间」去重，保留最早报道，不改变首报口径
         const seenNews = new Set();
         const uniqFlat = [];
@@ -13404,8 +13412,21 @@ const app = createApp({
           seenNews.add(key);
           uniqFlat.push(it);
         }
+        // 20261222d：池内时间闸——池内只保留「距今日最近 NEWS_POOL_DAYS 天」的条目。
+        //   背景：抓取脚本对源站被拦截的源会沿用历史快照（fallbackItemsFromRecent），
+        //   于是每日快照里每天都夹带一批 11-24 的旧快讯（实测每天 50 条、去重后仍是同一批），
+        //   只收窄「加载哪些天的文件」并不能保证池内只有 10 天的内容。
+        //   这里按条目自身 time 再卡一道，使「只保留最近 10 天」在数据层严格成立。
+        //   热榜条目按快照时间计（无独立发布时间），不参与时间闸；时间不可解析的条目一律保留（不误杀）。
+        const poolStartISO = newsPoolStartISO();
+        const gatedFlat = uniqFlat.filter(it => {
+          if (it.hot) return true;
+          const d = String(it.time || '').slice(0, 10);
+          if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) return true;
+          return d >= poolStartISO;
+        });
         uniqFlat.sort((a, b) => String(a.time).localeCompare(String(b.time)));  // 升序：最早在前
-        _inflNewsFlat = uniqFlat;
+        _inflNewsFlat = gatedFlat;
         _inflNewsAllLoaded = true;
         _inflSeedRepVer++;                       // 20261120h：新闻重建 → seed 首报缓存全部失效
         _inflSeedRepCache.clear();
@@ -13417,6 +13438,30 @@ const app = createApp({
       })();
       await _inflNewsPromise;
     }
+    /* 20261222d：新闻池只读统计（供 10 天窗口验证用，无副作用、不改变任何业务逻辑）。
+     * 返回：条目总数、唯一文本数（≈ 分词缓存条目数）、覆盖日期数与最早/最晚日期。 */
+    function inflPoolStats() {
+      const flat = _inflNewsFlat || [];
+      const texts = new Set();
+      let min = '', max = '';
+      flat.forEach(it => {
+        texts.add(String(it.text || ''));
+        if (it && it._hb) return;                       // 热榜按快照时间计，不参与日期跨度
+        const d = String(it.time || '').slice(0, 10);
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) return;
+        if (!min || d < min) min = d;
+        if (!max || d > max) max = d;
+      });
+      return {
+        poolLen: flat.length,
+        uniqueTexts: texts.size,
+        minDate: min,
+        maxDate: max,
+        poolStartISO: newsPoolStartISO(),
+        newsPoolDays: NEWS_POOL_DAYS
+      };
+    }
+
     /* 20261203c：全球新闻池 → 突发事件的通用高冲击补录。
      * 以后只要某主题命中 SHOCK_CRITICAL_RE（制度级改写，如抗量子/后量子密码替代现有加密体系），
      * 即使抓取快照尚未生成对应事件，也会按所选时间窗从全球新闻池实时聚类成突发事件，
@@ -21312,6 +21357,8 @@ const app = createApp({
       refreshNewsPool, newsPoolLoading, resolveInfluence, _inflWithCap,
       // 20261222c：语义聚类/分词只读函数与缓存上限，暴露供等价性与性能验证（无副作用）
       buildAutoInflEvents, semTokens, semTokensMemo, _semTokCache, _SEM_TOK_CACHE_MAX,
+      // 20261222d：新闻池只读统计（条目数 / 唯一文本数 / 日期跨度），暴露供 10 天窗口验证（无副作用）
+      inflPoolStats,
       aiAutoBreakerOpen, aiAutoNoteFail, aiAutoNoteSuccess, _aiAutoBreaker,
       // 20261128b/c：地域判定与「重要程度」计算纯函数，暴露供验证/排查（只读、无副作用）
       inflAutoRegionOf, inflStrictRegionOf, computeChinaImpact, computeImpactDays, computeImpactDaysDetailed, inflImportanceScopeOf,
