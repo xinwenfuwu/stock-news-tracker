@@ -2172,6 +2172,40 @@ const app = createApp({
       !!(D.settings.aiProxy && D.settings.aiProxy.trim() || D.settings.aiKey && D.settings.aiKey.trim())
     );
 
+    // 20261222b：自动后台 AI 精修「网络不可达熔断」——只保护首屏/刷新时自动触发的三组精修
+    //   （scheduleInferNatImportance / scheduleInferImpactTargets / scheduleInferShock），
+    //   不触碰任何评分/排序/口径/数据源/分类/方向/账号规则，也不影响用户手动触发的 AI 功能。
+    // 根因：用户配置了不可达/缓慢的 AI 代理（如 aiproxy.sichina.dpdns.org）时，
+    //   首屏三组精修各 3 并发、每条 60s 超时，对几十条事件逐条发请求 → 浏览器状态栏长期
+    //   「正在等待 aiproxy.sichina.dpdns.org 的响应」、标签页一直转圈、反复重算触发「页面无响应」。
+    // 做法：自动精修单次超时缩短到 12s、探针提前到 4s；连续 2 次判定网络不可达即熔断
+    //   5 分钟，期间自动精修零请求、不重算；任一成功即清零。代理可达时行为与之前完全一致。
+    const _aiAutoBreaker = { fails: 0, openUntil: 0, THRESHOLD: 2, COOLDOWN: 5 * 60 * 1000, KEY: 'snt-ai-auto-breaker-until' };
+    try { _aiAutoBreaker.openUntil = Number(localStorage.getItem(_aiAutoBreaker.KEY)) || 0; } catch (e) {}
+    function aiAutoBreakerOpen() {
+      const until = Math.max(_aiAutoBreaker.openUntil, (() => { try { return Number(localStorage.getItem(_aiAutoBreaker.KEY)) || 0; } catch (e) { return 0; } })());
+      if (Date.now() >= until) {   // 过期自动解除，清掉本地标记
+        if (_aiAutoBreaker.openUntil && _aiAutoBreaker.openUntil < Date.now()) {
+          _aiAutoBreaker.openUntil = 0;
+          try { localStorage.removeItem(_aiAutoBreaker.KEY); } catch (e) {}
+        }
+        return false;
+      }
+      return true;
+    }
+    function aiAutoNoteFail() {
+      _aiAutoBreaker.fails++;
+      if (_aiAutoBreaker.fails >= _aiAutoBreaker.THRESHOLD) {
+        _aiAutoBreaker.openUntil = Date.now() + _aiAutoBreaker.COOLDOWN;
+        try { localStorage.setItem(_aiAutoBreaker.KEY, String(_aiAutoBreaker.openUntil)); } catch (e) {}
+      }
+    }
+    function aiAutoNoteSuccess() {
+      _aiAutoBreaker.fails = 0;
+      _aiAutoBreaker.openUntil = 0;
+      try { localStorage.removeItem(_aiAutoBreaker.KEY); } catch (e) {}
+    }
+
     /**
      * 网络层探针：`mode: 'no-cors'` 的请求不发 CORS 预检、也不校验响应头，
      * 因此「能拿到 opaque 响应」= 网络层通（问题只可能在 CORS 或业务层）；
@@ -2236,9 +2270,14 @@ const app = createApp({
     }
 
     /** 通用 OpenAI 兼容调用；返回 { ok, content } 或 { ok:false, error }
-     *  opts: { timeoutMs, maxTokens, cfg:{endpoint,key,model} } —— cfg 用于「测试连接」时不落库地试算 */
+     *  opts: { timeoutMs, maxTokens, cfg:{endpoint,key,model}, auto } —— cfg 用于「测试连接」时不落库地试算；
+     *  auto=true 表示首屏自动后台精修（20261222b）：受熔断保护、短超时、早探针，失败不弹错、不拖住页面。 */
     async function callOpenAICompat(messages, opts) {
       const o = opts || {};
+      const isAuto = !!o.auto;
+      if (isAuto && aiAutoBreakerOpen()) {
+        return { ok: false, error: 'AI 代理暂不可达，自动精修已熔断（不影响页面与本地口径）' };
+      }
       const c = o.cfg || {};
       const pick = (k, fallback) => (c[k] != null ? String(c[k]) : fallback);
       const endpoint = pick('endpoint', D.settings.aiEndpoint || '').trim();
@@ -2253,10 +2292,14 @@ const app = createApp({
       if (!endpoint || !model || (!key && !useProxy)) {
         return { ok: false, error: '未配置 AI 接口（设置 → AI 解读：需填写 API 地址、模型' + (useProxy ? '' : '、密钥') + (useProxy ? '，或在「AI 代理地址」里填 Worker 地址' : '') + '）' };
       }
-      const timeoutMs = o.timeoutMs || 60000;
+      // 20261222b：自动精修超时 60s→12s、探针触发 15s→4s、探针超时 6s→3s，
+      // 避免代理不可达时首屏数十条请求各挂 60s 拖住浏览器「正在等待…响应」。
+      const timeoutMs = isAuto ? Math.min(o.timeoutMs || 12000, 12000) : (o.timeoutMs || 60000);
+      const slowAfter = isAuto ? 4000 : 15000;
+      const probeMs = isAuto ? 3000 : 6000;
       const body = { model, messages, temperature: 0.6, stream: false };
       if (o.maxTokens) body.max_tokens = o.maxTokens;
-      // 慢响应兜底：15 秒还没动静就先并行探一次网络层。
+      // 慢响应兜底：15 秒还没动静就先并行探一次网络层（自动精修 4 秒）。
       // 若探针判定「根本连不上」，立刻中止请求 —— 被墙的地址不必让用户干等满 60 秒。
       // 代理模式下探的是 Worker 地址（应当可达），非代理模式探真实上游。
       let netVerdict = '';
@@ -2264,8 +2307,9 @@ const app = createApp({
         const ctrl = new AbortController();
         const timer = setTimeout(() => ctrl.abort(), timeoutMs);
         const slowTimer = setTimeout(function () {
-          probeEndpointReachable(target, 6000).then(function (net) {
+          probeEndpointReachable(target, probeMs).then(function (net) {
             if (net.ok) return;
+            if (isAuto) aiAutoNoteFail();
             netVerdict = net.timeout
               ? (useProxy
                   ? '连不上 AI 代理 Worker（无任何响应）：请检查「AI 代理地址」是否填对、Worker 是否已部署。'
@@ -2273,7 +2317,7 @@ const app = createApp({
               : '这个地址解析不到，或当前网络已断开（' + net.error + '）：请检查地址是否拼错、网络是否正常。';
             try { ctrl.abort(); } catch (e) { /* ignore */ }
           }).catch(function () { /* 探针自身失败不影响主流程 */ });
-        }, 15000);
+        }, slowAfter);
         let r;
         try {
           const headers = { 'Content-Type': 'application/json' };
@@ -2297,8 +2341,13 @@ const app = createApp({
         const j = await r.json();
         const content = j && j.choices && j.choices[0] && j.choices[0].message && j.choices[0].message.content;
         if (!content) return { ok: false, error: 'AI 返回内容为空（模型名可能写错，或该 Key 无权访问此模型）' };
+        if (isAuto) aiAutoNoteSuccess();
         return { ok: true, content: String(content) };
       } catch (e) {
+        // 20261222b：自动精修遇网络类失败（超时/连不上/Failed to fetch）计入熔断
+        if (isAuto && (netVerdict || /abort|timeout|Failed to fetch|CORS|NetworkError|Load failed/i.test(String((e && e.message) || e)))) {
+          aiAutoNoteFail();
+        }
         // 探针已经给出了明确结论时，直接用它的（比 catch 里那句笼统的 TypeError 有用得多）
         if (netVerdict) return { ok: false, error: netVerdict };
         let msg = (e && e.message) ? e.message : String(e);
@@ -12724,7 +12773,7 @@ const app = createApp({
           + '请输出 JSON：{"importance":整数(0~100),"isStockOnly":true或false,"isLeader":true或false,"reason":"一句话理由(30字内)"}\n'
           + '说明：importance=对全国的重要程度；isStockOnly=是否个股专属新闻；isLeader=新闻主体是否行业头部上市公司。';
         const res = await callOpenAICompat([{ role: 'system', content: sys }, { role: 'user', content: user }],
-          { maxTokens: 160, timeoutMs: 60000 });
+          { maxTokens: 160, timeoutMs: 60000, auto: true });
         if (!res.ok) return false;
         const mm = res.content.match(/\{[\s\S]*\}/);
         if (!mm) return false;
@@ -12744,7 +12793,7 @@ const app = createApp({
     }
     let natImpAiVer = 0;
     async function scheduleInferNatImportance(list) {
-      if (!aiConfigured.value || !(list || []).length) return;
+      if (!aiConfigured.value || !(list || []).length || aiAutoBreakerOpen()) return;
       const todo = (list || []).filter(e => !(D.inflNatImpAi || {})[inflImpactKey(e)]);
       if (!todo.length) return;
       let i = 0;
@@ -12777,7 +12826,7 @@ const app = createApp({
           + '请输出 JSON：{"score":整数(0~100),"reason":"一句话理由(30字内)"}\n'
           + '说明：score=对旧体系的根本性动摇程度，务必区分「现实重大事件动摇旧秩序」与「个股/机构表象」。';
         const res = await callOpenAICompat([{ role: 'system', content: sys }, { role: 'user', content: user }],
-          { maxTokens: 120, timeoutMs: 60000 });
+          { maxTokens: 120, timeoutMs: 60000, auto: true });
         if (!res.ok) return false;
         const mm = res.content.match(/\{[\s\S]*\}/);
         if (!mm) return false;
@@ -12795,7 +12844,7 @@ const app = createApp({
       finally { shockAiBusy.delete(key); }
     }
     async function scheduleInferShock(list) {
-      if (!aiConfigured.value || !(list || []).length) return;
+      if (!aiConfigured.value || !(list || []).length || aiAutoBreakerOpen()) return;
       const todo = (list || []).filter(e => !(D.inflShockAi || {})[inflImpactKey(e)]);
       if (!todo.length) return;
       let i = 0;
@@ -13000,7 +13049,7 @@ const app = createApp({
           + '请输出 JSON：{"target":"影响对象（如 整个A股 / AI算力板块 / 全球市场）","days":整数(1~250),"dir":"bull或bear","reason":"一句话理由(30字内)"}\n'
           + '参考：本地量化初判对象=' + local.target + '、天数=' + local.days + '（不必照搬，独立判断即可）。';
         const res = await callOpenAICompat([{ role: 'system', content: sys }, { role: 'user', content: user }],
-          { maxTokens: 200, timeoutMs: 60000 });
+          { maxTokens: 200, timeoutMs: 60000, auto: true });
         if (!res.ok) return false;
         const mm = res.content.match(/\{[\s\S]*\}/);
         if (!mm) return false;
@@ -13020,7 +13069,7 @@ const app = createApp({
       finally { inflAiBusy.delete(key); }
     }
     async function scheduleInferImpactTargets(list) {
-      if (!aiConfigured.value || !(list || []).length) return;
+      if (!aiConfigured.value || !(list || []).length || aiAutoBreakerOpen()) return;
       const todo = (list || []).filter(e => !(D.inflImpactAi || {})[inflImpactKey(e)]);
       if (!todo.length) return;
       let i = 0;
@@ -21254,6 +21303,7 @@ const app = createApp({
       hotRankTab, setHotRankTab,
       inflRegion, inflEvents, inflLoading, inflError, inflDate, inflSortBy, setInflRegion, setInflSort, sortLabel, refreshInfluence, regionLabel, fmtAffected, impactScopeLabel,
       refreshNewsPool, newsPoolLoading, resolveInfluence, _inflWithCap,
+      aiAutoBreakerOpen, aiAutoNoteFail, aiAutoNoteSuccess, _aiAutoBreaker,
       // 20261128b/c：地域判定与「重要程度」计算纯函数，暴露供验证/排查（只读、无副作用）
       inflAutoRegionOf, inflStrictRegionOf, computeChinaImpact, computeImpactDays, computeImpactDaysDetailed, inflImportanceScopeOf,
       // 20261202c：影响对象 + 长周期影响天数（本地量化 + 大模型精修）
