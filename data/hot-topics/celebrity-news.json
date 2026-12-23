@@ -1,20 +1,477 @@
 {
-  "generatedAt": "2026-12-23 10:05",
+  "generatedAt": "2026-12-23 19:22",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
-  "autoCount": 24,
+  "autoCount": 23,
   "events": [
     {
-      "id": "apliqyou",
-      "title": "Anthropic发布抗量子密码学研究提振市场信心 比特币一度突破4.8万美元关口",
+      "id": "apnbpag5",
+      "title": "克里姆林宫：俄罗斯和普京愿意与欧洲接触，但欧洲人不想来莫斯科。",
+      "tag": "人物/普京",
+      "region": "欧洲",
+      "concept": "macro",
+      "time": "2026-12-23 19:20",
+      "datetime": "2026-12-23 19:20",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfcpns1546508.d.html",
+      "summary": "克里姆林宫：俄罗斯和普京愿意与欧洲接触，但欧洲人不想来莫斯科。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 42,
+      "momentum": 56,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apjhr2m",
+      "title": "捷豹路虎请求遭驳回：荷兰法院认定比亚迪钛 7 图片不构成侵权，此前海牙禁令已基本覆盖其诉求",
+      "tag": "人物/比亚迪",
+      "region": "全球",
+      "concept": "green",
+      "time": "2026-12-23 18:39",
+      "datetime": "2026-12-23 18:39",
+      "source": "IT之家",
+      "url": "/1/046/463.htm",
+      "summary": "荷兰鹿特丹地方法院驳回捷豹路虎针对比亚迪方程豹钛 7 的版权侵权及不正当竞争诉讼，认定钛 7 发布图片不构成侵权，海牙此前外观设计禁令仍持续生效。#比亚迪##捷豹路虎##方程豹钛7#",
+      "relatedStocks": [
+        "特斯拉",
+        "比亚迪"
+      ],
+      "bullConcepts": [
+        "智能驾驶",
+        "动力电池"
+      ],
+      "bearConcepts": [
+        "传统车企"
+      ],
+      "bullIndustries": [
+        "智能驾驶",
+        "锂电池"
+      ],
+      "bearIndustries": [
+        "传统汽车制造"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "aplqwxj5",
+      "title": "谷歌、Meta和特斯拉再度成为市场领涨股，投资者可能不得不追涨",
+      "tag": "人物/谷歌",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-23 18:27",
+      "datetime": "2026-12-23 18:27",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcpni6658873.shtml",
+      "summary": "距离年底只剩几天，AI 交易重新找回了气势。 在经历下半年的艰难阶段后，谷歌、Meta 和特斯拉突然再度展现出真正市场领涨股的姿态。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1tqoamc",
+      "title": "隆利科技：LIPO超窄边框技术产品已在小米手环10等多款产品量产交付",
+      "tag": "人物/小米",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-23 19:10",
+      "datetime": "2026-12-23 19:10",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfcppf7435847.d.html",
+      "summary": "【隆利科技：LIPO超窄边框技术产品已在小米手环10等多款产品量产交付】隆利科技在投资者关系活动记录表中表示，目前公司LIPO超窄边框技术产品已与多家知名液晶显示模组企业和终端消费电子品牌达成合作，已在小米手环10、vivo X300 Pro、HUAWEI WATCH Air、OPPO Watch 5、魅族22手机等产品上实现量产交付。未来公司将不断拓展该技术在AI/VR/A…",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "aplztcll",
+      "title": "克里姆林宫表示，俄罗斯总统普京将于周三会见商界人士。",
+      "tag": "人物/普京",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-23 19:22",
+      "datetime": "2026-12-23 19:22",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfcppf7441396.d.html",
+      "summary": "克里姆林宫表示，俄罗斯总统普京将于周三会见商界人士。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1j9qp8g",
+      "title": "高盛将迪士尼目标价从143美元上调至155美元。",
+      "tag": "人物/迪士尼",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-23 18:39",
+      "datetime": "2026-12-23 18:39",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2570649",
+      "summary": "高盛将迪士尼目标价从143美元上调至155美元。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 29,
+      "momentum": 31,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apmm6lgs",
+      "title": "马斯克公开力挺黄仁勋的背后：2500亿的交易与定价拉锯",
+      "tag": "人物/英伟达",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-23 18:32",
+      "datetime": "2026-12-23 18:32",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcpny7688716.shtml",
+      "summary": "上月黄仁勋一度辞去英伟达首席执行官职务时，埃隆·马斯克成为公开力挺他的核心声音之一。在一场商界峰会上，马斯克称黄仁勋不可替代...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1esfhr4",
+      "title": "精测电子：子公司武汉精鸿拟增资扩股引入小米智造基金等投资者",
+      "tag": "人物/小米",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-23 18:29",
+      "datetime": "2026-12-23 18:29",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2570640",
+      "summary": "【精测电子：子公司武汉精鸿拟增资扩股引入小米智造基金等投资者】财联社12月23日电，精测电子(300567.SZ)公告称，公司控股子公司武汉精鸿拟以增资扩股方式引入北京小米智造基金、电科等投资者，增资价格为每注册资本6.6667元，合计增资2.5亿元，新增注册资本3750万元。本次增资完成后，武汉精鸿注册资本由1.5亿元增至1.875亿元，公司持股比例由60%变更为56%，武…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apunelm7",
+      "title": "乌克兰总统泽连斯基签署2027年国家预算案",
+      "tag": "人物/泽连斯基",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-23 18:28",
+      "datetime": "2026-12-23 18:28",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2570637",
+      "summary": "【乌克兰总统泽连斯基签署2027年国家预算案】财联社12月23日电，乌克兰总统泽连斯基当地时间23日签署了2027年国家预算案。该预算案编号为16000号，乌克兰最高拉达（议会）于10月28日一读通过，并于12月10日二读及全体表决通过。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 46,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "aprei8ru",
+      "title": "OpenAI攻破英伟达“软件护城河”，GPU竞争逻辑变了？ - 财联社",
+      "tag": "人物/OpenAI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-23 17:58",
+      "datetime": "2026-12-23 17:58",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96d2ZrZF9ZY09QUTN2emFGVmxkMGZOOHJ4dDEyZFlocXc4Z2lrYS1URl9RcFhqWlRjYlFRWjJ3Y09KbGpPMUFTYw?oc=5",
+      "summary": "OpenAI攻破英伟达“软件护城河”，GPU竞争逻辑变了？ - 财联社",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 87,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap14jj84f",
+      "title": "OpenAI推出Voyager计划并发布GPT-Ada模型 - 新浪网",
+      "tag": "人物/OpenAI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-23 14:05",
+      "datetime": "2026-12-23 14:05",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DMHB6OGZjS3NCS2NGeU51bzEzQnh6elVXRENGdUtfWGwxQXozbEZNZm4wWElJSnl0UTVqRm5TY0dxLVhRNXhUWWw4M1hIN1NnaW5mVVo1bC1kSmdrRDhMQVhaVXBCak5rWEMxc3l2ZmdpQQ?oc=5",
+      "summary": "OpenAI推出Voyager计划并发布GPT-Ada模型 - 新浪网",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 87,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apco34n7",
+      "title": "艾夫斯上调SpaceX目标价至250美元，看涨逾66%",
+      "tag": "人物/SpaceX",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-23 15:24",
+      "datetime": "2026-12-23 15:24",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcawp6773938.shtml",
+      "summary": "当地时间12月22日，Yorkville Ives分析师丹·艾夫斯（Dan Ives）将SpaceX（NASDAQ： SPCX）目标价由225美元上调11.1%至250美元，维持“跑赢大盘”评级。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 87,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1ahvm2j",
+      "title": "报道称SpaceX明年计划采购约2500亿美元英伟达芯片",
+      "tag": "人物/英伟达",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-23 18:11",
+      "datetime": "2026-12-23 18:11",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2570613",
+      "summary": "【报道称SpaceX明年计划采购约2500亿美元英伟达芯片】财联社12月23日电，据报道，SpaceX计划于2027年采购约2500亿美元的英伟达芯片，约相当于英伟达预计7000亿美元销售额的三分之一。同时报道称，英伟达在向SpaceX供应芯片及其他产品时给予其价格折扣，并在部分情况下允许SpaceX优先采购零部件。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 78,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "aphyer2j",
+      "title": "Anthropic量子威胁报告发布后，比特币上涨",
       "tag": "人物/Anthropic",
       "region": "美国",
       "concept": "quantum",
-      "time": "2026-12-23 06:00",
-      "datetime": "2026-12-23 06:00",
-      "source": "智通财经APP",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-23/doc-inkfafsx6896360.shtml",
-      "summary": "在人工智能（AI）公司Anthropic（ANT.US）发布有关数字钱包如何抵御量子计算威胁的研究后，加密货币市场迎来显著反弹。此前，AI辅助密码学研究取得的一系列突破引发了市场...",
+      "time": "2026-12-23 18:20",
+      "datetime": "2026-12-23 18:20",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcpny7679167.shtml",
+      "summary": "Anthropic 在面向软件开发人员的热门协作平台 GitHub 上发布研究，探讨数字钱包如何抵御量子计算威胁后，比特币上涨。 这一最大加密货币周二在纽约上涨超过 7%...",
       "relatedStocks": [
         "国盾量子",
         "光迅科技",
@@ -22,9 +479,9 @@
       ],
       "bullConcepts": [
         "量子科技",
-        "网络安全",
         "数字货币",
         "人工智能",
+        "网络安全",
         "国产替代"
       ],
       "bearConcepts": [
@@ -38,238 +495,29 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 51,
-      "momentum": 18,
-      "shockHint": 50,
+      "heat": 42,
+      "momentum": 26,
+      "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap17r98tx",
-      "title": "数学家喊话OpenAI：既然AI攻克了千禧年难题，就派个人来讲讲，机票住宿我全包 - 凤凰网科技",
-      "tag": "人物/OpenAI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-23 07:20",
-      "datetime": "2026-12-23 07:20",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5CUjZKMGZJdFB5djJubnloTFB6R2RJR2hEaVc1YS1XSXpkY0E1b0FOMjRXaklRbXp4d2dTQTZEc1d3S3J3Z09rNF93Ymg?oc=5",
-      "summary": "数学家喊话OpenAI：既然AI攻克了千禧年难题，就派个人来讲讲，机票住宿我全包 - 凤凰网科技",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 18,
-      "shockHint": 38,
-      "_auto": true
-    },
-    {
-      "id": "ap1cy62t",
-      "title": "KeyBanc：下调Meta目标价至880美元，维持“增持”评级",
-      "tag": "人物/Meta",
+      "id": "apked60m",
+      "title": "杰富瑞重申Anthropic为首选，新模型降本88%",
+      "tag": "人物/Anthropic",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-23 09:51",
-      "datetime": "2026-12-23 09:51",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfasia1571494.d.html",
-      "summary": "【KeyBanc：下调Meta目标价至880美元，维持“增持”评级】券商KeyBanc分析师Justin Patterson及其团队发布研报指出，当用户逐渐养成使用Muse的习惯，这项工具的价值也愈来愈明显，语音指令更开拓了新的应用情境。然而，用户愈深入使用Muse，消耗的token (AI模型处理资料的基本单位)也愈多。KeyBanc认为，随着用户规模扩大及使用习惯养成，M…",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 65,
-      "momentum": 51,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap31udgu",
-      "title": "三星 Galaxy S27 系列手机壳渲染图曝光：Pro / Ultra 换用矩形镜头模组",
-      "tag": "人物/三星",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-23 09:26",
-      "datetime": "2026-12-23 09:26",
-      "source": "IT之家",
-      "url": "/1/046/047.htm",
-      "summary": "科技媒体 Android Headline 昨日（12 月 22 日）发布博文，分享了一组来自配件厂商 ARMOR-X 的图片，展示了适用于三星 Galaxy S27 系列旗舰手机的坚固型手机壳产品。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 38,
-      "momentum": 41,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apknx7l8",
-      "title": "三个月紧急熔断至少 41 次：OpenAI 罕见披露内部 AI 大模型训练“刹车”内幕",
-      "tag": "人物/OpenAI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-23 09:17",
-      "datetime": "2026-12-23 09:17",
-      "source": "IT之家",
-      "url": "/1/046/003.htm",
-      "summary": "OpenAI 昨日（12 月 22 日）发布安全案例最新进展，披露称在 2026 年 9 月至 11 月期间，公司主线前沿强化学习及后训练任务中，至少记录到 41 次模型输出暂停。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apdoyjx1",
-      "title": "华为 FreeBuds Pro 5 羊年典藏版耳机预售，1499 元",
-      "tag": "人物/华为",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-23 09:42",
-      "datetime": "2026-12-23 09:42",
-      "source": "IT之家",
-      "url": "/1/046/070.htm",
-      "summary": "从图中可以看到，华为 FreeBuds Pro 5 羊年典藏版耳机在原版雪域白的基础上，增加了金色线条勾勒，耳机盒有金色的小羊图案。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 38,
-      "momentum": 51,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1io9knc",
-      "title": "美团-W港股涨3.73%，报70.85港元。",
-      "tag": "人物/美团",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-23 09:55",
-      "datetime": "2026-12-23 09:55",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfasht6791285.d.html",
-      "summary": "美团-W港股涨3.73%，报70.85港元。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 74,
-      "momentum": 41,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1low1eq",
-      "title": "12月23日外盘头条：标普下调英伟达信用评级至AA- 美国消费者信心下滑 SpaceX星舰首次实现助推器+飞船双回收",
-      "tag": "人物/英伟达",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-23 06:15",
-      "datetime": "2026-12-23 06:15",
+      "time": "2026-12-23 17:58",
+      "datetime": "2026-12-23 17:58",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfaftp1256315.shtml",
-      "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、美国消费者信心下滑 几乎抹去中期选举后全部升幅 2、以色列新总理埃森科特抵美赴海湖庄园首会特朗普...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcifa7792575.shtml",
+      "summary": "12月23日，杰富瑞（Jefferies）分析师布伦特·希尔（Brent Thill）团队发布报告，重申Anthropic（NASDAQ： ANT）为首选标的，维持“买入”评级及165美元目标价。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
+        "人工智能",
         "AI算力",
         "半导体",
         "国产替代"
@@ -278,6 +526,7 @@
         "传统软件"
       ],
       "bullIndustries": [
+        "计算机",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -285,358 +534,101 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 100,
+      "heat": 42,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apzitmlk",
+      "title": "SpaceX信用评级之争凸显芯片融资的复杂性",
+      "tag": "人物/SpaceX",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-23 17:40",
+      "datetime": "2026-12-23 17:40",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcieu1597416.shtml",
+      "summary": "华尔街一直在创新设计复杂的大额融资，以采购大型 AI 公司使用的芯片。这些前所未有的交易让投资者和信用分析师努力判断：在最坏情况下，谁最有可能亏损。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 73,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1xudoza",
+      "title": "谷歌DeepMind高管谈个人AI智能体的痛点：让个人生活感觉像在上班",
+      "tag": "人物/谷歌",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-23 15:10",
+      "datetime": "2026-12-23 15:10",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/world/2026-12-23/doc-inkfcaxh4271005.shtml",
+      "summary": "一天内第三次收到亚马逊配送提醒？第五次被提醒缴纳账单？谷歌 DeepMind 一位高管认为，个人 AI 智能体之所以令人疲惫，是有原因的。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap152lkr4",
-      "title": "三星显示预告 5200nit 峰值亮度电视用 QD-OLED 面板，另有全新 83\" 面板",
-      "tag": "人物/三星",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-23 09:13",
-      "datetime": "2026-12-23 09:13",
-      "source": "IT之家",
-      "url": "/1/046/044.htm",
-      "summary": "三星显示引入了“纳米间隙”技术：通过尽量缩小蓝色 OLED 层与 QD 层之间的间隙将发光效率提升了高达 20%。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap11ac6tt",
-      "title": "限时加赠 6 条：奈斯帝漱口水 16.7 元 66 条大差价速囤（京东 29.9 元）",
-      "tag": "人物/京东",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-23 09:38",
-      "datetime": "2026-12-23 09:38",
-      "source": "IT之家",
-      "url": "https://lapin.ithome.com/html/digi/1046065.htm",
-      "summary": "限时加赠 6 条：奈斯帝漱口水 16.7 元 66 条大差价速囤（京东 29.9 元）",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1k0byo3",
-      "title": "成都先导与辉瑞达成多靶点战略合作",
-      "tag": "人物/辉瑞",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-23 09:19",
-      "datetime": "2026-12-23 09:19",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2569700",
-      "summary": "财联社12月23日电，成都先导药物开发股份有限公司（简称“成都先导”）宣布与辉瑞公司（Pfizer Inc.）达成一项研究合作与许可协议。根据协议，成都先导将在多个研究项目中利用其专有技术平台，与辉瑞共同发现和优化针对多个靶点的潜在临床前候选化合物（PCC）。辉瑞将负责后续的临床开发、生产及商业化相关工作。除了获得首付款，在后续达成阶段性的研究、开发和销售里程碑后，成都先导还…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apyd714q",
-      "title": "腾讯港股上涨超过3%。",
+      "id": "apesaze9",
+      "title": "港股收评：恒指涨1.63% 科指涨1.32% 科网股普涨 AI应用股活跃 腾讯涨超4%",
       "tag": "人物/腾讯",
       "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-23 09:56",
-      "datetime": "2026-12-23 09:56",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfasik7756906.d.html",
-      "summary": "腾讯港股上涨超过3%。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap128oz63",
-      "title": "台积电股价下跌1.9%；鸿海下跌0.9%。",
-      "tag": "人物/台积电",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-23 09:34",
-      "datetime": "2026-12-23 09:34",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.com.cn/7x24/",
-      "summary": "台积电股价下跌1.9%；鸿海下跌0.9%。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apv950vh",
-      "title": "SpaceX星舰首次实现“双回收”，马斯克：实现多星球生存所必需的根本性突破",
-      "tag": "人物/SpaceX",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-23 08:25",
-      "datetime": "2026-12-23 08:25",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfamze1607997.shtml",
-      "summary": "当地时间周二，SpaceX 成功捕获了其“星舰”（Starship）火箭的上级飞行器。这是埃隆·马斯克旗下这家公司首次在同一次试飞中成功回收了航天器的上级飞行器和助推器。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 87,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap13wcxlr",
-      "title": "机构重磅警报：Anthropic内部根本无法检测到所有失控的AI智能体！ - 财联社",
-      "tag": "人物/Anthropic",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-23 08:43",
-      "datetime": "2026-12-23 08:43",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5xNllKdUw5b2FmUjZFV21Cc05DTk9SU1AxRFk2WlpYdHh6cXhOamEwdFNGNV8xZXZYZUUzcTlUY2pHMWo5a2h5Tw?oc=5",
-      "summary": "机构重磅警报：Anthropic内部根本无法检测到所有失控的AI智能体！ - 财联社",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 56,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap8xx7xh",
-      "title": "微软CEO警告：人工智能正在改变网络攻防力量平衡 - 新浪网",
-      "tag": "人物/微软",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-23 08:35",
-      "datetime": "2026-12-23 08:35",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sYVRRT0F1RTR0b1JyMmZ6NGFQeHpJSnVGdVNtZEI2UHVCRGk4eFRHd055WGg1dWFHVHlPSTZhUFgyTVQ0RVBaekZpanEydTlDem9kYVpubzJxcjZHNmQzb2YtWGsySVl6X3czV0phUmp1Zw?oc=5",
-      "summary": "微软CEO警告：人工智能正在改变网络攻防力量平衡 - 新浪网",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 38,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apm20lci",
-      "title": "SpaceX：人类首次实现轨道火箭整体回收，马斯克发文称“奔向星辰”",
-      "tag": "人物/SpaceX",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-23 07:34",
-      "datetime": "2026-12-23 07:34",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfamzm1173155.shtml",
-      "summary": "SpaceX表示，人类如今拥有了一枚完全可重复使用的火箭。星舰（Starship）第16次飞行首次实现了轨道火箭的整体回收，这是让人类在多个星球生活所需的根本性突破。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 64,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1cyybqu",
-      "title": "英伟达、Alphabet与SpaceX把2026年变成一场万亿美元肥皂剧",
-      "tag": "人物/英伟达",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-23 01:00",
-      "datetime": "2026-12-23 01:00",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkezvcc7023691.shtml",
-      "summary": "每部肥皂剧都需要一场破裂的婚约、一次疯狂挥霍和一段婚外情。2026 年，华尔街三样都有。 SpaceX、Alphabet 和英伟达的股价今年均创下历史新高。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 47,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap88ckf0",
-      "title": "苹果提醒：HomePod 开启 Siri AI 后，部分第三方智能家居配件可能无法使用 Siri",
-      "tag": "人物/苹果",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-23 09:05",
-      "datetime": "2026-12-23 09:05",
-      "source": "IT之家",
-      "url": "/1/046/042.htm",
-      "summary": "苹果发布支持文档提醒，HomePod 在家庭 App 启用 Siri AI 后，部分针对经典版 Siri 开发的第三方智能家居配件可能无法继续使用 Siri。用户可将任意一台 HomePod 切换回 Siri Classic 来恢复功能。#智能家居##苹果##",
+      "concept": "llm",
+      "time": "2026-12-23 16:08",
+      "datetime": "2026-12-23 16:08",
+      "source": "新浪港股",
+      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-23/doc-inkfciem6683729.shtml",
+      "summary": "12月23日消息，港股三大指数集体上涨。截至收盘，恒生指数涨1.63%，报22593.49，恒生科技指数涨1.32%，国企指数涨1.65%。盘面上，科网股普涨，网易涨超5%...",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -661,129 +653,21 @@
         "传统IT服务"
       ],
       "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1ypibxz",
-      "title": "华为手表首款珍珠联名表带曝光，WATCH GT 7 联名 HELAS 赫拉珠宝品牌",
-      "tag": "人物/华为",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-23 08:54",
-      "datetime": "2026-12-23 08:54",
-      "source": "IT之家",
-      "url": "/1/046/040.htm",
-      "summary": "博主 @数码闲聊站 今日曝光了华为手表首款珍珠联名表带，表示“即将上线”。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1b6g41v",
-      "title": "软银与大和房屋联手测试人形机器人：从铺设地板做起，缓解日本建筑业用工荒",
-      "tag": "人物/软银",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-23 08:49",
-      "datetime": "2026-12-23 08:49",
-      "source": "IT之家",
-      "url": "/1/046/038.htm",
-      "summary": "软银与大和房屋工业启动联合测试，尝试让日本本土人形机器人承担地板支撑柱黏合剂涂抹与安装任务，通过仿真模拟、人工指导训练及 AI 实测三阶段推进。项目旨在缓解日本建筑业熟练工人减少与技能传承难题，长期目标是开发适配多任务的通用 AI 模型。#人形机器人#",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人形机器人",
-        "机器人",
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "机械设备",
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apjx5yu",
-      "title": "泽连斯基：已与特朗普通话 讨论俄乌停火及被俘人员交换",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-23 04:42",
-      "datetime": "2026-12-23 04:42",
-      "source": "央视",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfaftp1211589.shtml",
-      "summary": "转自：央视新闻△泽连斯基（资料图） 乌克兰总统泽连斯基当地时间12月22日表示，他已与美国总统特朗普通电话，双方讨论了继续开展俄乌被俘人员交换...",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 55,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "aprjf6pn",
-      "title": "美股期货上涨 特朗普据报对芯片出口管制法案持谨慎态度",
+      "id": "ap16fzwdx",
+      "title": "特朗普称仍在考虑是否否决芯片出口管制法案，中方回应",
       "tag": "人物/特朗普",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-23 07:49",
-      "datetime": "2026-12-23 07:49",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfamze1576413.shtml",
-      "summary": "美股期货在亚洲交易时段上涨，从纽约时段的跌势中反弹，媒体报道称特朗普对美国国会通过的芯片出口管制法案持保留意见。",
+      "time": "2026-12-23 15:23",
+      "datetime": "2026-12-23 15:23",
+      "source": "北京日报客户端",
+      "url": "https://finance.sina.com.cn/china/2026-12-23/doc-inkfcaxe7786633.shtml",
+      "summary": "#中方回应特朗普涉美输华芯片言论#12月23日，外交部发言人郭嘉昆主持例行记者会。法新社记者提问，美国总统特朗普称...",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -806,22 +690,22 @@
         "电子",
         "传统IT服务"
       ],
-      "heat": 29,
+      "heat": 51,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap7axynd",
-      "title": "内塔尼亚胡称离任前曾下令打伊朗",
-      "tag": "人物/内塔尼亚胡",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-23 05:02",
-      "datetime": "2026-12-23 05:02",
-      "source": "央视",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfaftp1223633.shtml",
-      "summary": "转自：新华网 新华社北京12月22日电 以色列新任总理艾森科特定于22日与美国总统特朗普在美国佛罗里达州海湖庄园举行首次面对面会晤。",
+      "id": "ap1led8iq",
+      "title": "41.8 → 19.8 元手慢无：广州酒家“趣三酥”饼酥礼盒京东包邮闭眼囤",
+      "tag": "人物/京东",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-23 17:46",
+      "datetime": "2026-12-23 17:46",
+      "source": "IT之家",
+      "url": "https://lapin.ithome.com/html/digi/1046445.htm",
+      "summary": "41.8 → 19.8 元手慢无：广州酒家“趣三酥”饼酥礼盒京东包邮闭眼囤",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -836,6 +720,112 @@
       ],
       "bearIndustries": [
         "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apcxr5wj",
+      "title": "三星电子预计明年营业利润580万亿韩元，较今年增逾五成",
+      "tag": "人物/三星",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-23 17:38",
+      "datetime": "2026-12-23 17:38",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcifa7774757.shtml",
+      "summary": "12月23日，业内人士透露，三星电子（KRX： 005930）在内部将2027年营业利润预期设定为约580万亿韩元（按当日汇率约合4330亿美元），并已上报至公司高层。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap6dxy2t",
+      "title": "美以首脑会晤聚焦阻伊拥核，特朗普称暂无对伊行动计划",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-23 15:18",
+      "datetime": "2026-12-23 15:18",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcaww1600769.shtml",
+      "summary": "当地时间12月22日（以色列方面23日消息），上任不到两周的以色列总理加迪·埃森科特赴美国佛罗里达州海湖庄园，与美国总统唐纳德·特朗普举行首次面对面会晤。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1g5t2pr",
+      "title": "甲骨文押注AI的2630亿美元赌局",
+      "tag": "人物/甲骨文",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-23 15:26",
+      "datetime": "2026-12-23 15:26",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcaxh4285080.shtml",
+      "summary": "甲骨文（Oracle）在2024年启动了从企业软件向AI数据中心的数十亿美元转型。在这场商业史上风险最高的赌局之一刚开始时，一小群高管在会议室里交流如何熬过通宵和每周100小...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "算力",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "通信",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
       ],
       "heat": 24,
       "momentum": 18,
