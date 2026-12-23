@@ -574,7 +574,8 @@ const SINA_BRIEF_BASE = 'https://feed.mix.sina.com.cn/api/roll/get?pageid=153&li
 const SINA_BRIEF_MAX_PAGES = 24;   // 24 页 × 50 = 最多 1200 条，足够覆盖全天
 const SINA_SOURCE = 'sina';
 const SINA_SOURCE_NAME = '新浪财经';
-async function fetchSinaBriefs() {
+/** knownMaxTime：已落盘的最新快讯时间（北京 "YYYY-MM-DD HH:MM"）；整页都 <= 它即提前停翻，只抓增量 */
+async function fetchSinaBriefs(knownMaxTime) {
   const out = [];
   const seen = new Set();
   for (let page = 1; page <= SINA_BRIEF_MAX_PAGES; page++) {
@@ -598,18 +599,25 @@ async function fetchSinaBriefs() {
     const arr = (j && j.result && Array.isArray(j.result.data)) ? j.result.data : [];
     if (!arr.length) break;
     let added = 0;
+    let allKnown = Boolean(knownMaxTime);   // 增量：本页所有带时间条目均已抓过 → 提前停翻
+    let sawTimed = false;
     arr.forEach((it, idx) => {
       const title = ht.cleanTitle(it.title || it.stitle || '');
       if (!title) return;
       const u = String(it.url || it.wapurl || '').trim();
       const url2 = /^https?:/i.test(u) ? u : '';
       const ts = Number(it.ctime || it.intime || 0);
+      const bjTime = ts ? bjStr(ts) : '';
+      if (knownMaxTime && bjTime) {
+        sawTimed = true;
+        if (bjTime >= knownMaxTime) allKnown = false;   // 同分钟可能有未抓过的新条目，继续抓（落盘按 id 去重）
+      }
       const id = 'sina-' + (it.docid || it.oid || (ts + '-' + idx));
       if (seen.has(id)) return;
       seen.add(id);
       out.push({
         id,
-        time: ts ? bjStr(ts) : '',
+        time: bjTime,
         text: title.slice(0, BRIEF_TEXT_MAX),
         url: url2,
         stocks: [],
@@ -618,6 +626,7 @@ async function fetchSinaBriefs() {
       });
       added++;
     });
+    if (knownMaxTime && sawTimed && allKnown) break;   // 增量：本页全部已抓过，不再翻更早的页
     if (arr.length < 50) break;   // 已是最后一页
     await new Promise(res => setTimeout(res, 120));
   }
@@ -636,7 +645,8 @@ async function fetchSinaBriefs() {
  * ============================================================ */
 const THS_BRIEF_BASE = 'https://news.10jqka.com.cn/tapp/news/push/stock/?page=1&tag=&track=website&pagesize=200';
 const THS_SOURCE_NAME = '同花顺';
-async function fetchThsFullBriefs(date) {
+/** knownMaxTime：已落盘的最新快讯时间（北京 "YYYY-MM-DD HH:MM"）；整页都 <= 它即提前停翻，只抓增量 */
+async function fetchThsFullBriefs(date, knownMaxTime) {
   const dayStart = Math.floor(Date.parse(`${date}T00:00:00+08:00`) / 1000);
   const dayEnd = dayStart + 86400;
   const out = [];
@@ -654,11 +664,18 @@ async function fetchThsFullBriefs(date) {
     const arr = (j && j.data && Array.isArray(j.data.list)) ? j.data.list : (j && Array.isArray(j.list) ? j.list : []);
     if (!arr.length) break;
     let oldest = Infinity;
+    let allKnown = Boolean(knownMaxTime);   // 增量：本页所有带时间条目均已抓过 → 提前停翻
+    let sawTimed = false;
     for (let idx = 0; idx < arr.length; idx++) {
       const it = arr[idx];
       const ts = Number(it.ctime || it.rtime || 0);
       if (ts) oldest = Math.min(oldest, ts);
       if (!ts || ts < dayStart || ts >= dayEnd) continue;   // 只保留目标日
+      const bjTime = bjStr(ts);
+      if (knownMaxTime) {
+        sawTimed = true;
+        if (bjTime >= knownMaxTime) allKnown = false;   // 同分钟可能有未抓过的新条目，继续抓（落盘按 id 去重）
+      }
       const title = ht.cleanTitle(String(it.title || it.digest || '').replace(/<[^>]+>/g, ''));
       if (!title) continue;
       const id = 'ths-' + (it.id || it.seq || (ts + '-' + idx));
@@ -667,12 +684,13 @@ async function fetchThsFullBriefs(date) {
       const u = String(it.url || it.shareUrl || '').trim();
       out.push({
         id,
-        time: bjStr(ts),
+        time: bjTime,
         text: title.slice(0, BRIEF_TEXT_MAX),
         url: /^https?:/i.test(u) ? u : '',
         stocks: [], subjects: [], cat: (ht.classify ? ht.classify(title) : '')
       });
     }
+    if (knownMaxTime && sawTimed && allKnown) break;   // 增量：本页全部已抓过，不再翻更早的页
     if (oldest < dayStart) break;   // 已翻到目标日之前
     await new Promise(r => setTimeout(r, 120));
   }
@@ -681,7 +699,8 @@ async function fetchThsFullBriefs(date) {
 
 const EM_BRIEF_BASE = 'https://newsapi.eastmoney.com/kuaixun/v1/getlist_102_ajaxResult_50_PAGENUM_.html';
 const EM_SOURCE_NAME = '东方财富';
-async function fetchEmFullBriefs(date) {
+/** knownMaxTime：已落盘的最新快讯时间（"YYYY-MM-DD HH:MM"）；整页都 <= 它即提前停翻，只抓增量 */
+async function fetchEmFullBriefs(date, knownMaxTime) {
   const out = [];
   const seen = new Set();
   for (let page = 1; page <= 30; page++) {
@@ -693,12 +712,18 @@ async function fetchEmFullBriefs(date) {
     const arr = (j && Array.isArray(j.LivesList)) ? j.LivesList : (j && j.data && Array.isArray(j.data.list) ? j.data.list : []);
     if (!arr.length) break;
     let oldest = '';
+    let allKnown = Boolean(knownMaxTime);   // 增量：本页所有带时间条目均已抓过 → 提前停翻
+    let sawTimed = false;
     for (let idx = 0; idx < arr.length; idx++) {
       const it = arr[idx];
       const time = normTime(it.showtime || it.showTime || it.ordertime || '');
       if (!time) continue;
       if (time.slice(0, 10) !== date) continue;   // 只保留目标日
       if (!oldest || time < oldest) oldest = time;
+      if (knownMaxTime) {
+        sawTimed = true;
+        if (time >= knownMaxTime) allKnown = false;   // 同分钟可能有未抓过的新条目，继续抓（落盘按 id 去重）
+      }
       const title = ht.cleanTitle([it.title, it.digest].filter(Boolean).join('：'));
       if (!title) continue;
       const id = 'em-' + (it.id || it.infoCode || (time + '-' + idx));
@@ -713,10 +738,21 @@ async function fetchEmFullBriefs(date) {
         stocks: [], subjects: [], cat: (ht.classify ? ht.classify(title) : '')
       });
     }
+    if (knownMaxTime && sawTimed && allKnown) break;   // 增量：本页全部已抓过，不再翻更早的页
     if (oldest && oldest.slice(0, 10) < date) break;   // 已翻到目标日之前
     await new Promise(r => setTimeout(r, 120));
   }
   return out;
+}
+
+/** 取已落盘快讯的最新时间字符串，作为增量停翻锚点（time 统一 "YYYY-MM-DD HH:MM"，字符串序即时间序） */
+function maxBriefTime(items) {
+  let m = '';
+  for (const b of items || []) {
+    const t = String((b && b.time) || '');
+    if (t > m) m = t;
+  }
+  return m;
 }
 
 /** 写单源全量快讯文件（当日累积去重，格式与格隆汇 briefs 一致）；返回落盘条数 */
@@ -886,9 +922,10 @@ async function main() {
       const p = JSON.parse(readFileSync(sinaFile, 'utf8'));
       if (p && Array.isArray(p.items)) prevSina = p.items;
     } catch (e) { /* 首次生成 */ }
-    console.log(`抓取新浪财经快讯（目标日 ${DATE}）...`);
+    const sinaKnownMaxTime = maxBriefTime(prevSina);
+    console.log(`抓取新浪财经快讯（目标日 ${DATE}，已存 ${prevSina.length} 条，增量锚点时间=${sinaKnownMaxTime || '-'}）...`);
     let sinaItems = [];
-    try { sinaItems = await fetchSinaBriefs(); }
+    try { sinaItems = await fetchSinaBriefs(sinaKnownMaxTime); }
     catch (e) { console.warn(`  [新浪财经] 抓取失败: ${e.message}`); }
     const sinaMap = new Map();
     for (const b of [...sinaItems, ...prevSina]) { if (b && b.id && !sinaMap.has(b.id)) sinaMap.set(b.id, b); }
@@ -916,9 +953,10 @@ async function main() {
       const p = JSON.parse(readFileSync(thsFile, 'utf8'));
       if (p && Array.isArray(p.items)) prevThs = p.items;
     } catch (e) { /* 首次生成 */ }
-    console.log(`抓取同花顺要闻快讯（目标日 ${DATE}，已存 ${prevThs.length} 条）...`);
+    const thsKnownMaxTime = maxBriefTime(prevThs);
+    console.log(`抓取同花顺要闻快讯（目标日 ${DATE}，已存 ${prevThs.length} 条，增量锚点时间=${thsKnownMaxTime || '-'}）...`);
     let thsItems = [];
-    try { thsItems = await fetchThsFullBriefs(DATE); }
+    try { thsItems = await fetchThsFullBriefs(DATE, thsKnownMaxTime); }
     catch (e) { console.warn(`  [同花顺快讯] 抓取失败: ${e.message}`); }
     if (!thsItems.length && prevThs.length) console.log(`  本次未取到新快讯，保留已存 ${prevThs.length} 条`);
     thsCount = writeSourceBriefs(dir, THS_SOURCE_NAME, 'ths', DATE, thsItems);
@@ -929,9 +967,10 @@ async function main() {
       const p = JSON.parse(readFileSync(emFile, 'utf8'));
       if (p && Array.isArray(p.items)) prevEm = p.items;
     } catch (e) { /* 首次生成 */ }
-    console.log(`抓取东方财富 24h 快讯（目标日 ${DATE}，已存 ${prevEm.length} 条）...`);
+    const emKnownMaxTime = maxBriefTime(prevEm);
+    console.log(`抓取东方财富 24h 快讯（目标日 ${DATE}，已存 ${prevEm.length} 条，增量锚点时间=${emKnownMaxTime || '-'}）...`);
     let emItems = [];
-    try { emItems = await fetchEmFullBriefs(DATE); }
+    try { emItems = await fetchEmFullBriefs(DATE, emKnownMaxTime); }
     catch (e) { console.warn(`  [东财快讯] 抓取失败: ${e.message}`); }
     if (!emItems.length && prevEm.length) console.log(`  本次未取到新快讯，保留已存 ${prevEm.length} 条`);
     emCount = writeSourceBriefs(dir, EM_SOURCE_NAME, 'eastmoney', DATE, emItems);
