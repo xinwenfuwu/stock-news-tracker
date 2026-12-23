@@ -28,7 +28,7 @@ const ROOT = fs.existsSync(path.join(__dirname, '..', 'js', 'app.js'))
   ? path.resolve(__dirname, '..')
   : 'E:/WorkBuddy/2026-10-14-15-58-01/stock-news-tracker';
 const VUE_LOCAL = path.join(ROOT, '_repo_tmp', 'vue.global.prod.js');
-const VER = '20261222e';
+const VER = '20261222f';   // 20261222f：版本戳已升（点击无响应修复版本）
 const ADMIN_PW = 'Admin@2026';
 const BASE = 'https://xinwenfuwu.github.io/stock-news-tracker/data/hot-topics/';
 const CACHE = path.join(ROOT, 'data', 'online-stat', '_pool_cache');

@@ -12612,8 +12612,10 @@ const app = createApp({
           const arr = inverted.get(g);
           if (arr) arr.push(i); else inverted.set(g, [i]);
         }
-        // 分片：每 256 条检查一次时间，单片超过 _HEAVY_SLICE_MS 就让出主线程
-        if ((++tick & 255) === 0) {
+        // 分片：每 32 条检查一次时间，单片超过 _HEAVY_SLICE_MS 就让出主线程
+        // 20261222f：256 → 32。旧粒度下单个分片可跑满 256 条（LoAF 实测最坏 824ms，
+        //   期间主线程被冻结、点击排队），32 条粒度把单片压到 ~100ms 以内。
+        if ((++tick & 31) === 0) {
           const now = _heavyNow();
           if (now - last > _HEAVY_SLICE_MS) { last = now; yield; }
         }
@@ -13216,6 +13218,46 @@ const app = createApp({
       const A = semTokensMemo(title);
       if (!A.size) return null;                        // 词集为空 → 不可能与任何新闻同义（与旧逻辑一致）
       const th = Number(threshold) || SEM_SAME_THRESHOLD;
+      // ===== 20261222f：改走新闻池倒排索引（等价优化，消除「页面出来却点不动」的 1.5 秒同步块）=====
+      //   旧实现：对 60 个 seed 标题各自遍历全池（60 × 18861 ≈ 113 万次）逐条做集合交集
+      //   （每条再遍历标题词集 ~40 次 Set.has → 约 4500 万次哈希查找），
+      //   实测在真实池上单次 loadInfluence 同步耗时 1515ms（LoAF 长帧归因），
+      //   期间主线程完全冻结 → 页面已渲染但按钮点不动。
+      //   新实现：借新闻池倒排索引（2-gram → 池内下标）定位候选，用「共享 2-gram 计数」
+      //   精确统计 |A∩B|（2-gram 在 A、B 内各自唯一，共享数 = 交集大小），
+      //   判定式 inter/min(|A|,|B|) ≥ th 与阈值完全一致。
+      //   等价性：相似度 > 0 必须至少共享 1 个 2-gram，故倒排候选集**恰好覆盖**所有可能命中的条目，
+      //   不会漏判；命中判定式与「时间升序取最早一条」的选择规则也完全不变。
+      const _ver = Number(_inflSeedRepVer) || 0;
+      if (newsFlat === _inflNewsFlat && _cnImpPoolCache.ver === _ver && _cnImpPoolCache.len === newsFlat.length && _cnImpPoolCache.inverted) {
+        const pool = _cnImpPoolCache;
+        const inv = pool.inverted, sizes = pool.sizes, cnt = pool.cnt, stamp = pool.stamp;
+        const sid = (pool.stampId || 0) + 1;
+        pool.stampId = sid;
+        const touched = [];
+        A.forEach(g => {
+          const arr = inv.get(g);
+          if (!arr) return;
+          for (let k = 0; k < arr.length; k++) {
+            const i = arr[k];
+            if (stamp[i] === sid) cnt[i]++;
+            else { stamp[i] = sid; cnt[i] = 1; touched.push(i); }
+          }
+        });
+        let bestIdx = -1;
+        for (let k = 0; k < touched.length; k++) {
+          const i = touched[k];
+          const bs = sizes[i] || 0;
+          if (!bs) continue;                                   // 空词集 → 与旧实现一致，跳过
+          if (cnt[i] / Math.min(A.size, bs) < th) continue;
+          const t = String(newsFlat[i].time || '');
+          if (t.slice(0, 10) < cutoff) continue;               // 一个月外旧报道不参与锚定
+          // newsFlat 按 time 升序 → 下标最小者即「最早一条」（与旧实现取首个命中的规则一致）
+          if (bestIdx < 0 || i < bestIdx) bestIdx = i;
+        }
+        if (bestIdx >= 0) return String(newsFlat[bestIdx].time || '');
+        return null;
+      }
       for (const it of newsFlat) {                       // newsFlat 已按 time 升序
         const t = String(it.time || '');
         if (t.slice(0, 10) < cutoff) continue;           // 一个月外旧报道不参与锚定
@@ -13899,12 +13941,26 @@ const app = createApp({
     /** 20261222e：语义聚类核心（生成器）——同步驱动与分片驱动共用同一份逻辑，结果逐字节一致。
      *  winOverride 供合肥模式传入自己的目标日窗口，与面板同源但不受面板选择影响。 */
     function* _buildAutoInflEventsCore(w, key) {
-      // 20261120c：先剔除纯行情播报（股指/概念涨跌/涨停连板），只让「具体大事件」进入聚类；
+      // 20261222f：lastYield 上移到此处（原声明在 news 过滤之后，过滤段新增分片点后需要提前可用）
+      let lastYield = _heavyNow(), tick = 0;
+      // 20261220c：先剔除纯行情播报（股指/概念涨跌/涨停连板），只让「具体大事件」进入聚类；
       // 20261125e：窗口改为分钟级 [15:00,15:00]，不再只看日期，杜绝边界日早盘新闻混入。
-      const news = _inflNewsFlat.filter(it => {
-        const t = new Date(String(it.time || '').replace(' ', 'T')).getTime();
-        return !isNaN(t) && t >= w.startMs && t <= w.endMs && !inflIsQuoteNoise(it.text);
-      });  // 已按 time 升序
+      // 20261222f：原实现是 _inflNewsFlat.filter(...) 一次性跑完（全池 1.8 万条正则匹配，
+      //   实测在生成器开头形成约 250ms 连续块），改为显式循环 + 分片让出；
+      //   入选条件与顺序完全不变（仍是按 time 升序的子序列）。
+      const news = [];
+      {
+        let fTick = 0;
+        for (let fi = 0; fi < _inflNewsFlat.length; fi++) {
+          const it = _inflNewsFlat[fi];
+          const t = new Date(String(it.time || '').replace(' ', 'T')).getTime();
+          if (!isNaN(t) && t >= w.startMs && t <= w.endMs && !inflIsQuoteNoise(it.text)) news.push(it);
+          if ((++fTick & 63) === 0) {
+            const now = _heavyNow();
+            if (now - lastYield > _HEAVY_SLICE_MS) { lastYield = now; yield; }
+          }
+        }
+      }  // 已按 time 升序
       const clusters = [];
       const inverted = new Map();     // 2-gram → 簇下标列表（倒排索引，避免两两比对）
       // 20261222e：候选簇计数由「Map<簇下标, 共享数>」改为「数组 + 标记戳」稀疏计数——
@@ -13916,7 +13972,6 @@ const app = createApp({
       const candSlot = [];           // 簇下标 → candIdx 槽位
       const candStamp = [];          // 簇下标 → 槽位有效性标记
       let candStampId = 0;
-      let lastYield = _heavyNow(), tick = 0;
       const AUTO_THRESHOLD = 0.35;
       for (const it of news) {
         const toks = semTokensMemo(it.text);
@@ -13963,20 +14018,29 @@ const app = createApp({
             if (arr) arr.push(idx); else inverted.set(g, [idx]);
           }
         }
-        // 分片：每 256 条检查一次时间，单片超过 _HEAVY_SLICE_MS 就让出主线程
-        if ((++tick & 255) === 0) {
+        // 分片：每 32 条检查一次时间，单片超过 _HEAVY_SLICE_MS 就让出主线程
+        // 20261222f：256 → 32。旧粒度下单个分片可连续跑 256 条（LoAF 实测最坏 824ms，
+        //   期间主线程冻结、点击事件排队 → 页面已渲染却点不动）。32 条粒度把单片压到 ~100ms 内。
+        if ((++tick & 31) === 0) {
           const now = _heavyNow();
           if (now - lastYield > _HEAVY_SLICE_MS) { lastYield = now; yield; }
         }
       }
       // ① 语义簇事件：≥2 条措辞近似报道，按首报时间升序输出
-      const base = clusters
-        .filter(c => c.count >= 2 && c.repText.length >= 8)
-        .map((c, i) => {
+      // 20261222f：原实现是 clusters.filter(...).map(...) 一把梭，**尾部完全没有 yield 点**——
+      //   LoAF 实测在真实池上形成单个 835ms 连续长帧（invoker=MessagePort.onmessage），
+      //   期间主线程冻结 → 页面已渲染却点不动。
+      //   改为显式循环 + 分片让出；字段与下标口径完全不变（i 仍是「过滤后」的下标）。
+      const base = [];
+      {
+        let bi = 0;
+        for (let ci = 0; ci < clusters.length; ci++) {
+          const c = clusters[ci];
+          if (!(c.count >= 2 && c.repText.length >= 8)) continue;
           const rep = c.firstTime;
           const region = inflAutoRegionOf(c.repText);
-          return {
-            id: 'auto-' + String(rep).replace(/[^0-9]/g, '') + '-' + i,
+          base.push({
+            id: 'auto-' + String(rep).replace(/[^0-9]/g, '') + '-' + bi,
             region,
             _regionText: c.repText,   // 20261128b：保存地域判定原文，供子版块硬校验幂等复用
             concept: inflAutoConceptOf(c.repText, region),
@@ -13990,19 +14054,34 @@ const app = createApp({
             _timeKey: rep,
             auto: true,
             autoReports: c.count
-          };
-        });
+          });
+          bi++;
+          if ((ci & 31) === 0) {
+            const now = _heavyNow();
+            if (now - lastYield > _HEAVY_SLICE_MS) { lastYield = now; yield; }
+          }
+        }
+      }
       // ② 20261125e 主题聚合：同一主体（华为/小米/政策…）多条不同角度报道合并成一个大事件；
       //    单点但含重大信号（发布会/突破/政策落地…）也保留。解决「措辞不同 → 语义簇漏掉」的问题。
       const topicMap = new Map();
+      let topicMapTick = 0;
       for (const it of news) {
         const k = inflTopicKey(it.text);
-        if (!k) continue;
-        const g = topicMap.get(k) || { key: k, items: [] };
-        g.items.push(it);
-        topicMap.set(k, g);
+        if (k) {
+          const g = topicMap.get(k) || { key: k, items: [] };
+          g.items.push(it);
+          topicMap.set(k, g);
+        }
+        // 20261222f：主题键匹配对全池逐条跑正则（旧实现里被 `if (!k) continue` 跳过了计时，
+        //   导致这段既慢又无法分片）——改成先算 k 再判空，并在此补分片让出。
+        if ((++topicMapTick & 31) === 0) {
+          const now = _heavyNow();
+          if (now - lastYield > _HEAVY_SLICE_MS) { lastYield = now; yield; }
+        }
       }
       const topicEvents = [];
+      let topicTick = 0;
       for (const g of topicMap.values()) {
         const items = g.items.slice().sort((a, b) => String(a.time).localeCompare(String(b.time)));
         const hasMajor = items.some(it => inflHasMajorSignal(it.text));
@@ -14029,6 +14108,12 @@ const app = createApp({
           e.autoReports = Math.max(Number(e.autoReports) || 0, items.length);
           merged = true;
           break;
+        }
+        // 20261222f：主题 × 语义簇的匹配是尾部最重的一段（base 可达数千条），
+        //   这里补分片让出；匹配顺序与判定式完全不变。
+        if ((++topicTick & 3) === 0) {
+          const now = _heavyNow();
+          if (now - lastYield > _HEAVY_SLICE_MS) { lastYield = now; yield; }
         }
         if (merged) continue;
         const firstTime = items[0].time;
@@ -14115,7 +14200,12 @@ const app = createApp({
     function _heavyNow() {
       return (typeof performance !== 'undefined' && performance.now) ? performance.now() : Date.now();
     }
-    /** 让出一次主线程。优先 MessageChannel（后台标签页不会被定时器节流），回落 setTimeout。 */
+    /** 让出一次主线程。优先 MessageChannel（后台标签页不会被定时器节流），回落 setTimeout。
+     *  20261222f：曾试过 scheduler.yield()（Chrome 129+ 专供「让出以便优先处理用户输入」），
+     *   实测反而更差：点击延迟峰值从 511ms 升到 4091ms —— 它把计算续体挂到 user-visible 队列，
+     *   输入事件一来就把续体反复推迟，用户看到的是「点了更久才有反应」。
+     *   故保留 MessageChannel：它是普通任务，与输入事件同级按到达顺序派发，
+     *   配合更细的分片粒度可把点击等待压到百毫秒级。 */
     function _yieldMain() {
       return new Promise(resolve => {
         try {
@@ -14450,9 +14540,50 @@ const app = createApp({
       //   20261120a：自动事件按报道数降序截 Top 60——千条级簇列表会卡 UI 且不可读。
       const AUTO_MAX = 60;
       const autoAll = buildAutoInflEvents().filter(e => inflInWindow(e));
+      // ===== 20261222f：seed↔auto 去重改为「倒排候选 + 精确交集计数」（等价优化）=====
+      //   旧实现：autoAll（约 3400 条）× seedFiltered（约 60 条）逐对做 semSimilarity
+      //   = 20 万次集合交集（每次遍历标题词集 ~40 次 Set.has），
+      //   实测单独贡献 178ms 同步块，且在重算路径上出现 628~842ms 长帧（LoAF 归因）。
+      //   新实现：先用「seed 标题 2-gram → seed 下标」倒排定位**可能相似**的 seed 候选，
+      //   再对候选做精确交集计数。
+      //   等价性：相似度 > 0 必须至少共享 1 个 2-gram，故倒排候选集**恰好覆盖**所有
+      //   可能命中 ≥0.5 的 seed，不会漏判；命中判定式 inter/min(|A|,|B|) ≥ 0.5 完全不变。
+      const _seedIdx = new Map();          // seed 标题 2-gram → seed 下标列表
+      const _seedTok = [];                 // seed 下标 → 词集
+      const _seedSize = [];
+      seedFiltered.forEach((s, si) => {
+        const A = semTokensMemo(s.title || s.originTitle || s.title);
+        _seedTok.push(A); _seedSize.push(A.size);
+        A.forEach(g => { const arr = _seedIdx.get(g); if (arr) arr.push(si); else _seedIdx.set(g, [si]); });
+      });
+      const _seedCnt = new Int32Array(seedFiltered.length);
+      const _seedStamp = new Int32Array(seedFiltered.length);
+      let _seedSid = 0;
+      const _seedDupOf = (title) => {
+        // 与任一 seed 语义包含度 ≥0.5 → true（该 auto 事件应被丢弃，保留 seed）
+        const B = semTokensMemo(title);
+        if (!B.size || !seedFiltered.length) return false;
+        _seedSid++;
+        const sid = _seedSid;
+        B.forEach(g => {
+          const arr = _seedIdx.get(g);
+          if (!arr) return;
+          for (let k = 0; k < arr.length; k++) {
+            const i = arr[k];
+            if (_seedStamp[i] === sid) _seedCnt[i]++; else { _seedStamp[i] = sid; _seedCnt[i] = 1; }
+          }
+        });
+        for (let i = 0; i < seedFiltered.length; i++) {
+          if (_seedStamp[i] !== sid) continue;              // 无共享 2-gram → 相似度 0，不可能命中
+          const as = _seedSize[i] || 0, bs = B.size;
+          if (!as || !bs) continue;
+          if (_seedCnt[i] / (as < bs ? as : bs) >= 0.5) return true;
+        }
+        return false;
+      };
       const autoForReg = autoAll
         // 20261128b：自动聚合轨同样按文本硬校验地域，保证三个子版块互斥且只含本区域新闻
-        .filter(e => e.region === reg && inflStrictRegionOf(e) === reg && !seedFiltered.some(s => semSimilarity(s.title || s.originTitle || s.title, e.title) >= 0.5))
+        .filter(e => e.region === reg && inflStrictRegionOf(e) === reg && !_seedDupOf(e.title))
         .sort((a, b) => {
           // 20261125e：重大主题事件（晚间发布会/政策落地）必须留在列表里，
           // 先按「报道数 + 重大信号加权」避免被普通簇挤掉，再按时间新→旧。
@@ -20186,8 +20317,15 @@ const app = createApp({
      *  20261122a：明细行补字段——
      *    ① 同省同项目名的内置样例行：样例字段更完整，并入明细行（仅补空缺，避免被空明细行遮蔽）；
      *    ② window.FGW_SH_EXTRA（上海198项官方建设状态/产业/投资主体/上市公司等，见 fgw-detail.js）。
-     *    明细行金额不计入省/市卡片「总投资」汇总（官方清单未逐项披露，仅行内展示）。 */
-    const FGW_DETAIL_INDEX = (function () {
+     *    明细行金额不计入省/市卡片「总投资」汇总（官方清单未逐项披露，仅行内展示）。
+     *  20261222f：改为**惰性构建**——原来这个索引在 app.js 顶层 IIFE 里同步构建（约 220ms），
+     *    实测构成首屏 app.js 脚本执行长帧（1197ms）的一部分，主线程被冻结 → 页面刚出来点不动。
+     *    它只被 fgwTree（一个 computed，惰性求值）使用，而 fgwTree 只在用户打开
+     *    「量化板块」页时才求值 → 推迟到首次使用构建完全安全。
+     *    构建逻辑与索引内容一字未改，仅改变构建时机。 */
+    let _fgwDetailIndex = null;
+    const FGW_DETAIL_INDEX_GET = function () {
+      if (_fgwDetailIndex) return _fgwDetailIndex;
       const idx = {};
       const raw = (typeof window !== 'undefined' && Array.isArray(window.FGW_DETAIL_RAW)) ? window.FGW_DETAIL_RAW : [];
       const seedByKey = {};
@@ -20229,8 +20367,9 @@ const app = createApp({
         if (!idx[pv][ct]) idx[pv][ct] = [];
         idx[pv][ct].push(row);
       });
+      _fgwDetailIndex = idx;
       return idx;
-    })();
+    };
     /** 项目主导方分类：上市公司 / 有限公司 / 国企央企 / 政府事业 / 其他 */
     function fgwLeaderOf(proj, subject) {
       const s = String(proj || '') + ' ' + String(subject || '');
@@ -20282,11 +20421,12 @@ const app = createApp({
       //    节点 / 距离天数筛选时明细无阶段/日期数据，一并排除（同产业投资语义）
       const detailRows = [];
       if (!fgwNode.value && !fgwDayRange()) {
-        Object.keys(FGW_DETAIL_INDEX).forEach(pv => {
+        const DI = FGW_DETAIL_INDEX_GET();          // 20261222f：惰性构建（首次进入本页时才建索引）
+        Object.keys(DI).forEach(pv => {
           if (provFilter && pv !== provFilter) return;
           if (catFilter) return;
-          Object.keys(FGW_DETAIL_INDEX[pv]).forEach(ct => {
-            FGW_DETAIL_INDEX[pv][ct].forEach(d => {
+          Object.keys(DI[pv]).forEach(ct => {
+            DI[pv][ct].forEach(d => {
               if (!passQ(d) || !passLeader(d)) return;
               detailRows.push(d);
             });
@@ -20375,11 +20515,12 @@ const app = createApp({
       });
       // 2) 官方明细行：词库匹配到公司的才归入
       if (!fgwNode.value && !fgwDayRange()) {
-        Object.keys(FGW_DETAIL_INDEX).forEach(pv => {
+        const DI = FGW_DETAIL_INDEX_GET();          // 20261222f：惰性构建
+        Object.keys(DI).forEach(pv => {
           if (provFilter && pv !== provFilter) return;
           if (catFilter) return;
-          Object.keys(FGW_DETAIL_INDEX[pv]).forEach(ct => {
-            FGW_DETAIL_INDEX[pv][ct].forEach(d => {
+          Object.keys(DI[pv]).forEach(ct => {
+            DI[pv][ct].forEach(d => {
               if (!d.company || !passQ(d) || !passLeader(d)) return;
               addRow(d.company, '', d);
             });
