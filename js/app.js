@@ -13387,7 +13387,110 @@ const app = createApp({
         );
       });
     }
-    async function inflEnsureNews() {
+    // ===== 20261222g：快照指纹复用 + 外部实时源后台补充（纯调度/缓存，口径零变化）=====
+    // 背景：点「📰 刷新新闻池」按钮一直「抓取中…」的根因是 3 路浏览器直连外部实时源
+    //   （同花顺 12 页 / 东财 JSONP 12 页 / 格隆汇 20 页）受用户网络与源站限流影响，
+    //   要吃满 8s 超时才释放按钮；而后端快照由 GitHub Actions 每 2h 统一抓取、全站共享。
+    // 办法：
+    //   ① 关键路径只等 6 路同源快照（快、稳、全站共享），3 路直连移到后台静默补充，
+    //      绝不让按钮等它们；
+    //   ② 记录快照指纹（index.json）+ 就绪时刻，5 分钟内快照未变则零重抓零重算直接复用；
+    //   ③ 后台 3 路全被禁/超时 → 只用快照数据完成刷新并提示「外部实时源禁止访问」；
+    //      抓到新快讯 → 按主流程同口径去重 + 池内时间闸增量并入，静默重算两板块。
+    const _INFL_REFRESH_REUSE_MS = 5 * 60 * 1000;   // 5 分钟复用窗口
+    let _inflRefreshBudget = { fp: '', at: 0 };
+    let _inflBgLiveSeq = 0;
+    let _inflBgNotifyOnRefresh = false;
+    function _inflSnapFp(idx) {
+      if (!idx) return '';
+      return [idx.updatedAt, idx.latest, idx.latestBriefs].filter(Boolean).join('|');
+    }
+    async function _inflSnapFingerprint() {
+      try {
+        const r = await fetch('./data/hot-topics/index.json', { cache: 'no-store' });
+        return r.ok ? _inflSnapFp(await r.json()) : '';
+      } catch (e) { return ''; }
+    }
+    /** 后台增量并入外部实时快讯：与主流程完全相同的去重 key + 池内时间闸，口径零变化。 */
+    async function _inflBgSupplementLive(bgLivePromise, opts = {}) {
+      const seq = ++_inflBgLiveSeq;
+      let res;
+      try { res = await bgLivePromise; } catch (e) { res = [[], [], []]; }
+      if (seq !== _inflBgLiveSeq) return;   // 已有更新的刷新发起，丢弃过期后台结果
+      const [thsLive, emLive, ghLive] = Array.isArray(res) ? res : [[], [], []];
+      const additions = [
+        ...(thsLive || []).map(it => ({ text: String(it.text || ''), time: String(it.time || ''), src: '同花顺快讯' })),
+        ...(emLive || []).map(it => ({ text: String(it.text || ''), time: String(it.time || ''), src: '东方财富' })),
+        ...(ghLive || []).map(it => ({ text: String(it.text || ''), time: String(it.time || ''), src: '格隆汇' }))
+      ].filter(it => it.text && it.time);
+      if (!_inflNewsAllLoaded || !Array.isArray(_inflNewsFlat)) {
+        if (opts.notify && !additions.length) showToast('外部实时源禁止访问，已使用快照数据刷新（不影响功能）', 'info');
+        return;
+      }
+      const seenNews = new Set();
+      const merged = [];
+      for (const it of _inflNewsFlat) {
+        const k = String(it.text || '').replace(/\s+/g, '').slice(0, 180) + '|' + String(it.time || '').slice(0, 16);
+        if (k && !seenNews.has(k)) { seenNews.add(k); merged.push(it); }
+      }
+      const poolStartISO = newsPoolStartISO();
+      let added = 0;
+      for (const it of additions) {
+        const k = it.text.replace(/\s+/g, '').slice(0, 180) + '|' + it.time.slice(0, 16);
+        if (!k || seenNews.has(k)) continue;
+        const d = it.time.slice(0, 10);
+        if (/^\d{4}-\d{2}-\d{2}$/.test(d) && d < poolStartISO) continue;   // 池内时间闸
+        seenNews.add(k); merged.push(it); added++;
+      }
+      if (!added) {
+        // 3 路全空 / 全重复 = 被禁 / 超时 / 无新快讯 → 只用快照数据；用户主动刷新时提示
+        if (opts.notify) showToast('外部实时源禁止访问，已使用快照数据刷新（不影响功能）', 'info');
+        return;
+      }
+      if (seq !== _inflBgLiveSeq) return;
+      merged.sort((a, b) => String(a.time).localeCompare(String(b.time)));
+      _inflNewsFlat = merged;
+      _inflAutoCache = { key: null, list: [] };
+      _inflSeedRepVer++;
+      _inflSeedRepCache.clear();
+      // 静默重算两板块（按钮此时已释放，不阻塞用户交互）
+      try { loadInfluence(); loadFutureData(); } catch (e) {}
+      if (opts.notify) showToast('已补充 ' + added + ' 条外部实时快讯', 'success');
+    }
+    /** 3 路浏览器直连外部实时源（同花顺/东财/格隆汇）的惰性请求工厂，返回 [fn, fn, fn]。
+     *  首屏原路径与刷新后台路径共用同一套构造，口径完全一致。 */
+    function _inflMakeLiveJobs(fromMs, toMs) {
+      const liveProxy = String((D.settings && D.settings.proxyUrl) || '').split(/[\s,;]+/).map(s => s.trim()).filter(Boolean)[0] || '';
+      return [
+        () => (typeof StockAPI !== 'undefined' && StockAPI && StockAPI.fetchThsLiveBriefs)
+          ? StockAPI.fetchThsLiveBriefs({ maxPages: 12, untilTime: fromMs, endTime: toMs }).catch(() => [])
+          : Promise.resolve([]),
+        () => (typeof StockAPI !== 'undefined' && StockAPI && StockAPI.fetchEmLiveBriefs)
+          ? StockAPI.fetchEmLiveBriefs({ maxPages: 12, untilTime: fromMs, endTime: toMs, proxyUrl: liveProxy }).catch(() => [])
+          : Promise.resolve([]),
+        () => (typeof StockAPI !== 'undefined' && StockAPI && StockAPI.fetchGelonghuiLiveBriefsDirect)
+          ? StockAPI.fetchGelonghuiLiveBriefsDirect(20, 50, { untilMs: fromMs, endMs: toMs }).catch(() => [])
+          : Promise.resolve([])
+      ];
+    }
+    /** 后台空闲时串行发起 3 路直连并各自 8s 上限；外部源响应解析（stock-api.js / Response.json.then）
+     *  是 1~1.7s 不可分片长帧，错开到用户操作之后，口径零变化。 */
+    function _inflLaunchBgLive(jobs) {
+      return new Promise(resolve => {
+        const run = async () => {
+          const out = [];
+          for (const j of jobs) {
+            try { out.push(await _inflWithCap(j(), 8000, [])); }
+            catch (e) { out.push([]); }
+          }
+          resolve(out);
+        };
+        if (typeof requestIdleCallback === 'function') requestIdleCallback(run, { timeout: 4000 });
+        else setTimeout(run, 1200);
+      });
+    }
+    async function inflEnsureNews(opts = {}) {
+      const backgroundLive = !!opts.backgroundLive;   // 20261222g：仅「刷新新闻池」启用后台补充；首屏保持原路径
       if (_inflNewsAllLoaded) return;
       if (_inflNewsPromise) { await _inflNewsPromise; return; }   // 已有加载在跑 → 等它完成
       _inflNewsPromise = (async () => {
@@ -13438,36 +13541,33 @@ const app = createApp({
         const thsBriefPromise = sourceBriefPromise('同花顺');
         const emBriefPromise = sourceBriefPromise('东方财富');
         const ghBriefPromise = sourceBriefPromise('格隆汇');
-        const thsPromise = (typeof StockAPI !== 'undefined' && StockAPI && StockAPI.fetchThsLiveBriefs)
-          ? StockAPI.fetchThsLiveBriefs({ maxPages: 12, untilTime: fromMs, endTime: toMs }).catch(() => [])
-          : Promise.resolve([]);
-        // 20261215b：点「刷新数据」时实时抓四源最新快讯并入新闻池（落盘快照每 2h 才更新，实时抓取补齐新鲜度）。
-        // 同花顺(thsPromise)/头条热榜(hotBoardPromise,no-store) 已有；这里补东方财富 24h + 格隆汇电报实时。
-        // 浏览器直连：东财走 JSONP、格隆汇 v4 接口 CORS 已放开；任一失败静默跳过，不影响其余源。
-        const liveProxy = String((D.settings && D.settings.proxyUrl) || '').split(/[\s,;]+/).map(s => s.trim()).filter(Boolean)[0] || '';
-        const emLivePromise = (typeof StockAPI !== 'undefined' && StockAPI && StockAPI.fetchEmLiveBriefs)
-          ? StockAPI.fetchEmLiveBriefs({ maxPages: 12, untilTime: fromMs, endTime: toMs, proxyUrl: liveProxy }).catch(() => [])
-          : Promise.resolve([]);
-        const ghLivePromise = (typeof StockAPI !== 'undefined' && StockAPI && StockAPI.fetchGelonghuiLiveBriefsDirect)
-          ? StockAPI.fetchGelonghuiLiveBriefsDirect(20, 50, { untilMs: fromMs, endMs: toMs }).catch(() => [])
-          : Promise.resolve([]);
+        // 20261222g：3 路浏览器直连外部实时源的惰性工厂（首屏原路径与刷新后台路径共用，口径一致）
+        const liveJobs = _inflMakeLiveJobs(fromMs, toMs);
         // 20261203c：今日头条前 50 热榜（榜位 + HotValue）并入新闻池，参与冲击度同题报道密度。
         // 快照由 scripts/fetch-breaking-events.mjs 落盘，随 GitHub Pages 一起发布；失败不影响原新闻池。
         const hotBoardPromise = fetch('./data/hot-topics/toutiao-hotboard.json', { cache: 'no-store' })
           .then(r => r.ok ? r.json() : null).catch(() => null);
-        // 20261222a：同源落盘快照给 15s 上限（本地快速、缓存命中更快），
-        // 三路浏览器直连外部实时源给 8s 上限——超时静默放弃该路补充，不影响四源 30 天落盘快照口径。
-        const [snaps, toutiaoSnaps, thsLive, hotBoard, thsSnaps, emSnaps, ghSnaps, emLive, ghLive] = await Promise.all([
+        const indexPromise = fetch('./data/hot-topics/index.json', { cache: 'no-store' })
+          .then(r => r.ok ? r.json() : null).catch(() => null);
+        // 关键路径：6 路同源落盘快照 + index 指纹（快、稳、全站共享，实测 <1s）
+        const baseAll = [
           _inflWithCap(dailyPromise, 15000, []),
           _inflWithCap(toutiaoPromise, 15000, []),
-          _inflWithCap(thsPromise, 8000, []),
           _inflWithCap(hotBoardPromise, 8000, null),
           _inflWithCap(thsBriefPromise, 15000, []),
           _inflWithCap(emBriefPromise, 15000, []),
           _inflWithCap(ghBriefPromise, 15000, []),
-          _inflWithCap(emLivePromise, 8000, []),
-          _inflWithCap(ghLivePromise, 8000, [])
-        ]);
+          _inflWithCap(indexPromise, 8000, null)
+        ];
+        let snaps, toutiaoSnaps, hotBoard, thsSnaps, emSnaps, ghSnaps, snapIdx, thsLive = [], emLive = [], ghLive = [];
+        if (backgroundLive) {
+          // 刷新路径：不等 3 路直连，按钮只等 6 路同源快照；3 路交后台静默补充
+          [snaps, toutiaoSnaps, hotBoard, thsSnaps, emSnaps, ghSnaps, snapIdx] = await Promise.all(baseAll);
+        } else {
+          // 首屏原路径（与 20261222f 完全一致）：3 路直连在页面渲染前跑完，点击窗口干净
+          [snaps, toutiaoSnaps, hotBoard, thsSnaps, emSnaps, ghSnaps, snapIdx, thsLive, emLive, ghLive] =
+            await Promise.all([...baseAll, ...liveJobs.map(j => _inflWithCap(j(), 8000, []))]);
+        }
         snaps.forEach(s => {
           if (!s || !s.sources) return;
           // 20261119b：带上来源平台名（src.name），供自动聚合事件展示「来源」用
@@ -13485,8 +13585,8 @@ const app = createApp({
             if (it && it.text && it.time) flat.push({ text: String(it.text), time: String(it.time), src: srcName });
           });
         });
-        // 同花顺快讯：实时滚动缓冲补充最新快讯（失败不影响原快照口径）
-        (thsLive || []).forEach(it => {
+        // 同花顺快讯：实时滚动缓冲补充最新快讯（仅首屏原路径；刷新路径改由后台并入，口径不变）
+        if (!backgroundLive) (thsLive || []).forEach(it => {
           if (it && it.text && it.time) flat.push({ text: String(it.text), time: String(it.time), src: '同花顺快讯' });
         });
         // 20261215b：四源独立全量落盘并入新闻池（同花顺要闻 / 东方财富 24h / 格隆汇电报）。
@@ -13502,13 +13602,15 @@ const app = createApp({
         pushSourceSnaps(thsSnaps, '同花顺');
         pushSourceSnaps(emSnaps, '东方财富');
         pushSourceSnaps(ghSnaps, '格隆汇');
-        // 20261215b：实时抓取的东财 / 格隆汇最新快讯并入（同花顺实时已在上面 thsLive 并入）
-        (emLive || []).forEach(it => {
-          if (it && it.text && it.time) flat.push({ text: String(it.text), time: String(it.time), src: '东方财富' });
-        });
-        (ghLive || []).forEach(it => {
-          if (it && it.text && it.time) flat.push({ text: String(it.text), time: String(it.time), src: '格隆汇' });
-        });
+        // 20261222g：实时抓取的东财 / 格隆汇最新快讯仅首屏原路径并入；刷新路径交后台并入，口径不变
+        if (!backgroundLive) {
+          (emLive || []).forEach(it => {
+            if (it && it.text && it.time) flat.push({ text: String(it.text), time: String(it.time), src: '东方财富' });
+          });
+          (ghLive || []).forEach(it => {
+            if (it && it.text && it.time) flat.push({ text: String(it.text), time: String(it.time), src: '格隆汇' });
+          });
+        }
         // 今日头条前 50 热榜：榜位与热度值单独留档供冲击度计算；文本并入新闻池。
         _inflHotBoard = (Array.isArray(hotBoard && hotBoard.items) ? hotBoard.items : [])
           .filter(h => h && h.title).slice(0, 100)
@@ -13543,6 +13645,15 @@ const app = createApp({
         _inflNewsAllLoaded = true;
         _inflSeedRepVer++;                       // 20261120h：新闻重建 → seed 首报缓存全部失效
         _inflSeedRepCache.clear();
+        // 20261222g：记录快照指纹 + 就绪时刻（供 5 分钟复用判定）
+        const fp = _inflSnapFp(snapIdx);
+        if (fp) _inflRefreshBudget = { fp, at: Date.now() };
+        // 仅刷新路径（backgroundLive）需要后台静默补充 3 路直连；首屏原路径已在关键路径并入
+        if (backgroundLive) {
+          const notify = _inflBgNotifyOnRefresh;
+          _inflBgNotifyOnRefresh = false;
+          _inflBgSupplementLive(_inflLaunchBgLive(liveJobs), { notify });
+        }
       } catch (e) {
         _inflNewsFlat = [];   // 加载失败 → 全部回退 seed 真实日期
       } finally {
@@ -14661,21 +14772,34 @@ const app = createApp({
       newsPoolLoading.value = true;
       // 20261222a：看门狗兜底——inflEnsureNews 已逐源加超时（最长 15s），这里再加 22s 总闸，
       // 确保即便下游异常挂起，「抓取中…」也必定释放、按钮可再次点击，不影响任何功能。
+      // 20261222g：3 路直连已移出关键路径（后台补充），按钮只等 6 路同源快照，实测 ~1s。
       let wdTimer = null;
       const watchdog = new Promise(r => { wdTimer = setTimeout(() => r('__timeout__'), 22000); });
       const job = (async () => {
+        // ① 先查快照指纹（只请求 index.json，几百字节）：5 分钟内快照未变且池已就绪 → 零重抓零重算直接复用
+        const fp = await _inflSnapFingerprint();
+        const now = Date.now();
+        if (fp && fp === _inflRefreshBudget.fp && (now - _inflRefreshBudget.at) < _INFL_REFRESH_REUSE_MS
+            && _inflNewsAllLoaded && (_inflNewsFlat || []).length) {
+          // 快照未更新：已快照好的新闻不重新快照、不重新计算；仅后台轻量探一次外部实时源
+          const fromMs = new Date(String(newsPoolStartISO()) + 'T00:00:00').getTime();
+          _inflBgSupplementLive(_inflLaunchBgLive(_inflMakeLiveJobs(fromMs, now)), { notify: true });
+          return { reused: true, n: _inflNewsFlat.length };
+        }
+        // ② 快照有更新 / 首次刷新：只等 6 路同源快照重建池，3 路实时源后台补充
+        _inflBgNotifyOnRefresh = true;
         _inflNewsAllLoaded = false;
         _inflNewsFlat = [];
         _inflHotBoard = [];
         _inflNewsPromise = null;                     // 清空旧加载 Promise，确保强制重抓真正发起新请求
         _inflAutoCache = { key: null, list: [] };    // 自动聚合缓存一并失效
         _inflSeedRepVer++;                           // seed 首报缓存失效
-        await inflEnsureNews();                      // 四源落盘 + 实时快讯 + 热榜全量重建（含逐源超时）
+        await inflEnsureNews({ backgroundLive: true }); // 6 路同源快照全量重建（含逐源超时），3 路实时源后台补充
         const n = (_inflNewsFlat || []).length;
         // 重算两个板块：影响力事件（中国/美国/世界）+ 未来事件（突发/未来/人物）
         loadInfluence();
         await loadFutureData();
-        return n;
+        return { reused: false, n };
       })();
       try {
         const res = await Promise.race([job, watchdog]);
@@ -14685,8 +14809,10 @@ const app = createApp({
           loadInfluence();
           loadFutureData();
           showToast('部分实时源响应较慢，已用当前新闻池完成刷新', 'info');
+        } else if (res && res.reused) {
+          showToast(`快照无更新（5分钟内），已复用 ${res.n} 条新闻池，无需重新快照与计算`, 'info');
         } else {
-          showToast(`新闻池已刷新：${res} 条（四源+热榜），影响力事件与未来事件已重算`, 'success');
+          showToast(`新闻池已刷新：${res.n} 条（四源+热榜），影响力事件与未来事件已重算`, 'success');
         }
       } catch (e) {
         showToast('刷新新闻池失败：' + ((e && e.message) || e), 'error');
