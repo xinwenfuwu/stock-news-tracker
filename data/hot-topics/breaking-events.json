@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-23 05:22",
+  "generatedAt": "2026-12-23 10:05",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
     {
-      "id": "ab1657xj7",
-      "title": "不到一个月暴涨1.7倍！电科网安接连提示风险：抗量子密码还没收入",
+      "id": "abliqyou",
+      "title": "Anthropic发布抗量子密码学研究提振市场信心 比特币一度突破4.8万美元关口",
       "tag": "科技/量子",
-      "region": "全球",
+      "region": "美国",
       "concept": "quantum",
-      "time": "2026-12-22 17:27",
-      "datetime": "2026-12-22 17:27",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-22/doc-inkezefv8239143.shtml",
-      "summary": "来源：金融投资报 不到一个月涨幅超过1.7倍，中途短暂震荡后再度强势拉升，电科网安（002268）接连提示交易风险。 在最新风险提示公告发布后，公司股价于12月22日下跌7...",
+      "time": "2026-12-23 06:00",
+      "datetime": "2026-12-23 06:00",
+      "source": "智通财经APP",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-23/doc-inkfafsx6896360.shtml",
+      "summary": "在人工智能（AI）公司Anthropic（ANT.US）发布有关数字钱包如何抵御量子计算威胁的研究后，加密货币市场迎来显著反弹。此前，AI辅助密码学研究取得的一系列突破引发了市场...",
       "relatedStocks": [
         "国盾量子",
         "光迅科技",
@@ -23,6 +23,8 @@
       "bullConcepts": [
         "量子科技",
         "网络安全",
+        "数字货币",
+        "人工智能",
         "国产替代"
       ],
       "bearConcepts": [
@@ -36,22 +38,22 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
+      "heat": 51,
       "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "abj4etdf",
-      "title": "美国议员要求金融服务业采用后量子密码技术。",
+      "id": "abbuhkcw",
+      "title": "美人工智能企业称：将加快向后量子密码迁移 - 东方财富",
       "tag": "科技/量子",
-      "region": "美国",
+      "region": "全球",
       "concept": "quantum",
-      "time": "2026-12-23 04:14",
-      "datetime": "2026-12-23 04:14",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkezzkz6963242.d.html",
-      "summary": "美国议员要求金融服务业采用后量子密码技术。",
+      "time": "2026-12-22 21:44",
+      "datetime": "2026-12-22 21:44",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VV0I3WnZqOWdHakc2V1gyeVBqZHZ4ZlJHUU5JRzNRQzlXcGVuM3pZREhxZmY3cTlobktzVjQyenR5X051X3puSEk1ZjZuV1FYYkFqRF9kY21CbWNiNnlpcA?oc=5",
+      "summary": "美人工智能企业称：将加快向后量子密码迁移 - 东方财富",
       "relatedStocks": [
         "国盾量子",
         "光迅科技",
@@ -73,29 +75,136 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 38,
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "ab34brso",
-      "title": "美银CEO：每季度增加2亿美元AI防御支出",
+      "id": "ab17r98tx",
+      "title": "数学家喊话OpenAI：既然AI攻克了千禧年难题，就派个人来讲讲，机票住宿我全包 - 凤凰网科技",
       "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-23 04:47",
-      "datetime": "2026-12-23 04:47",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfafsx6844077.d.html",
-      "summary": "【美银CEO：每季度增加2亿美元AI防御支出】美国银行首席执行官布莱恩·莫伊尼汉表示，面对高级人工智能模型降低漏洞利用门槛，各家银行正争相修补安全漏洞。该行当前每季度用于抵御网络攻击的支出，较仅两个季度前增加了2亿美元。莫伊尼汉周二在采访中称：“眼下相关工作量十分繁重。”他还表示：“此外，明年我们还要处理如今备受关注的加密相关问题，这项工作我们也会落地完成。”他所指的是市场的…",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-23 07:20",
+      "datetime": "2026-12-23 07:20",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5CUjZKMGZJdFB5djJubnloTFB6R2RJR2hEaVc1YS1XSXpkY0E1b0FOMjRXaklRbXp4d2dTQTZEc1d3S3J3Z09rNF93Ymg?oc=5",
+      "summary": "数学家喊话OpenAI：既然AI攻克了千禧年难题，就派个人来讲讲，机票住宿我全包 - 凤凰网科技",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 87,
+      "momentum": 18,
+      "shockHint": 38,
+      "_auto": true
+    },
+    {
+      "id": "ab1gf9vnq",
+      "title": "一文看懂：由一场虚拟“婚礼”折射出的超级智能安全防护问题 - 美国之音",
+      "tag": "科技/科学突破",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-23 06:52",
+      "datetime": "2026-12-23 06:52",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaXJQRHNHdW5DdnA2R1A2b2VjR1gzX1JRcUp3U18zTDZ4Z3U4SUdfeHpFREhqVjI0NUhJX3E0Z2pYSWIzR3VmcW5LWGpVOUhNUGJYX0hBSm12ZDloSFZpeU5ZM2paSlR1eWIzcEJNV0UyekhFcG9Cc3dwVlBjTnFlQV9Db2pXYVRUUTRKSU9pdHl2dkQza1VhODNZaXhLeTJmMXlfai1IZ0lObXJ4c0h5djNvc3dKLUw4T0NyVEY5Wi02d9IBxAFBVV95cUxNOGY3RkVVNE1VZ2pELTk5bWFsT2FLX3lMVzdOY3VCMFhhSjNzM3dmQVp3NmJBaFhza2dRdlJxTlIyXzJHczVTM1dSVkFMenJCbkpUVDEyUWQxZS0yQXh4Y1gwWXlobjhqVGI5eF9SNlJPWmRlVlBzNWR2TkgtVjNFX0dqakNtbVlRTlc0WUY1TVdSOFdaRUVEZ2czanE1ejVtWUk5UGNQM3k2VEFsenBQVWxNTmlqSlRuNlYtcGZ4clk0TWJ5?oc=5",
+      "summary": "一文看懂：由一场虚拟“婚礼”折射出的超级智能安全防护问题 - 美国之音",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "AI应用",
+        "算力基础设施",
+        "计算机"
+      ],
+      "bearIndustries": [],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 38,
+      "_auto": true
+    },
+    {
+      "id": "ab9u184j",
+      "title": "量子科技概念震荡回升 东信和平4天2板",
+      "tag": "科技/量子",
+      "region": "全球",
+      "concept": "quantum",
+      "time": "2026-12-23 09:52",
+      "datetime": "2026-12-23 09:52",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2569753",
+      "summary": "财联社12月23日电，早盘量子科技概念震荡回升，东信和平4天2板，此前恒宝股份3天2板，楚天龙、安妮股份、电科网安、雄帝科技等冲高。消息面上，12月22日，阿里云对外公布后量子迁移规划，提出未来几年将从公网数据传输、数字签名和身份认证等环节分阶段推进密码体系升级。",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
         "网络安全",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 46,
+      "shockHint": 16,
+      "_auto": true
+    },
+    {
+      "id": "abknx7l8",
+      "title": "三个月紧急熔断至少 41 次：OpenAI 罕见披露内部 AI 大模型训练“刹车”内幕",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-23 09:17",
+      "datetime": "2026-12-23 09:17",
+      "source": "IT之家",
+      "url": "/1/046/003.htm",
+      "summary": "OpenAI 昨日（12 月 22 日）发布安全案例最新进展，披露称在 2026 年 9 月至 11 月期间，公司主线前沿强化学习及后训练任务中，至少记录到 41 次模型输出暂停。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
         "人工智能",
         "AI算力",
         "半导体",
@@ -119,51 +228,16 @@
       "_auto": true
     },
     {
-      "id": "ab1tpvkcm",
-      "title": "伊朗革命卫队：（谴责造成四名伊朗公民身亡的美国伊拉克袭击事件）美国无论以何种借口、何种伪装，在该地区部署陆上、海上、空中力量，都是不安全因素与犯罪的源头。对地区各国国家主权与领土…",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-23 04:26",
-      "datetime": "2026-12-23 04:26",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkezzmk1702384.d.html",
-      "summary": "伊朗革命卫队：（谴责造成四名伊朗公民身亡的美国伊拉克袭击事件）美国无论以何种借口、何种伪装，在该地区部署陆上、海上、空中力量，都是不安全因素与犯罪的源头。对地区各国国家主权与领土完整的屡屡侵犯，凸显必须尽快将美国军事势力逐出西亚。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1n21plp",
-      "title": "冰岛气象局22日发布公告说，位于冰岛中部的巴达本加火山区域当天发生5.4级地震。（央视新闻）",
+      "id": "ab1p3je11",
+      "title": "12月22日，节卡机器人宣布，近日，围绕两项发明专利，在上海知识产权法院分别对泰瑞达机器人(上海)有限公司、优傲科技(上海)有限公司及其各自在华经销商提起专利侵权诉讼。两案已于2…",
       "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-23 04:45",
-      "datetime": "2026-12-23 04:45",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-23 09:40",
+      "datetime": "2026-12-23 09:40",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfafth0648680.d.html",
-      "summary": "冰岛气象局22日发布公告说，位于冰岛中部的巴达本加火山区域当天发生5.4级地震。（央视新闻）",
+      "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfasik7737375.d.html",
+      "summary": "12月22日，节卡机器人宣布，近日，围绕两项发明专利，在上海知识产权法院分别对泰瑞达机器人(上海)有限公司、优傲科技(上海)有限公司及其各自在华经销商提起专利侵权诉讼。两案已于2026年11月23日立案，尚待开庭审理。2026年8月24日，泰瑞达机器人向欧洲统一专利法院(UPC)哥本哈根地方分院起诉节卡德国子公司JAKA Robotics (Germany) GmbH，涉及三…",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -179,28 +253,27 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 24,
-      "momentum": 26,
+      "heat": 33,
+      "momentum": 46,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1u40gey",
-      "title": "原油：油价大涨逾3% 波斯湾附近油轮遇袭事件升级",
+      "id": "ab12j4wp3",
+      "title": "韩国央行工会负责人：就世宗搬迁计划向政府宣布“全面开战”。",
       "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-23 05:14",
-      "datetime": "2026-12-23 05:14",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfafth1593554.shtml",
-      "summary": "圣诞假期前市场交投清淡，霍尔木兹海峡附近针对油轮的袭击愈演愈烈，推动油价上涨逾3%。 WTI原油周二结算价升至每桶84美元上方。",
+      "region": "中国",
+      "concept": "bank",
+      "time": "2026-12-23 09:31",
+      "datetime": "2026-12-23 09:31",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfasht6766466.d.html",
+      "summary": "韩国央行工会负责人：就世宗搬迁计划向政府宣布“全面开战”。",
       "relatedStocks": [
         "美股科技",
         "黄金"
       ],
       "bullConcepts": [
-        "石油",
         "黄金",
         "防御板块"
       ],
@@ -208,7 +281,106 @@
         "高估值成长股"
       ],
       "bullIndustries": [
-        "石油石化",
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 29,
+      "momentum": 31,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab381sib",
+      "title": "美媒爆料意大利计划援乌12架“台风”战斗机 意国防部断然否认并发出警告",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-23 09:55",
+      "datetime": "2026-12-23 09:55",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2569756",
+      "summary": "【美媒爆料意大利计划援乌12架“台风”战斗机 意国防部断然否认并发出警告】多家乌克兰媒体援引意大利《晚邮报》消息报道称，针对有媒体爆料意大利计划向乌克兰提供12架“台风”战斗机，意大利国防部予以否认并发出警告。据报道，美国彭博社早些时候爆料称，意大利最新对乌军援计划包括12架“台风”战斗机。意国防部否认了上述报道内容，并拒绝透露更多关于军援计划的细节。意大利国防部还强调，关于…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "军工",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1hv2gev",
+      "title": "食品巨头雀巢遭攻击：超 100 万个邮箱及私人信息在暗网公开",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-23 09:37",
+      "datetime": "2026-12-23 09:37",
+      "source": "IT之家",
+      "url": "/1/046/061.htm",
+      "summary": "科技媒体 TechRadar 今天（12 月 23 日）发布博文，报道称雀巢数据泄露事件持续发酵，全球超过 100 万用户信息疑似泄露。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abr5guai",
+      "title": "俄称日本援乌阻碍俄日关系正常化",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-23 09:49",
+      "datetime": "2026-12-23 09:49",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2569751",
+      "summary": "财联社12月23日电，俄罗斯外交部发言人扎哈罗娃12月22日表示，日本支持乌克兰的举措阻碍俄日关系正常化。据俄外交部网站消息，扎哈罗娃应媒体要求，对“日本决定向乌克兰追加35亿美元财政援助”进行评论时说，在乌克兰持续加大力度袭击俄民用基础设施和平民的情况下，日本仍积极向乌克兰提供财政支持。她表示，日方举措对俄而言是不友好行为，进一步阻碍了俄日关系正常化。扎哈罗娃指出，日方宣称…",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
         "银行",
         "黄金"
       ],
@@ -221,51 +393,16 @@
       "_auto": true
     },
     {
-      "id": "abbbcf8h",
-      "title": "伊朗军方称将就美在伊拉克袭击伊朗公民事件采取果断且严厉的回击",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-23 04:37",
-      "datetime": "2026-12-23 04:37",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2569554",
-      "summary": "【伊朗军方称将就美在伊拉克袭击伊朗公民事件采取果断且严厉的回击】财联社12月23日电，伊朗伊斯兰革命卫队当地时间22日发表声明，强调将依据“合法自卫权”，针对美国所实施的恐怖行径采取果断且严厉的回击。声明指出，美方针对伊朗公民犯下的非人道罪行，使伊拉克政府承担起重大责任，即必须采取法律行动，追查并惩处这一恐怖行径的肇事者。声明指出，美国在伊拉克领土上针对伊朗公民的侵略行径，不…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1i0am4h",
-      "title": "也门胡塞武装：沙特空袭致18死",
+      "id": "abj5uxch",
+      "title": "守益控股公布于12月23日上午起短暂停牌",
       "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-23 04:49",
-      "datetime": "2026-12-23 04:49",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2569555",
-      "summary": "财联社12月23日电，也门胡塞武装控制的马西拉电视台22日报道，沙特阿拉伯当日凌晨对也门首都萨那发动的空袭已造成至少18人死亡、34人受伤。",
+      "time": "2026-12-23 09:15",
+      "datetime": "2026-12-23 09:15",
+      "source": "新浪港股",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-23/doc-inkfasii1118938.shtml",
+      "summary": "守益控股（02227）发布公告，该公司股份将于2026年12月23日上午9时正起短暂停止买卖。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -287,117 +424,44 @@
       "_auto": true
     },
     {
-      "id": "ab79q7ff",
-      "title": "网络安全引爆担忧！微软CEO解析：AI进步怎么成了“永久税单”？ - 财联社",
+      "id": "ab7snqfw",
+      "title": "大宗商品综述：油价涨逾3% 油轮遇袭升级 铜价跌破12000美元 金价下挫",
       "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-22 18:07",
-      "datetime": "2026-12-22 18:07",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5HcjBFRzZ3WktpWnZzekxuZ0I4UXQ3cHhtRFBkMGMxNVU3RUJwb0tEdGJzUHlQeEtRUTdLN2lZZFpYMHAxT3FObQ?oc=5",
-      "summary": "网络安全引爆担忧！微软CEO解析：AI进步怎么成了“永久税单”？ - 财联社",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 56,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab15ip300",
-      "title": "“一场疯狂的赌博”：微软、Anthropic和谷歌内部人士警告AI即将超出人类控制能力",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-22 20:49",
-      "datetime": "2026-12-22 20:49",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-23 06:36",
+      "datetime": "2026-12-23 06:36",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezkps0909123.shtml",
-      "summary": "微软首席执行官萨提亚·纳德拉表示，人工智能驱动的网络攻击正在超出网络安全专家的防御能力。他在领英上发文称：“攻击者可能只需要找到一个漏洞...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfafth1654387.shtml",
+      "summary": "圣诞假期前市场交投清淡，霍尔木兹海峡附近针对油轮的袭击愈演愈烈，推动油价上涨逾3%。伦敦期铜跌破每吨12，000美元，交易员权衡人工智能（AI）相关股票遭遇重挫与智利...",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "网络安全",
+        "石油",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "贵金属",
         "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
         "传统软件"
       ],
       "bullIndustries": [
+        "石油石化",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "有色金属",
         "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 74,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab4d4nel",
-      "title": "黄仁勋：已将英伟达接班人规划写成文件，为董事会选出下一任 CEO 创造条件",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-22 23:40",
-      "datetime": "2026-12-22 23:40",
-      "source": "IT之家",
-      "url": "/1/045/993.htm",
-      "summary": "黄仁勋复任英伟达 CEO 后首次接受专访，透露接班人计划已写成书面文件并与管理层和董事会分享。他强调计划核心是为董事会创造条件，在时机成熟时选出能领导英伟达 10 至 20 年的最佳人选，而非提前指定接班人。##英伟达##黄仁勋##",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 38,
+      "heat": 51,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -440,51 +504,16 @@
       "_auto": true
     },
     {
-      "id": "abowytme",
-      "title": "伊朗副外长：仅靠伊拉克官方谴责美国袭击是不够的，巴格达应将此事提交联合国安理会跟进。",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-23 03:54",
-      "datetime": "2026-12-23 03:54",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkezzmk1689718.d.html",
-      "summary": "伊朗副外长：仅靠伊拉克官方谴责美国袭击是不够的，巴格达应将此事提交联合国安理会跟进。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 29,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abcj35n6",
-      "title": "铭凡将推英特尔 \"Nova Lake H\" 迷你主机，多款 AMD \"Medusa Point\" 新品泄露",
+      "id": "abfv4w39",
+      "title": "标普下调英伟达信用评级 直指高层管理人员失职",
       "tag": "科技/AI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-22 22:16",
-      "datetime": "2026-12-22 22:16",
-      "source": "IT之家",
-      "url": "/1/045/954.htm",
-      "summary": "搭载 \"Medusa Point\" 的新款 X2 Pro 迷你主机可通过 MCIO 接口外接显卡。",
+      "time": "2026-12-23 02:57",
+      "datetime": "2026-12-23 02:57",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkezzmk1667148.shtml",
+      "summary": "标普全球评级周二将英伟达的信用评级从AA下调至一档至AA-。 上个月，由于英伟达芯片出口管制调查以及黄仁勋的多段婚外情，标普将该公司的评级列入观察名单。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -504,9 +533,80 @@
         "算力基础设施"
       ],
       "bearIndustries": [
+        "电子",
         "传统IT服务"
       ],
+      "heat": 60,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abxmmo7x",
+      "title": "霍尔木兹海峡附近两艘LNG运输船遇袭，欧洲天然气市场震荡",
+      "tag": "能源/资源",
+      "region": "欧洲",
+      "concept": "energy",
+      "time": "2026-12-23 08:43",
+      "datetime": "2026-12-23 08:43",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfamyv6857359.shtml",
+      "summary": "周二，两艘液化天然气（LNG）运输船在霍尔木兹海峡附近遭到袭击，重新引发了市场对中东燃料供应安全的担忧，并推动欧洲天然气价格上涨。",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
       "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abjx5yu",
+      "title": "泽连斯基：已与特朗普通话 讨论俄乌停火及被俘人员交换",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-23 04:42",
+      "datetime": "2026-12-23 04:42",
+      "source": "央视",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfaftp1211589.shtml",
+      "summary": "转自：央视新闻△泽连斯基（资料图） 乌克兰总统泽连斯基当地时间12月22日表示，他已与美国总统特朗普通电话，双方讨论了继续开展俄乌被俘人员交换...",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 55,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -547,119 +647,6 @@
         "传统IT服务"
       ],
       "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1yqt3ur",
-      "title": "黄仁勋复职后首次受访：为婚外情感到羞耻，个人错误已不再只是私事",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-22 15:46",
-      "datetime": "2026-12-22 15:46",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeyxxp7179869.shtml",
-      "summary": "当地时间12月21日，美国科技播客节目《No Priors》在社交平台上发布了英伟达首席执行官黄仁勋复职后首次专访的片段。 据流传的采访内容...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1lak5qf",
-      "title": "标普将英伟达信用评级下至AA-，直指内控存在重大缺陷",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-23 03:51",
-      "datetime": "2026-12-23 03:51",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkezzmk0758361.shtml",
-      "summary": "标普全球评级周二将英伟达的信用评级从AA下调至一档至AA-。 上个月，由于英伟达芯片出口管制调查以及黄仁勋事件，标普将该公司的评级列入观察名单。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "电子",
-        "传统IT服务"
-      ],
-      "heat": 29,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abfv4w39",
-      "title": "标普下调英伟达信用评级 直指高层管理人员失职",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-23 02:57",
-      "datetime": "2026-12-23 02:57",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkezzmk1667148.shtml",
-      "summary": "标普全球评级周二将英伟达的信用评级从AA下调至一档至AA-。 上个月，由于英伟达芯片出口管制调查以及黄仁勋的多段婚外情，标普将该公司的评级列入观察名单。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "电子",
-        "传统IT服务"
-      ],
-      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
