@@ -1,94 +1,11 @@
 {
-  "generatedAt": "2026-12-24 22:34",
+  "generatedAt": "2026-12-25 01:10",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
-  "sourceCount": 7,
-  "calendarCount": 46,
+  "sourceCount": 6,
+  "calendarCount": 36,
   "seedCount": 6,
-  "autoCount": 15,
+  "autoCount": 11,
   "events": [
-    {
-      "id": "audksjom",
-      "title": "木颗粒烤炉龙头Traeger：将无线温度探针品牌MEATER出售给虎一科技",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-24",
-      "region": "美国",
-      "scope": "us",
-      "concept": "usMacro",
-      "source": "新浪7×24",
-      "summary": "【木颗粒烤炉龙头Traeger：将无线温度探针品牌MEATER出售给虎一科技】美国东部时间12月24日，纽交所上市的木颗粒烤炉龙头Traeger, Inc.（NYSE: COOK）发布公告称，其旗下若干子公司已签署最终协议，将智能无线肉类温度计业务MEATER出售给Typhur（虎一科技）。交易预计于2026年12月底前完成交割。据了解，MEATER是无线…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 77,
-      "_auto": true
-    },
-    {
-      "id": "au11nsodr",
-      "title": "2026中国新型能源产业发展（海南）论坛暨GEA绿色能源产业发展促进会2026年会",
-      "tag": "能源/资源/日程",
-      "date": "2026-12-24",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "elec",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-24 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "au18jdt8j",
-      "title": "2026第15届深圳国际生态农业暨食材博览会",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-24",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "broker",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2026-12-24 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "au1lpkfmg",
-      "title": "吴永辉将离开字节跳动",
-      "tag": "科技/AI/日程",
-      "date": "2026-12-24",
-      "region": "美国",
-      "scope": "us",
-      "concept": "aiCapex",
-      "source": "财联社",
-      "summary": "从知情人士处获悉，两周前卸任字节跳动AI部门负责人的吴永辉，即将离职。吴永辉曾任职于谷歌DeepMind，2025年2月加入字节跳动。据了解，吴永辉出于个人和家庭方面的考虑，将回到美国硅谷工作生活。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "importance": 67,
-      "_auto": true
-    },
-    {
-      "id": "aux0mv5",
-      "title": "商务部：中国不是欧洲面临问题的制造者 而是解决问题的同路人",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-24",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "broker",
-      "source": "证券时报网",
-      "summary": "人民财讯12月24日电，12月24日，商务部新闻发言人黄玲在例行新闻发布会上表示，日前商务部召开了欧盟企业圆桌会，与会各方一致认为，中欧关系的本质是互利共赢。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 62,
-      "_auto": true
-    },
     {
       "id": "au1w97hpf",
       "title": "2026中国中药产业高质量发展大会暨第七届中国中药品牌建设大会",
@@ -153,6 +70,22 @@
         "消费龙头"
       ],
       "importance": 72,
+      "_auto": true
+    },
+    {
+      "id": "aust9r06",
+      "title": "SpaceX称计划于12月27日从范登堡太空军基地发射猎鹰9号执行USSF-494任务",
+      "tag": "宏观/综合/日程",
+      "date": "2026-12-27",
+      "region": "全球",
+      "scope": "world",
+      "concept": "macro",
+      "source": "财联社",
+      "summary": "计划于 2026-12-27 举行或公布，来源：财联社。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 59,
       "_auto": true
     },
     {
@@ -268,7 +201,7 @@
       "relatedStocks": [
         "宽基指数"
       ],
-      "importance": 45,
+      "importance": 49,
       "_auto": true
     },
     {

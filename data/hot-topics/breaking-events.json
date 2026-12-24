@@ -1,47 +1,9 @@
 {
-  "generatedAt": "2026-12-24 22:34",
+  "generatedAt": "2026-12-25 01:10",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 7,
-  "autoCount": 18,
+  "sourceCount": 6,
+  "autoCount": 6,
   "events": [
-    {
-      "id": "abat2qxa",
-      "title": "国际证监会组织（IOSCO）敦促市场加快向后量子密码学迁移，机构称全球RSA体系向后量子密码(PQC)体系迁移窗口大幅前置至2027年，这家公司已发布抗量子密码资产治理与迁移平台",
-      "tag": "科技/量子",
-      "region": "中国",
-      "concept": "quantum",
-      "time": "2026-12-24 20:52",
-      "datetime": "2026-12-24 20:52",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2571909",
-      "summary": "①国际证监会组织（IOSCO）敦促市场加快向后量子密码学迁移，机构称全球RSA体系向后量子密码(PQC)体系迁移窗口大幅前置至2027年，这家公司已发布抗量子密码资产治理与迁移平台SecQuan，全方位赋能各类金融机构从容应对量子计算安全风险； ②AI研发帕金森新药获FDA临床试验许可，机构称AI驱动的医药研发体系变革正在加速，这家公司围绕“小分子药物研发+AI技术”核心战略…",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "人工智能",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 50,
-      "_auto": true
-    },
     {
       "id": "ab1wov3k2",
       "title": "奥特曼预警：超级智能超越人类，OpenAI减速，呼吁美国建专属机构 - 安全内参",
@@ -69,86 +31,22 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 87,
+      "heat": 65,
       "momentum": 18,
       "shockHint": 38,
       "_auto": true
     },
     {
-      "id": "ab1cvly9l",
-      "title": "黑客盯上圣诞购物季 亚太银行召回员工、加固防线、提醒客户保持警惕",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-24 18:23",
-      "datetime": "2026-12-24 18:23",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffsms1242331.shtml",
-      "summary": "对于亚太地区许多银行的网络安全团队而言，今年的节日灯火显得格外黯淡。 从孟买到马尼拉，一连串网络攻击和系统故障促使一些银行召回休假员工以加强系统防御...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1r5idll",
-      "title": "双双锁定退市，千亿房企股价无力回天，老牌房企15连跌，不到1个月跌超75%",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-24 17:35",
-      "datetime": "2026-12-24 17:35",
-      "source": "21世纪经济报道",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-24/doc-inkffsnf6968118.shtml",
-      "summary": "记者丨张敏 编辑丨吴抒颖，张晔 12月24日收盘，荣盛发展股票一字跌停，收于0.45元。自12月8日以来，其收盘价已连续13个交易日低于1元。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab8mawxc",
-      "title": "俄乌双方称，停火期间前线总体平静，但均记录到对方违反停火协议的行为。",
+      "id": "ab1r3ibi",
+      "title": "叙利亚首都一出租车发生爆炸致3死7伤",
       "tag": "地缘/政治",
-      "region": "全球",
+      "region": "欧洲",
       "concept": "macro",
-      "time": "2026-12-24 21:19",
-      "datetime": "2026-12-24 21:19",
+      "time": "2026-12-25 01:09",
+      "datetime": "2026-12-25 01:09",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2572169",
-      "summary": "俄乌双方称，停火期间前线总体平静，但均记录到对方违反停火协议的行为。",
+      "url": "https://www.cls.cn/detail/2572270",
+      "summary": "财联社12月25日电，一辆出租车24日在叙利亚首都大马士革西部迈宰区发生爆炸。叙利亚国家通讯社援引叙过渡政府卫生部消息说，爆炸已造成3人死亡、7人受伤。总部位于英国的“叙利亚人权观察组织”称，涉事出租车在一处安全检查站附近发生爆炸。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -169,7 +67,7 @@
         "旅游"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
@@ -236,180 +134,37 @@
       "_auto": true
     },
     {
-      "id": "abzl5nap",
-      "title": "301611，拟并购半导体公司！明天复牌，此前股价大涨",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-24 20:38",
-      "datetime": "2026-12-24 20:38",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-24/doc-inkffwuf7537000.shtml",
-      "summary": "停牌10个交易日后，珂玛科技并购事项“明牌”。 12月24日晚间，珂玛科技（301611）发布交易预案，公司拟通过发行股份、可转换公司债券及支付现金方式购买沈阳晶润半导体材料...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "半导体",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "电子",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 29,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1oj5mco",
-      "title": "负债60亿无人接盘，前东莞首富掌舵的服饰巨头破产",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-24 20:13",
-      "datetime": "2026-12-24 20:13",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-24/doc-inkffwuc6937184.shtml",
-      "summary": "来源：雷达Finance 雷达财经出品 文|丁禹 编|孟帅 在美邦服饰近期股价连续跌停、面临退市风险之际，另外一家曾风光无限的快消服饰巨头搜于特被正式宣告破产。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abmfklva",
-      "title": "比特币从6万美元上方暴跌后形成“紧密三角形”走势，接下来会发生什么？",
-      "tag": "金融/宏观",
+      "id": "abj16mwr",
+      "title": "动视：《现代战争 4》为《使命召唤》系列游戏带来显著增长",
+      "tag": "地缘/政治",
       "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-24 18:09",
-      "datetime": "2026-12-24 18:09",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffsms1231660.shtml",
-      "summary": "比特币周四在约4.75万美元附近窄幅震荡。此前，比特币价格从10月初的约8.75万美元跌至12月初的约4.1万美元。 经历了一轮惨烈下跌后，比特币（BTC）价格从10月初接近8...",
+      "concept": "defense",
+      "time": "2026-12-24 23:14",
+      "datetime": "2026-12-24 23:14",
+      "source": "IT之家",
+      "url": "/1/047/228.htm",
+      "summary": "动视表示该作是十多年来最受好评的作品，推动系列同比显著增长，但未披露销量。Circana 数据显示其在 11 月美国游戏销售额榜排第三。##使命召唤##",
       "relatedStocks": [
-        "美股科技",
+        "军工",
         "黄金"
       ],
       "bullConcepts": [
-        "黄金",
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "数字货币",
-        "高估值成长股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "银行",
+        "军工",
         "黄金"
       ],
       "bearIndustries": [
-        "计算机",
-        "高杠杆地产"
+        "航空",
+        "旅游"
       ],
       "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abxtcwso",
-      "title": "AI正在加速网络攻击，专家警告2027年损害将进一步扩大",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-24 17:10",
-      "datetime": "2026-12-24 17:10",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffsnf6942382.shtml",
-      "summary": "核心要点网络安全专家警告，攻击速度加快，可能超过仍依赖人工检测和响应的企业的防御能力。网络安全公司 CrowdStrike 向 Axos 表示...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1ph1of7",
-      "title": "法国内政部手机管理系统遭网络攻击 部分邮件被访问",
-      "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-24 17:50",
-      "datetime": "2026-12-24 17:50",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffsms1217569.shtml",
-      "summary": "法国内政部表示，其手机管理系统遭到网络攻击。 该国内政部在周四的一份声明中表示，此次针对HESPERIS系统的攻击导致部分电子邮件被访问。该系统主要供行政人员使用。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
@@ -438,181 +193,6 @@
       ],
       "bearIndustries": [
         "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab15qnok8",
-      "title": "俄罗斯与乌克兰开始实施节日停火",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-24 20:32",
-      "datetime": "2026-12-24 20:32",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwtw7382413.shtml",
-      "summary": "随着美国总统特朗普斡旋达成的为期两天的圣诞节停火协议正式生效，俄罗斯与乌克兰之间的冲突烈度有所下降，但双方均报告存在违反停火协议的行为。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1m11qeq",
-      "title": "最新的AI减速方案：“脉冲式推进”",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-24 20:11",
-      "datetime": "2026-12-24 20:11",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwtw7367186.shtml",
-      "summary": "明天将是第一次世界大战 “圣诞停火” 112 周年。当时，西线各地的士兵放下武器，爬出战壕，握手、唱颂歌、喝酒，甚至踢了一会儿足球。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab8knuse",
-      "title": "帝国品牌同意310亿英镑美国收购，将退出伦敦市场",
-      "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-24 18:21",
-      "datetime": "2026-12-24 18:21",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffsnf6994026.shtml",
-      "summary": "帝国品牌拥有 Boss、大卫杜夫等香烟产品。 帝国品牌已同意被一家美国竞争对手以 310 亿英镑收购。交易完成后，这家烟草巨头将在伦敦证券交易所上市 30 年后退市。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abjii24g",
-      "title": "俄罗斯称未就延长节日停火进行任何谈判",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-24 18:11",
-      "datetime": "2026-12-24 18:11",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffsms1233650.shtml",
-      "summary": "据报道，克里姆林宫新闻秘书德米特里·佩斯科夫表示，俄罗斯与乌克兰已商定三个停火时段，分别为天主教圣诞节、新年和东正教圣诞节，目前没有作出其他决定。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abzwmk0a",
-      "title": "伊朗革命卫队称三艘油轮在霍尔木兹附近触雷",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-24 17:43",
-      "datetime": "2026-12-24 17:43",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffsmy7390290.shtml",
-      "summary": "伊朗革命卫队海军称，自周四凌晨以来，三艘“不遵守规定的油轮”在霍尔木兹海峡附近触雷并发生“大火”。 一艘油轮在海峡东边发生爆炸，另外两艘在海峡西边发生爆炸。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
       ],
       "heat": 24,
       "momentum": 18,
