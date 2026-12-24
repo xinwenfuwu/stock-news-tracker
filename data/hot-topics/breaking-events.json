@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-24 20:51",
+  "generatedAt": "2026-12-24 22:34",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
     {
-      "id": "ab1mcjubr",
-      "title": "IOSCO敦促市场加快向后量子密码学迁移 无统一期限",
+      "id": "abat2qxa",
+      "title": "国际证监会组织（IOSCO）敦促市场加快向后量子密码学迁移，机构称全球RSA体系向后量子密码(PQC)体系迁移窗口大幅前置至2027年，这家公司已发布抗量子密码资产治理与迁移平台",
       "tag": "科技/量子",
       "region": "中国",
       "concept": "quantum",
-      "time": "2026-12-24 19:19",
-      "datetime": "2026-12-24 19:19",
+      "time": "2026-12-24 20:52",
+      "datetime": "2026-12-24 20:52",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2572070",
-      "summary": "【IOSCO敦促市场加快向后量子密码学迁移 无统一期限】财联社12月24日电，国际证监会组织（IOSCO）发布声明，敦促市场参与者加快推进向后量子密码学（PQC）迁移的计划，日本金融厅今日亦在官网介绍该声明。声明指出，部分区块链资产因底层账本本身依赖密码学技术，在系统或协议迁移方面可能面临额外挑战。IOSCO提及AI进展可能影响密码弱点的发现，但认为目前尚无迫在眉睫的广泛威胁…",
+      "url": "https://www.cls.cn/detail/2571909",
+      "summary": "①国际证监会组织（IOSCO）敦促市场加快向后量子密码学迁移，机构称全球RSA体系向后量子密码(PQC)体系迁移窗口大幅前置至2027年，这家公司已发布抗量子密码资产治理与迁移平台SecQuan，全方位赋能各类金融机构从容应对量子计算安全风险； ②AI研发帕金森新药获FDA临床试验许可，机构称AI驱动的医药研发体系变革正在加速，这家公司围绕“小分子药物研发+AI技术”核心战略…",
       "relatedStocks": [
         "国盾量子",
         "光迅科技",
@@ -23,7 +23,6 @@
       "bullConcepts": [
         "量子科技",
         "网络安全",
-        "数字货币",
         "人工智能",
         "国产替代"
       ],
@@ -71,326 +70,8 @@
       ],
       "bearIndustries": [],
       "heat": 87,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 38,
-      "_auto": true
-    },
-    {
-      "id": "ab17w3jf1",
-      "title": "4天3板恒宝股份：围绕“抗量子密码”领域进行了相关布局 截至目前尚无相关业务收入",
-      "tag": "科技/量子",
-      "region": "中国",
-      "concept": "quantum",
-      "time": "2026-12-24 19:32",
-      "datetime": "2026-12-24 19:32",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2572081",
-      "summary": "【4天3板恒宝股份：围绕“抗量子密码”领域进行了相关布局 截至目前尚无相关业务收入】财联社12月24日电，恒宝股份(002104.SZ)公告称，公司关注到近期市场对“数字人民币”、“抗量子密码”概念关注度较高。近年来，公司围绕数字人民币及相关产品进行了系列布局，开展了相应的技术与产品储备，并积极推动市场开拓，但由于目前数字人民币仍处于试点阶段，截至2026年第三季度末，该业务…",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 38,
-      "_auto": true
-    },
-    {
-      "id": "abr1sx21",
-      "title": "乌克兰总统泽连斯基表示，大部分前线仍保持“平静”，但已记录到俄罗斯违反停火协议的情况；乌克兰将请求美国确保与俄罗斯进行适当沟通，以保障全面停火。",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-24 20:19",
-      "datetime": "2026-12-24 20:19",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2572115",
-      "summary": "乌克兰总统泽连斯基表示，大部分前线仍保持“平静”，但已记录到俄罗斯违反停火协议的情况；乌克兰将请求美国确保与俄罗斯进行适当沟通，以保障全面停火。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 51,
-      "momentum": 56,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1qthjqy",
-      "title": "纳指ETF华泰柏瑞(513110)将于2026年12月25日开市起至当日10:30停牌。",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-24 19:10",
-      "datetime": "2026-12-24 19:10",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2572061",
-      "summary": "纳指ETF华泰柏瑞(513110)将于2026年12月25日开市起至当日10:30停牌。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 87,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abzl5nap",
-      "title": "301611，拟并购半导体公司！明天复牌，此前股价大涨",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-24 20:38",
-      "datetime": "2026-12-24 20:38",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-24/doc-inkffwuf7537000.shtml",
-      "summary": "停牌10个交易日后，珂玛科技并购事项“明牌”。 12月24日晚间，珂玛科技（301611）发布交易预案，公司拟通过发行股份、可转换公司债券及支付现金方式购买沈阳晶润半导体材料...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "半导体",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "电子",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 42,
-      "momentum": 51,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1m1kawn",
-      "title": "泽连斯基：圣诞新年停火期间俄方仍有前线违规袭击 要求全境实现全面停火",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-24 20:20",
-      "datetime": "2026-12-24 20:20",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkffwtw7372800.d.html",
-      "summary": "【泽连斯基：圣诞新年停火期间俄方仍有前线违规袭击 要求全境实现全面停火】泽连斯基表示，截至目前，今日白天暂未记录到俄罗斯实施导弹打击、投放航空炸弹或发起大规模无人机袭击。前线大部分地段局势保持平静。但遗憾的是，仍记录到俄方的违规行动，包括FPV无人机攻击、火炮炮击、无人机投弹以及轻武器开火。几乎所有违规事件都发生在前线居民点以及接触线沿线。美方已建立停火监督沟通渠道。乌克兰对…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 29,
-      "momentum": 31,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1oj5mco",
-      "title": "负债60亿无人接盘，前东莞首富掌舵的服饰巨头破产",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-24 20:13",
-      "datetime": "2026-12-24 20:13",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-24/doc-inkffwuc6937184.shtml",
-      "summary": "来源：雷达Finance 雷达财经出品 文|丁禹 编|孟帅 在美邦服饰近期股价连续跌停、面临退市风险之际，另外一家曾风光无限的快消服饰巨头搜于特被正式宣告破产。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab15qnok8",
-      "title": "俄罗斯与乌克兰开始实施节日停火",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-24 20:32",
-      "datetime": "2026-12-24 20:32",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwtw7382413.shtml",
-      "summary": "随着美国总统特朗普斡旋达成的为期两天的圣诞节停火协议正式生效，俄罗斯与乌克兰之间的冲突烈度有所下降，但双方均报告存在违反停火协议的行为。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1m11qeq",
-      "title": "最新的AI减速方案：“脉冲式推进”",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-24 20:11",
-      "datetime": "2026-12-24 20:11",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwtw7367186.shtml",
-      "summary": "明天将是第一次世界大战 “圣诞停火” 112 周年。当时，西线各地的士兵放下武器，爬出战壕，握手、唱颂歌、喝酒，甚至踢了一会儿足球。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1cz8hee",
-      "title": "乌称美国启动停火监督机制 俄称对此不知情",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-24 19:54",
-      "datetime": "2026-12-24 19:54",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2572094",
-      "summary": "财联社12月24日电，俄罗斯国防部当地时间24日凌晨通报称，自莫斯科时间24日零时至26日零时，俄军在特别军事行动的整条交火线上实施临时停火。乌克兰方面也证实了停火消息。当天稍晚时乌克兰官员称，根据协议，美国方面建立的停火监督机制已经开始运行，乌克兰和俄罗斯双方代表参与其中。俄总统新闻秘书佩斯科夫则表示，俄方对停火监督机制不知情，但俄方对停火持非常负责任的态度。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
       "_auto": true
     },
     {
@@ -458,38 +139,34 @@
       "_auto": true
     },
     {
-      "id": "abvk5sfp",
-      "title": "安全机构：Butter Network遭攻击 约280万美元用户资产被盗",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-24 19:20",
-      "datetime": "2026-12-24 19:20",
+      "id": "ab8mawxc",
+      "title": "俄乌双方称，停火期间前线总体平静，但均记录到对方违反停火协议的行为。",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-24 21:19",
+      "datetime": "2026-12-24 21:19",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2572072",
-      "summary": "【安全机构：Butter Network遭攻击 约280万美元用户资产被盗】财联社12月24日电，区块链安全机构Blockaid发帖称，跨链协议Butter Network正遭受攻击，涉及以太坊、BSC、Arbitrum和Base网络。攻击者利用Butter Network Router V3合约，从约179个曾向其授权的钱包中转走代币，直接转入攻击者地址。目前已有约280万…",
+      "url": "https://www.cls.cn/detail/2572169",
+      "summary": "俄乌双方称，停火期间前线总体平静，但均记录到对方违反停火协议的行为。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "数字货币",
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "传统软件"
+        "风险资产"
       ],
       "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "航空",
+        "旅游"
       ],
       "heat": 24,
       "momentum": 26,
@@ -554,6 +231,75 @@
         "顺周期"
       ],
       "heat": 33,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abzl5nap",
+      "title": "301611，拟并购半导体公司！明天复牌，此前股价大涨",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-24 20:38",
+      "datetime": "2026-12-24 20:38",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-24/doc-inkffwuf7537000.shtml",
+      "summary": "停牌10个交易日后，珂玛科技并购事项“明牌”。 12月24日晚间，珂玛科技（301611）发布交易预案，公司拟通过发行股份、可转换公司债券及支付现金方式购买沈阳晶润半导体材料...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1oj5mco",
+      "title": "负债60亿无人接盘，前东莞首富掌舵的服饰巨头破产",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-24 20:13",
+      "datetime": "2026-12-24 20:13",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-24/doc-inkffwuc6937184.shtml",
+      "summary": "来源：雷达Finance 雷达财经出品 文|丁禹 编|孟帅 在美邦服饰近期股价连续跌停、面临退市风险之际，另外一家曾风光无限的快消服饰巨头搜于特被正式宣告破产。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -628,6 +374,245 @@
       ],
       "bearIndustries": [
         "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1ph1of7",
+      "title": "法国内政部手机管理系统遭网络攻击 部分邮件被访问",
+      "tag": "宏观/综合",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-24 17:50",
+      "datetime": "2026-12-24 17:50",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffsms1217569.shtml",
+      "summary": "法国内政部表示，其手机管理系统遭到网络攻击。 该国内政部在周四的一份声明中表示，此次针对HESPERIS系统的攻击导致部分电子邮件被访问。该系统主要供行政人员使用。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1l3hqer",
+      "title": "退市卓朗时效只剩两个月 此前已有股民获赔1.4亿",
+      "tag": "宏观/综合",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-24 16:08",
+      "datetime": "2026-12-24 16:08",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-24/doc-inkffncu1261179.shtml",
+      "summary": "近日，天津卓朗信息科技股份有限公司（原简称：卓朗科技、退市卓朗，原证券代码：600225）证券虚假陈案持续推进。 曾代理投资者告赢150余家上市公司并获赔的浙江裕丰律师事...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab15qnok8",
+      "title": "俄罗斯与乌克兰开始实施节日停火",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-24 20:32",
+      "datetime": "2026-12-24 20:32",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwtw7382413.shtml",
+      "summary": "随着美国总统特朗普斡旋达成的为期两天的圣诞节停火协议正式生效，俄罗斯与乌克兰之间的冲突烈度有所下降，但双方均报告存在违反停火协议的行为。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1m11qeq",
+      "title": "最新的AI减速方案：“脉冲式推进”",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-24 20:11",
+      "datetime": "2026-12-24 20:11",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwtw7367186.shtml",
+      "summary": "明天将是第一次世界大战 “圣诞停火” 112 周年。当时，西线各地的士兵放下武器，爬出战壕，握手、唱颂歌、喝酒，甚至踢了一会儿足球。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab8knuse",
+      "title": "帝国品牌同意310亿英镑美国收购，将退出伦敦市场",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-24 18:21",
+      "datetime": "2026-12-24 18:21",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffsnf6994026.shtml",
+      "summary": "帝国品牌拥有 Boss、大卫杜夫等香烟产品。 帝国品牌已同意被一家美国竞争对手以 310 亿英镑收购。交易完成后，这家烟草巨头将在伦敦证券交易所上市 30 年后退市。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abjii24g",
+      "title": "俄罗斯称未就延长节日停火进行任何谈判",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-24 18:11",
+      "datetime": "2026-12-24 18:11",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffsms1233650.shtml",
+      "summary": "据报道，克里姆林宫新闻秘书德米特里·佩斯科夫表示，俄罗斯与乌克兰已商定三个停火时段，分别为天主教圣诞节、新年和东正教圣诞节，目前没有作出其他决定。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abzwmk0a",
+      "title": "伊朗革命卫队称三艘油轮在霍尔木兹附近触雷",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-24 17:43",
+      "datetime": "2026-12-24 17:43",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffsmy7390290.shtml",
+      "summary": "伊朗革命卫队海军称，自周四凌晨以来，三艘“不遵守规定的油轮”在霍尔木兹海峡附近触雷并发生“大火”。 一艘油轮在海峡东边发生爆炸，另外两艘在海峡西边发生爆炸。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
       ],
       "heat": 24,
       "momentum": 18,
