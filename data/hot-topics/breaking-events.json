@@ -1,20 +1,54 @@
 {
-  "generatedAt": "2026-12-24 08:08",
+  "generatedAt": "2026-12-24 16:39",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 5,
-  "autoCount": 4,
+  "sourceCount": 7,
+  "autoCount": 14,
   "events": [
     {
-      "id": "abzwv5he",
-      "title": "据报道，美国证券交易委员会（SEC）施压Anthropic遵守美国总统特朗普将人工智能更名为SI（超级智能）的命令。",
+      "id": "ab1mgktpm",
+      "title": "荣耀 Magic9 Pro Max 新年限定幸运红开售：第六代骁龙 8 超级至尊版，售价 8499 元",
+      "tag": "新能源车",
+      "region": "全球",
+      "concept": "green",
+      "time": "2026-12-24 16:30",
+      "datetime": "2026-12-24 16:30",
+      "source": "IT之家",
+      "url": "/1/046/995.htm",
+      "summary": "荣耀 Magic9 Pro Max 新年限定幸运红配色（16GB+1TB）今日正式开售，搭载第六代骁龙 8 超级至尊版、阿莱双两亿影像系统、新一代青海湖刀片电池，定价 8,499 元，幸运红摄影大师套装售价 10,999 元。#荣耀Magic9#",
+      "relatedStocks": [
+        "特斯拉",
+        "比亚迪"
+      ],
+      "bullConcepts": [
+        "智能驾驶",
+        "动力电池"
+      ],
+      "bearConcepts": [
+        "传统车企"
+      ],
+      "bullIndustries": [
+        "智能驾驶",
+        "锂电池"
+      ],
+      "bearIndustries": [
+        "传统汽车制造"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 38,
+      "_auto": true
+    },
+    {
+      "id": "abcv9c7q",
+      "title": "奥特曼长文预警：超级智能超越人类，OpenAI减速，呼吁美国建专属机构 - 36Kr",
       "tag": "科技/科学突破",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-24 07:20",
-      "datetime": "2026-12-24 07:20",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2571082",
-      "summary": "据报道，美国证券交易委员会（SEC）施压Anthropic遵守美国总统特朗普将人工智能更名为SI（超级智能）的命令。",
+      "time": "2026-12-24 15:34",
+      "datetime": "2026-12-24 15:34",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MYWg4M3hjaDYwaVZjOVZoWG1ZOUYzT2x5MlhRM1k3SVZPRWhEcE8xcUZEalh2eFFBcHc1b0dDa0doSHQ4b1pka0JORQ?oc=5",
+      "summary": "奥特曼长文预警：超级智能超越人类，OpenAI减速，呼吁美国建专属机构 - 36Kr",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -31,103 +65,92 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 87,
-      "momentum": 36,
+      "heat": 100,
+      "momentum": 26,
       "shockHint": 38,
       "_auto": true
     },
     {
-      "id": "ab17mdfw9",
-      "title": "Cloudflare：AI 驱动的网络攻击激增，12 月以来安全事件求助量暴涨 3000%",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-24 07:58",
-      "datetime": "2026-12-24 07:58",
-      "source": "IT之家",
-      "url": "/1/046/628.htm",
-      "summary": "Cloudflare 报告显示，攻击者利用智能体框架加速入侵，非生产环境成薄弱环节。12 月以来安全事件求助量暴涨 3000%，AI 智能体能秒级调整攻击策略，传统防御模式面临严峻考验。#网络安全##AI攻击#",
+      "id": "abijscv5",
+      "title": "超级智能的安全持续引发关切 - 美国之音",
+      "tag": "科技/科学突破",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-24 15:00",
+      "datetime": "2026-12-24 15:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxRS1yNDBFTVRYbzJrTWNoalB4WWRRdmhxNkMyVkkwRWNBRFZCSE1EMWJXbjdGRTNFRHY0eHFGcGlOX2NIdFpCcXVINmhMMExQNTcwQVJUQjUzcllvZ1RxUnVzU0RCM280SFJnSk5SN1JWT1R1YlHSAXhBVV95cUxOYU4xb0NrU2N3dFctalE3enF5akp2cWRJQVpXZTVGUFczTkVWRE9PLTNkQlY2XzVxTnNhWXFHNGgtdE9SUDlvTXpXNG1HWVhLRGpyeHNGbDhQNTBUT1YzME5mbTJqbVZIaWRKdlpYQXV3cTJia2t5Z2M?oc=5",
+      "summary": "超级智能的安全持续引发关切 - 美国之音",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "AI应用",
+        "算力"
       ],
       "bullConcepts": [
-        "网络安全",
         "人工智能",
         "AI算力",
-        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "AI应用",
+        "算力基础设施",
+        "计算机"
+      ],
+      "bearIndustries": [],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 38,
+      "_auto": true
+    },
+    {
+      "id": "ab1j4ubwe",
+      "title": "今日投资舆情热点",
+      "tag": "科技/量子",
+      "region": "中国",
+      "concept": "quantum",
+      "time": "2026-12-24 15:42",
+      "datetime": "2026-12-24 15:42",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2571781",
+      "summary": "1）网安、量子：全球科技与金融巨头相继将抗量子迁移提上日程，量子安全产业化进程明显提速。 2）机器人：Figure推出“The Loop”，部署了400台机器人在复刻家用厨房的工位上24小时不间断运行，反复执行洗碗、装载洗碗机等任务。 3）3D打印：Anthropic Claude 5.6发布，AI不仅能生成3D模型，还能设计、仿真、拆件并直接3D打印。 4）金融IT：香港金…",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "人工智能",
         "国产替代"
       ],
       "bearConcepts": [
-        "传统软件"
+        "传统加密体系"
       ],
       "bullIndustries": [
+        "电子",
         "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "通信"
       ],
       "bearIndustries": [
         "传统IT服务"
       ],
       "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1ftcoi1",
-      "title": "周四你需要知道的隔夜全球要闻：美股三大指数集体收涨 Anthropic涨超10%；俄罗斯国防部宣布24日至26日特别军事行动全线临时停火；特斯拉首次向个人客户交付Cybercab",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-24 06:16",
-      "datetime": "2026-12-24 06:16",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2571066",
-      "summary": "【周四你需要知道的隔夜全球要闻：美股三大指数集体收涨 Anthropic涨超10%；俄罗斯国防部宣布24日至26日特别军事行动全线临时停火；特斯拉首次向个人客户交付Cybercab】 1、俄罗斯国防部24日凌晨通报说，自莫斯科时间24日零时至26日零时，俄军在特别军事行动的整条交火线上实施临时停火。 2、乌克兰总统泽连斯基当地时间23日表示，乌俄第一阶段停火预计于基辅时间当天…",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "军工",
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 91,
       "momentum": 26,
-      "shockHint": 6,
+      "shockHint": 16,
       "_auto": true
     },
     {
-      "id": "abcaymjj",
-      "title": "山西新绛一化工厂发生爆炸 事故造成5人失联",
+      "id": "ab14dn8xb",
+      "title": "法国、德国、英国、意大利、波兰和欧盟领导人呼吁在陆地、空中和海上实现全面、持续的停火，覆盖12月24日至1月8日的整个假期。",
       "tag": "地缘/政治",
-      "region": "全球",
+      "region": "欧洲",
       "concept": "macro",
-      "time": "2026-12-24 06:51",
-      "datetime": "2026-12-24 06:51",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2571072",
-      "summary": "【山西新绛一化工厂发生爆炸 事故造成5人失联】财联社12月24日电，从现场救援指挥部了解到，2026年12月23日22时10分左右，山西省新绛经济技术开发区德鑫化工有限公司发生爆炸，事故造成该工厂工人5人失联。目前现场救援、医疗救治仍在进行，事故原因正在进一步调查中。",
+      "time": "2026-12-24 16:32",
+      "datetime": "2026-12-24 16:32",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkffnea7459016.d.html",
+      "summary": "法国、德国、英国、意大利、波兰和欧盟领导人呼吁在陆地、空中和海上实现全面、持续的停火，覆盖12月24日至1月8日的整个假期。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -147,8 +170,297 @@
         "航空",
         "旅游"
       ],
-      "heat": 51,
+      "heat": 83,
+      "momentum": 96,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1vgfvkn",
+      "title": "一汽解放公告称，因工作调整，杨丽辞去公司董事会秘书职务，辞职后仍担任公司副总经理、财务负责人，其辞职报告自送达公司董事会时生效。在董事会秘书空缺期间，暂由董事长李胜代行董事会秘书…",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-24 16:28",
+      "datetime": "2026-12-24 16:28",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkffnem7623041.d.html",
+      "summary": "一汽解放公告称，因工作调整，杨丽辞去公司董事会秘书职务，辞职后仍担任公司副总经理、财务负责人，其辞职报告自送达公司董事会时生效。在董事会秘书空缺期间，暂由董事长李胜代行董事会秘书职责，公司信息披露事务负责人后续将由李胜担任。本次变动属于正常人事变动，不会对公司日常管理、生产经营及偿债能力产生重大不利影响。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab3ihszc",
+      "title": "宁波建工公告称，公司控股子公司温州宁建投资有限公司因温州东部新城建设投资集团有限公司拖欠工程款、BT回购款及违约金提起诉讼，近日收到温州市龙湾区人民法院一审判决：被告温州东部新城…",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-24 16:23",
+      "datetime": "2026-12-24 16:23",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkffncu1272632.d.html",
+      "summary": "宁波建工公告称，公司控股子公司温州宁建投资有限公司因温州东部新城建设投资集团有限公司拖欠工程款、BT回购款及违约金提起诉讼，近日收到温州市龙湾区人民法院一审判决：被告温州东部新城建设投资集团需支付工程款7717.95万元、逾期付款违约金72.56万元、鉴定费279万元及相应逾期付款违约金；被告温州高新技术产业开发区国有控股集团有限公司对上述债务承担连带清偿责任；驳回原告其他诉…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1iwiu16",
+      "title": "利尔达索赔新进展 部分股民提交起诉",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-24 16:08",
+      "datetime": "2026-12-24 16:08",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-24/doc-inkffnem7608045.shtml",
+      "summary": "近日，备受关注的股民诉利尔达科技集团股份有限公司（证券代码：920249证券简称：利尔达）证券虚假陈述案取得新进展。 曾代理投资者告赢150余家上市公司并获赔的浙江裕丰律...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 33,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abks03lg",
+      "title": "ST银江索赔时效剩四个月 后续股民仍可起诉",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-24 16:08",
+      "datetime": "2026-12-24 16:08",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-24/doc-inkffnem7609233.shtml",
+      "summary": "近日，投资者诉银江技术股份有限公司（简称：ST银江、银江技术，代码：300020）证券虚假陈述案持续推进。 示范案件代理人之一、浙江裕丰律师事务所厉健律师表示...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 33,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abfa3tcd",
+      "title": "法国内政部表示遭到了网络攻击。",
+      "tag": "宏观/综合",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-24 16:21",
+      "datetime": "2026-12-24 16:21",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2571834",
+      "summary": "法国内政部表示遭到了网络攻击。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 33,
+      "momentum": 46,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1l3hqer",
+      "title": "退市卓朗时效只剩两个月 此前已有股民获赔1.4亿",
+      "tag": "宏观/综合",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-24 16:08",
+      "datetime": "2026-12-24 16:08",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-24/doc-inkffncu1261179.shtml",
+      "summary": "近日，天津卓朗信息科技股份有限公司（原简称：卓朗科技、退市卓朗，原证券代码：600225）证券虚假陈案持续推进。 曾代理投资者告赢150余家上市公司并获赔的浙江裕丰律师事...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
       "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abgpx0yg",
+      "title": "12月24日连板股分析：连板股晋级率20% 机器人概念全线爆发",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-24 15:53",
+      "datetime": "2026-12-24 15:53",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2571794",
+      "summary": "【12月24日连板股分析：连板股晋级率20% 机器人概念全线爆发】今日共62股涨停，连板股总数8只，其中三连板及以上个股1只，上一交易日共5只连板股，连板股晋级率20%（不含ST股、退市股）。个股方面，短线情绪弱修复，资金整体仍偏向低位首板，昨日连板股中仅广东鸿图一股晋级。“羊字辈”炒作火热，东方海洋走出2连板再创阶段新高，海洋王6天4板，澳洋健康、光洋股份涨停，不过值得注意…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abb3ly1g",
+      "title": "新加坡国立医疗集团数据泄露涉及110万人。",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-24 15:53",
+      "datetime": "2026-12-24 15:53",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2571804",
+      "summary": "新加坡国立医疗集团数据泄露涉及110万人。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abgayysg",
+      "title": "韩国电力公司数据泄露导致机密军事文件外泄",
+      "tag": "能源/资源",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2026-12-24 10:11",
+      "datetime": "2026-12-24 10:11",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfevhk7518555.shtml",
+      "summary": "韩国电力公司（KEPCO）周四表示，近期发生了一起数据安全事件，导致6份与韩国空军合作开展的电力设施升级项目相关的机密军事文件外泄。",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
