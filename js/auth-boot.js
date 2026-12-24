@@ -27,7 +27,7 @@
   'use strict';
 
   // 与 index.html 中静态资源版本号保持一致，避免升级后命中旧缓存
-  var ASSET_V = '20261222g';
+  var ASSET_V = '20261224b';
 
   // 管理员点开「注册申请导入链接」后，申请码暂存在这里，等业务层（app.js）就绪后取走
   var IMPORT_KEY = 'snt-pending-import-v1';
@@ -124,7 +124,7 @@
   // 会员收款码：管理员提供的静态微信收款码（与站内「会员服务」弹窗一致），打开即见，无需后端下单。
   // 后端商户扫码（/pay/create）在未配置微信/支付宝商户号时返回 503，故此路径仅作为可选增强，
   // 默认以静态收款码保证「点击会员服务即出二维码」的体验。
-  var RENEW_WX_QR = 'assets/wechat-pay-qr.jpg?v=20261109f';
+  var RENEW_WX_QR = 'https://sichina.dpdns.org/acc/assets/wechat-pay-qr.jpg?v=20261224b';
   var renewPlan = '6m';
 
   function renewMsg(text, type) {
@@ -546,11 +546,12 @@
   var LOAD_RETRIES = 3;
 
   /**
-   * 静态资源加速域名（batch-A 域名绑定后可用）。
-   * github.io 在国内时快时慢，402KB 的 app.js 经常 20 秒拉不完 → 登录后「资源加载失败」。
-   * Worker 新增 /acc/* 路由把 GitHub Pages 的静态文件经 Cloudflare 边缘反代（sichina.dpdns.org 国内可达），
-   * 加载策略：第 1 次走同源（github.io），第 2 次起自动切换到加速域名——
-   * github.io 连不上时第 2 次就能成功，不需要用户手点「重试」三次。
+   * 静态资源加速域名（20261224b：加速优先，同源兜底）。
+   * github.io 在国内时快时慢，402KB 的 app.js 经常 20 秒拉不完 → 登录后「资源加载失败」，
+   * 甚至「超时→换加速重试→与迟到的同源版撞车→createApp 重复声明」。
+   * Worker 的 /acc/* 路由把 GitHub Pages 的静态文件经 Cloudflare 边缘反代（sichina.dpdns.org 国内可达），
+   * 20261224b 起改为：第 1 次直接走加速域名，失败/超时才回退同源（github.io）——
+   * 既让首次建池不再等 20s 超时，又保留同源兜底，加速域名偶发不可达时仍可用。
    */
   var ACCEL_BASE = 'https://sichina.dpdns.org/acc/';
 
@@ -603,8 +604,8 @@
    */
   function loadOne(src, attempt) {
     return new Promise(function (resolve, reject) {
-      // 第 1 次尝试走同源（GitHub Pages）；第 2 次起切换到 Cloudflare 加速域名（见 ACCEL_BASE 注释）
-      var base = attempt >= 2 ? ACCEL_BASE : '';
+      // 20261224b：第 1 次直接走 Cloudflare 加速域名；超时/失败才回退同源（见 ACCEL_BASE 注释）
+      var base = attempt >= 2 ? '' : ACCEL_BASE;
       var url = base + src + '?v=' + ASSET_V + (attempt > 1 ? '&_r=' + attempt : '');
       var s = document.createElement('script');
       var settled = false;
