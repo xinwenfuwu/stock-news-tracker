@@ -10,6 +10,41 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <title>股市信息分析系统</title>
+  <!-- 20261224c：data 快照也走 Cloudflare 边缘缓存加速（sichina.dpdns.org/acc/）。
+       背景：20261224b 只加速了 css/js/图片，首屏 9 天 × 6 路 ≈ 54 个 data 文件仍直连 github.io，
+       同域 6 连接排队 + 国内链路慢，实测池就绪 60s+ 甚至卡住。
+       策略（页面 origin 保持 github.io，账号/登录态/数据零影响）：
+         · 历史日快照（内容不可变）→ 稳定 URL，边缘缓存全站共享，1000 用户只回源 1 次；
+         · 当天文件 / 高频事件文件 → 5 分钟分桶参数 _b，兼顾 5 分钟新鲜度与全站共享；
+         · 加速域名不可达时自动回退 github.io 原地址，功能不回退。 -->
+  <script>
+  (function () {
+    var _origFetch = window.fetch;
+    var ACC = 'https://sichina.dpdns.org/acc/data/hot-topics/';
+    var PREFIX = 'data/hot-topics/';
+    var HI_FREQ = /^(index|breaking-events|celebrity-news|upcoming-events|toutiao-hotboard|tx-boards)\.json$/;
+    var DATE_IN_NAME = /(\d{4}-\d{2}-\d{2})/;
+    function bjToday() { return new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10); }
+    window.__SNT_DATA_ACCEL__ = true;
+    window.fetch = function (input, init) {
+      var self = this;
+      var u = typeof input === 'string' ? input : (input && input.url) || '';
+      var idx = u.indexOf(PREFIX);
+      if (idx >= 0 && u.indexOf(ACC) < 0) {
+        var rest = u.slice(idx + PREFIX.length);
+        var qi = rest.indexOf('?');
+        var path = qi >= 0 ? rest.slice(0, qi) : rest;
+        var m = DATE_IN_NAME.exec(path);
+        var isToday = (m && m[1] === bjToday()) || HI_FREQ.test(path);
+        var accUrl = ACC + path + (isToday ? '?_b=' + Math.floor(Date.now() / 300000) : '');
+        return _origFetch.call(self, accUrl, init).catch(function (e) {
+          return _origFetch.call(self, input, init);
+        });
+      }
+      return _origFetch.apply(self, arguments);
+    };
+  })();
+  </script>
   <!-- 静态资源走 Cloudflare 加速域名（sichina.dpdns.org/acc/ 反代同源 GitHub Pages 文件 + 边缘缓存）。
        页面 origin 仍是 github.io，账号/登录态/数据完全不受影响；仅静态资源下载提速。 -->
   <link rel="stylesheet" href="https://sichina.dpdns.org/acc/css/style.css?v=20261224b">
