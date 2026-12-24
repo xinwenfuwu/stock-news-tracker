@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25 01:10",
+  "generatedAt": "2026-12-25 06:42",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 6,
-  "autoCount": 18,
+  "sourceCount": 7,
+  "autoCount": 24,
   "events": [
     {
       "id": "ap1wov3k2",
@@ -31,22 +31,133 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 65,
+      "heat": 74,
       "momentum": 18,
       "shockHint": 38,
       "_auto": true
     },
     {
-      "id": "ap39e7jg",
-      "title": "SpaceX称计划于12月27日从范登堡太空军基地发射猎鹰9号执行USSF-494任务。",
-      "tag": "人物/SpaceX",
+      "id": "ap18kly2d",
+      "title": "12月25日外盘头条：特朗普称将签署芯片管制法案 LME进一步下调铝合约关键价差上限 俄乌基本遵守停火协议",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-25 05:57",
+      "datetime": "2026-12-25 05:57",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhtxe1002209.shtml",
+      "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、报道：特朗普虽有保留，仍将签署大规模出口管制法案 2、 俄乌基本遵守圣诞节停火协议 普京称未收到不间断停火提议 3...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 47,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap4eu7mm",
+      "title": "美国总统特朗普：我们已经接管了委内瑞拉。委内瑞拉曾经支持古巴，但现在不再支持了。坦白说，我们在委内瑞拉赚了数十亿、数百亿美元。伊朗战争没花多少钱。跟我们从委内瑞拉赚的钱比起来，根…",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-25 06:31",
+      "datetime": "2026-12-25 06:31",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhtxn7197271.d.html",
+      "summary": "美国总统特朗普：我们已经接管了委内瑞拉。委内瑞拉曾经支持古巴，但现在不再支持了。坦白说，我们在委内瑞拉赚了数十亿、数百亿美元。伊朗战争没花多少钱。跟我们从委内瑞拉赚的钱比起来，根本不值一提。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 60,
+      "momentum": 71,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap17c1yx9",
+      "title": "消息称三星正为 One UI 9.5 应用商店测试 AI 生成式应用摘要功能，有望伴随 Galaxy S27 系列手机推出",
+      "tag": "人物/三星",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-25 06:41",
+      "datetime": "2026-12-25 06:41",
+      "source": "IT之家",
+      "url": "/1/047/241.htm",
+      "summary": "该功能可将冗长的应用介绍压缩为简短摘要，以蓝绿色卡片形式展示在应用评分下方，目前仅支持韩语，未来将扩展更多语言。#三星##GalaxyStore#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apix8u",
+      "title": "马斯克：我们决定为Grok 4.8采用1.8T循环模型，因为它的表现远超1.7T非循环模型。1.8T模型目前正在进行强化学习，性能仍在提升。我们将在圣诞节后不久至少发布其测试版。…",
+      "tag": "人物/xAI",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-25 00:55",
-      "datetime": "2026-12-25 00:55",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2572265",
-      "summary": "SpaceX称计划于12月27日从范登堡太空军基地发射猎鹰9号执行USSF-494任务。",
+      "time": "2026-12-25 06:10",
+      "datetime": "2026-12-25 06:10",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhtxv7283528.d.html",
+      "summary": "马斯克：我们决定为Grok 4.8采用1.8T循环模型，因为它的表现远超1.7T非循环模型。1.8T模型目前正在进行强化学习，性能仍在提升。我们将在圣诞节后不久至少发布其测试版。3.6T循环模型已开始训练，拥有更多独特的训练数据，预计约20天后完成。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -63,7 +174,38 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 36,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1wrbt9c",
+      "title": "消息人士称，印度税务部门传唤三星西南亚区首席执行官及其他人员。",
+      "tag": "人物/三星",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-25 06:03",
+      "datetime": "2026-12-25 06:03",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhtxn7183455.d.html",
+      "summary": "消息人士称，印度税务部门传唤三星西南亚区首席执行官及其他人员。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
@@ -107,37 +249,6 @@
       "_auto": true
     },
     {
-      "id": "ap118aj7a",
-      "title": "马斯克称Cybercab的燃油经济性可能达到每加仑等效200英里。",
-      "tag": "人物/马斯克",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-25 00:36",
-      "datetime": "2026-12-25 00:36",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2572263",
-      "summary": "马斯克称Cybercab的燃油经济性可能达到每加仑等效200英里。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
       "id": "ap1ci3bum",
       "title": "Anthropic盘中一度上涨4.5%，创下新的记录新高，最新总市值约2.1万亿美元。",
       "tag": "人物/Anthropic",
@@ -171,7 +282,79 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 69,
+      "heat": 87,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apkjhw61",
+      "title": "特朗普：台积电计划在得州再建一座工厂 投资额或达4500亿美元",
+      "tag": "人物/台积电",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-24 17:32",
+      "datetime": "2026-12-24 17:32",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffsni7538584.shtml",
+      "summary": "当地时间周三，美国总统特朗普称，台积电正在亚利桑那州建设一座价值3650亿美元的芯片工厂，同时他获悉还有一笔规模4000亿至4500亿美元的项目将落地得克萨斯州：“这将让我...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 56,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apy4t29h",
+      "title": "巴菲特在比亚迪上估算获利 70 亿美元，如今迈克尔・伯里也买入",
+      "tag": "人物/比亚迪",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-24 23:20",
+      "datetime": "2026-12-24 23:20",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfhazu7374761.shtml",
+      "summary": "沃伦・巴菲特的伯克希尔把一笔 2.3 亿美元的比亚迪投资变成约 70 亿美元收益。 沃伦・巴菲特的伯克希尔・哈撒韦在 2025 年出售比亚迪股份之前...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 42,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -210,8 +393,78 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 69,
+      "heat": 73,
       "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apb8f47e",
+      "title": "Moderna暴涨700%，英伟达市值蒸发1.2万亿美元：2026年成为多年来最疯狂的股市行情",
+      "tag": "人物/英伟达",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-24 21:05",
+      "datetime": "2026-12-24 21:05",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwuf7550004.shtml",
+      "summary": "标普 500 指数在 3 月大幅下跌，随后在 AI 驱动的上涨中于 10 月飙升逾 20%，创下历史新高。到 12 月中旬，指数几乎回吐了 2026 年的全部涨幅；在 12 月下旬反弹后...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "人工智能",
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "计算机",
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1bvv4xl",
+      "title": "据一名以色列官员透露，以色列总理艾森科特目前也在与参议员参议院少数党领袖舒默通话。该官员表示，在经历内塔尼亚胡执政四年的紧张关系后，新一届以色列政府希望修复与民主党的关系。",
+      "tag": "人物/内塔尼亚胡",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-25 04:51",
+      "datetime": "2026-12-25 04:51",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhtxe0968936.d.html",
+      "summary": "据一名以色列官员透露，以色列总理艾森科特目前也在与参议员参议院少数党领袖舒默通话。该官员表示，在经历内塔尼亚胡执政四年的紧张关系后，新一届以色列政府希望修复与民主党的关系。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
@@ -248,28 +501,27 @@
         "传统IT服务"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "apxgwfvj",
-      "title": "三星 Galaxy S24 系列国行版手机推送 One UI 9.0 大版本：盖乐世 AI 升级，三星健康换新",
-      "tag": "人物/三星",
+      "id": "apvpc77p",
+      "title": "塔斯克要求英伟达CEO黄仁勋下台，穆罕默德・埃里安则建议他停止发声",
+      "tag": "人物/英伟达",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-24 23:23",
-      "datetime": "2026-12-24 23:23",
-      "source": "IT之家",
-      "url": "/1/047/232.htm",
-      "summary": "三星为 Galaxy S24 系列国行推送 One UI 9.0 更新，带来专属直拍跟拍、快速锁定隐私保护等功能，三星健康界面与监测项全面焕新。#三星# #OneUI9.0#",
+      "time": "2026-12-24 22:57",
+      "datetime": "2026-12-24 22:57",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfhcac7492421.shtml",
+      "summary": "尽管黄仁勋本周开始了道歉之旅，但他仍受到猛烈批评。 这位身陷争议的英伟达 CEO 多年来一直被视为房间里最聪明的人。投资者曾认真聆听他的每一句话...",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "人工智能",
         "AI算力",
         "半导体",
         "国产替代"
@@ -278,7 +530,6 @@
         "传统软件"
       ],
       "bullIndustries": [
-        "计算机",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -286,8 +537,77 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
-      "momentum": 26,
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap39e7jg",
+      "title": "SpaceX称计划于12月27日从范登堡太空军基地发射猎鹰9号执行USSF-494任务。",
+      "tag": "人物/SpaceX",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-25 00:55",
+      "datetime": "2026-12-25 00:55",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2572265",
+      "summary": "SpaceX称计划于12月27日从范登堡太空军基地发射猎鹰9号执行USSF-494任务。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "aplhug1c",
+      "title": "英特尔CEO陈立武与儿子设立风投基金 押注多家半导体初创公司",
+      "tag": "人物/英特尔",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-24 22:40",
+      "datetime": "2026-12-24 22:40",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfhazz6900624.shtml",
+      "summary": "英特尔首席执行官陈立武正搭建新的风险投资机构，拓展自己的投资版图，这次他和儿子一同参与。 据报道，这支新基金名为Salience Capital，由陈立武...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
@@ -318,6 +638,72 @@
         "顺周期"
       ],
       "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apn3w47z",
+      "title": "微软因视频会议相关专利被起诉‌",
+      "tag": "人物/微软",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-25 01:47",
+      "datetime": "2026-12-25 01:47",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2572272",
+      "summary": "财联社12月25日电，微软公司被指控通过其Teams视频会议平台侵犯了一项用于在虚拟课堂中管理实时音视频流的专利。Interum Group Inc.正向美国加利福尼亚北区联邦地区法院请求永久禁令，并索赔至少相当于合理许可费的损害赔偿。诉状称，Teams通过若干功能侵犯了该专利，例如让远程参会者的声音听起来来自其屏幕图像所在方向，以及系统自动调整视频帧率和分辨率的能力。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 38,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1nrwhkc",
+      "title": "俄乌基本遵守圣诞节停火协议 普京称未收到不间断停火提议",
+      "tag": "人物/普京",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-25 01:24",
+      "datetime": "2026-12-25 01:24",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiix6842803.shtml",
+      "summary": "俄罗斯和乌克兰正在遵守由美国总统唐纳德·特朗普斡旋达成的为期两天的圣诞节停火协议，与此同时，面对乌克兰延长停火期限的呼吁，克里姆林宫淡化了延长停火的可能性。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 33,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -359,7 +745,7 @@
         "传统IT服务"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
@@ -390,121 +776,54 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1n27yv9",
-      "title": "买 4 盒送 12 盒：京东自营云南花香蓝莓 3.2 斤 64.9 元国补开启，低至 4 元 / 盒",
-      "tag": "人物/京东",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-24 22:10",
-      "datetime": "2026-12-24 22:10",
-      "source": "IT之家",
-      "url": "https://lapin.ithome.com/html/digi/1047208.htm",
-      "summary": "买 4 盒送 12 盒：京东自营云南花香蓝莓 3.2 斤 64.9 元国补开启，低至 4 元 / 盒",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "apzhi00n",
-      "title": "至高 20cm 肥美满足：鲜冻黑虎虾 2.3~3.4 元 / 只京东秒杀次日达",
-      "tag": "人物/京东",
+      "id": "ap14n8l34",
+      "title": "SpaceX称曾限制乌克兰的星链网络服务",
+      "tag": "人物/SpaceX",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-24 20:50",
-      "datetime": "2026-12-24 20:50",
-      "source": "IT之家",
-      "url": "https://lapin.ithome.com/html/digi/1047194.htm",
-      "summary": "至高 20cm 肥美满足：鲜冻黑虎虾 2.3~3.4 元 / 只京东秒杀次日达",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap18iyas4",
-      "title": "英伟达文件披露内部岗位底薪，工程师底薪最高达43.1万美元",
-      "tag": "人物/英伟达",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-24 15:50",
-      "datetime": "2026-12-24 15:50",
+      "time": "2026-12-24 19:57",
+      "datetime": "2026-12-24 19:57",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffnea7419022.shtml",
-      "summary": "美国劳工部最新公开的H-1B签证申报文件显示，芯片制造商英伟达（NASDAQ： NVDA）为美国本土核心技术与管理岗位开出了高额基本年薪。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwtq1179479.shtml",
+      "summary": "该公司首次承认，其对服务施加了限制，这损害了乌克兰抵御俄罗斯的努力。 SpaceX 周三表示，今年早些时候曾限制乌克兰的星链互联网服务...",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "半导体",
-        "AI算力",
-        "国产替代"
+        "卫星互联网",
+        "防御板块"
       ],
       "bearConcepts": [
-        "传统软件"
+        "周期股"
       ],
       "bullIndustries": [
-        "电子",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "通信",
+        "公用事业"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "顺周期"
       ],
-      "heat": 24,
+      "heat": 33,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap1wwtn2l",
-      "title": "一箭三星：我国成功将遥感五十一号 01-03 星发射升空",
-      "tag": "人物/三星",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-24 23:18",
-      "datetime": "2026-12-24 23:18",
-      "source": "IT之家",
-      "url": "/1/047/231.htm",
-      "summary": "据央视新闻报道，今晚，我国在西昌卫星发射中心使用长征二号丙运载火箭，成功将遥感五十一号 01-03 星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。遥感五十一号 01-03 星主要用于科学试验、电磁环境探测等领域。#我国再次成功发射一箭三星#",
+      "id": "ap118aj7a",
+      "title": "马斯克称Cybercab的燃油经济性可能达到每加仑等效200英里。",
+      "tag": "人物/马斯克",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-25 00:36",
+      "datetime": "2026-12-25 00:36",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2572263",
+      "summary": "马斯克称Cybercab的燃油经济性可能达到每加仑等效200英里。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -520,127 +839,7 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apq24qkc",
-      "title": "曝台积电产能利用率升至 97%，2/3/5nm 制程节点几乎没有余量",
-      "tag": "人物/台积电",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-24 22:38",
-      "datetime": "2026-12-24 22:38",
-      "source": "IT之家",
-      "url": "/1/047/221.htm",
-      "summary": "受 AI 数据中心需求拉动，台积电整体产能利用率达 97%，2nm、3nm 产能已被提前预订至 2027 年。公司计划 2027 年上调先进制程价格 5%-10%，2nm 已进入量产且良率优于 3nm。#台积电# #半导体#",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "半导体",
-        "人工智能",
-        "算力",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1ckhfda",
-      "title": "美股纳指高开0.3% 微软、特斯拉涨超1%",
-      "tag": "人物/微软",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-24 22:30",
-      "datetime": "2026-12-24 22:30",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2572219",
-      "summary": "【美股纳指高开0.3% 微软、特斯拉涨超1%】财联社12月24日电，美股三大指数集体高开，道琼斯指数涨0.34%，标普500指数涨0.25%，纳斯达克综合指数涨0.34%。加密货币概念股走高，Strategy、Coinbase、Ciecle涨超3%。美股“科技七巨头”多数上涨，苹果股价上涨0.12%，谷歌-C股价上涨0.7%，微软股价上涨1.02%，英伟达股价下跌0.51%，…",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "数字货币",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apkta8bz",
-      "title": "吴永辉将离开字节跳动",
-      "tag": "人物/字节跳动",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-24 22:00",
-      "datetime": "2026-12-24 22:00",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2572207",
-      "summary": "财联社12月24日电，从知情人士处获悉，两周前卸任字节跳动AI部门负责人的吴永辉，即将离职。吴永辉曾任职于谷歌DeepMind，2025年2月加入字节跳动。据了解，吴永辉出于个人和家庭方面的考虑，将回到美国硅谷工作生活。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
