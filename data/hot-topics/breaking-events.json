@@ -1,9 +1,430 @@
 {
-  "generatedAt": "2026-12-25 15:22",
+  "generatedAt": "2026-12-25 21:30",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
+    {
+      "id": "abexw6t6",
+      "title": "楚天龙：目前未取得与“抗量子密码”产品相关业务收入",
+      "tag": "科技/量子",
+      "region": "全球",
+      "concept": "quantum",
+      "time": "2026-12-25 19:26",
+      "datetime": "2026-12-25 19:26",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2573219",
+      "summary": "【楚天龙：目前未取得与“抗量子密码”产品相关业务收入】财联社12月25日电，楚天龙(003040.SZ)发布异动公告，公司是数字安全与数智服务综合解决方案提供商，主要产品及服务包括嵌入式安全产品、智能硬件、软件及服务。近期市场对“抗量子密码”关注度较高，公司目前未取得与“抗量子密码”产品相关业务收入。",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab1k82w1a",
+      "title": "8天4板天融信：公司暂未形成后量子密码相关产品收入",
+      "tag": "科技/量子",
+      "region": "全球",
+      "concept": "quantum",
+      "time": "2026-12-25 18:50",
+      "datetime": "2026-12-25 18:50",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2573193",
+      "summary": "【8天4板天融信：股票交易异常波动 后量子密码及AI安全业务暂未形成大规模收入】财联社12月25日电，天融信(002212.SZ)公告称，公司股票连续两个交易日收盘价格涨幅偏离值累计超过20%，属于股票交易异常波动。经自查并向第一大股东核实，不存在应披露而未披露的重大事项。公司提示，后量子密码算法标准尚未发布，暂未形成相关产品收入；AI安全业务处于初期发展阶段，暂未形成大规模…",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "人工智能",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab130a72h",
+      "title": "Ripple提前推进XRP量子安全升级",
+      "tag": "科技/量子",
+      "region": "全球",
+      "concept": "quantum",
+      "time": "2026-12-25 20:35",
+      "datetime": "2026-12-25 20:35",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyz6388056.shtml",
+      "summary": "Ripple与XRP Ledger基金会正在加快保护账本免受量子计算机攻击的计划，目标是在2027年3月底前使新型数字签名技术具备提交验证者投票的条件...",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 38,
+      "_auto": true
+    },
+    {
+      "id": "ab1y9lzoo",
+      "title": "黎曼猜想真的被AI证明了？未来数学研究将走向人机共生？ - ThePaper.cn",
+      "tag": "科技/科学突破",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-25 17:27",
+      "datetime": "2026-12-25 17:27",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSSVk3RzBGcVFMaDctelUxV0pkb3dub2lQUmU4dzNnNjBSak5WTGFaSlVwWUs0X1R2SExUbDVNRXlKS3FEYzZiTVE4QlNidXJNLTF3TC03MGpmcDFHNGpaVg?oc=5",
+      "summary": "黎曼猜想真的被AI证明了？未来数学研究将走向人机共生？ - ThePaper.cn",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 38,
+      "_auto": true
+    },
+    {
+      "id": "ab1a1hrcy",
+      "title": "比特币盘中一度突破5万美元，抗量子研究进展提振圣诞反弹",
+      "tag": "科技/量子",
+      "region": "美国",
+      "concept": "quantum",
+      "time": "2026-12-25 16:57",
+      "datetime": "2026-12-25 16:57",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfivmi7084171.shtml",
+      "summary": "当地时间12月25日，加密货币市场延续圣诞周反弹势头，比特币在清淡的假期交投中盘中一度突破5万美元关口，触及50，114.88美元。截至北京时间12月25日16时26分（美东时间凌...",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "数字货币",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 38,
+      "_auto": true
+    },
+    {
+      "id": "abr4a6c2",
+      "title": "汽轮科技：在核电领域，公司目前主要向部分核电项目供货应急辅助泵汽轮机",
+      "tag": "科技/科学突破",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-25 21:26",
+      "datetime": "2026-12-25 21:26",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfkfzc7000448.d.html",
+      "summary": "【汽轮科技：在核电领域，公司目前主要向部分核电项目供货应急辅助泵汽轮机】有投资者在互动平台向汽轮科技（300277.SZ）提问，公司在核聚变，核电行业，有哪些布局？麻烦介绍一下公司在核能市场参与情况？12月25日，公司回答表示，公司“十五五”战略目标是立足工业透平装备领域，成为世界一流的智慧能源及动力服务商，并致力于突破“卡脖子”技术、布局低碳零碳前沿领域。",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 16,
+      "_auto": true
+    },
+    {
+      "id": "ab1wtrg7h",
+      "title": "法国内政部24日发表声明说，该部门一个用于管理公务手机的信息系统遭网络攻击，目前已暂停运行。法国司法部门已就此展开调查。据介绍，目前法国内政部网络防御中心正与法国国家信息系统安全…",
+      "tag": "宏观/综合",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-25 20:46",
+      "datetime": "2026-12-25 20:46",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfkfyu6977459.d.html",
+      "summary": "法国内政部24日发表声明说，该部门一个用于管理公务手机的信息系统遭网络攻击，目前已暂停运行。法国司法部门已就此展开调查。据介绍，目前法国内政部网络防御中心正与法国国家信息系统安全局合作，调查此次攻击的来源、具体影响范围及可能被非法访问的数据类型。内政部已暂停相关系统运行，并更新所有相关账户的安全证书，采取措施遏制事态发展。（新华社）",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "网络安全",
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "计算机",
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abb49fxu",
+      "title": "伊朗革命卫队警告：若美国再次空袭，将让美AI数据中心化为灰烬",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-25 20:46",
+      "datetime": "2026-12-25 20:46",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfkfyn0799640.d.html",
+      "summary": "【伊朗革命卫队警告：若美国再次空袭，将让美AI数据中心化为灰烬】据伊朗塔斯尼姆通讯社报道，伊朗革命卫队发言人侯赛因·穆赫比表示，如果美国试图再次对伊朗发动空中军事行动，相关行动也将面临严重后果。他警告称，一旦新一轮战争爆发，地区每天约2500万桶石油的出口、每年7500万吨化肥的出口以及20亿立方米天然气的外运都可能受到影响。穆赫比还表示，美国将不得不面对数千亿美元投资遭受损…",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "算力",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "通信",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 31,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab11haz83",
+      "title": "*ST赛为：股票交易异常波动 提示多重退市风险",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-25 20:33",
+      "datetime": "2026-12-25 20:33",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfkfyn0787919.d.html",
+      "summary": "【*ST赛为：股票交易异常波动 提示多重退市风险】*ST赛为公告称，公司股票连续三个交易日收盘价跌幅偏离值累计达-39.65%，属于股票交易异常波动。经核查，公司前期披露信息无更正补充事项，未发现重大未公开信息，近期经营情况及内外部经营环境未发生重大变化，控股股东、实控人不存在应披露未披露重大事项，异常波动期间未买卖公司股票。公司重整事项已终止，存在被宣告破产风险。截至202…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1188d3k",
+      "title": "美媒：纽约市皇后区一变电站突发爆炸并引发大火，现场画面曝光",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-25 21:21",
+      "datetime": "2026-12-25 21:21",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfkfyz6416621.d.html",
+      "summary": "【美媒：纽约市皇后区一变电站突发爆炸并引发大火，现场画面曝光】据美国《纽约邮报》等媒体报道，美国纽约市皇后区爱迪生联合公司一座变电站当地时间25日凌晨发生爆炸，引发大火和浓烟，数十名消防员赶赴现场，爆炸原因尚不明确。（环球网）",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1fbxgfg",
+      "title": "俄称乌方违反停火规定 乌称双方爆发百余次战斗",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-25 20:45",
+      "datetime": "2026-12-25 20:45",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfkfyz6394929.d.html",
+      "summary": "【俄称乌方违反停火规定 乌称双方爆发百余次战斗】俄罗斯国防部25日称，俄军自莫斯科时间24日零时1分起按停火规定驻守战线和阵地，乌克兰武装部队继续对俄军阵地实施攻击，目前俄方共记录3556起乌军违反停火规定的行为。乌克兰武装部队总参谋部当天在社交媒体发文称，尽管俄方宣布停火，但过去一天俄军继续对乌方发动袭击，双方爆发了101次战斗。（新华社）",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1xh7rnl",
+      "title": "纳斯达克ETF华夏(513300)将于2026年12月28日开市起至当日10:30停牌。",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-25 19:20",
+      "datetime": "2026-12-25 19:20",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2573211",
+      "summary": "纳斯达克ETF华夏(513300)将于2026年12月28日开市起至当日10:30停牌。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
     {
       "id": "ab11siart",
       "title": "美国前议员质疑：特朗普盯上了古巴的镍和钴资源，想打一场“委内瑞拉式的战争”",
@@ -34,433 +455,7 @@
         "航空",
         "旅游"
       ],
-      "heat": 42,
-      "momentum": 46,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abbgk4gn",
-      "title": "25日，招商银行发表声明：近日，个别账号在境外网络平台发布有人贩卖所谓招行客户信息的情况。经核查，网传信息与我行真实客户信息不符。我行郑重声明，不存在客户信息泄露的情况。对于相关…",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-25 14:53",
-      "datetime": "2026-12-25 14:53",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfirau0898520.d.html",
-      "summary": "25日，招商银行发表声明：近日，个别账号在境外网络平台发布有人贩卖所谓招行客户信息的情况。经核查，网传信息与我行真实客户信息不符。我行郑重声明，不存在客户信息泄露的情况。对于相关违法违规行为，我行保留追究相关人员法律责任的权利。我行一直以来高度重视客户信息安全，按照国家有关法律和规定，制定了严格的客户信息管理制度，并配套了相关系统和操作流程确保客户信息安全，防范以任何形式泄露…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 33,
-      "momentum": 46,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab155lo5y",
-      "title": "国际黑客组织加密720台电脑，勒索25万美元虚拟货币，核心嫌疑人7年后被捕并引渡至韩国",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-25 15:08",
-      "datetime": "2026-12-25 15:08",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfirci6550118.d.html",
-      "summary": "【国际黑客组织加密720台电脑，勒索25万美元虚拟货币，核心嫌疑人7年后被捕并引渡至韩国】综合韩联社、韩国《金融新闻》等媒体25日报道，韩国警方当天宣布，一名涉嫌参与国际勒索软件犯罪组织“Clop”洗钱活动的乌克兰籍核心嫌疑人，已通过引渡程序被移交至韩国。据报道，该犯罪组织涉嫌于2019年2月向韩国高校及企业（共4处）发起网络攻击，对720台主要计算机系统进行加密，并以恢复系…",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
       "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1dg7qnm",
-      "title": "日本个人编号门户网站遭黑客攻击 数十万人个人信息恐泄露",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-25 15:06",
-      "datetime": "2026-12-25 15:06",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfirau0910611.shtml",
-      "summary": "日本数字厅表示，政府门户网站遭黑客攻击，约30万人的个人编号、银行账户信息或其他个人信息可能已经泄露。 数字厅在声明中表示，上周六...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab9fzchy",
-      "title": "特朗普看好潜在共和党总统候选人约翰 但不满其对伊态度",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-25 14:41",
-      "datetime": "2026-12-25 14:41",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfirca7068381.d.html",
-      "summary": "【特朗普看好潜在共和党总统候选人约翰 但不满其对伊态度】唐纳德・特朗普周四表示，他看好潜在共和党总统候选人约翰・麦肯蒂，但二人在伊朗政策上存在严重分歧。特朗普称，他在一通电话中告诫这位前助手：“你必须把你的表态理顺。”麦肯蒂曾是特朗普的私人助理，工作包括帮总统拎包。他在近期 “美国转折点”（Turning Point USA）年会上登台发言，谴责对伊朗的战争，并将自己定位为深…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1z3ug1",
-      "title": "俄副外长：北约及欧盟以最后通牒当谈判基础不可能取得结果",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-25 15:19",
-      "datetime": "2026-12-25 15:19",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2572935",
-      "summary": "【俄副外长：北约及欧盟以最后通牒当谈判基础不可能取得结果】财联社12月25日电，俄罗斯外交部副部长里亚布科夫在接受俄媒采访时表示，欧盟和北约向俄方提出一系列最后通牒式要求作为谈判的基础，但这样不可能取得结果。里亚布科夫表示，西方可能提供的安全保障必须具有法律约束力且让俄罗斯满意，否则特别军事行动将继续。与美国接触，包括与乌克兰三方形式的接触表明，美方并不排斥讨论未来安全架构议…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1lwegkb",
-      "title": "美西海岸圣诞周连迎两轮风暴，叠加天文大潮触发洪水警报",
-      "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-25 15:16",
-      "datetime": "2026-12-25 15:16",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfirau0923084.shtml",
-      "summary": "当地时间12月24日起，两轮太平洋风暴陆续影响美国华盛顿州、俄勒冈州及加利福尼亚州北部，在圣诞周结束前带来持续降雨、山区降雪与大风。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab4crh4j",
-      "title": "韩国关税厅：数据泄露事件影响约86万人",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-25 14:54",
-      "datetime": "2026-12-25 14:54",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfircm7118049.shtml",
-      "summary": "韩国关税厅周五表示，其网站发生数据泄露事件，约86万人的个人信息可能已经外泄。 关税厅周二发现网络攻击后采取了紧急安全措施，据信此次攻击涉及使用人工智能（AI）技术...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1ls10w4",
-      "title": "黄仁勋放话：英伟达将成为一家前沿 AI 模型公司",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-25 14:39",
-      "datetime": "2026-12-25 14:39",
-      "source": "IT之家",
-      "url": "/1/047/451.htm",
-      "summary": "英伟达 CEO 黄仁勋在参加《No Priors》播客节目中透露，英伟达将成为一家前沿 AI 模型公司，并将业务拓展至语言模型以外的领域，涵盖物理 AI、机器人技术、生物学和交通运输。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1ky3pt9",
-      "title": "马斯克称星链条款遭乌蓄意违反",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-25 15:14",
-      "datetime": "2026-12-25 15:14",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2572916",
-      "summary": "财联社12月25日电，美国太空探索技术公司首席执行官马斯克12月24日在社交媒体发文称，民用系统并非用于进攻性军事行动，这一直是“星链”的服务条款。他称，相关条款遭到蓄意违反，并表示自己“无法尊重那些背弃承诺的人”。美国太空探索技术公司12月23日称，在10月中旬获悉其网络服务可能被用于无人机作战后，该公司对乌克兰境内的“星链”服务实施了限速。该公司还称，根据其与美国空军签订…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "卫星互联网",
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "通信",
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abtp2ebf",
-      "title": "俄称挫败乌情报部门在莫斯科对俄高级军官的恐袭图谋",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-25 14:23",
-      "datetime": "2026-12-25 14:23",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2572791",
-      "summary": "【俄称挫败乌情报部门在莫斯科对俄高级军官的恐袭图谋】财联社12月25日电，俄罗斯联邦安全局12月25日通报，在莫斯科挫败一起由乌克兰国家安全局策划的针对俄军高级军官的恐怖袭击图谋。犯罪嫌疑人计划在莫斯科一军人住宅附近引爆一辆从彼尔姆开来的装有爆炸装置的汽车，并计划从乌克兰境内远程引爆。用于恐袭的大威力自制爆炸装置被伪装成便携式充电站。通报称，两名乌克兰国家安全局特工被拘留，分…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab14475p2",
-      "title": "12月25日涨停分析",
-      "tag": "科技/量子",
-      "region": "全球",
-      "concept": "quantum",
-      "time": "2026-12-25 15:12",
-      "datetime": "2026-12-25 15:12",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2572905",
-      "summary": "财联社12月25日电，今日全市场共24股涨停，连板股总数7只，15股封板未遂，封板率为62%（不含ST股、退市股）。焦点股方面，机器人概念股广东鸿图4连板，并购重组的爱丽家居5天4板，量子科技概念股恒宝股份5天4板。",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab5fptid",
-      "title": "配合美国封锁措施 以色列据称正筹划对伊军事行动",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-25 06:15",
-      "datetime": "2026-12-25 06:15",
-      "source": "央视",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfhtxv7289128.shtml",
-      "summary": "转自：央视新闻 以色列总理办公室当地时间24日发表声明称，以总理埃森科特当天召开了安全内阁会议，但并未透露更多信息。 以色列方面有消息称...",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 38,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -493,22 +488,22 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 29,
-      "momentum": 26,
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1qi5c8a",
-      "title": "美国学生贷款公司Navient遭黑客组织勒索，后者声称窃取110万份贷款记录",
+      "id": "abjroxrh",
+      "title": "资信评级机构备案管理新规征意中 以违约率为核心验证评级质量",
       "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-25 07:15",
-      "datetime": "2026-12-25 07:15",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhyft7183445.shtml",
-      "summary": "美国学生贷款金融公司Navient的一位发言人周四表示，该公司正在调查一个网络勒索团伙的说法，该团伙自称窃取了Navient的约110万份贷款记录。",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-25 19:04",
+      "datetime": "2026-12-25 19:04",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2573185",
+      "summary": "【资信评级机构备案管理新规征意中 以违约率为核心验证评级质量】证监会今日就《加强资信评级机构从事证券评级业务备案管理的规定》公开征求意见，旨在加强资信评级机构备案管理，推动证券市场资信评级防风险、强监管和高质量发展，助力多层次债券市场建设。《备案规定》要求资信评级机构从事证券评级业务须持续满足五大要求：内部管理规范、具备完善的评级质量控制制度及以违约率为核心的质量验证机制、具…",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -524,95 +519,22 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab5evwcm",
-      "title": "伦铝逼空未了，LME一个月内第四次出手！隔夜升水上限再砍一半",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-25 06:45",
-      "datetime": "2026-12-25 06:45",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-25/doc-inkfhyfr6589625.shtml",
-      "summary": "来源：华尔街见闻 尽管伦铝现货升水已从一个月前的逾400美元暴跌至22美元，伦敦金属交易所（LME）仍在加码干预，试图化解这场持续困扰全球铝市场的逼空危机。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1dhtrbp",
-      "title": "韩国海关称，因利用人工智能发起的黑客攻击，约86万人的数据遭泄露。",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-25 13:54",
-      "datetime": "2026-12-25 13:54",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2572723",
-      "summary": "韩国海关称，因利用人工智能发起的黑客攻击，约86万人的数据遭泄露。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab12pu8ee",
-      "title": "福特就一氧化碳泄露问题再发警告：所涉车型在行驶过程中也可能发生泄露",
+      "id": "abtvc1pg",
+      "title": "*ST英飞：实施资本公积转增股本 12月28日停牌一个交易日",
       "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-25 07:50",
-      "datetime": "2026-12-25 07:50",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhyft7203438.shtml",
-      "summary": "福特汽车公司周三表示，受排气系统缺陷影响，Bronco Sport 和 Escape车型在行驶过程中也可能发生一氧化碳泄漏，而不只是此前描述的在怠速状态下。",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-25 18:58",
+      "datetime": "2026-12-25 18:58",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2573201",
+      "summary": "【*ST英飞：实施资本公积转增股本 12月28日停牌一个交易日】财联社12月25日电，*ST英飞(002528.SZ)公告称，根据深圳市中级人民法院裁定批准的重整计划，公司将以现有总股本11.99亿股为基数，按每10股转增11股的比例实施资本公积转增股本，共计转增约13.19亿股，转增后总股本增至25.17亿股。本次转增股本的股权登记日为12月28日，转增股本上市日为12月2…",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -623,6 +545,71 @@
         "周期股"
       ],
       "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab7yfvou",
+      "title": "“家电连锁大王”挣扎求生！63岁前江苏首富“中国沃尔玛”之梦碎了",
+      "tag": "消费/零售",
+      "region": "中国",
+      "concept": "consume",
+      "time": "2026-12-25 17:24",
+      "datetime": "2026-12-25 17:24",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfivmi7108055.shtml",
+      "summary": "来源：南财社 谁能想到，当年开遍大江南北各大商场的“家电零售连锁之王”，也落到了面临退市的尴尬境地。 12月25日收盘，ST易购（002024，SZ）平收，报0.99元/股...",
+      "relatedStocks": [
+        "消费龙头"
+      ],
+      "bullConcepts": [
+        "内需消费"
+      ],
+      "bearConcepts": [
+        "高端可选消费"
+      ],
+      "bullIndustries": [
+        "零售",
+        "文旅"
+      ],
+      "bearIndustries": [
+        "奢侈品"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abp5uo4w",
+      "title": "韩国加强网络安全防范，以应对新年期间可能发生的网络攻击",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-25 16:02",
+      "datetime": "2026-12-25 16:02",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfivky7014616.shtml",
+      "summary": "韩国国家安全办公室周五表示，正与国家情报院及其他相关机构合作，加强政府、军队和私营部门的网络安全防范工作，旨在防范年终及新年假期期间可能发生的网络攻击。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "计算机",
         "公用事业"
       ],
       "bearIndustries": [
