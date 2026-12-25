@@ -1,59 +1,20 @@
 {
-  "generatedAt": "2026-12-25 21:30",
+  "generatedAt": "2026-12-25 22:27",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 24,
   "events": [
     {
-      "id": "ap131sx4m",
-      "title": "亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢",
-      "tag": "人物/OpenAI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-25 20:43",
-      "datetime": "2026-12-25 20:43",
-      "source": "IT之家",
-      "url": "/1/047/734.htm",
-      "summary": "亚马逊已与 AI 助手初创公司 Instinct 达成受限购物合作，同时正与 OpenAI、Meta 洽谈接入其智能体 Muse、Dots，此前曾屏蔽相关第三方代理，AI 电商入口争夺加剧。#亚马逊AI智能体合作#",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 100,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apyvutu8",
-      "title": "AI 人才争夺战升温：美国机构开出近 69 万美元年薪仍缺人，吸引力不及 OpenAI 和 Anthropic",
+      "id": "ap1l1nhp1",
+      "title": "OpenAI CEO呼吁美国实施全面AI监管 称AI某些维度比人类更聪明",
       "tag": "人物/OpenAI",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-25 20:52",
-      "datetime": "2026-12-25 20:52",
-      "source": "IT之家",
-      "url": "/1/047/735.htm",
-      "summary": "AI 安全研究人才供需失衡加剧，非营利组织 METR 开出近 69 万美元年薪仍招人困难，OpenAI 与 Anthropic 凭借资金优势吸纳了大量行业领军人才。#AI人才争夺战升温#",
+      "time": "2026-12-25 22:18",
+      "datetime": "2026-12-25 22:18",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyn0858855.shtml",
+      "summary": "OpenAI首席执行官萨姆·奥尔特曼持续呼吁美国联邦政府对人工智能行业实施更全面的监管。他在社交平台发文称，这项技术如今已经在部分关键领域超越人类。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -78,99 +39,21 @@
         "传统IT服务"
       ],
       "heat": 83,
-      "momentum": 31,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1paja77",
-      "title": "Meta每年斥资超1亿美元购买新闻内容授权，用于AI产品",
-      "tag": "人物/Meta",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-25 20:32",
-      "datetime": "2026-12-25 20:32",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyz6386415.shtml",
-      "summary": "一家出版商的新闻报道对于一家AI公司究竟价值几何？一份最新的法庭文件罕见地揭示了这一问题的答案。 这份文件是Meta与《Entrepreneur》杂志出版商之间持续进行的法律纠纷...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 47,
       "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap3jppam",
-      "title": "京东PC端上线语音支付功能，意味着行业首个面向AI操作电脑（Computer Use）场景的语音支付功能落地。据介绍，京东语音支付主打“开口即付，轻松搞定”的体验。在AI协助用户…",
-      "tag": "人物/京东",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-25 21:12",
-      "datetime": "2026-12-25 21:12",
+      "id": "apyfl691",
+      "title": "美国总统特朗普：祝大家圣诞快乐！并祝愿大家度过美好的一天，这对美国来说将是不可思议的一年。",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-25 22:10",
+      "datetime": "2026-12-25 22:10",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfkfyz6412709.d.html",
-      "summary": "京东PC端上线语音支付功能，意味着行业首个面向AI操作电脑（Computer Use）场景的语音支付功能落地。据介绍，京东语音支付主打“开口即付，轻松搞定”的体验。在AI协助用户选定商品并进入收银台页面、展示金额后，用户可按提示进行语音确认，经声纹核验及风控检查后完成付款。用户无需手动输入支付密码，同时保留每笔付款的确认权，保障资金安全。具体来说，已接入京东收银台的商家可一键…",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 33,
-      "momentum": 46,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1d8q85n",
-      "title": "俄罗斯总统普京在莫斯科与内阁成员会面时表示，过去一年并非虚度，俄罗斯面临了许多性质各异的挑战，这些挑战至今仍在持续，要求俄罗斯政府采取非常规方式加以应对和解决。普京强调，他所说的…",
-      "tag": "人物/普京",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-25 20:51",
-      "datetime": "2026-12-25 20:51",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfkfyn0802957.d.html",
-      "summary": "俄罗斯总统普京在莫斯科与内阁成员会面时表示，过去一年并非虚度，俄罗斯面临了许多性质各异的挑战，这些挑战至今仍在持续，要求俄罗斯政府采取非常规方式加以应对和解决。普京强调，他所说的“我们共同”是指更广泛的政府体系，包括俄罗斯政府、各地区团队以及市政层面。他表示，首先要说的是，俄罗斯已经应对了主要挑战和问题。",
+      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfkfyn0855209.d.html",
+      "summary": "美国总统特朗普：祝大家圣诞快乐！并祝愿大家度过美好的一天，这对美国来说将是不可思议的一年。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -181,39 +64,6 @@
         "周期股"
       ],
       "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1choko2",
-      "title": "罗博特科：ficonTEC的耦合设备可以为客户提供高精度的激光校准功能，提高星链传输精度",
-      "tag": "人物/SpaceX",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-25 21:10",
-      "datetime": "2026-12-25 21:10",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfkfyn0817087.d.html",
-      "summary": "【罗博特科：ficonTEC的耦合设备可以为客户提供高精度的激光校准功能，提高星链传输精度】有投资者在互动平台向罗博特科（300757.SZ）提问，有没收到著名星链明年的订单意愿？12月25日，公司回答表示，在星链通信领域，由于星链设备之间的距离远，对传输延迟、抗干扰的要求高，传统射频通信难以满足要求，而激光通信链路的传输速率可达到数十甚至数百Gbps，可以有效实现长距离的信…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "卫星互联网",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "通信",
         "公用事业"
       ],
       "bearIndustries": [
@@ -257,21 +107,87 @@
         "传统IT服务"
       ],
       "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apwye1hf",
+      "title": "以媒：艾森科特会见内塔尼亚胡，向其同步与特朗普会谈情况",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-25 22:00",
+      "datetime": "2026-12-25 22:00",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfkfyu7027027.d.html",
+      "summary": "【以媒：艾森科特会见内塔尼亚胡，向其同步与特朗普会谈情况】据以色列Ynet新闻网、《以色列时报》25日报道，以色列总理艾森科特25日会见了以色列前总理、现反对派领导人内塔尼亚胡，向他同步了自己22日与美国总统特朗普在海湖庄园会谈的情况。据Ynet新闻网报道，艾森科特和内塔尼亚胡会谈了一个半小时，艾森科特的军事秘书全程在场。目前尚不清楚两人是否在会晤中讨论了美国对以军事援助问题…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
       "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "apwmvpdg",
-      "title": "苹果年内上涨28% 在科技行业动荡之际成市场避风港",
-      "tag": "人物/苹果",
+      "id": "apfiskbh",
+      "title": "腾讯、月之暗面在Flash模型上开打“月度战”",
+      "tag": "人物/腾讯",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-25 21:41",
+      "datetime": "2026-12-25 21:41",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfkfyn0836487.d.html",
+      "summary": "【腾讯、月之暗面在Flash模型上开打“月度战”】12月24日，腾讯混元发布并开源新一代轻量模型Hy4.1 Flash。相比上一代Hy4 Flash，新模型在此前数千人参与的公测反馈中提速25%，总Token消耗减少30%以上，API价格保持不变。这是腾讯混元在不到六周内推出的第二款Flash模型。回看今年的模型发布节奏，混元旗舰模型从Preview到正式版通常间隔两个月左右…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap952w68",
+      "title": "孙正义称开源AI危险，软银已向OpenAI投入646亿美元 - 新浪网",
+      "tag": "人物/OpenAI",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-25 21:18",
-      "datetime": "2026-12-25 21:18",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2573307",
-      "summary": "【苹果年内上涨28% 在科技行业动荡之际成市场避风港】财联社12月25日电，苹果股价年内上涨27.6%，成为七巨头中表现最好的股票，其股票估值甚至达到未来一年预期盈利的35倍，超过标普500指数约17倍的水平。苹果同期资本开支仅约20亿美元，更多依靠外部合作伙伴提供底层AI能力。不过当竞争对手持续投入AI基础设施、争夺顶尖人才并加速开发智能体时，苹果相对克制的投入也可能让其错…",
+      "time": "2026-12-25 18:37",
+      "datetime": "2026-12-25 18:37",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WUFRzOFRkT2h1VlJnSFVnSTVoc2RJMlFWRHJhMUJMd1VRRTQyUWJ2NEdKcDdDUlNpN2JIcXREbWQ5Y3NJbUVhT0haQkcweTdwckZ6TUMwZFdaOU90RHZCRTJrVm0yeEZkQXZJdVJ3TzVlNUJMODJkXzZsbTE2d00?oc=5",
+      "summary": "孙正义称开源AI危险，软银已向OpenAI投入646亿美元 - 新浪网",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -295,39 +211,86 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
-      "momentum": 36,
+      "heat": 87,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap15z2e4v",
-      "title": "HBO 新剧《哈利 · 波特与魔法石》开播：腾讯视频独家引进中国内地，第二季拍摄进度已过半",
-      "tag": "人物/腾讯",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-25 18:36",
-      "datetime": "2026-12-25 18:36",
-      "source": "IT之家",
-      "url": "/1/047/665.htm",
-      "summary": "HBO《哈利 · 波特与魔法石》今日全球同步首播，首播上线两集时长近 130 分钟，腾讯视频宣布国内独家引进。斯内普饰演者透露第二季《哈利 · 波特与密室》拍摄进度过半，基特 · 哈林顿加盟饰演洛哈特，#哈利波特新剧#国内播出日期暂未公布。",
+      "id": "ap1paja77",
+      "title": "Meta每年斥资超1亿美元购买新闻内容授权，用于AI产品",
+      "tag": "人物/Meta",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-25 20:32",
+      "datetime": "2026-12-25 20:32",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyz6386415.shtml",
+      "summary": "一家出版商的新闻报道对于一家AI公司究竟价值几何？一份最新的法庭文件罕见地揭示了这一问题的答案。 这份文件是Meta与《Entrepreneur》杂志出版商之间持续进行的法律纠纷...",
       "relatedStocks": [
-        "宽基指数"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "防御板块"
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "周期股"
+        "传统软件"
       ],
       "bullIndustries": [
-        "公用事业"
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "顺周期"
+        "传统IT服务"
       ],
-      "heat": 55,
-      "momentum": 18,
+      "heat": 47,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap3jppam",
+      "title": "京东PC端上线语音支付功能，意味着行业首个面向AI操作电脑（Computer Use）场景的语音支付功能落地。据介绍，京东语音支付主打“开口即付，轻松搞定”的体验。在AI协助用户…",
+      "tag": "人物/京东",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-25 21:12",
+      "datetime": "2026-12-25 21:12",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfkfyz6412709.d.html",
+      "summary": "京东PC端上线语音支付功能，意味着行业首个面向AI操作电脑（Computer Use）场景的语音支付功能落地。据介绍，京东语音支付主打“开口即付，轻松搞定”的体验。在AI协助用户选定商品并进入收银台页面、展示金额后，用户可按提示进行语音确认，经声纹核验及风控检查后完成付款。用户无需手动输入支付密码，同时保留每笔付款的确认权，保障资金安全。具体来说，已接入京东收银台的商家可一键…",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
@@ -405,44 +368,6 @@
       "_auto": true
     },
     {
-      "id": "ap1ha6dth",
-      "title": "特朗普称将签署芯片出口限制法案，若签署这个法案，是否会影响中美双方都同意的贸易休战延期？中方回应",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-25 15:33",
-      "datetime": "2026-12-25 15:33",
-      "source": "北京日报客户端",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfirca7121697.shtml",
-      "summary": "12月25日，外交部发言人郭嘉昆主持例行记者会。 路透社记者提问，美国总统特朗普称，他将会签署美国芯片出口限制法案。中方曾敦促美国不要签署这个法案...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "半导体",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "电子",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 51,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
       "id": "ap1otj7hf",
       "title": "机构：三大DRAM厂商HBM产能持续扩张 三星有望营收登顶",
       "tag": "人物/三星",
@@ -474,37 +399,35 @@
       "_auto": true
     },
     {
-      "id": "ap11siart",
-      "title": "美国前议员质疑：特朗普盯上了古巴的镍和钴资源，想打一场“委内瑞拉式的战争”",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-25 14:28",
-      "datetime": "2026-12-25 14:28",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfircm7101274.shtml",
-      "summary": "美国前众议员玛乔丽·泰勒·格林（Marjorie Taylor Greene）质疑，古巴的镍和钴资源是否在推动美国总统特朗普考虑对古巴采取军事行动。",
+      "id": "ap1choko2",
+      "title": "罗博特科：ficonTEC的耦合设备可以为客户提供高精度的激光校准功能，提高星链传输精度",
+      "tag": "人物/SpaceX",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-25 21:10",
+      "datetime": "2026-12-25 21:10",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfkfyn0817087.d.html",
+      "summary": "【罗博特科：ficonTEC的耦合设备可以为客户提供高精度的激光校准功能，提高星链传输精度】有投资者在互动平台向罗博特科（300757.SZ）提问，有没收到著名星链明年的订单意愿？12月25日，公司回答表示，在星链通信领域，由于星链设备之间的距离远，对传输延迟、抗干扰的要求高，传统射频通信难以满足要求，而激光通信链路的传输速率可达到数十甚至数百Gbps，可以有效实现长距离的信…",
       "relatedStocks": [
-        "军工",
-        "黄金"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "军工",
-        "避险资产"
+        "卫星互联网",
+        "防御板块"
       ],
       "bearConcepts": [
-        "风险资产"
+        "周期股"
       ],
       "bullIndustries": [
-        "军工",
-        "黄金"
+        "通信",
+        "公用事业"
       ],
       "bearIndustries": [
-        "航空",
-        "旅游"
+        "顺周期"
       ],
       "heat": 24,
-      "momentum": 18,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
@@ -543,37 +466,6 @@
       "_auto": true
     },
     {
-      "id": "ap18bhu9c",
-      "title": "京东家电直播卖追觅产品：开播15分钟50万观众",
-      "tag": "人物/京东",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-25 20:26",
-      "datetime": "2026-12-25 20:26",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfkfzc6963696.d.html",
-      "summary": "【京东家电直播卖追觅产品：开播15分钟50万观众】今晚8点，追觅联合京东家电家居采销推出“追觅感恩回馈”直播活动上，追觅研发工程师做客直播间，系统介绍了追觅X60、X60 Pro等系列产品。开播15分钟，超50万观众涌入直播间，观看并参与选购。（新浪科技）",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
       "id": "apl6y7el",
       "title": "知名分析师Ives重申苹果\"跑赢大盘\"评级及400美元目标价",
       "tag": "人物/苹果",
@@ -606,37 +498,6 @@
       ],
       "bearIndustries": [
         "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1hi661v",
-      "title": "突破微软 Win11 27H2 UEFI 硬性要求，第三方工具已备好应对方案",
-      "tag": "人物/微软",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-25 18:36",
-      "datetime": "2026-12-25 18:36",
-      "source": "IT之家",
-      "url": "/1/047/664.htm",
-      "summary": "消息源 @TheBobPony 今天（12 月 25 日）发布博文，报道称针对 Windows 11 27H2 系统的 UEFI 门槛要求，第三方工具 WinPOPBit 已提前备好应对方案。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
       ],
       "heat": 24,
       "momentum": 18,
@@ -787,6 +648,76 @@
       "_auto": true
     },
     {
+      "id": "aplavgf9",
+      "title": "京东提前发放2026年终奖：绩效A+获12倍月薪，采销年均26薪",
+      "tag": "人物/京东",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-25 12:53",
+      "datetime": "2026-12-25 12:53",
+      "source": "界面",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfikvm6598880.shtml",
+      "summary": "界面新闻记者|宋佳楠 12月25日，界面新闻了解到，京东集团CHO体系向员工发布了2026年年终奖发放计划通知。通知显示，2027年春节假期较往年提前，年终奖也将相应提前发放。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apwmvpdg",
+      "title": "苹果年内上涨28% 在科技行业动荡之际成市场避风港",
+      "tag": "人物/苹果",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-25 21:18",
+      "datetime": "2026-12-25 21:18",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2573307",
+      "summary": "【苹果年内上涨28% 在科技行业动荡之际成市场避风港】财联社12月25日电，苹果股价年内上涨27.6%，成为七巨头中表现最好的股票，其股票估值甚至达到未来一年预期盈利的35倍，超过标普500指数约17倍的水平。苹果同期资本开支仅约20亿美元，更多依靠外部合作伙伴提供底层AI能力。不过当竞争对手持续投入AI基础设施、争夺顶尖人才并加速开发智能体时，苹果相对克制的投入也可能让其错…",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
       "id": "ap1g9i6vw",
       "title": "雷军直播回应新品计划：目前没有造火箭的计划",
       "tag": "人物/小米",
@@ -813,7 +744,7 @@
         "顺周期"
       ],
       "heat": 46,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
@@ -844,7 +775,86 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1jcv027",
+      "title": "大空头伯里买入博通，称英伟达主导地位正在消退",
+      "tag": "人物/英伟达",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-25 15:36",
+      "datetime": "2026-12-25 15:36",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfirci6571347.shtml",
+      "summary": "12月23日，电影《大空头》原型、投资者迈克尔·伯里（Michael Burry）在其Substack专栏“Cassandra Unchained”发文披露，已买入芯片制造商博通（NASDAQ：...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apctsadf",
+      "title": "软银搁置AI数据中心子公司SB Energy上市计划",
+      "tag": "人物/软银",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-25 14:19",
+      "datetime": "2026-12-25 14:19",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfirca7052897.shtml",
+      "summary": "软银搁置AI数据中心子公司SB Energy上市计划 12月25日，知情人士透露，软银集团（TYO： 9984）已搁置旗下人工智能（AI）数据中心子公司SB...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "算力",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "通信",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
