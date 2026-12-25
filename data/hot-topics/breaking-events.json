@@ -1,39 +1,224 @@
 {
-  "generatedAt": "2026-12-25 06:42",
+  "generatedAt": "2026-12-25 13:38",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
     {
-      "id": "ab1wov3k2",
-      "title": "奥特曼预警：超级智能超越人类，OpenAI减速，呼吁美国建专属机构 - 安全内参",
-      "tag": "科技/科学突破",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-24 19:00",
-      "datetime": "2026-12-24 19:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SUVAzUkpaNkhmS3RGLWV1dk9rTHlacTJ0QjhXN1F0cnQ0NmZSRmZrUFdZenBEVDl0R3RXXy1LX2lNMmJxcVV6M1BpbTctZw?oc=5",
-      "summary": "奥特曼预警：超级智能超越人类，OpenAI减速，呼吁美国建专属机构 - 安全内参",
+      "id": "ab1ituizl",
+      "title": "国内抗量子算法标准预计2027年完成首轮评估，这家公司持续迭代AI安全能力平台",
+      "tag": "科技/量子",
+      "region": "中国",
+      "concept": "quantum",
+      "time": "2026-12-25 13:09",
+      "datetime": "2026-12-25 13:09",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2572664",
+      "summary": "这家公司持续加码AI安全投入，迭代AI安全能力平台，国内抗量子算法标准预计2027年完成首轮评估，公司技术储备主要集中在加密流量检测和评估领域。",
       "relatedStocks": [
-        "AI应用",
-        "算力"
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
       ],
       "bullConcepts": [
+        "量子科技",
+        "网络安全",
         "人工智能",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab660ndy",
+      "title": "国民技术：具备后量子密码相关能力的芯片已批量出货",
+      "tag": "科技/量子",
+      "region": "全球",
+      "concept": "quantum",
+      "time": "2026-12-25 12:52",
+      "datetime": "2026-12-25 12:52",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfikuw0948590.d.html",
+      "summary": "【国民技术：具备后量子密码相关能力的芯片已批量出货】12月25日，记者向国民技术获悉，公司具备后量子密码（PQC）相关能力的芯片已批量出货。其中，N32S032、N32S033面向物联网、身份认证及终端安全，具备PQC组件支持。NS350系列面向可信计算、服务器和云等场景，具备PQC技术布局。pqSE、pqTPM/pqTCM、pqUSBToken为下一代产品研发方向。（ 界面…",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 38,
+      "_auto": true
+    },
+    {
+      "id": "ab1rux582",
+      "title": "日本数字厅：Mynaportal遭非法访问 恐致约30万人个人信息及1.1万个银行账号泄露",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-25 13:26",
+      "datetime": "2026-12-25 13:26",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfikuw0968258.shtml",
+      "summary": "日本数字厅25日发布声明称，与个人编号门户网站（Mynaportal）关联的系统日前遭到非法访问，可能导致约30万人的个人信息泄露，其中包括约1...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 38,
+      "momentum": 51,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1bt1djb",
+      "title": "德国基尔世界经济研究所指出，目前欧盟已经成为了乌克兰“最后的贷款人”，在乌克兰获得外国预算支持总额当中占到最重要的位置。但是乌克兰需要的援助似乎越来越多，欧洲方面能给的却越来越少…",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-25 13:23",
+      "datetime": "2026-12-25 13:23",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfikvm6612558.d.html",
+      "summary": "德国基尔世界经济研究所指出，目前欧盟已经成为了乌克兰“最后的贷款人”，在乌克兰获得外国预算支持总额当中占到最重要的位置。但是乌克兰需要的援助似乎越来越多，欧洲方面能给的却越来越少。军事专家张学峰分析指出，欧洲国家内部对援乌的抵触情绪日趋抬头，欧洲已经意识到乌克兰战争是个“无底洞”，相关资金投入过高。此外，欧洲并没有信心能在战场上打败俄罗斯。在美国撤出的情况下，欧洲向乌克兰的投…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abag47ph",
+      "title": "欧洲内部抵触援乌情绪日趋抬头",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-25 13:29",
+      "datetime": "2026-12-25 13:29",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2572691",
+      "summary": "财联社12月25日电，德国基尔世界经济研究所指出，目前欧盟已经成为了乌克兰“最后的贷款人”，在乌克兰获得外国预算支持总额当中占到最重要的位置。但是乌克兰需要的援助似乎越来越多，欧洲方面能给的却越来越少。军事专家张学峰分析指出，欧洲国家内部对援乌的抵触情绪日趋抬头，欧洲已经意识到乌克兰战争是个“无底洞”，相关资金投入过高。此外，欧洲并没有信心能在战场上打败俄罗斯。在美国撤出的情…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab18kly2d",
+      "title": "12月25日外盘头条：特朗普称将签署芯片管制法案 LME进一步下调铝合约关键价差上限 俄乌基本遵守停火协议",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-25 05:57",
+      "datetime": "2026-12-25 05:57",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhtxe1002209.shtml",
+      "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、报道：特朗普虽有保留，仍将签署大规模出口管制法案 2、 俄乌基本遵守圣诞节停火协议 普京称未收到不间断停火提议 3...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
         "AI算力",
         "国产替代"
       ],
-      "bearConcepts": [],
+      "bearConcepts": [
+        "传统软件"
+      ],
       "bullIndustries": [
-        "计算机",
+        "电子",
+        "半导体",
         "AI应用",
         "算力基础设施"
       ],
-      "bearIndustries": [],
-      "heat": 74,
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 51,
       "momentum": 18,
-      "shockHint": 38,
+      "shockHint": 6,
       "_auto": true
     },
     {
@@ -71,324 +256,8 @@
         "电子",
         "传统IT服务"
       ],
-      "heat": 65,
-      "momentum": 61,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab18kly2d",
-      "title": "12月25日外盘头条：特朗普称将签署芯片管制法案 LME进一步下调铝合约关键价差上限 俄乌基本遵守停火协议",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-25 05:57",
-      "datetime": "2026-12-25 05:57",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhtxe1002209.shtml",
-      "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、报道：特朗普虽有保留，仍将签署大规模出口管制法案 2、 俄乌基本遵守圣诞节停火协议 普京称未收到不间断停火提议 3...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "半导体",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "电子",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 47,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab4eu7mm",
-      "title": "美国总统特朗普：我们已经接管了委内瑞拉。委内瑞拉曾经支持古巴，但现在不再支持了。坦白说，我们在委内瑞拉赚了数十亿、数百亿美元。伊朗战争没花多少钱。跟我们从委内瑞拉赚的钱比起来，根…",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-25 06:31",
-      "datetime": "2026-12-25 06:31",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhtxn7197271.d.html",
-      "summary": "美国总统特朗普：我们已经接管了委内瑞拉。委内瑞拉曾经支持古巴，但现在不再支持了。坦白说，我们在委内瑞拉赚了数十亿、数百亿美元。伊朗战争没花多少钱。跟我们从委内瑞拉赚的钱比起来，根本不值一提。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 60,
-      "momentum": 71,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1neenti",
-      "title": "美国总统特朗普：普京和泽连斯基现在处于停火状态。",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-25 06:21",
-      "datetime": "2026-12-25 06:21",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhtxn7192126.d.html",
-      "summary": "美国总统特朗普：普京和泽连斯基现在处于停火状态。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 60,
-      "momentum": 71,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1etdwrb",
-      "title": "喀土穆消息：苏丹外交部24日发表声明称，苏丹东部加达里夫州与埃塞俄比亚接壤地区22日和23日连续遭到来自埃塞境内的无人机袭击。声明说，22日下午，一架无人机从埃塞巴赫达尔方向进入…",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-25 06:15",
-      "datetime": "2026-12-25 06:15",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhtxe1011182.d.html",
-      "summary": "喀土穆消息：苏丹外交部24日发表声明称，苏丹东部加达里夫州与埃塞俄比亚接壤地区22日和23日连续遭到来自埃塞境内的无人机袭击。声明说，22日下午，一架无人机从埃塞巴赫达尔方向进入加达里夫州，对多卡市东部两座村庄发动袭击。23日凌晨，多卡市再次遭到来自埃塞境内的无人机袭击。当晚，又有无人机入侵苏丹领空，被苏丹武装部队拦截。另据苏丹武装部队24日发表的声明，22日和23日，来自埃…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab138mrn8",
-      "title": "印度银行遭遇多次网络攻击，暂时暂停网上银行和手机应用交易。",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-25 06:35",
-      "datetime": "2026-12-25 06:35",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhtxn7199610.d.html",
-      "summary": "印度银行遭遇多次网络攻击，暂时暂停网上银行和手机应用交易。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "网络安全",
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "计算机",
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1g5msfy",
-      "title": "俄乌节日停火首日互指违规 监督机制与停火安排仍存分歧",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-25 06:40",
-      "datetime": "2026-12-25 06:40",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhtxn7202436.d.html",
-      "summary": "【俄乌节日停火首日互指违规 监督机制与停火安排仍存分歧】当地时间12月24日，俄乌进入新一轮短期节日停火。乌方称前线多数方向局势平静，但仍有炮击、无人机袭击等违规事件；俄国防部则通报记录到数百起乌方违反停火的行为。俄罗斯总统普京表示，停火第一天总体上得到遵守，但若想达成和平协议，仍须解决一关键问题。（央视新闻）",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1g7ixaw",
-      "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-25 05:54",
-      "datetime": "2026-12-25 05:54",
-      "source": "央视",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfhtxv7278564.shtml",
-      "summary": "转自：央视新闻 △美国总统特朗普（资料图） 当地时间12月24日，美国总统特朗普表示，美国将评估是否对古巴采取军事行动，并将在几周内“作出决定”。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 29,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abvlhjeu",
-      "title": "特朗普表示，希望俄乌停火不会被破坏。",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-25 06:21",
-      "datetime": "2026-12-25 06:21",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhtxn7192298.d.html",
-      "summary": "特朗普表示，希望俄乌停火不会被破坏。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1gqken3",
-      "title": "俄罗斯外交部24日宣布，为回应日方对俄制裁，俄方无限期禁止15名日企日籍高管和1名日企英国籍高管进入俄罗斯联邦境内。俄外交部网站24日发布的新闻公报强调，俄方禁止以上16人入境，…",
-      "tag": "地缘/政治",
-      "region": "欧洲",
-      "concept": "macro",
-      "time": "2026-12-25 05:18",
-      "datetime": "2026-12-25 05:18",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhtxn7160094.d.html",
-      "summary": "俄罗斯外交部24日宣布，为回应日方对俄制裁，俄方无限期禁止15名日企日籍高管和1名日企英国籍高管进入俄罗斯联邦境内。俄外交部网站24日发布的新闻公报强调，俄方禁止以上16人入境，是因为日本官方以俄在乌克兰实施特别军事行动为由，持续对俄实施制裁。该公报详细列出这16人的姓名、任职企业和职务，涉及日本特拉无人机公司、“大都会气象”公司以及从事网络安全服务、软件与数据集成、冷藏设备…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 42,
-      "momentum": 26,
+      "heat": 51,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
@@ -425,22 +294,22 @@
         "航空运输",
         "化工"
       ],
-      "heat": 47,
+      "heat": 51,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab153pcmr",
-      "title": "周四，随着市场在圣诞节假期前逐渐收尾，拉美多数货币涨跌不一，而古巴则因美国可能对该岛采取军事行动的可能性而处于高度紧张状态。MSCI拉丁美洲货币指数涨0.2%，而相应的区域股指涨…",
+      "id": "ab5evwcm",
+      "title": "伦铝逼空未了，LME一个月内第四次出手！隔夜升水上限再砍一半",
       "tag": "金融/宏观",
       "region": "美国",
       "concept": "usFinance",
-      "time": "2026-12-25 04:48",
-      "datetime": "2026-12-25 04:48",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhtxv7249333.d.html",
-      "summary": "周四，随着市场在圣诞节假期前逐渐收尾，拉美多数货币涨跌不一，而古巴则因美国可能对该岛采取军事行动的可能性而处于高度紧张状态。MSCI拉丁美洲货币指数涨0.2%，而相应的区域股指涨0.3%。两者均有望连续第二周上涨。墨西哥比索兑美元涨0.3%，而当地股市基本持平。巴西雷亚尔兑美元汇率基本持平。圣保罗证券交易所因圣诞节休市。2026年迄今，拉丁美洲市场经历了动荡的一年，既要应对美…",
+      "time": "2026-12-25 06:45",
+      "datetime": "2026-12-25 06:45",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-25/doc-inkfhyfr6589625.shtml",
+      "summary": "来源：华尔街见闻 尽管伦铝现货升水已从一个月前的逾400美元暴跌至22美元，伦敦金属交易所（LME）仍在加码干预，试图化解这场持续困扰全球铝市场的逼空危机。",
       "relatedStocks": [
         "美股科技",
         "黄金"
@@ -459,44 +328,40 @@
       "bearIndustries": [
         "高杠杆地产"
       ],
-      "heat": 29,
-      "momentum": 26,
+      "heat": 38,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "abvpc77p",
-      "title": "塔斯克要求英伟达CEO黄仁勋下台，穆罕默德・埃里安则建议他停止发声",
-      "tag": "科技/AI",
+      "id": "abqowlbd",
+      "title": "国家计算机病毒应急处理中心：成功捕获可利用微软.NET Framework 远程代码漏洞传播的蠕虫病毒",
+      "tag": "宏观/综合",
       "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-24 22:57",
-      "datetime": "2026-12-24 22:57",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfhcac7492421.shtml",
-      "summary": "尽管黄仁勋本周开始了道歉之旅，但他仍受到猛烈批评。 这位身陷争议的英伟达 CEO 多年来一直被视为房间里最聪明的人。投资者曾认真聆听他的每一句话...",
+      "concept": "macro",
+      "time": "2026-12-25 11:26",
+      "datetime": "2026-12-25 11:26",
+      "source": "IT之家",
+      "url": "/1/047/345.htm",
+      "summary": "此次发现的蠕虫病毒会扫描互联网上公开暴露且存在 NemesIIS 漏洞的 Windows 服务器并获得相关服务器的控制权，进而下载安装僵尸网络、窃密木马或勒索病毒等恶意程序实施侵害，可能导致用户敏感信息泄露甚至财产损失。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "网络安全",
+        "防御板块"
       ],
       "bearConcepts": [
-        "传统软件"
+        "周期股"
       ],
       "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "计算机",
+        "公用事业"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "顺周期"
       ],
-      "heat": 29,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -538,16 +403,221 @@
       "_auto": true
     },
     {
-      "id": "ab1cvly9l",
-      "title": "黑客盯上圣诞购物季 亚太银行召回员工、加固防线、提醒客户保持警惕",
+      "id": "ab12pu8ee",
+      "title": "福特就一氧化碳泄露问题再发警告：所涉车型在行驶过程中也可能发生泄露",
       "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-24 18:23",
-      "datetime": "2026-12-24 18:23",
+      "time": "2026-12-25 07:50",
+      "datetime": "2026-12-25 07:50",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffsms1242331.shtml",
-      "summary": "对于亚太地区许多银行的网络安全团队而言，今年的节日灯火显得格外黯淡。 从孟买到马尼拉，一连串网络攻击和系统故障促使一些银行召回休假员工以加强系统防御...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhyft7203438.shtml",
+      "summary": "福特汽车公司周三表示，受排气系统缺陷影响，Bronco Sport 和 Escape车型在行驶过程中也可能发生一氧化碳泄漏，而不只是此前描述的在怠速状态下。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab135fyqt",
+      "title": "突然，伊朗开火！“以色列正筹划对伊军事行动”！美股集体收涨，恐慌指数下降",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-25 07:20",
+      "datetime": "2026-12-25 07:20",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-25/doc-inkfhyfk7100587.shtml",
+      "summary": "来源：期货日报 早上好，先来关注下重要消息。 以色列据称正筹划对伊军事行动 据央视新闻消息，以色列总理办公室当地时间24日发表声明称...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1qi5c8a",
+      "title": "美国学生贷款公司Navient遭黑客组织勒索，后者声称窃取110万份贷款记录",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-25 07:15",
+      "datetime": "2026-12-25 07:15",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhyft7183445.shtml",
+      "summary": "美国学生贷款金融公司Navient的一位发言人周四表示，该公司正在调查一个网络勒索团伙的说法，该团伙自称窃取了Navient的约110万份贷款记录。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1447f1q",
+      "title": "报道：特朗普称将在未来几周内确定有无必要对古巴采取军事行动",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-25 03:45",
+      "datetime": "2026-12-25 03:45",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhprq7240718.shtml",
+      "summary": "美国总统特朗普对NBC新闻表示，政府将在未来几周内确定是否有必要对古巴采取军事行动。 NBC援引周四与特朗普的电话交谈作出上述报道。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1nrwhkc",
+      "title": "俄乌基本遵守圣诞节停火协议 普京称未收到不间断停火提议",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-25 01:24",
+      "datetime": "2026-12-25 01:24",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiix6842803.shtml",
+      "summary": "俄罗斯和乌克兰正在遵守由美国总统唐纳德·特朗普斡旋达成的为期两天的圣诞节停火协议，与此同时，面对乌克兰延长停火期限的呼吁，克里姆林宫淡化了延长停火的可能性。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab5fidpb",
+      "title": "美国国防部发布新网络战略 寻求加强与私营企业合作",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-25 02:45",
+      "datetime": "2026-12-25 02:45",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhprv6745551.shtml",
+      "summary": "美国国防部计划借助私营企业的力量协助军方开展网络行动，这是其新战略的一部分，旨在提升网络战在美国军事行动中的地位，并充分利用人工智能技术的快速发展。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "军工",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab16502l6",
+      "title": "印度银行暂停资金转账功能 此前检测到未遂网络攻击事件",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-25 11:17",
+      "datetime": "2026-12-25 11:17",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfikuw0869323.shtml",
+      "summary": "印度银行（Bank of India）周五发布公告称，该行检测到一起未遂网络安全事件，已暂停资金转账及新增收款账户功能。 部分客户的登录信息疑似已被盗用。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -566,68 +636,6 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1r5idll",
-      "title": "双双锁定退市，千亿房企股价无力回天，老牌房企15连跌，不到1个月跌超75%",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-24 17:35",
-      "datetime": "2026-12-24 17:35",
-      "source": "21世纪经济报道",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-24/doc-inkffsnf6968118.shtml",
-      "summary": "记者丨张敏 编辑丨吴抒颖，张晔 12月24日收盘，荣盛发展股票一字跌停，收于0.45元。自12月8日以来，其收盘价已连续13个交易日低于1元。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1iwiu16",
-      "title": "利尔达索赔新进展 部分股民提交起诉",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-24 16:08",
-      "datetime": "2026-12-24 16:08",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-24/doc-inkffnem7608045.shtml",
-      "summary": "近日，备受关注的股民诉利尔达科技集团股份有限公司（证券代码：920249证券简称：利尔达）证券虚假陈述案取得新进展。 曾代理投资者告赢150余家上市公司并获赔的浙江裕丰律...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 38,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
