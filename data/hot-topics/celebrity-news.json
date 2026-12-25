@@ -1,9 +1,126 @@
 {
-  "generatedAt": "2026-12-26 03:42",
+  "generatedAt": "2026-12-26 07:50",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 5,
-  "autoCount": 10,
+  "autoCount": 12,
   "events": [
+    {
+      "id": "ap1dn2ryy",
+      "title": "OpenAI核心产品负责人Tibo称额度二次重置最迟周日8时落地 - 搜狐网",
+      "tag": "人物/OpenAI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-26 07:24",
+      "datetime": "2026-12-26 07:24",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVWw1OVl3cmtPMXNCWV9aa01Va0RwSS1FUnlEZTdwRUVWVkt2b1FoYktqdnlfeEVWZlpqQ0J4SDhZU2VfenRBZXNnd1JhYjVRWHFRanlFbm9IU1IxSnFjTWJPYmxyRzZwLTgzTW9xTHlWMWtQU1F5eEh1b2pzZ09QbGVjMmVWb2RY?oc=5",
+      "summary": "OpenAI核心产品负责人Tibo称额度二次重置最迟周日8时落地 - 搜狐网",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 74,
+      "momentum": 41,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1h3jozi",
+      "title": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型",
+      "tag": "人物/xAI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-26 06:59",
+      "datetime": "2026-12-26 06:59",
+      "source": "IT之家",
+      "url": "/1/047/767.htm",
+      "summary": "全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 SpaceX 如今只需约 20 天，就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 31,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1jj4ckj",
+      "title": "细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景",
+      "tag": "人物/英伟达",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-26 07:45",
+      "datetime": "2026-12-26 07:45",
+      "source": "IT之家",
+      "url": "/1/047/775.htm",
+      "summary": "英伟达研究员 @yukangchen_ 昨日（12 月 25 日）在 X 平台发布推文，宣布推出名为 nano-code2video 的开源 AI 智能体，可直接通过代码生成可编辑的 3D 场景。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
     {
       "id": "ap13c3lvp",
       "title": "OpenAI曝光AI自主“结婚”细节：AI自主写情书求婚，自己筹办古风婚礼 - 国际金融报",
@@ -38,46 +155,7 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 69,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1pwlmry",
-      "title": "OpenAI奥尔特曼提五项AI监管原则 称AI某些方面已超越人类 - 新浪网",
-      "tag": "人物/OpenAI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-25 18:23",
-      "datetime": "2026-12-25 18:23",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YVm5sbUx5NnFIZWVrMDU5S04tWjBnaFU5VkhueGxuenZVSjhrbm9ERHZXSnpJUmVwVmxNVnJVcUtsYWFYMG43STRDM3lGYUg4dHNFOVdoak5aSXRaSS1xZ21CbTFZYkZ2UHRTT1RfWWt3Z1FWWHJKSFBtMjlxZw?oc=5",
-      "summary": "OpenAI奥尔特曼提五项AI监管原则 称AI某些方面已超越人类 - 新浪网",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 100,
+      "heat": 87,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -116,8 +194,42 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 29,
+      "heat": 33,
       "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1bm9dwy",
+      "title": "三星 Galaxy Fit4 健康手环渲染图再曝：1.7 英寸屏幕、237mAh 电池",
+      "tag": "人物/三星",
+      "region": "全球",
+      "concept": "green",
+      "time": "2026-12-26 06:46",
+      "datetime": "2026-12-26 06:46",
+      "source": "IT之家",
+      "url": "/1/047/765.htm",
+      "summary": "消息源 Mohammed Khatri 于 12 月 24 日在 X 平台发布推文，分享了一组渲染图，从多个角度展示了三星 Galaxy Fit4 健身手环。",
+      "relatedStocks": [
+        "特斯拉",
+        "比亚迪"
+      ],
+      "bullConcepts": [
+        "智能驾驶",
+        "动力电池"
+      ],
+      "bearConcepts": [
+        "传统车企"
+      ],
+      "bullIndustries": [
+        "智能驾驶",
+        "锂电池"
+      ],
+      "bearIndustries": [
+        "传统汽车制造"
+      ],
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
@@ -161,44 +273,13 @@
       "_auto": true
     },
     {
-      "id": "ap1wogkka",
-      "title": "京东宣布上线行业首个 Computer Use 语音支付，用户开口说句话就能完成支付",
-      "tag": "人物/京东",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-25 21:20",
-      "datetime": "2026-12-25 21:20",
-      "source": "IT之家",
-      "url": "/1/047/739.htm",
-      "summary": "用户只需开口说句话，就能轻松完成支付。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
       "id": "ap190p1x0",
       "title": "嘉环科技携手东南大学、华为共建AIPL人工智能实践实验室 - 东方财富",
       "tag": "人物/华为",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-25 14:58",
-      "datetime": "2026-12-25 14:58",
+      "time": "2026-12-25 15:58",
+      "datetime": "2026-12-25 15:58",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JNEdZcFo1TG1DelJNNE1NYW1YOGd3eTl6VUJuZkRyLWtuaVlLSlNFdjBZTVNfUTNTWDJKdVd0V0RUSnZnWHdQdlJ0MmJ3c09LSzNzQ1V2UUJjZHZGSTQ3ZUF0Ni0yQQ?oc=5",
       "summary": "嘉环科技携手东南大学、华为共建AIPL人工智能实践实验室 - 东方财富",
@@ -260,38 +341,33 @@
       "_auto": true
     },
     {
-      "id": "apwmvpdg",
-      "title": "苹果年内上涨28% 在科技行业动荡之际成市场避风港",
-      "tag": "人物/苹果",
+      "id": "ap1un1ciz",
+      "title": "Meta每年向一家未具名媒体支付1559万美元新闻授权费",
+      "tag": "人物/Meta",
       "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-25 21:18",
-      "datetime": "2026-12-25 21:18",
+      "concept": "usFinance",
+      "time": "2026-12-26 04:34",
+      "datetime": "2026-12-26 04:34",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2573307",
-      "summary": "【苹果年内上涨28% 在科技行业动荡之际成市场避风港】财联社12月25日电，苹果股价年内上涨27.6%，成为七巨头中表现最好的股票，其股票估值甚至达到未来一年预期盈利的35倍，超过标普500指数约17倍的水平。苹果同期资本开支仅约20亿美元，更多依靠外部合作伙伴提供底层AI能力。不过当竞争对手持续投入AI基础设施、争夺顶尖人才并加速开发智能体时，苹果相对克制的投入也可能让其错…",
+      "url": "https://www.cls.cn/detail/2573368",
+      "summary": "【Meta每年向一家未具名媒体支付1559万美元新闻授权费】财联社12月26日电，《Entrepreneur》杂志出版商Entrepreneur Media在与Meta的版权诉讼中披露了后者一份新闻授权合同的部分条款。原告于12月23日向美国加州北区联邦地区法院提交的文件显示，Meta（META）每年需向一家未具名的新闻机构支付1559万美元的授权费。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "美股科技",
+        "黄金"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "黄金",
+        "防御板块"
       ],
       "bearConcepts": [
-        "传统软件"
+        "高估值成长股"
       ],
       "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "银行",
+        "黄金"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "高杠杆地产"
       ],
       "heat": 24,
       "momentum": 18,
@@ -299,26 +375,28 @@
       "_auto": true
     },
     {
-      "id": "ap1g9i6vw",
-      "title": "雷军直播回应新品计划：目前没有造火箭的计划",
-      "tag": "人物/小米",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-25 20:26",
-      "datetime": "2026-12-25 20:26",
+      "id": "ap1qu158f",
+      "title": "以防长要求调查内塔尼亚胡卸任前下令打击伊朗一事",
+      "tag": "人物/内塔尼亚胡",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-26 05:30",
+      "datetime": "2026-12-26 05:30",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2573261",
-      "summary": "【雷军直播回应新品计划：目前没有造火箭的计划】财联社12月25日电，在直播过程中，有弹幕问雷军新品计划，雷军表示，可以肯定地告诉大家，任何新产品计划都不能说，希望大家理解，但10年之内不会造摩托车，目前也没有造火箭的计划。",
+      "url": "https://www.cls.cn/detail/2573374",
+      "summary": "【以防长要求调查内塔尼亚胡卸任前下令打击伊朗一事】财联社12月26日电，以色列国防部长利伯曼已致函总检察长加莉·巴哈拉夫-米亚拉，要求调查反对党领袖内塔尼亚胡是否在卸任总理前违法下达打击伊朗的命令。利伯曼在信中称，内塔尼亚胡于12月9日，即其担任总理的最后一个完整工作日，命令以军在三天内打击伊朗，即使没有美国支持也要行动。他认为，下令时机令人严重怀疑该决定涉及政治及其他无关因…",
       "relatedStocks": [
         "宽基指数"
       ],
       "bullConcepts": [
+        "军工",
         "防御板块"
       ],
       "bearConcepts": [
         "周期股"
       ],
       "bullIndustries": [
+        "国防军工",
         "公用事业"
       ],
       "bearIndustries": [
@@ -356,7 +434,7 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },

@@ -1,41 +1,9 @@
 {
-  "generatedAt": "2026-12-26 03:42",
+  "generatedAt": "2026-12-26 07:50",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 5,
-  "autoCount": 9,
+  "autoCount": 10,
   "events": [
-    {
-      "id": "abwcs589",
-      "title": "2026年，数学被永远改变了：人类历史上最不可思议的数学突破之年 - 新浪财经",
-      "tag": "科技/科学突破",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-26 00:00",
-      "datetime": "2026-12-26 00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwN3BYTUhEc3VuWDlHcFZnRzQ1NTRVUmdiM3BYSU9SRFpnUU96eUN5M2ZUWlVIdndiSzFZWVRQY25HT0NlUzZWWW8wSzNmclA1cVdydlUta3hZNmZka0ZCZ2tpbVR5SzhUWUc1RVlZZWZSOEFkdUE0YQ?oc=5",
-      "summary": "2026年，数学被永远改变了：人类历史上最不可思议的数学突破之年 - 新浪财经",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 46,
-      "momentum": 18,
-      "shockHint": 38,
-      "_auto": true
-    },
     {
       "id": "ab1y9lzoo",
       "title": "黎曼猜想真的被AI证明了？未来数学研究将走向人机共生？ - ThePaper.cn",
@@ -69,35 +37,33 @@
       "_auto": true
     },
     {
-      "id": "abehdnzu",
-      "title": "Rust 1.101.0 发布：支持按函数配置优化策略，Cargo 新增路径清理功能",
+      "id": "abftlw9w",
+      "title": "中国地震台网自动测定：12月26日06时55分在四川泸州市泸县附近（北纬29.08度，东经105.46度）发生3.6级左右地震，最终结果以正式速报为准。",
       "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-25 22:19",
-      "datetime": "2026-12-25 22:19",
-      "source": "IT之家",
-      "url": "/1/047/749.htm",
-      "summary": "Rust 1.101.0 正式发布，支持为单个函数设置专属优化策略，Cargo 新增路径清理可避免本地路径信息泄露，同时优化了 Git 依赖拉取方式。#Rust编程语言更新#",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-26 06:58",
+      "datetime": "2026-12-26 06:58",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2573386",
+      "summary": "中国地震台网自动测定：12月26日06时55分在四川泸州市泸县附近（北纬29.08度，东经105.46度）发生3.6级左右地震，最终结果以正式速报为准。",
       "relatedStocks": [
         "宽基指数"
       ],
       "bullConcepts": [
-        "网络安全",
         "防御板块"
       ],
       "bearConcepts": [
         "周期股"
       ],
       "bullIndustries": [
-        "计算机",
         "公用事业"
       ],
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 29,
-      "momentum": 18,
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
@@ -209,6 +175,37 @@
       "_auto": true
     },
     {
+      "id": "ab19jdekv",
+      "title": "据美国地质调查局，印度尼西亚帕卢以北199公里处发生5.5级地震。",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-26 06:06",
+      "datetime": "2026-12-26 06:06",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2573377",
+      "summary": "据美国地质调查局，印度尼西亚帕卢以北199公里处发生5.5级地震。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
       "id": "ab47zzwu",
       "title": "沙特朱拜勒附近一艘油轮遭不明飞行物袭击并起火 船员均安全",
       "tag": "贸易/供应链",
@@ -244,30 +241,34 @@
       "_auto": true
     },
     {
-      "id": "ab6i0f7r",
-      "title": "*ST启环：收到深交所终止上市事先告知书",
-      "tag": "宏观/综合",
+      "id": "abad92jb",
+      "title": "伊拉克民兵武装称对美军驻科威特基地发动袭击",
+      "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-25 20:23",
-      "datetime": "2026-12-25 20:23",
+      "time": "2026-12-26 04:58",
+      "datetime": "2026-12-26 04:58",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2573259",
-      "summary": "财联社12月25日电，*ST启环(000826.SZ)公告称，公司于2026年12月25日收到深交所下发的《终止上市事先告知书》，因公司股票在2026年11月30日至12月25日期间连续二十个交易日每日收盘价均低于1元，触及交易类强制退市情形，深交所拟决定终止公司股票上市交易。公司股票将自12月28日开市起停牌。",
+      "url": "https://www.cls.cn/detail/2573371",
+      "summary": "【伊拉克民兵武装称对美军驻科威特基地发动袭击】财联社12月26日电，伊拉克民兵武装“伊斯兰抵抗组织”当地时间25日发表声明称，为回应美军近期从科威特境内军事基地针对伊拉克实施的侵略行为，该组织24日对位于科威特的美军基地发动了袭击。科威特外交部当天早些时候表示，24日晚针对科威特境内的无人机袭击由伊拉克境内民兵组织发动，科方予以谴责，并保留自卫权。",
       "relatedStocks": [
-        "宽基指数"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "周期股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "公用事业"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
+        "航空",
+        "旅游"
       ],
       "heat": 24,
       "momentum": 18,
@@ -275,33 +276,73 @@
       "_auto": true
     },
     {
-      "id": "ab2v11ua",
-      "title": "大连友谊：控股股东筹划控制权变更事项 12月28日起停牌",
-      "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-25 20:22",
-      "datetime": "2026-12-25 20:22",
+      "id": "ab1l0ros8",
+      "title": "伊拉克军方查获74枚“伊斯兰国”遗留火箭弹",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-26 04:40",
+      "datetime": "2026-12-26 04:40",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2573257",
-      "summary": "【大连友谊：控股股东筹划控制权变更事项 12月28日起停牌】财联社12月25日电，大连友谊(000679.SZ)公告称，公司于12月25日收到控股股东武信投资控股(深圳)股份有限公司通知，获悉其正在筹划涉及公司控制权变更相关事项，涉及股份数量占其持有公司股份总数的100%，交易对手方所处行业为批发业，该事项可能导致公司实际控制人发生变更。鉴于上述事项尚存在重大不确定性，经公司…",
+      "url": "https://www.cls.cn/detail/2573369",
+      "summary": "【伊拉克军方查获74枚“伊斯兰国”遗留火箭弹】财联社12月26日电，伊拉克国防部发言人叶海亚·拉苏尔25日发表声明说，伊军方在北部萨拉赫丁省查获一处极端组织“伊斯兰国”遗留的武器弹药库，共收缴74枚火箭弹。声明说，伊军方根据军事情报部门提供的精确情报发现该弹药库，收缴的火箭弹每枚长3米。拉苏尔表示，伊拉克部队正继续开展搜查行动，以清除各类弹药库和战争遗留物，保护民众安全，防止…",
       "relatedStocks": [
-        "宽基指数"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "周期股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "公用事业"
+        "国防军工",
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
+        "航空",
+        "旅游"
       ],
       "heat": 24,
       "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab188e4jh",
+      "title": "乌克兰基辅响起爆炸声",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-26 06:13",
+      "datetime": "2026-12-26 06:13",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2573379",
+      "summary": "财联社12月26日电，当地时间26日，乌克兰基辅响起爆炸声。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },

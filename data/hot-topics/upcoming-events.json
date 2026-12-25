@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26 03:42",
+  "generatedAt": "2026-12-26 07:50",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
   "sourceCount": 5,
   "calendarCount": 26,
   "seedCount": 6,
-  "autoCount": 12,
+  "autoCount": 11,
   "events": [
     {
       "id": "aux1vk9s",
@@ -102,22 +102,6 @@
         "宽基指数"
       ],
       "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "aug5nzrg",
-      "title": "阿维塔 T09 技术发布会定档 12 月 29 日",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-29",
-      "region": "全球",
-      "scope": "world",
-      "concept": "macro",
-      "source": "IT之家",
-      "summary": "发布会将于 12 月 29 日 18:45 举行，预计披露更多技术细节。新车采用全新设计语言与 Vortex 情感涡流内饰，搭载华为乾崑 ADS 5、太行智控及 XMC 数字底盘，首搭智能超级混动技术，综合马力超千匹。#阿维塔T09技术发布会#",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 59,
       "_auto": true
     },
     {
