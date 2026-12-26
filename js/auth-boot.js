@@ -27,7 +27,7 @@
   'use strict';
 
   // 与 index.html 中静态资源版本号保持一致，避免升级后命中旧缓存
-  var ASSET_V = '20261226c';
+  var ASSET_V = '20261226d';
 
   // 管理员点开「注册申请导入链接」后，申请码暂存在这里，等业务层（app.js）就绪后取走
   var IMPORT_KEY = 'snt-pending-import-v1';
@@ -124,7 +124,7 @@
   // 会员收款码：管理员提供的静态微信收款码（与站内「会员服务」弹窗一致），打开即见，无需后端下单。
   // 后端商户扫码（/pay/create）在未配置微信/支付宝商户号时返回 503，故此路径仅作为可选增强，
   // 默认以静态收款码保证「点击会员服务即出二维码」的体验。
-  var RENEW_WX_QR = 'https://sichina.dpdns.org/acc/assets/wechat-pay-qr.jpg?v=20261226c';
+  var RENEW_WX_QR = 'https://sichina.dpdns.org/acc/assets/wechat-pay-qr.jpg?v=20261226d';
   var renewPlan = '6m';
 
   function renewMsg(text, type) {
@@ -1255,7 +1255,7 @@
     try {
       if (!global.fetch || !global.sessionStorage || !global.location) return;
       var vc = Date.now();
-      // 20261226c：自检 fetch 原来只走相对路径（github.io 同源），国内链路慢/超时时
+      // 20261226d：自检 fetch 原来只走相对路径（github.io 同源），国内链路慢/超时时
       //   静默失败 → 旧缓存用户（如 ?v=20261205b）长期停在旧版，跑旧的重计算逻辑
       //   （旧版未做分片细化/9天池/4路精简），页面出来后主线程长帧 → 「此页面没有响应、
       //   能滑不能点」。改为与业务脚本一致：加速域名优先（带 5s 超时），失败/超时回退同源，

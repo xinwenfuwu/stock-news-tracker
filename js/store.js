@@ -297,19 +297,73 @@ const Store = {
         console.error('保存失败（可能超出存储上限）', e);
       }
     };
-    Vue.watch(
-      () => JSON.stringify(this.data),
-      () => {
-        clearTimeout(timer);
-        timer = setTimeout(flush, 300);
-      },
-      { deep: true }
-    );
+    // 20261226d：旧实现 watch(() => JSON.stringify(this.data), …) 让「每一处数据变更」都同步
+    // 全量序列化整个 Store.data——数 MB 级账号数据一次 ~0.3-0.6s，密集写入（行情/财务逐只补全、
+    // AI 冲击度缓存逐条落盘等）会把主线程连续占满数十秒 → 登录后点击无反应、浏览器弹「页面无响应」。
+    // 新实现：deep watch 由 Vue 遍历跟踪变更（不再在 getter 里做全量序列化），变更后仍走
+    // 300ms 防抖落盘，保存语义不变。另提供 pauseAutosave()/resumeAutosave()（密集批量写入
+    // 期间彻底解绑 watcher、恢复时统一落盘一次）与 onAutosaveDirty()（云端自动同步等复用
+    // 同一条变更通知，避免再挂第二个全量 watcher）。
+    this._autosavePauseDepth = 0;
+    this._autosaveFlush = flush;
+    this._autosaveDirtyCbs = [];
+    const bind = () => {
+      if (this._autosaveUnwatch) { try { this._autosaveUnwatch(); } catch (e) {} }
+      this._autosaveUnwatch = Vue.watch(
+        this.data,
+        () => {
+          if (this._autosavePauseDepth > 0) return;
+          clearTimeout(timer);
+          timer = setTimeout(flush, 300);
+          const cbs = this._autosaveDirtyCbs;
+          for (let i = 0; i < cbs.length; i++) { try { cbs[i](); } catch (e) {} }
+        },
+        { deep: true }
+      );
+    };
+    this._autosaveBind = bind;
+    bind();
     // 关闭 / 刷新页面前立即落盘：兜底防抖窗口内（300ms）的数据不会因页面卸载而丢失
     if (typeof window !== 'undefined') {
       window.addEventListener('beforeunload', flush);
       window.addEventListener('pagehide', flush);
     }
+  },
+
+  /** 20261226d：密集批量写入前调用——彻底解绑自动保存 watcher，
+   *  批量期间每次写不再触发全量遍历/序列化（支持嵌套：按深度计数）。 */
+  pauseAutosave() {
+    this._autosavePauseDepth = (this._autosavePauseDepth || 0) + 1;
+    if (this._autosavePauseDepth === 1 && this._autosaveUnwatch) {
+      try { this._autosaveUnwatch(); } catch (e) {}
+      this._autosaveUnwatch = null;
+    }
+  },
+
+  /** 20261226d：密集批量写入结束后调用——重新绑定 watcher，并把暂停期间的变更统一落盘一次
+   *  （一次落盘 ≙ 旧实现里逐次防抖落盘的最终结果，持久化语义不变）。 */
+  resumeAutosave() {
+    if (!this._autosavePauseDepth || this._autosavePauseDepth <= 0) { this._autosavePauseDepth = 0; return; }
+    this._autosavePauseDepth--;
+    if (this._autosavePauseDepth === 0) {
+      if (this._autosaveBind) this._autosaveBind();
+      if (this._autosaveFlush) this._autosaveFlush();
+      const cbs = this._autosaveDirtyCbs || [];
+      for (let i = 0; i < cbs.length; i++) { try { cbs[i](); } catch (e) {} }
+    }
+  },
+
+  /** 20261226d：订阅「数据变更」通知（自动保存 watcher 唯一化后，云端自动同步等复用）。
+   *  返回解绑函数。替代旧 setupAutoSync 里第二个 `JSON.stringify(D)` 全量 watcher。 */
+  onAutosaveDirty(cb) {
+    if (typeof cb !== 'function') return () => {};
+    this._autosaveDirtyCbs = this._autosaveDirtyCbs || [];
+    this._autosaveDirtyCbs.push(cb);
+    return () => {
+      const cbs = this._autosaveDirtyCbs || [];
+      const i = cbs.indexOf(cb);
+      if (i >= 0) cbs.splice(i, 1);
+    };
   },
 
   /** 立即同步持久化（列宽拖拽等需要即时落盘的场景，绕过自动保存的 300ms 防抖） */

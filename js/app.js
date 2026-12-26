@@ -9334,6 +9334,12 @@ const app = createApp({
     /** 给任意股票列表补全行情与财务（复用 refreshHotStocks 的核心逻辑，但不动 daily.stocks） */
     async function enrichStockList(list) {
       if (!list || !list.length) return;
+      // 20261226d：逐只补全会对 D 里的成分股对象连写 20+ 个字段，密集变更会把全量
+      // 序列化 watcher 连续触发数百次 → 主线程被占满数十秒（登录后假死元凶）。
+      // 批量期间解绑 watcher，结束时统一落盘一次，持久化结果不变。
+      const _pause = typeof Store !== 'undefined' && Store.pauseAutosave;
+      if (_pause) Store.pauseAutosave();
+      try {
       const codes = list.map(s => s.code).filter(Boolean);
       try {
         const quotes = await StockAPI.getQuotes(codes);
@@ -9351,6 +9357,9 @@ const app = createApp({
       await runWithConcurrency(list, 6, async (s) => {
         try { await enrichStockFinancials(s); } catch (e) { console.warn('子类成分股财务补全失败', s.code, e); }
       });
+      } finally {
+        if (_pause) Store.resumeAutosave();
+      }
     }
     // 请求令牌：加载未完成时用户再点别的子类，新点击应立刻生效（后点覆盖先点），
     // 旧请求的结果作废，不再写回 —— 修复「加载中点击被静默吞掉」的旧行为。
@@ -12307,8 +12316,16 @@ const app = createApp({
       return arr.sort((a, b) => (Number(b[key]) || 0) - (Number(a[key]) || 0));
     }
     function persistFutureSeen() {
-      if (D) D.futureSeenIds = Array.from(futureSeenIds.value);
-      if (typeof Store !== 'undefined' && Store.saveNow) Store.saveNow();
+      if (!D) return;
+      // 20261226d：暂停自动保存 watcher 后一次落盘——futureSeenIds 是 8000+ 条的长数组，
+      // 旧实现「赋值触发全量 watcher + saveNow 再全量序列化」每次刷新/排序点击都卡数百毫秒
+      if (typeof Store !== 'undefined' && Store.pauseAutosave) {
+        Store.pauseAutosave();
+        try { D.futureSeenIds = Array.from(futureSeenIds.value); } finally { Store.resumeAutosave(); }
+      } else {
+        D.futureSeenIds = Array.from(futureSeenIds.value);
+        if (typeof Store !== 'undefined' && Store.saveNow) Store.saveNow();
+      }
     }
     // 20261109e：运行时拉取「未来事件」多源聚合快照（财经日历 + 6 路新闻 + 精选底库）。
     // fetch 失败时回退内嵌 UPCOMING_EVENTS（同样含太空云大会 / COP31 / APEC深圳 / G20 / FOMC）。
@@ -12914,9 +12931,17 @@ const app = createApp({
       if (!aiConfigured.value || !(list || []).length || aiAutoBreakerOpen()) return;
       const todo = (list || []).filter(e => !(D.inflShockAi || {})[inflImpactKey(e)]);
       if (!todo.length) return;
-      let i = 0;
-      const worker = async () => { while (i < todo.length) { await inferOneShock(todo[i++]); } };
-      await Promise.all([0, 1, 2].map(worker));
+      // 20261226d：每条 AI 精修结果落 D.inflShockAi 都是一次变更，批量期间解绑自动保存
+      // watcher，全部完成后统一落盘一次（否则逐条落盘 × 全量序列化会把主线程反复占满）
+      const _pause = typeof Store !== 'undefined' && Store.pauseAutosave;
+      if (_pause) Store.pauseAutosave();
+      try {
+        let i = 0;
+        const worker = async () => { while (i < todo.length) { await inferOneShock(todo[i++]); } };
+        await Promise.all([0, 1, 2].map(worker));
+      } finally {
+        if (_pause) Store.resumeAutosave();
+      }
       if (shockAiVer > 0) loadFutureData();
     }
     function shockAiVersion() { return shockAiVer; }
@@ -15299,6 +15324,11 @@ const app = createApp({
      */
     async function hfeiRefreshPicks(rec) {
       if (!rec || !rec.ai || !Array.isArray(rec.ai.picks) || !rec.ai.picks.length) return false;
+      // 20261226d：逐只写回 live/quote 字段属密集变更（30 只 × 多字段），批量期间解绑自动保存
+      // watcher、结束统一落盘一次——对本地临时 rec 无副作用（无变更则仅多一次幂等落盘）
+      const _pause = typeof Store !== 'undefined' && Store.pauseAutosave;
+      if (_pause) Store.pauseAutosave();
+      try {
       const picks = rec.ai.picks;
       const todayISO = hfeiTodayISO();
       const fcs = picks.map(p => hfeiFCode(p.code));
@@ -15330,6 +15360,9 @@ const app = createApp({
       }
       rec.picksAt = Date.now();
       return okAny;
+      } finally {
+        if (_pause) Store.resumeAutosave();
+      }
     }
     /** ===== 20261126a：概念 → 真实成分股 → 当日涨幅最优标的 =====
      *  用户口径：后面的股票必须是前面概念里性价比最好的股票，不能跨概念塞无关行业股。
@@ -17133,6 +17166,11 @@ const app = createApp({
       }
       hotLoading.value = true;
       showToast('正在刷新股票行情...', 'info');
+      // 20261226d：行情 + 财务/股东/历史价逐只写回 D，批量期间解绑自动保存 watcher，
+      // 结束统一落盘一次（否则数百次密集变更 × 全量序列化会连续占满主线程数十秒）
+      const _pause = typeof Store !== 'undefined' && Store.pauseAutosave;
+      if (_pause) Store.pauseAutosave();
+      try {
       const codes = daily.stocks.map(s => s.code).filter(Boolean);
       const quotes = await StockAPI.getQuotes(codes);
       for (const s of daily.stocks) {
@@ -17156,6 +17194,9 @@ const app = createApp({
         // 给出进度提示
         if (done % 25 === 0) showToast(`已补全 ${done}/${daily.stocks.length} 只...`, 'info');
       });
+      } finally {
+        if (_pause) Store.resumeAutosave();
+      }
       hotLoading.value = false;
       showToast('行情已刷新', 'success');
     }
@@ -19099,7 +19140,10 @@ const app = createApp({
     function setupAutoSync() {
       if (_autoSyncUnwatch) { _autoSyncUnwatch(); _autoSyncUnwatch = null; }
       if (_autoSyncTimer) clearTimeout(_autoSyncTimer);
-      _autoSyncUnwatch = Vue.watch(() => JSON.stringify(D), () => {
+      // 20261226d：旧实现挂第二个 `JSON.stringify(D)` 全量 watcher——每处变更都要多一次
+      // 全量序列化（数 MB 级 ~0.3-0.6s），是登录后假死的元凶之一。改为复用 Store 自动保存
+      // watcher 的唯一变更通知（onAutosaveDirty），语义不变：数据变化后 10 秒自动同步。
+      const onDirty = () => {
         if (!cloud.loggedIn || !cloud.autoSync) return;
         // 暂停自动刷新时同步暂停「自动云同步」（手动点「立即同步」仍可用）
         if (autoRefreshPaused()) return;
@@ -19107,7 +19151,12 @@ const app = createApp({
         _autoSyncTimer = setTimeout(() => {
           syncToCloud();
         }, 10000); // 数据变化后 10 秒自动同步
-      }, { deep: true });
+      };
+      if (typeof Store.onAutosaveDirty === 'function') {
+        _autoSyncUnwatch = Store.onAutosaveDirty(onDirty);
+      } else {
+        _autoSyncUnwatch = Vue.watch(() => JSON.stringify(D), onDirty, { deep: true });
+      }
     }
 
     function stopAutoSync() {
