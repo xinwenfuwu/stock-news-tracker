@@ -13512,13 +13512,9 @@ const app = createApp({
         //      max-age=600 + ETag，10 分钟内零请求、过期后 304 协商）。历史文件由抓取脚本
         //      「只写当天、永不回写」（fetch-hot-topics.mjs main() 仅 isToday 才落盘），缓存安全；
         //      只有当天文件继续 no-store 强制拉新。重复刷新下载量从 ~4.7MB 降到当天 ~150KB。
-        const dailyPromise = Promise.all(dates.map(async d => {
-          try {
-            const r = await fetch('./data/hot-topics/' + d + '.json',
-              { cache: d === todayKey ? 'no-store' : 'default' });
-            return r.ok ? await r.json() : null;
-          } catch (e) { return null; }
-        }));
+        // 20261226a：按用户要求，新闻池精简为 4 路快讯（同花顺 / 东方财富 / 格隆汇 + 今日头条实时快讯）。
+        //   不再加载 11 平台每日热榜快照（YYYY-MM-DD.json）并入新闻池；该文件仍由抓取脚本生成，
+        //   供「全球信息」页每日话题 / 火热话题 / 统计分析按需使用，功能保持完整。
         const toutiaoPromise = Promise.all(dates.map(async d => {
           try {
             const r = await fetch('./data/hot-topics/briefs-' + encodeURIComponent('今日头条') + '-' + d + '.json',
@@ -13549,9 +13545,9 @@ const app = createApp({
           .then(r => r.ok ? r.json() : null).catch(() => null);
         const indexPromise = fetch('./data/hot-topics/index.json', { cache: 'no-store' })
           .then(r => r.ok ? r.json() : null).catch(() => null);
-        // 关键路径：6 路同源落盘快照 + index 指纹（快、稳、全站共享，实测 <1s）
+        // 关键路径：4 路快讯同源落盘快照 + index 指纹（快、稳、全站共享，实测 <1s）
+        //   今日头条前 50 热榜仍请求，仅为 _inflHotBoard 保留冲击度报道密度口径（不并入新闻池）
         const baseAll = [
-          _inflWithCap(dailyPromise, 15000, []),
           _inflWithCap(toutiaoPromise, 15000, []),
           _inflWithCap(hotBoardPromise, 8000, null),
           _inflWithCap(thsBriefPromise, 15000, []),
@@ -13559,26 +13555,16 @@ const app = createApp({
           _inflWithCap(ghBriefPromise, 15000, []),
           _inflWithCap(indexPromise, 8000, null)
         ];
-        let snaps, toutiaoSnaps, hotBoard, thsSnaps, emSnaps, ghSnaps, snapIdx, thsLive = [], emLive = [], ghLive = [];
+        let toutiaoSnaps, hotBoard, thsSnaps, emSnaps, ghSnaps, snapIdx, thsLive = [], emLive = [], ghLive = [];
         if (backgroundLive) {
-          // 刷新路径：不等 3 路直连，按钮只等 6 路同源快照；3 路交后台静默补充
-          [snaps, toutiaoSnaps, hotBoard, thsSnaps, emSnaps, ghSnaps, snapIdx] = await Promise.all(baseAll);
+          // 刷新路径：不等 3 路直连，按钮只等 4 路同源快照；3 路交后台静默补充
+          [toutiaoSnaps, hotBoard, thsSnaps, emSnaps, ghSnaps, snapIdx] = await Promise.all(baseAll);
         } else {
           // 首屏原路径（与 20261222f 完全一致）：3 路直连在页面渲染前跑完，点击窗口干净
-          [snaps, toutiaoSnaps, hotBoard, thsSnaps, emSnaps, ghSnaps, snapIdx, thsLive, emLive, ghLive] =
+          [toutiaoSnaps, hotBoard, thsSnaps, emSnaps, ghSnaps, snapIdx, thsLive, emLive, ghLive] =
             await Promise.all([...baseAll, ...liveJobs.map(j => _inflWithCap(j(), 8000, []))]);
         }
-        snaps.forEach(s => {
-          if (!s || !s.sources) return;
-          // 20261119b：带上来源平台名（src.name），供自动聚合事件展示「来源」用
-          s.sources.forEach(src => {
-            const srcName = String(src.name || '');
-            (src.items || []).forEach(it => {
-              if (it && it.text && it.time) flat.push({ text: String(it.text), time: String(it.time), src: srcName });
-            });
-          });
-        });
-        // 今日头条：按来源拆分的完整新闻集合（每日快照只保留 TopN，这里补齐全量）
+        // 今日头条：按来源拆分的完整新闻集合（4 路快讯之一）
         toutiaoSnaps.forEach(j => {
           const srcName = String((j && j.sourceName) || '今日头条');
           ((j && j.items) || []).forEach(it => {
@@ -13611,13 +13597,11 @@ const app = createApp({
             if (it && it.text && it.time) flat.push({ text: String(it.text), time: String(it.time), src: '格隆汇' });
           });
         }
-        // 今日头条前 50 热榜：榜位与热度值单独留档供冲击度计算；文本并入新闻池。
+        // 20261226a：今日头条前 50 热榜仅留档供冲击度报道密度口径（_shockHotBoardCount 等），
+        //   按用户要求不再并入新闻池 flat；文件仍由抓取脚本生成，其他功能不受影响。
         _inflHotBoard = (Array.isArray(hotBoard && hotBoard.items) ? hotBoard.items : [])
           .filter(h => h && h.title).slice(0, 100)
           .map(h => ({ rank: Number(h.rank) || 0, title: String(h.title), hot: Number(h.hot) || 0, url: String(h.url || ''), src: String(h.source || '') }));
-        const hotTime = String((hotBoard && hotBoard.generatedAt) || '').slice(0, 16) || new Date().toLocaleString('zh-CN', { hour12: false });
-        // 20261205b：热榜来源名用快照里的 source 字段（百度热搜并入后不再硬编码头条）
-        _inflHotBoard.forEach(h => flat.push({ text: h.title, time: hotTime, src: String(h.src || ('今日头条热榜Top' + h.rank)), _hb: true }));
         // 新增来源可能与快照重复；按「正文 + 分钟级时间」去重，保留最早报道，不改变首报口径
         const seenNews = new Set();
         const uniqFlat = [];
