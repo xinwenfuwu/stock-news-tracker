@@ -10251,18 +10251,26 @@ const app = createApp({
         _analysisWin = _win;
         const finalFlat = (_win && HT.itemInWin) ? flat.filter(it => HT.itemInWin(it, _win)) : flat.slice();
         skippedOut += flat.length - finalFlat.length;
-        const clusters = (typeof HotTopics !== 'undefined' ? HotTopics.clusterItems(finalFlat, _win) : []).map(c => ({ ...c, _open: false }));
+        // 20261226e：跨站聚类改为分片生成器驱动（同一 _clusterItemsCore 核心，结果逐字节一致），
+        //   消除 1000+ 条 O(N²) 聚类形成的 12s+ 同步长帧 → 「刷新中…」卡住 / 页面无响应。
+        const _rawClusters = (typeof HotTopics !== 'undefined' && HotTopics.clusterItemsGen)
+          ? await _runGenChunked(HotTopics.clusterItemsGen(finalFlat, _win))
+          : (typeof HotTopics !== 'undefined' ? HotTopics.clusterItems(finalFlat, _win) : []);
+        const clusters = _rawClusters.map(c => ({ ...c, _open: false }));
         _analysisFlat = finalFlat;
+        await _yieldMain();
         // 请求S：默认按「概念」维度分站统计；切到「7大类」时走原来的互斥分类
         const siteStats = (typeof HotTopics !== 'undefined')
           ? (siteStatsDim.value === 'cat7'
             ? HotTopics.siteCategoryStats(finalFlat, _win)
             : HotTopics.siteThemeStats(finalFlat, siteStatsDim.value, _win))
           : [];
+        await _yieldMain();
         // 主题维度统计（行业/概念/产品/产业/科技），多标签命中，与跨站重合榜并排展示
         // 20261116a：点击子概念改为弹窗（多空事件间隔统计），不再就地展开
         const themeStats = (typeof HotTopics !== 'undefined' && HotTopics.themeStats ? HotTopics.themeStats(finalFlat, undefined, _win) : [])
           .map(d => ({ ...d, _open: true, showAll: false }));
+        await _yieldMain();
         // 请求U：主题分类统计的「总条数」= 十个新闻平台在该时间段内的全部新闻条数（与 themeStats 的分母一致，排除无文本条目）
         const themeBaseTotal = (typeof HotTopics !== 'undefined' && HotTopics.themeStats)
           ? finalFlat.filter(it => it && it.text).length

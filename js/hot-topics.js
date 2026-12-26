@@ -635,44 +635,57 @@
     return new Set(m.map(x => x.toLowerCase()));
   }
 
-  /* 两标题是否同话题 */
+  /* 两标题是否同话题（保留对外 API；内部走等价特征判定） */
   function isSameTopic(a, b) {
-    const na = normalizeTitle(a), nb = normalizeTitle(b);
-    if (!na || !nb) return false;
-    if (na === nb) return true;
-    if (Math.abs(na.length - nb.length) > Math.max(6, na.length * 0.6)) return false; // 长度差距过大不算
-    const j = jaccard(bigrams(na), bigrams(nb));
-    if (j >= 0.5) return true;
-    const sa = signalTokens(a), sb = signalTokens(b);
-    if (sa.size && sb.size) {
+    return sameFeat(titleFeat(a), titleFeat(b));
+  }
+
+  /** 20261226e：标题特征（归一化标题 + bigram 集合 + 信号词），在三处判定间复用，
+   *  避免 O(N²) 聚类里对同一标题反复跑正则/构造 Set。feat 缓存的是纯计算结果，
+   *  与直接调用 normalizeTitle/bigrams/signalTokens 逐字节一致，不改任何判定口径。 */
+  function titleFeat(text) {
+    const na = normalizeTitle(text);
+    return { na: na, nb: bigrams(na), sa: signalTokens(text) };
+  }
+  function sameFeat(A, B) {
+    if (!A.na || !B.na) return false;
+    if (A.na === B.na) return true;
+    if (Math.abs(A.na.length - B.na.length) > Math.max(6, A.na.length * 0.6)) return false;
+    if (jaccard(A.nb, B.nb) >= 0.5) return true;
+    if (A.sa.size && B.sa.size) {
       let common = 0;
-      for (const x of sa) if (sb.has(x)) common++;
+      for (const x of A.sa) if (B.sa.has(x)) common++;
       if (common >= 2) return true;
     }
     return false;
   }
 
-  /**
-   * 跨站聚类：把来自不同站的同话题新闻归并。
-   * @param {Array<{sourceRank:number,sourceKey:string,sourceName:string,text:string,time:string,url:string,cat:string,date?:string}>} items
-   * @returns {Array<{repTitle:string, count:number, siteRanks:number[], siteNames:string[], ratio:string, items:Array}>}
-   *          按出现站点数降序。
-   */
-  function clusterItems(items, win) {
+  /** 跨站聚类核心（生成器）。chunked=true 时按时间片 yield 让出主线程；
+   *  同步版 clusterItems 与分片版 clusterItemsGen 共用此核心，结果逐字节一致。 */
+  function* _clusterItemsCore(items, win, chunked) {
     // 20261112c：最终保险——跨站重合榜的展开明细同样只接纳「可证明落在窗口内」的新闻
     const list = (items || []).filter(it => it && it.text && itemInWin(it, win));
     const clusters = [];
-    for (const it of list) {
+    const featCache = new Map();
+    const getFeat = (text) => {
+      let f = featCache.get(text);
+      if (!f) { f = titleFeat(text); featCache.set(text, f); }
+      return f;
+    };
+    let sliceStart = chunked ? Date.now() : 0;
+    for (let idx = 0; idx < list.length; idx++) {
+      const it = list[idx];
+      const cur = getFeat(it.text);
       let placed = false;
       for (const c of clusters) {
-        if (isSameTopic(c.repTitle, it.text)) {
+        if (sameFeat(c._feat, cur)) {
           c.items.push(it);
           if (c.siteRanks.indexOf(it.sourceRank) < 0) {
             c.siteRanks.push(it.sourceRank);
             c.siteNames.push(it.sourceName);
           }
-          // 选取更长/更完整的标题作为代表
-          if (it.text.length > c.repTitle.length) c.repTitle = it.text;
+          // 选取更长/更完整的标题作为代表（同步刷新其特征缓存）
+          if (it.text.length > c.repTitle.length) { c.repTitle = it.text; c._feat = cur; }
           placed = true;
           break;
         }
@@ -683,14 +696,37 @@
           count: 1,
           siteRanks: [it.sourceRank],
           siteNames: [it.sourceName],
-          items: [it]
+          items: [it],
+          _feat: cur
         });
+      }
+      if (chunked && (idx & 15) === 0 && Date.now() - sliceStart >= 20) {
+        yield;
+        sliceStart = Date.now();
       }
     }
     clusters.sort((a, b) => b.siteRanks.length - a.siteRanks.length || b.count - a.count);
     const total = SOURCE_ORDER.length;
-    clusters.forEach(c => { c.ratio = c.siteRanks.length + '/' + total; });
+    // 清理内部特征字段，返回结构与旧版逐字段一致
+    clusters.forEach(c => { c.ratio = c.siteRanks.length + '/' + total; delete c._feat; });
     return clusters;
+  }
+
+  /**
+   * 跨站聚类：把来自不同站的同话题新闻归并。
+   * @param {Array<{sourceRank:number,sourceKey:string,sourceName:string,text:string,time:string,url:string,cat:string,date?:string}>} items
+   * @returns {Array<{repTitle:string, count:number, siteRanks:number[], siteNames:string[], ratio:string, items:Array}>}
+   *          按出现站点数降序。
+   */
+  function clusterItems(items, win) {
+    const g = _clusterItemsCore(items, win, false);
+    let r = g.next();
+    while (!r.done) r = g.next();
+    return r.value;
+  }
+  /** 20261226e：分片版生成器，供 app.js runAnalysis 用 _runGenChunked 驱动，避免长帧假死 */
+  function clusterItemsGen(items, win) {
+    return _clusterItemsCore(items, win, true);
   }
 
   /**
@@ -2083,7 +2119,7 @@
     CATEGORY_ALIASES, normalizeCategory,
     SOURCE_ORDER, SOURCE_BY_KEY, SOURCE_TIMED,
     classify, normalizeTitle, bigrams, jaccard, signalTokens, isSameTopic,
-    clusterItems, siteCategoryStats, siteThemeStats,
+    clusterItems, clusterItemsGen, siteCategoryStats, siteThemeStats,
     THEME_DIMENSIONS, THEME_KEYWORDS, themeStats,
     BRIEF_DIMENSIONS, BRIEF_KEYWORDS, briefStats, cleanBriefText,
     BRIEF_CONCEPT_DIMS, BRIEF_CONCEPT_KEYWORDS,
