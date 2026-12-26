@@ -12340,14 +12340,15 @@ const app = createApp({
      *  做法：对事件列表按标题语义聚类，每组取组内最早的 datetime 作为首报时间，
      *  把组内每条事件的时间统一为该首报（影响排序/范围筛选/卡片展示），
      *  同时记录 _origDatetime（各条原本时间）与 _sameNewsCount（同新闻跨平台报道条数）供展示。
-     *  超出最近一个月的旧事件直接排除。 */
+     *  20261226b：新鲜口径统一为「9 天保存、超过自动删除」，与 9 天新闻池窗口一致，
+     *  超出 9 天的旧事件直接排除（原为一个月 30 天）。 */
     function futureAnchorFirstReport(src) {
-      const oneMonthAgo = dateOffsetISO(30);
+      const recentStartISO = newsPoolStartISO();
       const arr = Array.isArray(src) ? src.map(e => ({ ...e })) : [];
-      // 只保留最近一个月内发生的事件（首报新鲜口径）
+      // 只保留最近 9 天内发生的事件（首报新鲜口径，超过自动删除）
       const fresh = arr.filter(e => {
         const t = String(hfeiEvtDateOf(e) || (e.datetime || e.time || e.date || ''));
-        return t && t >= oneMonthAgo;
+        return t && t >= recentStartISO;
       });
       // 语义聚类：标题语义相同 → 同一新闻组
       const groups = [];
@@ -13208,10 +13209,11 @@ const app = createApp({
       return semSimilarity(a, b) >= (Number(threshold) || SEM_SAME_THRESHOLD);
     }
     /** 从时间升序报道集中，取与 seed 语义相同的最早一条的 time；无命中返回 null。
-     *  withinOneMonth=true 时只认「最近一个月」内的报道（锚定新鲜发生，排除多年前旧闻翻炒）。 */
+     *  withinOneMonth=true 时只认「最近 9 天」内的报道（20261226b：统一 9 天保存、超过自动删除，
+     *  排除窗口外旧闻翻炒；原为一个月）。 */
     function semEarliestReport(title, newsFlat, withinOneMonth, threshold) {
       if (!title || !Array.isArray(newsFlat) || !newsFlat.length) return null;
-      const cutoff = withinOneMonth ? dateOffsetISO(30) : '0000-00-00';
+      const cutoff = withinOneMonth ? newsPoolStartISO() : '0000-00-00';
       // 20261120h：性能优化——标题 token 只算一次，新闻 token 走 semTokensMemo 缓存复用。
       //   旧实现每条新闻都重算两侧 semTokens（60 seed × 近万条新闻 ≈ 58 万次正则归一化，
       //   实测 Node 1663ms，手机端 3~5 倍更慢，是刷新卡顿的主因之一），比对逻辑与结果完全不变。
@@ -13251,7 +13253,7 @@ const app = createApp({
           if (!bs) continue;                                   // 空词集 → 与旧实现一致，跳过
           if (cnt[i] / Math.min(A.size, bs) < th) continue;
           const t = String(newsFlat[i].time || '');
-          if (t.slice(0, 10) < cutoff) continue;               // 一个月外旧报道不参与锚定
+          if (t.slice(0, 10) < cutoff) continue;               // 9 天窗口外旧报道不参与锚定（20261226b）
           // newsFlat 按 time 升序 → 下标最小者即「最早一条」（与旧实现取首个命中的规则一致）
           if (bestIdx < 0 || i < bestIdx) bestIdx = i;
         }
@@ -13794,38 +13796,50 @@ const app = createApp({
     //       ≥2 条报道的语义簇视为一个「事件」，首报时间 = 簇内最早 time，标题取簇内最长报道。
     //       seed 与自动事件语义重复时保留 seed（字段更全）。中国/美国/全世界按关键词分区，
     //       概念映射到 CONCEPT_INDEX 词表，保证双指标（影响人数/股民数）照常计算。
-    // 20261222e：分词缓存改为「受控删除（LRU 淘汰）」。
-    //   旧策略：上限满后**直接停止写入**（不淘汰），满后的同批文本每次调用都重新分词，
-    //   这正是 20261222c 把上限从 20000 提到 120000 的根因——上限只挡住写入、不减少重算。
-    //   新策略：容量上限 70000（用户口径「六七万」仍不卡）；超出时按「最久未使用优先」
-    //   批量淘汰到 _SEM_TOK_CACHE_KEEP，腾出余量后继续写入：
-    //     ① 缓存不再无限膨胀（内存可控，6~7 万条规模下不卡）；
-    //     ② 不会退化成「停止写入 → 同一批文本反复重算」；
-    //     ③ 淘汰是批量进行（一次删多条），摊销开销可忽略。
-    //   分词结果与旧实现完全一致（同一 semTokens + 同一命中即复用），不影响任何判定。
-    const _semTokCache = new Map();
-    const _SEM_TOK_CACHE_MAX = 70000;      // 硬上限：用户口径「六七万」
-    const _SEM_TOK_CACHE_KEEP = 52000;     // 淘汰后保留规模（一次腾出约 26% 余量）
-    /** 批量淘汰最久未使用的条目（Map 迭代序 = 插入序 = LRU 序，命中时会被移到队尾） */
-    function _semTokCacheTrim(keep) {
-      const target = Math.max(0, Math.min(keep == null ? _SEM_TOK_CACHE_KEEP : keep, _semTokCache.size));
-      let n = _semTokCache.size - target;
-      if (n <= 0) return;
-      for (const k of _semTokCache.keys()) { _semTokCache.delete(k); if (--n <= 0) break; }
+    // 20261226b：分词缓存统一「9 天保存、超过自动删除」——
+    //   与 9 天新闻池窗口一致，不再按容量 LRU 淘汰。
+    //   每个条目记录首次写入时刻，超过 9 天（9×24h）自动删除；
+    //   避免全表扫描拖慢主线程：清理按写入节流摊销（每 512 次写入或距上次 >60s 扫一次）。
+    //   _SEM_TOK_CACHE_MAX 仅作内存安全兜底（9 天池唯一文本约 1.5 万，正常远达不到）。
+    const _semTokCache = new Map();          // text -> Set（值结构不变，所有调用方零改动）
+    const _semTokCacheTs = new Map();        // text -> 首次写入时刻(ms)
+    const _SEM_TOK_CACHE_TTL_MS = NEWS_POOL_DAYS * 86400000;   // 9 天保存
+    const _SEM_TOK_CACHE_MAX = 70000;        // 内存安全兜底上限（主淘汰口径为 9 天 TTL）
+    let _semTokCacheSweepAt = 0;
+    let _semTokCacheWrites = 0;
+    /** 清理超过 9 天的过期条目（超过自动删除）；仅当极端超出安全上限时兜底淘汰最旧一批 */
+    function _semTokCacheTrim(now) {
+      const t = now == null ? Date.now() : now;
+      const cutoff = t - _SEM_TOK_CACHE_TTL_MS;
+      for (const [k, at] of _semTokCacheTs) {
+        if (at <= cutoff) { _semTokCache.delete(k); _semTokCacheTs.delete(k); }
+      }
+      if (_semTokCache.size > _SEM_TOK_CACHE_MAX) {
+        let n = _semTokCache.size - Math.floor(_SEM_TOK_CACHE_MAX * 0.8);
+        for (const k of _semTokCache.keys()) {
+          _semTokCache.delete(k); _semTokCacheTs.delete(k);
+          if (--n <= 0) break;
+        }
+      }
     }
     function semTokensMemo(text) {
       const k = String(text || '');
+      const now = Date.now();
       let t = _semTokCache.get(k);
       if (t) {
-        // 命中：刷新 LRU 位置（删除后重插即移到队尾，淘汰时最后被删）
-        _semTokCache.delete(k);
-        _semTokCache.set(k, t);
-        return t;
+        // 命中但已超过 9 天保存期 → 自动删除并重新分词（超过自动删除）
+        if (now - (_semTokCacheTs.get(k) || 0) > _SEM_TOK_CACHE_TTL_MS) {
+          _semTokCache.delete(k); _semTokCacheTs.delete(k); t = null;
+        } else return t;
       }
       t = semTokens(k);
-      // 容量控制：超上限时先腾余量再写入（受控删除，不是「满了就停止写入」）
-      if (_semTokCache.size >= _SEM_TOK_CACHE_MAX) _semTokCacheTrim(_SEM_TOK_CACHE_KEEP);
+      // 节流摊销过期清理：每 512 次写入或距上次 >60s 扫一次，避免每次 O(n) 全表扫描
+      if ((++_semTokCacheWrites & 511) === 0 || now - _semTokCacheSweepAt > 60000) {
+        _semTokCacheSweepAt = now;
+        _semTokCacheTrim(now);
+      }
       _semTokCache.set(k, t);
+      _semTokCacheTs.set(k, now);
       return t;
     }
     // 自动事件概念映射：按特异性从高到低排列，第一个命中的生效；未命中用区域默认概念
@@ -14291,7 +14305,11 @@ const app = createApp({
     //   ② 分片驱动（_runGenChunked）：每片最多 _HEAVY_SLICE_MS 毫秒就让出一次主线程，
     //      把 3 秒级长任务拆成十几段 <150ms 的小任务，浏览器全程可响应、不再冻结。
     // 计算核心是同一份代码，结果与同步实现逐字节一致，只改变「让出主线程的时机」。
-    const _HEAVY_SLICE_MS = 120;     // 单片最长执行时间
+    // 20261226b：120 → 40ms。LoAF 实测 120ms 粒度下「点击刷新新闻池」产生 46 个 ~115ms
+    //   连续长帧（每片都会超过 50ms 长帧阈值），用户点击后主线程每 120ms 才响应一次 →
+    //   体感「卡住」。降到 40ms 后每片 <50ms，不构成长帧，主线程每 ~40ms 让出一次处理输入，
+    //   点击/滚动全程可响应。仍是同一生成器核心 + 双驱动，计算结果逐字节一致。
+    const _HEAVY_SLICE_MS = 40;     // 单片最长执行时间（<50ms 长帧阈值）
     function _heavyNow() {
       return (typeof performance !== 'undefined' && performance.now) ? performance.now() : Date.now();
     }
@@ -14596,7 +14614,8 @@ const app = createApp({
       // 20261110b：窗口天数可由「新闻范围」选择框调整（未选仍是默认 10 日）
       // 20261117n：用全网最早报道时间覆盖占位日期，再按该时间做窗口筛选与排序。
       // 若全网新闻尚未加载完成（异步），先按占位日期渲染，加载完成后由回调再刷一次（见 loadInfluenceAsync）。
-      const oneMonthAgo = dateOffsetISO(30);
+      // 20261226b：统一「9 天保存、超过自动删除」，与 9 天新闻池窗口一致（原为一个月 30 天）
+      const recentStartISO = newsPoolStartISO();
       const seedFiltered = inflAnchoredSeed()
         .map(e => {
           // 20261119a：首报时间 = 最近一个月内语义最早报道 vs seed 原始日期，取更早者。
@@ -14620,8 +14639,8 @@ const app = createApp({
             if (rep) e.reportTime = rep; else delete e.reportTime;
           }
           e.date = firstISO;                                       // 窗口筛选(inflInWindow)以此为准
-          // 「很多年前发生」的 seed 旧事件不属于最近一个月新闻，排除（一个月新鲜口径）
-          e._tooOld = firstISO < oneMonthAgo;
+          // 「很多年前发生」的 seed 旧事件不属于最近 9 天新闻，排除（20261226b：9 天新鲜口径）
+          e._tooOld = firstISO < recentStartISO;
           return e;
         })
         // 20261128b：seed 精选样例按「影响范围」预置 region（如特朗普/美联储属全球传导型→world），
