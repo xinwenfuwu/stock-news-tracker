@@ -1,41 +1,9 @@
 {
-  "generatedAt": "2026-12-26 13:33",
+  "generatedAt": "2026-12-26 20:48",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
-    {
-      "id": "ab1gwphon",
-      "title": "马斯克：数字超级智能，将全面超越人类 - 新浪网",
-      "tag": "科技/科学突破",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-26 13:21",
-      "datetime": "2026-12-26 13:21",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSHo5bFMwaWwxcWtVazZCVnQ4d1IxOVpJakMtb0x6SG5ZdUpLMXFlaElfc3dqU2xxU0ZweXBka0ZNcWN4dEJiOTR2M2k2QzhCRU04MDY3c3dPbWJHRklZMm5NRVpLXy02YW5hY2ZhQS1hcjZVZlo2QklkS3FIQm9hOTJR?oc=5",
-      "summary": "马斯克：数字超级智能，将全面超越人类 - 新浪网",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "AI应用",
-        "算力基础设施",
-        "计算机"
-      ],
-      "bearIndustries": [],
-      "heat": 100,
-      "momentum": 56,
-      "shockHint": 38,
-      "_auto": true
-    },
     {
       "id": "ab1u8it0x",
       "title": "AGI通用人工智能解析 AI任务时长每4个月翻倍 - 新浪网",
@@ -70,8 +38,8 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 74,
-      "momentum": 26,
+      "heat": 65,
+      "momentum": 18,
       "shockHint": 38,
       "_auto": true
     },
@@ -151,78 +119,84 @@
       "_auto": true
     },
     {
-      "id": "abuvn3wl",
-      "title": "据日本共同社及冲绳当地警方消息，12月25日，冲绳接连发生两起美驻军士兵涉嫌违法事件，隶属美军汉森军营的两名海军陆战队一等兵被警方逮捕。据冲绳警方通报，25日凌晨，一名美国海军陆…",
-      "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-26 13:31",
-      "datetime": "2026-12-26 13:31",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfmuai5976796.d.html",
-      "summary": "据日本共同社及冲绳当地警方消息，12月25日，冲绳接连发生两起美驻军士兵涉嫌违法事件，隶属美军汉森军营的两名海军陆战队一等兵被警方逮捕。据冲绳警方通报，25日凌晨，一名美国海军陆战队士兵在冲绳北谷町一处停车场数次推搡一名素不相识的男子。25日晚，另一名美国海军陆战队士兵涉嫌侵入金武町的一处民宅。二人呼气中均检测出了酒精。（CTTV国际时讯）",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab182y7lx",
-      "title": "首款预装《扫雷》的微软系统：尘封 34 年，Win3.1 源代码遭泄露",
-      "tag": "宏观/综合",
+      "id": "abdbjrng",
+      "title": "当地时间周五，马斯克在 X 平台上发文，回击了有关他在这个快速发展的行业中的竞争力的质疑。他强调了自己在发起AI项目方面所发挥的作用，并表示过往的实绩足以证明他在该领域的能力。马…",
+      "tag": "科技/科学突破",
       "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-26 13:15",
-      "datetime": "2026-12-26 13:15",
-      "source": "IT之家",
-      "url": "/1/047/866.htm",
-      "summary": "科技媒体 BornCity 今天（12 月 26 日）发布博文，Windows 3.1 源代码疑似流出，相关文件已于 12 月 25 日现身互联网档案馆（Internet Archive）。",
+      "concept": "ai",
+      "time": "2026-12-26 19:06",
+      "datetime": "2026-12-26 19:06",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnesf6483529.d.html",
+      "summary": "当地时间周五，马斯克在 X 平台上发文，回击了有关他在这个快速发展的行业中的竞争力的质疑。他强调了自己在发起AI项目方面所发挥的作用，并表示过往的实绩足以证明他在该领域的能力。马斯克写道：“不妨换个角度思考：如果把棋盘掉转过来——假设让现有的“超级智能”（SI）公司去从零打造出像 SpaceX 和 Tesla 这样的企业，它们能做到吗？顺便提一下，我创办 OpenAI 只是当…",
       "relatedStocks": [
-        "宽基指数"
+        "AI应用",
+        "算力"
       ],
       "bullConcepts": [
-        "防御板块"
+        "人工智能",
+        "AI算力",
+        "国产替代"
       ],
-      "bearConcepts": [
-        "周期股"
-      ],
+      "bearConcepts": [],
       "bullIndustries": [
-        "公用事业"
+        "计算机",
+        "AI应用",
+        "算力基础设施"
       ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 41,
-      "shockHint": 6,
+      "bearIndustries": [],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 16,
       "_auto": true
     },
     {
-      "id": "abwokiry",
-      "title": "“博科圣地”袭击乍得巡逻部队 多名士兵死亡",
+      "id": "ab1b7nyrd",
+      "title": "泽连斯基：乌克兰国防情报局局长汇报了俄罗斯正在筹备新一轮大规模袭击的情况。俄方正囤积导弹，意图在今年最后几天发动攻势。我们将把这些情况通报给我们的伙伴；我们期待美方能更积极地参与…",
       "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-26 13:27",
-      "datetime": "2026-12-26 13:27",
+      "time": "2026-12-26 20:46",
+      "datetime": "2026-12-26 20:46",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfmuam6556195.d.html",
-      "summary": "【“博科圣地”袭击乍得巡逻部队 多名士兵死亡】乍得官员25日说，极端组织“博科圣地”武装分子24日在乍得湖盆地袭击巡逻部队，造成多名士兵死亡、上百人受伤。一名不愿公开姓名的乍得官员称，这场袭击造成至少24名士兵死亡、114名士兵受伤。其他消息人士则称死亡人数为“许多”或“数十人”，但没有给出确切数字。（央视新闻）",
+      "url": "https://finance.sina.com.cn/7x24/",
+      "summary": "泽连斯基：乌克兰国防情报局局长汇报了俄罗斯正在筹备新一轮大规模袭击的情况。俄方正囤积导弹，意图在今年最后几天发动攻势。我们将把这些情况通报给我们的伙伴；我们期待美方能更积极地参与其中，支持外交努力并防止局势升级。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 33,
+      "momentum": 46,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab149yor6",
+      "title": "泽连斯基：我还收到了关于扎波罗热、哈尔科夫和第聂伯罗地区局势的报告。令人痛心的是，针对前线居民点的空袭（投掷航空炸弹）仍在持续。在沃伦、苏梅、切尔尼戈夫以及其他曾遭受炮击和袭击的…",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-26 20:46",
+      "datetime": "2026-12-26 20:46",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnkyc6404071.d.html",
+      "summary": "泽连斯基：我还收到了关于扎波罗热、哈尔科夫和第聂伯罗地区局势的报告。令人痛心的是，针对前线居民点的空袭（投掷航空炸弹）仍在持续。在沃伦、苏梅、切尔尼戈夫以及其他曾遭受炮击和袭击的地区，恢复工作也正在进行中。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -242,22 +216,22 @@
         "航空",
         "旅游"
       ],
-      "heat": 24,
-      "momentum": 36,
+      "heat": 33,
+      "momentum": 46,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "abbbxpjc",
-      "title": "第一阶段节日停火结束 俄称对乌实施集群打击",
+      "id": "abf56onp",
+      "title": "泽连斯基：召开了一次协调会议，讨论在俄罗斯发动袭击后，乌克兰各地区的情况。停火期刚结束不到一小时，新一轮袭击便随之而来。从昨天到今天上午，俄方动用了11枚弹道导弹和数十架喷气式无…",
       "tag": "能源/资源",
       "region": "全球",
       "concept": "energy",
-      "time": "2026-12-26 13:14",
-      "datetime": "2026-12-26 13:14",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2573443",
-      "summary": "【第一阶段节日停火结束 俄称对乌实施集群打击】财联社12月26日电，俄罗斯国防部当地时间12月26日通报称，随着停火期限结束，俄军当天凌晨使用陆基高精度武器对乌克兰实施了集群打击。俄国防部称，俄军打击了位于乌首都基辅、为乌军工企业提供能源保障的一座热电厂。此外，俄军还打击了一艘正在海上航行、向敖德萨港运送军用物资的干货船。另据总台记者消息，当地时间26日凌晨，乌克兰首都基辅响…",
+      "time": "2026-12-26 20:45",
+      "datetime": "2026-12-26 20:45",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnkxu6478781.d.html",
+      "summary": "泽连斯基：召开了一次协调会议，讨论在俄罗斯发动袭击后，乌克兰各地区的情况。停火期刚结束不到一小时，新一轮袭击便随之而来。从昨天到今天上午，俄方动用了11枚弹道导弹和数十架喷气式无人机。他们的攻击目标再次指向能源设施、供水系统和物流基础设施。此外，他们还使用了弹道导弹来攻击能源基础设施。发电厂、输电系统以及基辅的一处供水泵站均遭到打击。受此次及此前袭击的影响，基辅至少有3000…",
       "relatedStocks": [
         "中国石油",
         "紫金矿业"
@@ -279,39 +253,45 @@
         "航空运输",
         "化工"
       ],
-      "heat": 24,
-      "momentum": 36,
+      "heat": 33,
+      "momentum": 46,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "abeahl6m",
-      "title": "12月25日下午，安徽省铜陵市旋力特殊钢有限公司发生火灾，致4人死亡。目前，现场明火已扑灭，原因调查及善后处置正在进行。（新华社）",
-      "tag": "宏观/综合",
+      "id": "ab1rjsmsn",
+      "title": "也门胡塞武装：为回应沙特敌方针对发电站的袭击，我们的武装部队开展了三次重大军事行动： 第一次行动的目标是位于沙特敌方首都利雅得的8号发电站。此次打击精准命中目标，造成了严重破坏。…",
+      "tag": "科技/AI",
       "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-26 11:38",
-      "datetime": "2026-12-26 11:38",
+      "concept": "ai",
+      "time": "2026-12-26 20:41",
+      "datetime": "2026-12-26 20:41",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfmpup6623431.d.html",
-      "summary": "12月25日下午，安徽省铜陵市旋力特殊钢有限公司发生火灾，致4人死亡。目前，现场明火已扑灭，原因调查及善后处置正在进行。（新华社）",
+      "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnkxz5820723.d.html",
+      "summary": "也门胡塞武装：为回应沙特敌方针对发电站的袭击，我们的武装部队开展了三次重大军事行动： 第一次行动的目标是位于沙特敌方首都利雅得的8号发电站。此次打击精准命中目标，造成了严重破坏。 第二次行动的目标是位于沙特敌方首都利雅得的5号发电站。打击精准命中，并引发了火灾。 第三次行动的目标是位于哈米斯穆沙伊特（Khamis Mushait）的一套雷达系统。打击精准命中，导致该系统瘫痪。",
       "relatedStocks": [
-        "宽基指数"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "防御板块"
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "周期股"
+        "传统软件"
       ],
       "bullIndustries": [
-        "公用事业"
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "顺周期"
+        "传统IT服务"
       ],
-      "heat": 60,
-      "momentum": 26,
+      "heat": 24,
+      "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
@@ -341,73 +321,110 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 33,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab12qgeiq",
-      "title": "加密货币交易所 Coinbase 圣诞节当日遭网络攻击，仅损失少量自有资金",
-      "tag": "数字货币",
-      "region": "全球",
-      "concept": "crypto",
-      "time": "2026-12-26 10:26",
-      "datetime": "2026-12-26 10:26",
-      "source": "IT之家",
-      "url": "/1/047/809.htm",
-      "summary": "Coinbase 仅损失少量自有现金，目前漏洞已修复，攻击者未能访问交易所的系统或账户，客户资金未受影响。",
+      "id": "ab11siart",
+      "title": "美国前议员质疑：特朗普盯上了古巴的镍和钴资源，想打一场“委内瑞拉式的战争”",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-25 14:28",
+      "datetime": "2026-12-25 14:28",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfircm7101274.shtml",
+      "summary": "美国前众议员玛乔丽·泰勒·格林（Marjorie Taylor Greene）质疑，古巴的镍和钴资源是否在推动美国总统特朗普考虑对古巴采取军事行动。",
       "relatedStocks": [
-        "Coinbase",
-        "MicroStrategy"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "网络安全",
-        "数字货币",
-        "区块链",
-        "稳定币"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "高杠杆投机"
+        "风险资产"
       ],
       "bullIndustries": [
-        "计算机",
-        "金融科技",
-        "区块链"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "传统支付"
+        "航空",
+        "旅游"
       ],
-      "heat": 38,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "abftlw9w",
-      "title": "中国地震台网自动测定：12月26日06时55分在四川泸州市泸县附近（北纬29.08度，东经105.46度）发生3.6级左右地震，最终结果以正式速报为准。",
-      "tag": "宏观/综合",
+      "id": "ab1dqpn9p",
+      "title": "四川泸县发生4.5级地震 中国地震局启动四级应急响应",
+      "tag": "能源/资源",
       "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-26 06:58",
-      "datetime": "2026-12-26 06:58",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2573386",
-      "summary": "中国地震台网自动测定：12月26日06时55分在四川泸州市泸县附近（北纬29.08度，东经105.46度）发生3.6级左右地震，最终结果以正式速报为准。",
+      "concept": "elec",
+      "time": "2026-12-26 19:26",
+      "datetime": "2026-12-26 19:26",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnkxn0257321.d.html",
+      "summary": "【四川泸县发生4.5级地震 中国地震局启动四级应急响应】12月26日16时58分，四川省泸县发生4.5级地震，震源深度10公里。地震发生后，中国地震局迅速启动四级应急响应，四川省地震局已派出工作组赶赴震区。 截至目前，暂未收到人员伤亡和财产受损情况报告，当地正在对人员伤亡以及房屋、道路、电力、通信等设施受损情况进行核查。",
       "relatedStocks": [
-        "宽基指数"
+        "中国石油",
+        "紫金矿业"
       ],
       "bullConcepts": [
-        "防御板块"
+        "油气",
+        "贵金属"
       ],
       "bearConcepts": [
-        "周期股"
+        "高耗能制造"
       ],
       "bullIndustries": [
-        "公用事业"
+        "石油开采",
+        "贵金属"
       ],
       "bearIndustries": [
-        "顺周期"
+        "航空运输",
+        "化工"
+      ],
+      "heat": 55,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abkt8trb",
+      "title": "美军舰现身古巴近海，美官员：军事行动预案更新",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-26 14:24",
+      "datetime": "2026-12-26 14:24",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/world/2026-12-26/doc-inkfmuai6005823.shtml",
+      "summary": "12月24日，一艘邮轮上的人员拍到远征海上基地舰“赫舍尔·伍迪·威廉姆斯”号，该舰出现在古巴东端附近海域。 美国南方司令部一名官员在被问及该舰位置时对媒体表示：“美国南方...",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
       ],
       "heat": 29,
       "momentum": 18,
@@ -415,16 +432,16 @@
       "_auto": true
     },
     {
-      "id": "ab1cmyd0o",
-      "title": "总台记者获悉，当地时间12月25日，厄瓜多尔基础设施和交通部长罗伯托·卢克通报，该国埃斯梅拉达斯省遭遇强降雨，引发洪水和山体滑坡等灾害，已造成至少17人死亡。强降雨导致当地部分房…",
+      "id": "ab1ucw8r7",
+      "title": "意大利支付巨头Nexi遭黑客入侵：银行卡详情等交易数据外泄，事态已获控制",
       "tag": "宏观/综合",
-      "region": "全球",
+      "region": "欧洲",
       "concept": "macro",
-      "time": "2026-12-26 10:58",
-      "datetime": "2026-12-26 10:58",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfmpum6020153.d.html",
-      "summary": "总台记者获悉，当地时间12月25日，厄瓜多尔基础设施和交通部长罗伯托·卢克通报，该国埃斯梅拉达斯省遭遇强降雨，引发洪水和山体滑坡等灾害，已造成至少17人死亡。强降雨导致当地部分房屋倒塌，道路和基础设施受损，多个地区受到影响。随着救援和灾情统计工作持续进行，伤亡人数仍可能发生变化。（央视新闻）",
+      "time": "2026-12-26 00:58",
+      "datetime": "2026-12-26 00:58",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfksqx6833436.shtml",
+      "summary": "意大利支付集团Nexi（NEXII.MI）在官方博客中披露，公司在12月10日发现的一起网络安全事件中遭遇黑客入侵，包括银行卡详细信息在内的部分支付交易数据被窃取。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -475,22 +492,22 @@
         "航空",
         "旅游"
       ],
-      "heat": 38,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab11siart",
-      "title": "美国前议员质疑：特朗普盯上了古巴的镍和钴资源，想打一场“委内瑞拉式的战争”",
+      "id": "ab1dgtsds",
+      "title": "古巴紧张局势加剧，航班追踪数据显示多达19架美空军加油机飞往佛罗里达州",
       "tag": "地缘/政治",
       "region": "美国",
       "concept": "defense",
-      "time": "2026-12-25 14:28",
-      "datetime": "2026-12-25 14:28",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfircm7101274.shtml",
-      "summary": "美国前众议员玛乔丽·泰勒·格林（Marjorie Taylor Greene）质疑，古巴的镍和钴资源是否在推动美国总统特朗普考虑对古巴采取军事行动。",
+      "time": "2026-12-26 17:53",
+      "datetime": "2026-12-26 17:53",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnesf6439570.d.html",
+      "summary": "【古巴紧张局势加剧，航班追踪数据显示多达19架美空军加油机飞往佛罗里达州】航班追踪数据显示，12月25日至26日，多达19架美国空军加油机飞往佛罗里达州或准备飞往该州。此次圣诞节期间的调动使大量远程空中支援力量进入距古巴较近的范围，而美国总统特朗普正权衡是否对古巴采取军事行动。追踪记录显示，10架带有HIFI呼号的KC-135“同温层加油机”从费尔柴尔德空军基地飞往坦帕的麦克…",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -516,30 +533,67 @@
       "_auto": true
     },
     {
-      "id": "ab1ucw8r7",
-      "title": "意大利支付巨头Nexi遭黑客入侵：银行卡详情等交易数据外泄，事态已获控制",
-      "tag": "宏观/综合",
-      "region": "欧洲",
+      "id": "ab1kkbaxp",
+      "title": "首轮节日停火结束后俄恢复对乌打击 乌称多地遭袭",
+      "tag": "地缘/政治",
+      "region": "全球",
       "concept": "macro",
-      "time": "2026-12-26 00:58",
-      "datetime": "2026-12-26 00:58",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfksqx6833436.shtml",
-      "summary": "意大利支付集团Nexi（NEXII.MI）在官方博客中披露，公司在12月10日发现的一起网络安全事件中遭遇黑客入侵，包括银行卡详细信息在内的部分支付交易数据被窃取。",
+      "time": "2026-12-26 17:22",
+      "datetime": "2026-12-26 17:22",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2573491",
+      "summary": "【首轮节日停火结束后俄恢复对乌打击 乌称多地遭袭】财联社12月26日电，俄罗斯国防部26日通报说，首轮节日停火结束后，俄军继续使用陆基高精度武器对乌方实施打击。乌克兰空军同日发文称，乌境内10处地点遭空袭。",
       "relatedStocks": [
-        "宽基指数"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "周期股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "公用事业"
+        "国防军工",
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
+        "航空",
+        "旅游"
+      ],
+      "heat": 51,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab7yfvou",
+      "title": "“家电连锁大王”挣扎求生！63岁前江苏首富“中国沃尔玛”之梦碎了",
+      "tag": "消费/零售",
+      "region": "中国",
+      "concept": "consume",
+      "time": "2026-12-25 17:24",
+      "datetime": "2026-12-25 17:24",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfivmi7108055.shtml",
+      "summary": "来源：南财社 谁能想到，当年开遍大江南北各大商场的“家电零售连锁之王”，也落到了面临退市的尴尬境地。 12月25日收盘，ST易购（002024，SZ）平收，报0.99元/股...",
+      "relatedStocks": [
+        "消费龙头"
+      ],
+      "bullConcepts": [
+        "内需消费"
+      ],
+      "bearConcepts": [
+        "高端可选消费"
+      ],
+      "bullIndustries": [
+        "零售",
+        "文旅"
+      ],
+      "bearIndustries": [
+        "奢侈品"
       ],
       "heat": 24,
       "momentum": 18,
@@ -557,39 +611,6 @@
       "source": "环球市场播报",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfivky7014616.shtml",
       "summary": "韩国国家安全办公室周五表示，正与国家情报院及其他相关机构合作，加强政府、军队和私营部门的网络安全防范工作，旨在防范年终及新年假期期间可能发生的网络攻击。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1rux582",
-      "title": "日本数字厅：Mynaportal遭非法访问 恐致约30万人个人信息及1.1万个银行账号泄露",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-25 13:26",
-      "datetime": "2026-12-25 13:26",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfikuw0968258.shtml",
-      "summary": "日本数字厅25日发布声明称，与个人编号门户网站（Mynaportal）关联的系统日前遭到非法访问，可能导致约30万人的个人信息泄露，其中包括约1...",
       "relatedStocks": [
         "宽基指数"
       ],
