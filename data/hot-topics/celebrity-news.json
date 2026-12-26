@@ -1,222 +1,9 @@
 {
-  "generatedAt": "2026-12-26 20:48",
+  "generatedAt": "2026-12-27 02:45",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 24,
   "events": [
-    {
-      "id": "apdbjrng",
-      "title": "当地时间周五，马斯克在 X 平台上发文，回击了有关他在这个快速发展的行业中的竞争力的质疑。他强调了自己在发起AI项目方面所发挥的作用，并表示过往的实绩足以证明他在该领域的能力。马…",
-      "tag": "人物/马斯克",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-26 19:06",
-      "datetime": "2026-12-26 19:06",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnesf6483529.d.html",
-      "summary": "当地时间周五，马斯克在 X 平台上发文，回击了有关他在这个快速发展的行业中的竞争力的质疑。他强调了自己在发起AI项目方面所发挥的作用，并表示过往的实绩足以证明他在该领域的能力。马斯克写道：“不妨换个角度思考：如果把棋盘掉转过来——假设让现有的“超级智能”（SI）公司去从零打造出像 SpaceX 和 Tesla 这样的企业，它们能做到吗？顺便提一下，我创办 OpenAI 只是当…",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 16,
-      "_auto": true
-    },
-    {
-      "id": "ap1xe6hd0",
-      "title": "马斯克回应 xAI 与 Anthropic 技术差距：我们的成立时间只有对方一半、OpenAI 四分之一，当年创办 OpenAI 只是当副业",
-      "tag": "人物/OpenAI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-26 20:46",
-      "datetime": "2026-12-26 20:46",
-      "source": "IT之家",
-      "url": "/1/047/976.htm",
-      "summary": "马斯克回应 xAI 在前沿大模型领域落后于 Anthropic 的质疑，称 xAI 成立时间仅为 Anthropic 的一半、OpenAI 的四分之一，还提及当年创办 OpenAI 只是副业。#马斯克谈xAI技术差距#",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 100,
-      "momentum": 41,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1b7nyrd",
-      "title": "泽连斯基：乌克兰国防情报局局长汇报了俄罗斯正在筹备新一轮大规模袭击的情况。俄方正囤积导弹，意图在今年最后几天发动攻势。我们将把这些情况通报给我们的伙伴；我们期待美方能更积极地参与…",
-      "tag": "人物/泽连斯基",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-26 20:46",
-      "datetime": "2026-12-26 20:46",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.com.cn/7x24/",
-      "summary": "泽连斯基：乌克兰国防情报局局长汇报了俄罗斯正在筹备新一轮大规模袭击的情况。俄方正囤积导弹，意图在今年最后几天发动攻势。我们将把这些情况通报给我们的伙伴；我们期待美方能更积极地参与其中，支持外交努力并防止局势升级。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 33,
-      "momentum": 46,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap149yor6",
-      "title": "泽连斯基：我还收到了关于扎波罗热、哈尔科夫和第聂伯罗地区局势的报告。令人痛心的是，针对前线居民点的空袭（投掷航空炸弹）仍在持续。在沃伦、苏梅、切尔尼戈夫以及其他曾遭受炮击和袭击的…",
-      "tag": "人物/泽连斯基",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-26 20:46",
-      "datetime": "2026-12-26 20:46",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnkyc6404071.d.html",
-      "summary": "泽连斯基：我还收到了关于扎波罗热、哈尔科夫和第聂伯罗地区局势的报告。令人痛心的是，针对前线居民点的空袭（投掷航空炸弹）仍在持续。在沃伦、苏梅、切尔尼戈夫以及其他曾遭受炮击和袭击的地区，恢复工作也正在进行中。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 33,
-      "momentum": 46,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap5bo2g8",
-      "title": "马斯克 X 发文回忆宾大中国室友任宇翔：同车赴斯坦福，退学创业前已想造火箭",
-      "tag": "人物/马斯克",
-      "region": "中国",
-      "concept": "nev",
-      "time": "2026-12-26 20:24",
-      "datetime": "2026-12-26 20:24",
-      "source": "IT之家",
-      "url": "/1/047/973.htm",
-      "summary": "马斯克公开回忆与中国室友任宇翔的斯坦福求学往事，确认早年想造火箭却因缺钱选择先创业积累资本，任宇翔后加入特斯拉推动上海工厂落地。#马斯克早年创业往事#",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
-      ],
-      "bearConcepts": [
-        "传统车企"
-      ],
-      "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
-      ],
-      "bearIndustries": [
-        "传统汽车制造"
-      ],
-      "heat": 55,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1cvzljv",
-      "title": "零刻 SER8 新增 AMD R5 8540U 版本：24GB 内存型号 3299 元",
-      "tag": "人物/AMD",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-26 20:19",
-      "datetime": "2026-12-26 20:19",
-      "source": "IT之家",
-      "url": "/1/047/971.htm",
-      "summary": "零刻正式推出 SER8 8540U 迷你主机，搭载 AMD 锐龙 R5 8540U 处理器与 MSC2.0 静音散热系统，配备 24GB LPDDR5X 内存，京东售价 3299 元。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
     {
       "id": "ap19tqep3",
       "title": "12月26日外盘头条：伊朗旨在摆脱对原油出口的依赖 OpenAI呼吁全面实施AI监管 华尔街看好2027黄金回升",
@@ -261,63 +48,40 @@
       "_auto": true
     },
     {
-      "id": "aputsrhm",
-      "title": "官宣：新款小米 SU7 Ultra 预计 2027 年第二季度发布",
-      "tag": "人物/小米",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-26 20:24",
-      "datetime": "2026-12-26 20:24",
-      "source": "IT之家",
-      "url": "/1/047/972.htm",
-      "summary": "小米汽车「Ultra Club 年度之夜」今日在上海国际赛车场启幕。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apjsovg6",
-      "title": "Meta新闻授权合同曝光 仅一家媒体的年费就超1亿元",
-      "tag": "人物/Meta",
+      "id": "ap1xe6hd0",
+      "title": "马斯克回应 xAI 与 Anthropic 技术差距：我们的成立时间只有对方一半、OpenAI 四分之一，当年创办 OpenAI 只是当副业",
+      "tag": "人物/OpenAI",
       "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-26 01:33",
-      "datetime": "2026-12-26 01:33",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfksqx6845791.shtml",
-      "summary": "转自：财联社财联社12月26日讯（编辑 赵昊）《Entrepreneur》杂志出版商Entrepreneur Media在与Meta的版权诉讼中披露了后者一份新闻授权合同的部分条款。",
+      "concept": "ai",
+      "time": "2026-12-26 20:46",
+      "datetime": "2026-12-26 20:46",
+      "source": "IT之家",
+      "url": "/1/047/976.htm",
+      "summary": "马斯克回应 xAI 在前沿大模型领域落后于 Anthropic 的质疑，称 xAI 成立时间仅为 Anthropic 的一半、OpenAI 的四分之一，还提及当年创办 OpenAI 只是副业。#马斯克谈xAI技术差距#",
       "relatedStocks": [
-        "宽基指数"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "防御板块"
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "周期股"
+        "传统软件"
       ],
       "bullIndustries": [
-        "公用事业"
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "顺周期"
+        "传统IT服务"
       ],
-      "heat": 60,
+      "heat": 100,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -358,6 +122,253 @@
       ],
       "heat": 42,
       "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apjsovg6",
+      "title": "Meta新闻授权合同曝光 仅一家媒体的年费就超1亿元",
+      "tag": "人物/Meta",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-26 01:33",
+      "datetime": "2026-12-26 01:33",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfksqx6845791.shtml",
+      "summary": "转自：财联社财联社12月26日讯（编辑 赵昊）《Entrepreneur》杂志出版商Entrepreneur Media在与Meta的版权诉讼中披露了后者一份新闻授权合同的部分条款。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 47,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1qsr8kd",
+      "title": "乌克兰总统泽连斯基：乌克兰国防情报部门已获得明确信息，俄罗斯正准备发动新的袭击。",
+      "tag": "人物/泽连斯基",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-27 00:53",
+      "datetime": "2026-12-27 00:53",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfnvpq6336199.d.html",
+      "summary": "乌克兰总统泽连斯基：乌克兰国防情报部门已获得明确信息，俄罗斯正准备发动新的袭击。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 38,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apo07xtj",
+      "title": "乌克兰总统泽连斯基：今天，俄罗斯使用弹道导弹袭击了基辅的一座发电厂。",
+      "tag": "人物/泽连斯基",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-27 00:53",
+      "datetime": "2026-12-27 00:53",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfnvph0157255.d.html",
+      "summary": "乌克兰总统泽连斯基：今天，俄罗斯使用弹道导弹袭击了基辅的一座发电厂。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 42,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap2pvjj6",
+      "title": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能",
+      "tag": "人物/华为",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-26 23:03",
+      "datetime": "2026-12-26 23:03",
+      "source": "IT之家",
+      "url": "/1/047/988.htm",
+      "summary": "华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，新增录屏实时批注、随选朗读功能，合入 2026 年 12 月安全补丁，优化系统稳定性与应用视频播放体验。#华为Mate90Air功能更新#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1m9xsnr",
+      "title": "当甲骨文遇见人工智能，古老文字迎来数字化新解法 - 上观",
+      "tag": "人物/甲骨文",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-26 22:37",
+      "datetime": "2026-12-26 22:37",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KeWtKYUR2NGR3Y05RdXZsbll2c1hrUTFWVnc1Q1FiV2wycm9KT1NnT0NTbzdpMi1FMUNGejZkS2JRY29EZFZLcmladHlvWXI4NTNSWTdlSzZxUQ?oc=5",
+      "summary": "当甲骨文遇见人工智能，古老文字迎来数字化新解法 - 上观",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 47,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap6hy840",
+      "title": "特努斯：一些好的创意都来自骑行时的思考，妻子一句“你热爱苹果”说服他接任 CEO",
+      "tag": "人物/苹果",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-26 21:43",
+      "datetime": "2026-12-26 21:43",
+      "source": "IT之家",
+      "url": "/1/047/980.htm",
+      "summary": "苹果 CEO 特努斯在播客中透露，骑行是他梳理思路、寻找产品战略灵感的核心方式；他还分享了妻子以“你热爱苹果”说服自己接任 CEO 的经历。#苹果CEO特努斯访谈#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1hj9ped",
+      "title": "马斯克称人类或为AI开机程序，2027年AI将超越人类 - 新浪网",
+      "tag": "人物/马斯克",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-27 01:03",
+      "datetime": "2026-12-27 01:03",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SVXp3VFdFT0k4QW9PbTMwNld1enFmcFU1M1FzcTBXS2k4d0V1d2VnUDk0cXVoUTg3QjhYZUdpWFVlOXdQYzQ3Vk9ITGtRWkJreGIyTjNHQTJ3aHFOZmZjWFZXOFcyRUZiY1FkQUJZZzV4Y1U?oc=5",
+      "summary": "马斯克称人类或为AI开机程序，2027年AI将超越人类 - 新浪网",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 87,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
@@ -435,16 +446,16 @@
       "_auto": true
     },
     {
-      "id": "ap1bm205u",
-      "title": "谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ",
-      "tag": "人物/谷歌",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-26 19:25",
-      "datetime": "2026-12-26 19:25",
-      "source": "IT之家",
-      "url": "/1/047/967.htm",
-      "summary": "Google Cloud 与通用汽车合作打造新一代 OnStar AI 助手，基于 Gemini 前沿模型构建，采用车云混合运行时保障断网可用。首发搭载于 2027 款凯迪拉克 LYRIQ，2027 年内将扩展至更多通用车型。#车载AI助手#",
+      "id": "ap5q7qkw",
+      "title": "Anthropic市值破2.1万亿美元，AI智能体主导约半数内部研发",
+      "tag": "人物/Anthropic",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-25 14:30",
+      "datetime": "2026-12-25 14:30",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfirau0881475.shtml",
+      "summary": "当地时间12月24日，Anthropic（NASDAQ： ANT）收涨2.71%至157.05美元，总市值升至约2.10万亿美元。在连续两个交易日累计增加约2570亿美元市值后...",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -468,45 +479,137 @@
       "bearIndustries": [
         "传统IT服务"
       ],
+      "heat": 73,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apnulifl",
+      "title": "美国财长贝森特：2018年，总统特朗普曾多次警告欧洲领导人不要依赖俄罗斯能源。到2027年1月1日，欧盟将最终全面禁止进口俄罗斯液化天然气，并以美国供应替代。2027年欧盟与俄罗…",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-27 01:44",
+      "datetime": "2026-12-27 01:44",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfnvpq6360164.d.html",
+      "summary": "美国财长贝森特：2018年，总统特朗普曾多次警告欧洲领导人不要依赖俄罗斯能源。到2027年1月1日，欧盟将最终全面禁止进口俄罗斯液化天然气，并以美国供应替代。2027年欧盟与俄罗斯的年度贸易额仍将约为400亿美元，几乎是美国与俄罗斯贸易额的10倍。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
       "heat": 24,
       "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap1ha6dth",
-      "title": "特朗普称将签署芯片出口限制法案，若签署这个法案，是否会影响中美双方都同意的贸易休战延期？中方回应",
+      "id": "apo7foj",
+      "title": "古巴驻法国大使：（谈及美国总统特朗普）别干涉古巴，我们有权选择自己的命运。",
       "tag": "人物/特朗普",
       "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-25 15:33",
-      "datetime": "2026-12-25 15:33",
-      "source": "北京日报客户端",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfirca7121697.shtml",
-      "summary": "12月25日，外交部发言人郭嘉昆主持例行记者会。 路透社记者提问，美国总统特朗普称，他将会签署美国芯片出口限制法案。中方曾敦促美国不要签署这个法案...",
+      "concept": "usMacro",
+      "time": "2026-12-26 23:53",
+      "datetime": "2026-12-26 23:53",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnvph0128894.d.html",
+      "summary": "古巴驻法国大使：（谈及美国总统特朗普）别干涉古巴，我们有权选择自己的命运。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "半导体",
-        "AI算力",
-        "国产替代"
+        "防御板块"
       ],
       "bearConcepts": [
-        "传统软件"
+        "周期股"
       ],
       "bullIndustries": [
-        "电子",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "公用事业"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "顺周期"
       ],
-      "heat": 24,
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap11gbnzs",
+      "title": "4199 元起华为 Mate 80/Pro 系列官方翻新机上市：非凡大师最高 9999 元，较新机低 1200~2300 元",
+      "tag": "人物/华为",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-26 23:34",
+      "datetime": "2026-12-26 23:34",
+      "source": "IT之家",
+      "url": "/1/047/990.htm",
+      "summary": "华为 Mate 80 全系列官方翻新机上架，售价 4199 元起，较同配置全新机最高便宜 2300 元，享华为官方售后保障。#华为Mate80翻新机上市#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap5bo2g8",
+      "title": "马斯克 X 发文回忆宾大中国室友任宇翔：同车赴斯坦福，退学创业前已想造火箭",
+      "tag": "人物/马斯克",
+      "region": "中国",
+      "concept": "nev",
+      "time": "2026-12-26 20:24",
+      "datetime": "2026-12-26 20:24",
+      "source": "IT之家",
+      "url": "/1/047/973.htm",
+      "summary": "马斯克公开回忆与中国室友任宇翔的斯坦福求学往事，确认早年想造火箭却因缺钱选择先创业积累资本，任宇翔后加入特斯拉推动上海工厂落地。#马斯克早年创业往事#",
+      "relatedStocks": [
+        "特斯拉",
+        "比亚迪"
+      ],
+      "bullConcepts": [
+        "智能驾驶",
+        "动力电池"
+      ],
+      "bearConcepts": [
+        "传统车企"
+      ],
+      "bullIndustries": [
+        "智能驾驶",
+        "锂电池"
+      ],
+      "bearIndustries": [
+        "传统汽车制造"
+      ],
+      "heat": 33,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -543,23 +646,22 @@
       "_auto": true
     },
     {
-      "id": "ap1hgsa1l",
-      "title": "长城全新坦克 300 首次 OTA 开启推送：新增苹果 CarPlay、数字钥匙等",
-      "tag": "人物/苹果",
-      "region": "中国",
-      "concept": "llm",
-      "time": "2026-12-26 19:39",
-      "datetime": "2026-12-26 19:39",
+      "id": "ap1cvzljv",
+      "title": "零刻 SER8 新增 AMD R5 8540U 版本：24GB 内存型号 3299 元",
+      "tag": "人物/AMD",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-26 20:19",
+      "datetime": "2026-12-26 20:19",
       "source": "IT之家",
-      "url": "/1/047/968.htm",
-      "summary": "12 月 26 日，长城全新坦克 300 面向国内车主开启首次 OTA 推送，围绕 AI 座舱、苹果互联、电池管理与车机交互四大方向升级。Master Agent 智慧语音大模型正式上车，支持模糊地名导航、自然语义车控、多意图并行处理。本次 OTA 同时新增 Apple CarPlay 互联、苹果数字钥匙功能，两款插混车型还新增电池守护与能量回收等级显示，字号调节也升级为三档…",
+      "url": "/1/047/971.htm",
+      "summary": "零刻正式推出 SER8 8540U 迷你主机，搭载 AMD 锐龙 R5 8540U 处理器与 MSC2.0 静音散热系统，配备 24GB LPDDR5X 内存，京东售价 3299 元。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "人工智能",
         "AI算力",
         "半导体",
         "国产替代"
@@ -568,189 +670,12 @@
         "传统软件"
       ],
       "bullIndustries": [
-        "计算机",
         "半导体",
         "AI应用",
         "算力基础设施"
       ],
       "bearIndustries": [
         "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apnveprp",
-      "title": "消息称三星人形机器人将在 CES 2027 跳 K-POP 舞，编舞师被邀请指导训练",
-      "tag": "人物/三星",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-26 18:32",
-      "datetime": "2026-12-26 18:32",
-      "source": "IT之家",
-      "url": "/1/047/960.htm",
-      "summary": "在明年 1 月于拉斯维加斯举办的 CES 2027 上，三星电子将展示其自主研发的人形机器人，并带来一场 K-POP 舞蹈表演。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "人形机器人",
-        "机器人",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "机械设备",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apjnwnc2",
-      "title": "华为 nova 17 系列部分规格曝光，超能版搭载万级巨容量电池",
-      "tag": "人物/华为",
-      "region": "全球",
-      "concept": "green",
-      "time": "2026-12-26 17:54",
-      "datetime": "2026-12-26 17:54",
-      "source": "IT之家",
-      "url": "/1/047/939.htm",
-      "summary": "网传华为 nova17 系列含超能版、阔直板、标准版三款，超能版搭载 10000mAh+ 电池 + 麒麟 8020，阔直板采用天马 OLED 屏 +7000mAh 电池 + 麒麟 9015s，Ultra 超大杯无缘上市。#华为nova17#",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
-      ],
-      "bearConcepts": [
-        "传统车企"
-      ],
-      "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
-      ],
-      "bearIndustries": [
-        "传统汽车制造"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap5q7qkw",
-      "title": "Anthropic市值破2.1万亿美元，AI智能体主导约半数内部研发",
-      "tag": "人物/Anthropic",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-25 14:30",
-      "datetime": "2026-12-25 14:30",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfirau0881475.shtml",
-      "summary": "当地时间12月24日，Anthropic（NASDAQ： ANT）收涨2.71%至157.05美元，总市值升至约2.10万亿美元。在连续两个交易日累计增加约2570亿美元市值后...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 55,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap11siart",
-      "title": "美国前议员质疑：特朗普盯上了古巴的镍和钴资源，想打一场“委内瑞拉式的战争”",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-25 14:28",
-      "datetime": "2026-12-25 14:28",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfircm7101274.shtml",
-      "summary": "美国前众议员玛乔丽·泰勒·格林（Marjorie Taylor Greene）质疑，古巴的镍和钴资源是否在推动美国总统特朗普考虑对古巴采取军事行动。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap10b2zml",
-      "title": "比亚迪明年再建 3000 座闪充高速站，争取 2027 年底基本覆盖全国服务区",
-      "tag": "人物/比亚迪",
-      "region": "全球",
-      "concept": "green",
-      "time": "2026-12-26 17:36",
-      "datetime": "2026-12-26 17:36",
-      "source": "IT之家",
-      "url": "/1/047/936.htm",
-      "summary": "比亚迪宣布 2027 年将再建 3000 座闪充高速站，年底基本实现全国高速服务区覆盖，非比亚迪车主使用占比已接近 40%。#比亚迪闪充高速站#",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
-      ],
-      "bearConcepts": [
-        "传统车企"
-      ],
-      "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
-      ],
-      "bearIndustries": [
-        "传统汽车制造"
       ],
       "heat": 29,
       "momentum": 18,
@@ -792,40 +717,32 @@
       "_auto": true
     },
     {
-      "id": "ap1xnp7o0",
-      "title": "英伟达开源新AI智能体：代码生成可编辑三维场景",
-      "tag": "人物/英伟达",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-26 14:51",
-      "datetime": "2026-12-26 14:51",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfmyiy6535906.shtml",
-      "summary": "英伟达研究员宣布开源nano-code2video智能体，能够将代码转化为可编辑三维场景。 在拉力赛车演示案例中，多个AI智能体在Blender里搭建出整车，细致到底盘...",
+      "id": "aputsrhm",
+      "title": "官宣：新款小米 SU7 Ultra 预计 2027 年第二季度发布",
+      "tag": "人物/小米",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-26 20:24",
+      "datetime": "2026-12-26 20:24",
+      "source": "IT之家",
+      "url": "/1/047/972.htm",
+      "summary": "小米汽车「Ultra Club 年度之夜」今日在上海国际赛车场启幕。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "防御板块"
       ],
       "bearConcepts": [
-        "传统软件"
+        "周期股"
       ],
       "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "公用事业"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "顺周期"
       ],
-      "heat": 29,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -865,6 +782,71 @@
         "传统IT服务"
       ],
       "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap7w866i",
+      "title": "券商预估三星留有55–75万亿韩元用于股东回报 有望加码回购注销",
+      "tag": "人物/三星",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-25 15:54",
+      "datetime": "2026-12-25 15:54",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfivks0830003.shtml",
+      "summary": "随着从明年起，股票回购注销将纳入股息所得单独征税的企业筛选标准，市场对三星电子（005930）与SK海力士（000660）迎来估值重估的预期持续升温。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap166a3bx",
+      "title": "特斯拉向私人买家交付首辆无方向盘Cybercab",
+      "tag": "人物/特斯拉",
+      "region": "全球",
+      "concept": "green",
+      "time": "2026-12-25 15:06",
+      "datetime": "2026-12-25 15:06",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfirca7090524.shtml",
+      "summary": "当地时间12月23日，特斯拉（NASDAQ： TSLA）向外部私人买家交付了首辆自动驾驶出租车Cybercab。这辆没有方向盘和踏板的双座金色电动车从约10.5英里（约17公里）外出发...",
+      "relatedStocks": [
+        "特斯拉",
+        "比亚迪"
+      ],
+      "bullConcepts": [
+        "智能驾驶",
+        "动力电池"
+      ],
+      "bearConcepts": [
+        "传统车企"
+      ],
+      "bullIndustries": [
+        "智能驾驶",
+        "锂电池"
+      ],
+      "bearIndustries": [
+        "传统汽车制造"
+      ],
+      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true

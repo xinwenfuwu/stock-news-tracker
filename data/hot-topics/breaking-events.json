@@ -1,48 +1,9 @@
 {
-  "generatedAt": "2026-12-26 20:48",
+  "generatedAt": "2026-12-27 02:45",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
-    {
-      "id": "ab1u8it0x",
-      "title": "AGI通用人工智能解析 AI任务时长每4个月翻倍 - 新浪网",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-26 11:51",
-      "datetime": "2026-12-26 11:51",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVUZZeFZOVzJSUEV4c0FJMTVaTmpYSnRkdUEtaHFDRVBUNU5Jd2R4UFg5SlhfTTY0MEJBcmk1MnVQVjgwTkU1YmpSQ1JzYU9HRy14SXpvcDRvNUVaSGZ6Y1lRblc3Wk11NmdfQ1dZUFp1N2JpUUN6TXd2RG1rRVc4Vw?oc=5",
-      "summary": "AGI通用人工智能解析 AI任务时长每4个月翻倍 - 新浪网",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 65,
-      "momentum": 18,
-      "shockHint": 38,
-      "_auto": true
-    },
     {
       "id": "ab1a1hrcy",
       "title": "比特币盘中一度突破5万美元，抗量子研究进展提振圣诞反弹",
@@ -119,84 +80,16 @@
       "_auto": true
     },
     {
-      "id": "abdbjrng",
-      "title": "当地时间周五，马斯克在 X 平台上发文，回击了有关他在这个快速发展的行业中的竞争力的质疑。他强调了自己在发起AI项目方面所发挥的作用，并表示过往的实绩足以证明他在该领域的能力。马…",
-      "tag": "科技/科学突破",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-26 19:06",
-      "datetime": "2026-12-26 19:06",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnesf6483529.d.html",
-      "summary": "当地时间周五，马斯克在 X 平台上发文，回击了有关他在这个快速发展的行业中的竞争力的质疑。他强调了自己在发起AI项目方面所发挥的作用，并表示过往的实绩足以证明他在该领域的能力。马斯克写道：“不妨换个角度思考：如果把棋盘掉转过来——假设让现有的“超级智能”（SI）公司去从零打造出像 SpaceX 和 Tesla 这样的企业，它们能做到吗？顺便提一下，我创办 OpenAI 只是当…",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 16,
-      "_auto": true
-    },
-    {
-      "id": "ab1b7nyrd",
-      "title": "泽连斯基：乌克兰国防情报局局长汇报了俄罗斯正在筹备新一轮大规模袭击的情况。俄方正囤积导弹，意图在今年最后几天发动攻势。我们将把这些情况通报给我们的伙伴；我们期待美方能更积极地参与…",
+      "id": "ab6e5b4",
+      "title": "俄罗斯任命的扎波罗热地区行政长官巴利茨基12月26日晚间通报称，“新俄罗斯”公路上一辆客车遭乌军无人机袭击，3人死亡、2人受伤。袭击发生时车内共有37名乘客。乌方对此暂无回应。“…",
       "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-26 20:46",
-      "datetime": "2026-12-26 20:46",
+      "time": "2026-12-27 02:44",
+      "datetime": "2026-12-27 02:44",
       "source": "新浪7×24",
-      "url": "https://finance.sina.com.cn/7x24/",
-      "summary": "泽连斯基：乌克兰国防情报局局长汇报了俄罗斯正在筹备新一轮大规模袭击的情况。俄方正囤积导弹，意图在今年最后几天发动攻势。我们将把这些情况通报给我们的伙伴；我们期待美方能更积极地参与其中，支持外交努力并防止局势升级。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 33,
-      "momentum": 46,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab149yor6",
-      "title": "泽连斯基：我还收到了关于扎波罗热、哈尔科夫和第聂伯罗地区局势的报告。令人痛心的是，针对前线居民点的空袭（投掷航空炸弹）仍在持续。在沃伦、苏梅、切尔尼戈夫以及其他曾遭受炮击和袭击的…",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-26 20:46",
-      "datetime": "2026-12-26 20:46",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnkyc6404071.d.html",
-      "summary": "泽连斯基：我还收到了关于扎波罗热、哈尔科夫和第聂伯罗地区局势的报告。令人痛心的是，针对前线居民点的空袭（投掷航空炸弹）仍在持续。在沃伦、苏梅、切尔尼戈夫以及其他曾遭受炮击和袭击的地区，恢复工作也正在进行中。",
+      "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfnzvn6258617.d.html",
+      "summary": "俄罗斯任命的扎波罗热地区行政长官巴利茨基12月26日晚间通报称，“新俄罗斯”公路上一辆客车遭乌军无人机袭击，3人死亡、2人受伤。袭击发生时车内共有37名乘客。乌方对此暂无回应。“新俄罗斯”公路是连接俄本土与克里米亚地区的主要陆路通道。（央视新闻）",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -216,82 +109,256 @@
         "航空",
         "旅游"
       ],
-      "heat": 33,
-      "momentum": 46,
+      "heat": 42,
+      "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "abf56onp",
-      "title": "泽连斯基：召开了一次协调会议，讨论在俄罗斯发动袭击后，乌克兰各地区的情况。停火期刚结束不到一小时，新一轮袭击便随之而来。从昨天到今天上午，俄方动用了11枚弹道导弹和数十架喷气式无…",
-      "tag": "能源/资源",
+      "id": "ab1e2mijv",
+      "title": "海湾合作委员会秘书长：呼吁国际社会采取紧急行动，制止胡塞武装的袭击。",
+      "tag": "地缘/政治",
       "region": "全球",
-      "concept": "energy",
-      "time": "2026-12-26 20:45",
-      "datetime": "2026-12-26 20:45",
+      "concept": "macro",
+      "time": "2026-12-27 02:32",
+      "datetime": "2026-12-27 02:32",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnkxu6478781.d.html",
-      "summary": "泽连斯基：召开了一次协调会议，讨论在俄罗斯发动袭击后，乌克兰各地区的情况。停火期刚结束不到一小时，新一轮袭击便随之而来。从昨天到今天上午，俄方动用了11枚弹道导弹和数十架喷气式无人机。他们的攻击目标再次指向能源设施、供水系统和物流基础设施。此外，他们还使用了弹道导弹来攻击能源基础设施。发电厂、输电系统以及基辅的一处供水泵站均遭到打击。受此次及此前袭击的影响，基辅至少有3000…",
+      "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfnzvt5589748.d.html",
+      "summary": "海湾合作委员会秘书长：呼吁国际社会采取紧急行动，制止胡塞武装的袭击。",
       "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
         "军工",
-        "油气",
-        "贵金属"
+        "避险资产"
       ],
       "bearConcepts": [
-        "高耗能制造"
+        "风险资产"
       ],
       "bullIndustries": [
-        "国防军工",
-        "石油开采",
-        "贵金属"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 33,
-      "momentum": 46,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1rjsmsn",
-      "title": "也门胡塞武装：为回应沙特敌方针对发电站的袭击，我们的武装部队开展了三次重大军事行动： 第一次行动的目标是位于沙特敌方首都利雅得的8号发电站。此次打击精准命中目标，造成了严重破坏。…",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-26 20:41",
-      "datetime": "2026-12-26 20:41",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnkxz5820723.d.html",
-      "summary": "也门胡塞武装：为回应沙特敌方针对发电站的袭击，我们的武装部队开展了三次重大军事行动： 第一次行动的目标是位于沙特敌方首都利雅得的8号发电站。此次打击精准命中目标，造成了严重破坏。 第二次行动的目标是位于沙特敌方首都利雅得的5号发电站。打击精准命中，并引发了火灾。 第三次行动的目标是位于哈米斯穆沙伊特（Khamis Mushait）的一套雷达系统。打击精准命中，导致该系统瘫痪。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
+        "航空",
+        "旅游"
       ],
       "heat": 24,
       "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abp91y3k",
+      "title": "也门政府军26日称，塔伊兹省首府塔伊兹市一处收容流离失所者的学校遭也门胡塞武装袭击，造成7人死亡、60人受伤。胡塞武装则称是沙特阿拉伯军方发动了袭击。（新华社）",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-26 23:31",
+      "datetime": "2026-12-26 23:31",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnrfs6428518.d.html",
+      "summary": "也门政府军26日称，塔伊兹省首府塔伊兹市一处收容流离失所者的学校遭也门胡塞武装袭击，造成7人死亡、60人受伤。胡塞武装则称是沙特阿拉伯军方发动了袭击。（新华社）",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 47,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1qsr8kd",
+      "title": "乌克兰总统泽连斯基：乌克兰国防情报部门已获得明确信息，俄罗斯正准备发动新的袭击。",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-27 00:53",
+      "datetime": "2026-12-27 00:53",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfnvpq6336199.d.html",
+      "summary": "乌克兰总统泽连斯基：乌克兰国防情报部门已获得明确信息，俄罗斯正准备发动新的袭击。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 38,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abo07xtj",
+      "title": "乌克兰总统泽连斯基：今天，俄罗斯使用弹道导弹袭击了基辅的一座发电厂。",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-27 00:53",
+      "datetime": "2026-12-27 00:53",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfnvph0157255.d.html",
+      "summary": "乌克兰总统泽连斯基：今天，俄罗斯使用弹道导弹袭击了基辅的一座发电厂。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 42,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "absw5iqp",
+      "title": "也门武装部队发言人：沙特部队在过去24小时内实施了197次空袭和导弹袭击，造成数十人伤亡，其中包括妇女和儿童。",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-27 01:31",
+      "datetime": "2026-12-27 01:31",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfnvph0175590.d.html",
+      "summary": "也门武装部队发言人：沙特部队在过去24小时内实施了197次空袭和导弹袭击，造成数十人伤亡，其中包括妇女和儿童。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 29,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1pv7d2s",
+      "title": "沙特领导的联军：上述船只协助胡塞武装开展军事行动，包括威胁平民与海上航运的相关活动。",
+      "tag": "贸易/供应链",
+      "region": "全球",
+      "concept": "trade",
+      "time": "2026-12-26 23:04",
+      "datetime": "2026-12-26 23:04",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnrfk0239551.d.html",
+      "summary": "沙特领导的联军：上述船只协助胡塞武装开展军事行动，包括威胁平民与海上航运的相关活动。",
+      "relatedStocks": [
+        "跨境电商",
+        "航运"
+      ],
+      "bullConcepts": [
+        "内需",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "出口链"
+      ],
+      "bullIndustries": [
+        "跨境电商",
+        "内需消费"
+      ],
+      "bearIndustries": [
+        "出口制造",
+        "航运"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1aqvgez",
+      "title": "印度梅加拉亚邦一非法煤矿据报发生爆炸 造成5人死亡",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-26 00:49",
+      "datetime": "2026-12-26 00:49",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfknhz6959911.shtml",
+      "summary": "印度报业托拉斯（PTI）周五援引一名未具名高级警官报道称，印度东北部梅加拉亚邦一座非法煤矿周四发生爆炸，造成5名矿工死亡，另有数人据信被困。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 42,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
@@ -362,41 +429,6 @@
       "_auto": true
     },
     {
-      "id": "ab1dqpn9p",
-      "title": "四川泸县发生4.5级地震 中国地震局启动四级应急响应",
-      "tag": "能源/资源",
-      "region": "中国",
-      "concept": "elec",
-      "time": "2026-12-26 19:26",
-      "datetime": "2026-12-26 19:26",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnkxn0257321.d.html",
-      "summary": "【四川泸县发生4.5级地震 中国地震局启动四级应急响应】12月26日16时58分，四川省泸县发生4.5级地震，震源深度10公里。地震发生后，中国地震局迅速启动四级应急响应，四川省地震局已派出工作组赶赴震区。 截至目前，暂未收到人员伤亡和财产受损情况报告，当地正在对人员伤亡以及房屋、道路、电力、通信等设施受损情况进行核查。",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 55,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
       "id": "abkt8trb",
       "title": "美军舰现身古巴近海，美官员：军事行动预案更新",
       "tag": "地缘/政治",
@@ -463,69 +495,38 @@
       "_auto": true
     },
     {
-      "id": "ab1aqvgez",
-      "title": "印度梅加拉亚邦一非法煤矿据报发生爆炸 造成5人死亡",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-26 00:49",
-      "datetime": "2026-12-26 00:49",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfknhz6959911.shtml",
-      "summary": "印度报业托拉斯（PTI）周五援引一名未具名高级警官报道称，印度东北部梅加拉亚邦一座非法煤矿周四发生爆炸，造成5名矿工死亡，另有数人据信被困。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1dgtsds",
-      "title": "古巴紧张局势加剧，航班追踪数据显示多达19架美空军加油机飞往佛罗里达州",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-26 17:53",
-      "datetime": "2026-12-26 17:53",
+      "id": "ab1upq603",
+      "title": "黑客借助AI攻击多家银企直联支付账户 有企业被盗划数百万元",
+      "tag": "科技/AI",
+      "region": "中国",
+      "concept": "llm",
+      "time": "2026-12-26 23:10",
+      "datetime": "2026-12-26 23:10",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnesf6439570.d.html",
-      "summary": "【古巴紧张局势加剧，航班追踪数据显示多达19架美空军加油机飞往佛罗里达州】航班追踪数据显示，12月25日至26日，多达19架美国空军加油机飞往佛罗里达州或准备飞往该州。此次圣诞节期间的调动使大量远程空中支援力量进入距古巴较近的范围，而美国总统特朗普正权衡是否对古巴采取军事行动。追踪记录显示，10架带有HIFI呼号的KC-135“同温层加油机”从费尔柴尔德空军基地飞往坦帕的麦克…",
+      "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnrfk0242234.d.html",
+      "summary": "【黑客借助AI攻击多家银企直联支付账户 有企业被盗划数百万元】近日，多位支付行业人士反映，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近一波攻击发生在 12 月 24 日夜间。这是自 2026 年 9 月末以来，黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例。据支付行业人士透露，银企业务的…",
       "relatedStocks": [
-        "军工",
-        "黄金"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "军工",
-        "避险资产"
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "风险资产"
+        "传统软件"
       ],
       "bullIndustries": [
-        "军工",
-        "黄金"
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "航空",
-        "旅游"
+        "传统IT服务"
       ],
       "heat": 24,
       "momentum": 18,
@@ -533,37 +534,32 @@
       "_auto": true
     },
     {
-      "id": "ab1kkbaxp",
-      "title": "首轮节日停火结束后俄恢复对乌打击 乌称多地遭袭",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-26 17:22",
-      "datetime": "2026-12-26 17:22",
+      "id": "abke5g1v",
+      "title": "多名成员被捕后 伊拉克“真主旅”预警：远离美国使馆",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-26 20:58",
+      "datetime": "2026-12-26 20:58",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2573491",
-      "summary": "【首轮节日停火结束后俄恢复对乌打击 乌称多地遭袭】财联社12月26日电，俄罗斯国防部26日通报说，首轮节日停火结束后，俄军继续使用陆基高精度武器对乌方实施打击。乌克兰空军同日发文称，乌境内10处地点遭空袭。",
+      "url": "https://www.cls.cn/detail/2573523",
+      "summary": "【多名成员被捕后 伊拉克“真主旅”预警：远离美国使馆】财联社12月26日电，伊拉克什叶派民兵武装“真主旅”当地时间12月26日发表声明，证实该组织成员在伊拉克安全部队的搜捕行动中被捕，“真主旅”还对抓捕行动发出报复威胁，要求巴格达“绿区”附近居民自当天18时起，与美国驻巴格达使馆保持至少250米距离。",
       "relatedStocks": [
-        "军工",
-        "黄金"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "军工",
-        "避险资产"
+        "防御板块"
       ],
       "bearConcepts": [
-        "风险资产"
+        "周期股"
       ],
       "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
+        "公用事业"
       ],
       "bearIndustries": [
-        "航空",
-        "旅游"
+        "顺周期"
       ],
-      "heat": 51,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
