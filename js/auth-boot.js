@@ -27,7 +27,7 @@
   'use strict';
 
   // 与 index.html 中静态资源版本号保持一致，避免升级后命中旧缓存
-  var ASSET_V = '20261226b';
+  var ASSET_V = '20261226c';
 
   // 管理员点开「注册申请导入链接」后，申请码暂存在这里，等业务层（app.js）就绪后取走
   var IMPORT_KEY = 'snt-pending-import-v1';
@@ -124,7 +124,7 @@
   // 会员收款码：管理员提供的静态微信收款码（与站内「会员服务」弹窗一致），打开即见，无需后端下单。
   // 后端商户扫码（/pay/create）在未配置微信/支付宝商户号时返回 503，故此路径仅作为可选增强，
   // 默认以静态收款码保证「点击会员服务即出二维码」的体验。
-  var RENEW_WX_QR = 'https://sichina.dpdns.org/acc/assets/wechat-pay-qr.jpg?v=20261226b';
+  var RENEW_WX_QR = 'https://sichina.dpdns.org/acc/assets/wechat-pay-qr.jpg?v=20261226c';
   var renewPlan = '6m';
 
   function renewMsg(text, type) {
@@ -1254,20 +1254,35 @@
   function checkAssetVersion() {
     try {
       if (!global.fetch || !global.sessionStorage || !global.location) return;
-      fetch('js/auth-boot.js?_vc=' + Date.now(), { cache: 'no-store' })
-        .then(function (r) { return r && r.ok ? r.text() : null; })
-        .then(function (txt) {
-          if (!txt) return;
-          var m = /var\s+ASSET_V\s*=\s*'([^']+)'/.exec(txt);
-          var latest = m && m[1];
-          if (!latest || latest === ASSET_V) return;
-          var key = 'snt-asset-reload-' + latest;
-          if (sessionStorage.getItem(key)) return;
-          sessionStorage.setItem(key, '1');
-          var loc = global.location;
-          loc.replace(loc.pathname + '?v=' + encodeURIComponent(latest) + (loc.hash || ''));
-        })
-        .catch(function () { /* 离线或请求失败：保持当前页面可用 */ });
+      var vc = Date.now();
+      // 20261226c：自检 fetch 原来只走相对路径（github.io 同源），国内链路慢/超时时
+      //   静默失败 → 旧缓存用户（如 ?v=20261205b）长期停在旧版，跑旧的重计算逻辑
+      //   （旧版未做分片细化/9天池/4路精简），页面出来后主线程长帧 → 「此页面没有响应、
+      //   能滑不能点」。改为与业务脚本一致：加速域名优先（带 5s 超时），失败/超时回退同源，
+      //   确保旧缓存用户下一次打开都能可靠升级到最新版。纯启动链路可靠性，不改任何业务口径。
+      var urls = [ACCEL_BASE + 'js/auth-boot.js?_vc=' + vc,
+                  'js/auth-boot.js?_vc=' + vc];
+      function tryOne(i) {
+        if (i >= urls.length) return;
+        var opt = { cache: 'no-store' };
+        if (typeof AbortSignal !== 'undefined' && AbortSignal.timeout) opt.signal = AbortSignal.timeout(5000);
+        fetch(urls[i], opt)
+          .then(function (r) { return r && r.ok ? r.text() : null; })
+          .then(function (txt) {
+            if (!txt) { tryOne(i + 1); return; }
+            var m = /var\s+ASSET_V\s*=\s*'([^']+)'/.exec(txt);
+            var latest = m && m[1];
+            if (!latest) { tryOne(i + 1); return; }
+            if (latest === ASSET_V) return;
+            var key = 'snt-asset-reload-' + latest;
+            if (sessionStorage.getItem(key)) return;
+            sessionStorage.setItem(key, '1');
+            var loc = global.location;
+            loc.replace(loc.pathname + '?v=' + encodeURIComponent(latest) + (loc.hash || ''));
+          })
+          .catch(function () { tryOne(i + 1); });
+      }
+      tryOne(0);
     } catch (e) { /* 隐私模式禁用存储：跳过自检 */ }
   }
 
