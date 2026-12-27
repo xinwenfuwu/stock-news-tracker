@@ -1,20 +1,91 @@
 {
-  "generatedAt": "2026-12-27 20:59",
+  "generatedAt": "2026-12-28 02:47",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
     {
-      "id": "abatwk8o",
-      "title": "中信建投研报认为，AI攻击让防护需求骤升。全球后量子密码迁移提速，微软将迁移目标由2029年底提前至2027年底，AWS 90%公有端点已支持PQC密钥交换，香港金管局成立量子金…",
+      "id": "ab34opzc",
+      "title": "再攻数论核心难题：OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天",
+      "tag": "科技/科学突破",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-27 22:42",
+      "datetime": "2026-12-27 22:42",
+      "source": "IT之家",
+      "url": "/1/048/260.htm",
+      "summary": "OpenAI 已于当地时间 12 月 25 日在其官方 GitHub 数学仓库中推送了新的预印本论文与配套文件，宣称证明了强 BSD 猜想。",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 60,
+      "momentum": 18,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab26htfn",
+      "title": "政策与安全事件共振，金融AI、量子安全与全栈信创迎催化，国产算力及金融软件升级需求有望进一步释放；“地量”之后，“地价”还有多远",
       "tag": "科技/量子",
-      "region": "中国",
+      "region": "全球",
       "concept": "quantum",
-      "time": "2026-12-27 20:55",
-      "datetime": "2026-12-27 20:55",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfquex5066953.d.html",
-      "summary": "中信建投研报认为，AI攻击让防护需求骤升。全球后量子密码迁移提速，微软将迁移目标由2029年底提前至2027年底，AWS 90%公有端点已支持PQC密钥交换，香港金管局成立量子金融专家小组，IOSCO呼吁加快迁移。AI攻防进入实战。国内抗量子收入仍为百万级试点，2027年有望迎来传统安全筑底与AI原生安全放量共振。",
+      "time": "2026-12-27 21:54",
+      "datetime": "2026-12-27 21:54",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2573666",
+      "summary": "①“地量”之后，“地价”还有多远；②政策与安全事件共振，金融AI、量子安全与全栈信创迎催化，国产算力及金融软件升级需求有望进一步释放；③今日全市场机构研报共发布1433篇，移为通信评级得到上调，19家公司获得首度覆盖，其中安琪酵母、科沃斯获新财富分析师深度覆盖；④在个股机构关注度排行中，羲禾科技首次上榜，前五名依次为五粮液>会稽山>众生药业>贵州茅台>羲禾科技。",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "人工智能",
+        "算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "abazrch2",
+      "title": "谷歌为 Gemini 新增密码分析防护：禁止利用模型破解广泛使用的加密体系",
+      "tag": "科技/量子",
+      "region": "全球",
+      "concept": "quantum",
+      "time": "2026-12-27 23:05",
+      "datetime": "2026-12-27 23:05",
+      "source": "IT之家",
+      "url": "/1/048/262.htm",
+      "summary": "谷歌更新生成式 AI 禁用政策，在最新 Gemini 模型上推出防护机制，阻止模型被用于破解主流加密算法，同时保障安全防御、学术研究等合法场景的正常使用。",
       "relatedStocks": [
         "国盾量子",
         "光迅科技",
@@ -37,8 +108,8 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 46,
-      "momentum": 36,
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
@@ -81,32 +152,42 @@
       "_auto": true
     },
     {
-      "id": "ab6zvtpx",
-      "title": "马斯克发出警告：数字超级智能将在明年超越几乎所有人类",
-      "tag": "科技/科学突破",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-27 18:30",
-      "datetime": "2026-12-27 18:30",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfqpxf0664513.d.html",
-      "summary": "【马斯克发出警告：数字超级智能将在明年超越几乎所有人类】美国特斯拉首席执行官马斯克近日在社交平台上发文称，到2027年，数字超级智能将在所有方面超越几乎所有人类。这一表态是他在回应麻省理工学院物理学家泰格马克的相关言论时作出的。泰格马克表示，随着人工智能在数学和编程领域持续进步，系统或可加速自我改进，形成迭代速度不断加快的循环。他接触的多家人工智能公司内部人士认为，人类最早可…",
+      "id": "abe3autl",
+      "title": "华为鲲鹏+数字货币+量子科技+数据安全+AI应用！公司在抗量子密码技术领域已形成全链条技术布局",
+      "tag": "科技/量子",
+      "region": "全球",
+      "concept": "quantum",
+      "time": "2026-12-27 22:06",
+      "datetime": "2026-12-27 22:06",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2573774",
+      "summary": "①华为鲲鹏+数字货币+量子科技+数据安全+AI应用！这家公司在抗量子密码技术领域已形成全链条技术布局；②军工+商业航天+华为昇腾+智能驾驶！这家公司签订7亿元完整装备系统等订购合同；③存储芯片+硅片+MCU芯片！公司拟合计157亿元加码硅材料产能。",
       "relatedStocks": [
-        "AI应用",
-        "算力"
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
+        "量子科技",
+        "网络安全",
+        "军工",
+        "光伏",
+        "商业航天",
+        "半导体"
       ],
-      "bearConcepts": [],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
       "bullIndustries": [
-        "AI应用",
-        "算力基础设施",
-        "计算机"
+        "电子",
+        "计算机",
+        "通信",
+        "国防军工",
+        "电力设备"
       ],
-      "bearIndustries": [],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
       "heat": 24,
       "momentum": 18,
       "shockHint": 38,
@@ -150,16 +231,16 @@
       "_auto": true
     },
     {
-      "id": "ab173us8p",
-      "title": "纳指ETF易方达(159696)将于2026年12月28日开市起停牌，自2026年12月28日10:30起复牌，停牌期间赎回业务照常办理。",
+      "id": "abc3csk4",
+      "title": "纳指ETF汇添富(159660)将于2026年12月28日开市起停牌，自2026年12月28日10:30起复牌，停牌期间赎回业务照常办理。",
       "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-27 19:24",
-      "datetime": "2026-12-27 19:24",
+      "time": "2026-12-27 19:25",
+      "datetime": "2026-12-27 19:25",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2573725",
-      "summary": "纳指ETF易方达(159696)将于2026年12月28日开市起停牌，自2026年12月28日10:30起复牌，停牌期间赎回业务照常办理。",
+      "url": "https://www.cls.cn/detail/2573721",
+      "summary": "纳指ETF汇添富(159660)将于2026年12月28日开市起停牌，自2026年12月28日10:30起复牌，停牌期间赎回业务照常办理。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -176,227 +257,161 @@
         "顺周期"
       ],
       "heat": 87,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1bvfhxb",
-      "title": "市场消息：以色列央行行长阿米尔·亚隆（Amir Yaron）已向总理提出辞职。",
-      "tag": "金融/宏观",
-      "region": "中国",
-      "concept": "bank",
-      "time": "2026-12-27 20:46",
-      "datetime": "2026-12-27 20:46",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfquez5641131.d.html",
-      "summary": "市场消息：以色列央行行长阿米尔·亚隆（Amir Yaron）已向总理提出辞职。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 38,
-      "momentum": 51,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1vy0qa6",
-      "title": "以色列央行声明称，央行行长阿米尔·亚龙将辞职，以色列央行行长亚龙最多任职至2027年3月。",
-      "tag": "金融/宏观",
-      "region": "中国",
-      "concept": "bank",
-      "time": "2026-12-27 20:51",
-      "datetime": "2026-12-27 20:51",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfques5802545.d.html",
-      "summary": "以色列央行声明称，央行行长阿米尔·亚龙将辞职，以色列央行行长亚龙最多任职至2027年3月。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 55,
-      "momentum": 46,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "aba1excl",
-      "title": "泽连斯基称，乌克兰袭击了位于布良斯克地区的俄罗斯导弹部件工厂。",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-27 20:49",
-      "datetime": "2026-12-27 20:49",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfques5800430.d.html",
-      "summary": "泽连斯基称，乌克兰袭击了位于布良斯克地区的俄罗斯导弹部件工厂。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1cqn0sx",
-      "title": "黄金年内暴跌16% 华尔街齐声唱多：明年将迎新一轮飙升",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-27 20:33",
-      "datetime": "2026-12-27 20:33",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2573760",
-      "summary": "【黄金年内暴跌16% 华尔街齐声唱多：明年将迎新一轮飙升】财联社12月27日电，行情数据显示，今年迄今为止，金价已下跌约16%。若这一跌势持续到年底，这将是自2013年以来最大的年度跌幅。对于明年，华尔街各大投行齐声唱多，认为黄金将迎来新一轮飙升。乐观者认为，金价明年有望飙升近四成。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "贵金属",
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "有色金属",
-        "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abaz97xo",
-      "title": "美国地质调查局：雷克雅内斯海岭发生5.0级地震。",
-      "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-27 20:08",
-      "datetime": "2026-12-27 20:08",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfqpwz5171581.d.html",
-      "summary": "美国地质调查局：雷克雅内斯海岭发生5.0级地震。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab8i1za5",
-      "title": "当地时间12月27日，乌克兰首都基辅市传出爆炸声。此前，基辅拉响了防空警报。（央视新闻）",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-27 18:28",
-      "datetime": "2026-12-27 18:28",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfqpwz5124202.d.html",
-      "summary": "当地时间12月27日，乌克兰首都基辅市传出爆炸声。此前，基辅拉响了防空警报。（央视新闻）",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 38,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab31l8m2",
-      "title": "韩国 Naver Cloud 公共机构云服务遭黑客攻击，200 余家客户信息泄露",
-      "tag": "宏观/综合",
+      "id": "abczaz3x",
+      "title": "当地时间27日晚，伊拉克北部库尔德自治区（库区）安全部门消息人士称，一架无人机当晚袭击了伊库区首府埃尔比勒西北部的一处伊朗库尔德反对派组织营地。（央视新闻）",
+      "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-27 18:09",
-      "datetime": "2026-12-27 18:09",
-      "source": "IT之家",
-      "url": "/1/048/213.htm",
-      "summary": "Naver Cloud 面向公共机构的云服务被黑客攻击，超 200 家客户受影响，部分邮箱和电话泄露。Naver Cloud 已删除或停用 NKS 客户 API 认证密钥，并计划对攻击者提起刑事控告。#NaverCloud遭黑客攻击#",
+      "time": "2026-12-28 02:37",
+      "datetime": "2026-12-28 02:37",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfreut4948200.d.html",
+      "summary": "当地时间27日晚，伊拉克北部库尔德自治区（库区）安全部门消息人士称，一架无人机当晚袭击了伊库区首府埃尔比勒西北部的一处伊朗库尔德反对派组织营地。（央视新闻）",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 51,
+      "momentum": 41,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abzn68il",
+      "title": "当地时间12月27日，黎巴嫩军方发表声明称，以军对黎巴嫩巴勒贝克地区纳比希特镇的民宅发动空袭，遭袭房屋为黎军一名现役军人及其已退役兄弟的住所。黎军方驳斥了以方关于这些房屋内设有军…",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-28 02:18",
+      "datetime": "2026-12-28 02:18",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfreun5691296.d.html",
+      "summary": "当地时间12月27日，黎巴嫩军方发表声明称，以军对黎巴嫩巴勒贝克地区纳比希特镇的民宅发动空袭，遭袭房屋为黎军一名现役军人及其已退役兄弟的住所。黎军方驳斥了以方关于这些房屋内设有军事设施的说法，强调遭袭建筑均无任何军事用途。（央视新闻）",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 42,
+      "momentum": 41,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab382klz",
+      "title": "基辅市长称，俄罗斯无人机袭击乌克兰首都基辅，造成一人死亡、六人受伤。",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-28 02:04",
+      "datetime": "2026-12-28 02:04",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfreun5685486.d.html",
+      "summary": "基辅市长称，俄罗斯无人机袭击乌克兰首都基辅，造成一人死亡、六人受伤。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abzqz151",
+      "title": "欧盟在快速支援部队与苏丹武装部队边境冲突升级之际呼吁克制，并重申尊重苏丹与埃塞俄比亚主权的立场。",
+      "tag": "地缘/政治",
+      "region": "欧洲",
+      "concept": "macro",
+      "time": "2026-12-28 01:59",
+      "datetime": "2026-12-28 01:59",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfreux0499642.d.html",
+      "summary": "欧盟在快速支援部队与苏丹武装部队边境冲突升级之际呼吁克制，并重申尊重苏丹与埃塞俄比亚主权的立场。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1rl1673",
+      "title": "沃达丰：数字业务遭遇网络攻击，部分客户有限信息遭访问",
+      "tag": "宏观/综合",
+      "region": "欧洲",
+      "concept": "macro",
+      "time": "2026-12-28 02:04",
+      "datetime": "2026-12-28 02:04",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfreut4933445.shtml",
+      "summary": "英国移动通信巨头沃达丰表示，公司数字业务遭到网络攻击。部分客户的少量信息被获取，已于周日通过邮件通知受影响用户。沃达丰12月22日发现...",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -414,53 +429,92 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 38,
-      "momentum": 18,
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1kmv2v3",
-      "title": "下载电视剧却收到 Windows 恶意软件，知名 BT 网站 EZTV 遭黑客入侵",
-      "tag": "宏观/综合",
+      "id": "ab4jbe5c",
+      "title": "黎军方否认遭以军袭击建筑内有军事设施",
+      "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-27 17:43",
-      "datetime": "2026-12-27 17:43",
-      "source": "IT之家",
-      "url": "/1/048/209.htm",
-      "summary": "抽查 500 个资源中 498 个指向 ZIP 压缩包，内含带签名的 Windows 可执行程序，部分用户称微软 Defender 已拦截。恶意资源仍未被清理，运营方暂未回应。#EZTV遭黑客入侵#",
+      "time": "2026-12-28 02:21",
+      "datetime": "2026-12-28 02:21",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2573819",
+      "summary": "财联社12月28日电，黎巴嫩军方当地时间12月27日发表声明称，以军对黎巴嫩巴勒贝克地区纳比希特镇的民宅发动空袭，遭袭房屋为黎军一名现役军人及其已退役兄弟的住所。黎军方驳斥了以方关于这些房屋内设有军事设施的说法，强调遭袭建筑均无任何军事用途。黎军方表示，此次空袭是以色列持续袭击黎巴嫩、侵犯黎国家主权的又一例证，公然违反有关停火安排及国际法。黎军方同时谴责以色列持续占领黎巴嫩部…",
       "relatedStocks": [
-        "宽基指数"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "周期股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "公用事业"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
+        "航空",
+        "旅游"
       ],
-      "heat": 33,
-      "momentum": 18,
+      "heat": 24,
+      "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab14494vg",
-      "title": "当地时间12月27日，瑞典警方表示，在瑞典首都斯德哥尔摩南部发生枪击事件，造成两人死亡。目前，警方已逮捕两名涉嫌谋杀的嫌疑人，该事件被定性为“谋杀和持械严重暴力犯罪”。（央视新闻）",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-27 18:02",
-      "datetime": "2026-12-27 18:02",
+      "id": "ab1myvfvh",
+      "title": "当地时间12月27日，加勒比共同体（加共体）政府首脑会议发表声明，对美国不断升级对古巴的军事行动威胁表示关切。声明指出，军事行动将严重影响古巴民众以及在古巴工作和学习的加共体成员…",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-28 00:03",
+      "datetime": "2026-12-28 00:03",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfqpxf0646609.d.html",
-      "summary": "当地时间12月27日，瑞典警方表示，在瑞典首都斯德哥尔摩南部发生枪击事件，造成两人死亡。目前，警方已逮捕两名涉嫌谋杀的嫌疑人，该事件被定性为“谋杀和持械严重暴力犯罪”。（央视新闻）",
+      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfqynx5599584.d.html",
+      "summary": "当地时间12月27日，加勒比共同体（加共体）政府首脑会议发表声明，对美国不断升级对古巴的军事行动威胁表示关切。声明指出，军事行动将严重影响古巴民众以及在古巴工作和学习的加共体成员国公民的生活，并可能危及整个加勒比地区的社会和经济稳定。（央视新闻）",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 47,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1vo2y4f",
+      "title": "厄瓜多尔发生沉船事故 已致6人死亡12人失踪",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-27 23:57",
+      "datetime": "2026-12-27 23:57",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfqynq5764586.d.html",
+      "summary": "【厄瓜多尔发生沉船事故 已致6人死亡12人失踪】据厄瓜多尔方面当地时间27日消息，该国埃斯梅拉达斯海域发生沉船事故，造成6人死亡，另有12人失踪。（央视新闻）",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -476,44 +530,74 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 29,
+      "heat": 47,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab13ysmld",
-      "title": "黄仁勋谈未来智能趋势，英伟达赋能传统企业 - 新浪网",
-      "tag": "科技/AI",
+      "id": "ab1aqvgez",
+      "title": "印度梅加拉亚邦一非法煤矿据报发生爆炸 造成5人死亡",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-26 00:49",
+      "datetime": "2026-12-26 00:49",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfknhz6959911.shtml",
+      "summary": "印度报业托拉斯（PTI）周五援引一名未具名高级警官报道称，印度东北部梅加拉亚邦一座非法煤矿周四发生爆炸，造成5名矿工死亡，另有数人据信被困。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 47,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1abnx5e",
+      "title": "AI数学也产能过剩了？费马大定理推广版都没轮上发布！ - 智源社区",
+      "tag": "科技/科学突破",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-27 17:25",
-      "datetime": "2026-12-27 17:25",
+      "time": "2026-12-27 16:00",
+      "datetime": "2026-12-27 16:00",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdXRGbVpQWV9uSDFIQUYxUU5fbFFmU1lHcjlsMDZ0MHBxUTl3RFp4R0VvOERtX200RGlrX0RkRFczYjNYb3REUlhSTGVHTERuOGJXcWZtMVhSa3FHanZBbzluSk5LLUFRd25fRU1TbjgzVktEdEFpVkRVNlZfV3VrZA?oc=5",
-      "summary": "黄仁勋谈未来智能趋势，英伟达赋能传统企业 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5CUGlKeXZfT3p3aklMU1F1UnJXT2pscEZ6S2Q4SmJISzBqa0cxWEVoMFNsUFhGalp6S0x4ci1IOGlCbTEzRUdHaQ?oc=5",
+      "summary": "AI数学也产能过剩了？费马大定理推广版都没轮上发布！ - 智源社区",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "AI应用",
+        "算力"
       ],
       "bullConcepts": [
+        "人工智能",
         "AI算力",
-        "半导体",
         "国产替代"
       ],
-      "bearConcepts": [
-        "传统软件"
-      ],
+      "bearConcepts": [],
       "bullIndustries": [
-        "半导体",
+        "计算机",
         "AI应用",
         "算力基础设施"
       ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
+      "bearIndustries": [],
+      "heat": 38,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -552,79 +636,6 @@
       ],
       "heat": 47,
       "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abb634bh",
-      "title": "Coinbase圣诞日遭攻击 加密盗窃破百亿美元再度推升网络安全支出",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-27 08:26",
-      "datetime": "2026-12-27 08:26",
-      "source": "智通财经APP",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-27/doc-inkfpnmh6151429.shtml",
-      "summary": "加密货币交易所Coinbase（COIN.US）遭黑客攻击，攻击者利用一处存款处理漏洞窃取公司现金。该公司首席安全官Jeff Lunglhofer证实...",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "数字货币",
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 42,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab7r51hj",
-      "title": "美国前国防部长、中央情报局前局长莱昂·帕内塔近日在接受美国MS NOW新闻频道采访时，就近期多家美国媒体所报道的美国政府考虑对古巴采取军事行动一事警告称，对古巴采取军事行动不会像…",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-27 19:02",
-      "datetime": "2026-12-27 19:02",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfqpwu5872934.d.html",
-      "summary": "美国前国防部长、中央情报局前局长莱昂·帕内塔近日在接受美国MS NOW新闻频道采访时，就近期多家美国媒体所报道的美国政府考虑对古巴采取军事行动一事警告称，对古巴采取军事行动不会像此前美军在在委内瑞拉采取的行动那样简单。帕内塔称，美军此前在委内瑞拉的行动是一场情报行动，而针对古巴的行动听起来则更像是一场“全面军事行动”，其中存在许多令人担忧的问题。帕内塔指出，美国目前将大量军事…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
