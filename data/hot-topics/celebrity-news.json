@@ -1,9 +1,42 @@
 {
-  "generatedAt": "2026-12-28 02:47",
+  "generatedAt": "2026-12-28 07:39",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
-  "autoCount": 24,
+  "autoCount": 23,
   "events": [
+    {
+      "id": "ap1cvu85g",
+      "title": "谷歌限制Gemini破解主流加密算法，部分基础数学研究请求也可能被拒 - 凤凰网科技",
+      "tag": "人物/谷歌",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-28 06:43",
+      "datetime": "2026-12-28 06:43",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBJZndKWENHQUhHNVFsYjhQTUFnRld4SDhmeE5md2RLbXZydTJoN1ptNGZkYjdGdTdMQnN3NjN0dXd5NnhJaFFPOVFlUTU?oc=5",
+      "summary": "谷歌限制Gemini破解主流加密算法，部分基础数学研究请求也可能被拒 - 凤凰网科技",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 38,
+      "momentum": 26,
+      "shockHint": 50,
+      "_auto": true
+    },
     {
       "id": "ap34opzc",
       "title": "再攻数论核心难题：OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天",
@@ -69,9 +102,41 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
+      "heat": 33,
       "momentum": 18,
       "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "apqo5h64",
+      "title": "AI最早明年失控？马斯克重磅预警：数字超级智能将全面超越人类 - 财联社",
+      "tag": "人物/马斯克",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-28 04:29",
+      "datetime": "2026-12-28 04:29",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5PS0laWlVnNFJ1b21VQ3p3WFp5dnlIYm5JMEtOLVlBajgxeElXQlFmNFJDWFZJeDNMZ1Fsa3A2VEt6MDQ2REFMMw?oc=5",
+      "summary": "AI最早明年失控？马斯克重磅预警：数字超级智能将全面超越人类 - 财联社",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 38,
       "_auto": true
     },
     {
@@ -117,16 +182,93 @@
       "_auto": true
     },
     {
-      "id": "ap1p2yj70",
-      "title": "特朗普：伊朗称其核活动“比以往更强”。这到底是怎么回事？",
+      "id": "ap1ygegxl",
+      "title": "快讯！塞尔维亚选举产生新总统！特朗普：古巴正在生产导弹！六国联合声明！贵金属板块走势分化",
       "tag": "人物/特朗普",
       "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-28 02:22",
-      "datetime": "2026-12-28 02:22",
+      "concept": "shale",
+      "time": "2026-12-28 07:25",
+      "datetime": "2026-12-28 07:25",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/money/nmetal/gjshz/2026-12-28/doc-inkfrrkp4788381.shtml",
+      "summary": "来源：期货日报 塞尔维亚“学生再次获胜”公民团体：萨伊契奇在总统选举中获胜 据央视消息，当地时间27日，“学生再次获胜”公民团体宣布...",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "军工",
+        "贵金属",
+        "油气"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "有色金属",
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 33,
+      "momentum": 41,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap9y9ak8",
+      "title": "AI 能否让人们过上更好的生活？微软 CEO 纳德拉：我也说不准",
+      "tag": "人物/微软",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-28 07:25",
+      "datetime": "2026-12-28 07:25",
+      "source": "IT之家",
+      "url": "/1/048/274.htm",
+      "summary": "微软 CEO 纳德拉将当前 AI 热潮类比文艺复兴，虽承认 AI 规模定律带来技术突破，但担忧其未必改善当下人们生活，认为技术雄心应落脚于实际民生改善。#纳德拉谈AI发展#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap18uupr3",
+      "title": "三星电子会长李在镕将于 2027 年 1 月 2 日召集三星集团全系子公司社长团举行新年晚宴，共同商讨新一年的经营战略。",
+      "tag": "人物/三星",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-28 07:31",
+      "datetime": "2026-12-28 07:31",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfreuv5523457.d.html",
-      "summary": "特朗普：伊朗称其核活动“比以往更强”。这到底是怎么回事？",
+      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfrrkt0364198.d.html",
+      "summary": "三星电子会长李在镕将于 2027 年 1 月 2 日召集三星集团全系子公司社长团举行新年晚宴，共同商讨新一年的经营战略。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -142,8 +284,77 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 33,
+      "heat": 24,
       "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apk27ai5",
+      "title": "特朗普发文称不会签署芯片管制法案 因为它“没有必要”且会严重损害美中关系",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-28 07:30",
+      "datetime": "2026-12-28 07:30",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2573856",
+      "summary": "【特朗普发文称不会签署芯片管制法案 因为它“没有必要”且会严重损害美中关系】财联社12月28日电，美国总统特朗普当地时间27日在社交媒体平台上发文称，自己不会签署《2026年出口管制现代化法案》，理由是“它没有必要，且会严重损害美中关系”。特朗普称，该法案“仅仅是为了虚张声势”，而美国已经拥有了法律使得能够采取措施保护美国制造的产品。特朗普强调：“请记住，几乎所有的芯片都是在…",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 51,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1eoys5t",
+      "title": "消息称三星 Galaxy Z Fold 9 系列折叠屏手机将重新支持 S Pen 手写笔",
+      "tag": "人物/三星",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-28 06:47",
+      "datetime": "2026-12-28 06:47",
+      "source": "IT之家",
+      "url": "/1/048/268.htm",
+      "summary": "据科技媒体 SammyGuru 报道，三星笔记 4.4.51.9 版本代码显示，F98 机型（疑似 Z Fold 9 与 Z Fold 9 Ultra）出现在笔迹预测与 UBD 低延迟输入设备列表中，暗示三星正为新款折叠屏适配手写笔。#三星 Z Fold 9# #S Pen#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
@@ -191,119 +402,6 @@
       "_auto": true
     },
     {
-      "id": "ap1si9n7s",
-      "title": "微软CEO纳德拉：呼吁限制人工智能代理的系统访问权限。",
-      "tag": "人物/微软",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-27 23:50",
-      "datetime": "2026-12-27 23:50",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfqynv5014787.d.html",
-      "summary": "微软CEO纳德拉：呼吁限制人工智能代理的系统访问权限。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1tauy34",
-      "title": "微软CEO纳德拉：人工智能应配备紧急制动装置，经批准的人员可以拉动该装置。",
-      "tag": "人物/微软",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-27 23:49",
-      "datetime": "2026-12-27 23:49",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfqynq5761650.d.html",
-      "summary": "微软CEO纳德拉：人工智能应配备紧急制动装置，经批准的人员可以拉动该装置。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap7qnznf",
-      "title": "三星会长李在镕将举行新年CEO晚宴 研讨AI、机器人等业务方向",
-      "tag": "人物/三星",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-27 13:26",
-      "datetime": "2026-12-27 13:26",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfqcif5230477.shtml",
-      "summary": "据业界12月27日消息，三星电子会长李在镕将与三星集团旗下所有子公司首席执行官举行新年首场晚宴，研讨2027年经营战略。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 56,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
       "id": "apjsovg6",
       "title": "Meta新闻授权合同曝光 仅一家媒体的年费就超1亿元",
       "tag": "人物/Meta",
@@ -329,7 +427,44 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 47,
+      "heat": 51,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1pg1hqh",
+      "title": "机构：HBM需求不再高度依赖英伟达 三星、海力士竞争将加剧",
+      "tag": "人物/英伟达",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-27 11:51",
+      "datetime": "2026-12-27 11:51",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpwzi5310153.shtml",
+      "summary": "市场调研机构Omdia在近期报告中预测：英伟达在全部HBM需求中的占比，将从去年的71%降至今年的57%，明年进一步下滑至43%，两年累计下降28个百分点。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 42,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -368,112 +503,7 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 38,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1owaq57",
-      "title": "美国总统特朗普表示，他已指示政府禁止从美国向索马里汇款，理由是福利欺诈和国家安全问题。特朗普声称，数十亿美元的欺诈性福利金已被转移至海外，其中部分资金流入了恐怖组织。预计将出台一…",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-28 01:21",
-      "datetime": "2026-12-28 01:21",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfreun5670685.d.html",
-      "summary": "美国总统特朗普表示，他已指示政府禁止从美国向索马里汇款，理由是福利欺诈和国家安全问题。特朗普声称，数十亿美元的欺诈性福利金已被转移至海外，其中部分资金流入了恐怖组织。预计将出台一项行政命令，但尚未公布实施日期。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
       "heat": 29,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1pg1hqh",
-      "title": "机构：HBM需求不再高度依赖英伟达 三星、海力士竞争将加剧",
-      "tag": "人物/英伟达",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-27 11:51",
-      "datetime": "2026-12-27 11:51",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpwzi5310153.shtml",
-      "summary": "市场调研机构Omdia在近期报告中预测：英伟达在全部HBM需求中的占比，将从去年的71%降至今年的57%，明年进一步下滑至43%，两年累计下降28个百分点。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1ps5mdh",
-      "title": "特斯拉获批收购德国机床厂商，马斯克落子机器人上游设备，机构称数控系统是数控机床成本占比较高的核心零部件，具有较高的附加值，这家公司主要提供数控和驱动系统",
-      "tag": "人物/特斯拉",
-      "region": "欧洲",
-      "concept": "green",
-      "time": "2026-12-27 20:01",
-      "datetime": "2026-12-27 20:01",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2573744",
-      "summary": "特斯拉获批收购德国机床厂商，马斯克落子机器人上游设备，机构称数控系统是数控机床成本占比较高的核心零部件，具有较高的附加值，这家公司主要提供数控和驱动系统，另一家的产品被称为工业的“牙齿”，广泛应用于高端数控机床加工关键零部件。",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
-      ],
-      "bearConcepts": [
-        "传统车企"
-      ],
-      "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
-      ],
-      "bearIndustries": [
-        "传统汽车制造"
-      ],
-      "heat": 24,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -511,37 +541,6 @@
       ],
       "bearIndustries": [
         "传统IT服务"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "aprdncmw",
-      "title": "马斯克：Starlink在地球最偏远的地区提供高带宽和最低延迟。",
-      "tag": "人物/马斯克",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-28 00:22",
-      "datetime": "2026-12-28 00:22",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfqynz0590927.d.html",
-      "summary": "马斯克：Starlink在地球最偏远的地区提供高带宽和最低延迟。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
       ],
       "heat": 33,
       "momentum": 18,
@@ -637,7 +636,7 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
@@ -671,84 +670,6 @@
         "传统汽车制造"
       ],
       "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "aphiymd2",
-      "title": "亚马逊拍出了本年度最受热议的影片之一 随后却选择不予发行",
-      "tag": "人物/亚马逊",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-25 17:07",
-      "datetime": "2026-12-25 17:07",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfivks0891999.shtml",
-      "summary": "亚马逊工作室当初批准这部耗资4500万美元、围绕OpenAI的电影项目时，并无明显矛盾。高管们认为，这部以批判性、喜剧视角讲述全球最强人工智能技术诞生过程的作品...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap9q5xal",
-      "title": "SpaceX百万颗AI卫星获批后遭环保组织申诉阻击",
-      "tag": "人物/SpaceX",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-25 16:51",
-      "datetime": "2026-12-25 16:51",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfivks0877951.shtml",
-      "summary": "今年1月，SpaceX（NASDAQ： SPCX）向美国联邦通信委员会（FCC）提交了一项史无前例的计划：在近地轨道部署最多100万颗名为“Starmind”的太阳能人工智能（AI）卫星...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -860,6 +781,37 @@
       ],
       "bearIndustries": [
         "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1co2itc",
+      "title": "普京下令2027年征召28.6万名义务兵 较今年增加10%",
+      "tag": "人物/普京",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-25 19:36",
+      "datetime": "2026-12-25 19:36",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfiztc6482488.shtml",
+      "summary": "据报道，根据俄罗斯总统普京签署的一项法令，俄罗斯计划明年征召28.6万名18至30岁的男性入伍。 注：2026年法令设定的目标为26.1万人 注：普京于12月早些时候签署法令...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
       ],
       "heat": 24,
       "momentum": 18,
