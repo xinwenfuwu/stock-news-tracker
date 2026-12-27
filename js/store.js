@@ -201,6 +201,37 @@ const Store = {
     return n;
   },
 
+  /** 20261226f（方案A）：dailyData 独立键名。大体积「每日行情数据」从主 Store.data 剥离，
+   *  避免深响应式遍历 + 每次全量 JSON.stringify 把主线程占满 → 顶部导航点击排队/假死。
+   *  对外 D.dailyData 通过 enumerable:false 访问器保持完全等价（读写/模板响应式不变）。 */
+  dailyDataKey() { return this.STORAGE_KEY + '::dailyData'; },
+
+  /** 在 this.data 上安装 dailyData 访问器（enumerable:false）：
+   *  deep watch 的 traverse 与 JSON.stringify 只遍历可枚举键，故完全跳过 dailyData；
+   *  但 D.dailyData 的读写、Object.keys/assign、模板响应式全部照常指向独立响应式对象。 */
+  _attachDailyDataAccessor(Vue) {
+    const store = this;
+    Object.defineProperty(this.data, 'dailyData', {
+      enumerable: false,
+      configurable: true,
+      get() { return store._dailyData; },
+      set(v) {
+        const next = (v && typeof v === 'object') ? v : {};
+        // 保持同一响应式引用，避免模板/闭包持有的 D.dailyData 引用失效
+        Object.keys(store._dailyData).forEach(k => { delete store._dailyData[k]; });
+        Object.assign(store._dailyData, next);
+        store._saveDailyData();
+      }
+    });
+  },
+
+  /** 独立键即时落盘（dailyData 变更不触发主 data 的 deep watch，需显式落盘） */
+  _saveDailyData() {
+    try {
+      localStorage.setItem(this.dailyDataKey(), JSON.stringify(this._dailyData));
+    } catch (e) { console.error('每日行情数据保存失败（可能超出存储上限）', e); }
+  },
+
   /** 初始化（需传入 Vue 以建立响应式；account = { username, role }） */
   init(Vue, account) {
     const username = (account && account.username) || '';
@@ -214,9 +245,28 @@ const Store = {
     } catch (e) {
       console.warn('数据解析失败，使用默认数据', e);
     }
+    // 20261226f（方案A）：从主存档剥离 dailyData，优先取独立键，旧档自动迁移一次
+    let dailyInit = {};
+    let migratedFromLegacy = false;
+    try {
+      const rawDaily = localStorage.getItem(this.dailyDataKey());
+      if (rawDaily) dailyInit = JSON.parse(rawDaily) || {};
+    } catch (e) { /* 独立键损坏则回退旧档 */ }
+    if (saved && saved.dailyData && typeof saved.dailyData === 'object') {
+      // 旧账号主存档里还带着 dailyData：搬到独立键（独立键已有数据时以独立键为准，避免覆盖更新的数据）
+      const legacyDaily = saved.dailyData;
+      delete saved.dailyData;
+      if (!dailyInit || !Object.keys(dailyInit).length) { dailyInit = legacyDaily; migratedFromLegacy = true; }
+      try { localStorage.setItem(this.STORAGE_KEY, JSON.stringify(saved)); } catch (e) {}
+    }
     const defaults = this._default();
-    // 合并已存数据与默认结构
+    // 合并已存数据与默认结构（dailyData 不进入主响应式对象）
+    delete defaults.dailyData;
     this.data = Vue.reactive(Object.assign(defaults, saved || {}));
+    this._dailyData = Vue.reactive(dailyInit && typeof dailyInit === 'object' ? dailyInit : {});
+    this._attachDailyDataAccessor(Vue);
+    // 旧档迁移后立即落盘独立键，避免 300ms 防抖窗口内刷新导致旧档已从主键删除、独立键尚未写入而丢数据
+    if (migratedFromLegacy) this._saveDailyData();
     if (!this.data.settings || !this.data.settings.categories) {
       this.data.settings = { categories: [...this.DEFAULT_CATEGORIES], proxyUrl: '' };
     }
@@ -243,7 +293,7 @@ const Store = {
         cur.every(c => OLD_DEFAULTS.includes(c))) {
       this.data.settings.categories = [...this.DEFAULT_CATEGORIES];
     }
-    if (!this.data.dailyData) this.data.dailyData = {};
+    if (!this._dailyData || typeof this._dailyData !== 'object') this._dailyData = Vue.reactive({});
     if (!this.data.hotTopicSnapshots || typeof this.data.hotTopicSnapshots !== 'object') {
       this.data.hotTopicSnapshots = {};
     }
@@ -293,6 +343,7 @@ const Store = {
     const flush = () => {
       try {
         localStorage.setItem(this.STORAGE_KEY, JSON.stringify(this.data));
+        this._saveDailyData();
       } catch (e) {
         console.error('保存失败（可能超出存储上限）', e);
       }
@@ -307,21 +358,25 @@ const Store = {
     this._autosavePauseDepth = 0;
     this._autosaveFlush = flush;
     this._autosaveDirtyCbs = [];
+    const onDirty = () => {
+      if (this._autosavePauseDepth > 0) return;
+      clearTimeout(timer);
+      timer = setTimeout(flush, 300);
+      const cbs = this._autosaveDirtyCbs;
+      for (let i = 0; i < cbs.length; i++) { try { cbs[i](); } catch (e) {} }
+    };
     const bind = () => {
       if (this._autosaveUnwatch) { try { this._autosaveUnwatch(); } catch (e) {} }
-      this._autosaveUnwatch = Vue.watch(
-        this.data,
-        () => {
-          if (this._autosavePauseDepth > 0) return;
-          clearTimeout(timer);
-          timer = setTimeout(flush, 300);
-          const cbs = this._autosaveDirtyCbs;
-          for (let i = 0; i < cbs.length; i++) { try { cbs[i](); } catch (e) {} }
-        },
-        { deep: true }
-      );
+      this._autosaveUnwatch = Vue.watch(this.data, onDirty, { deep: true });
+      if (this._dailyUnwatch) { try { this._dailyUnwatch(); } catch (e) {} }
+      this._dailyUnwatch = Vue.watch(this._dailyData, onDirty, { deep: true });
+    };
+    const unbind = () => {
+      if (this._autosaveUnwatch) { try { this._autosaveUnwatch(); } catch (e) {} this._autosaveUnwatch = null; }
+      if (this._dailyUnwatch) { try { this._dailyUnwatch(); } catch (e) {} this._dailyUnwatch = null; }
     };
     this._autosaveBind = bind;
+    this._autosaveUnbind = unbind;
     bind();
     // 关闭 / 刷新页面前立即落盘：兜底防抖窗口内（300ms）的数据不会因页面卸载而丢失
     if (typeof window !== 'undefined') {
@@ -334,10 +389,7 @@ const Store = {
    *  批量期间每次写不再触发全量遍历/序列化（支持嵌套：按深度计数）。 */
   pauseAutosave() {
     this._autosavePauseDepth = (this._autosavePauseDepth || 0) + 1;
-    if (this._autosavePauseDepth === 1 && this._autosaveUnwatch) {
-      try { this._autosaveUnwatch(); } catch (e) {}
-      this._autosaveUnwatch = null;
-    }
+    if (this._autosavePauseDepth === 1 && this._autosaveUnbind) this._autosaveUnbind();
   },
 
   /** 20261226d：密集批量写入结束后调用——重新绑定 watcher，并把暂停期间的变更统一落盘一次
@@ -370,6 +422,7 @@ const Store = {
   saveNow() {
     try {
       localStorage.setItem(this.STORAGE_KEY, JSON.stringify(this.data));
+      this._saveDailyData();
     } catch (e) {
       console.error('保存失败（可能超出存储上限）', e);
     }
@@ -667,14 +720,19 @@ const Store = {
   },
 
   // ===== 导入导出 =====
+  // 20261226f（方案A）：dailyData 已剥离到独立键，导出/云同步时合回，保持对外 JSON 契约逐字段不变
   exportJSON() {
-    return JSON.stringify(this.data, null, 2);
+    const out = Object.assign({}, this.data, { dailyData: this._dailyData });
+    return JSON.stringify(out, null, 2);
   },
 
   importJSON(jsonStr) {
     const obj = JSON.parse(jsonStr);
     const defaults = this._default();
-    Object.assign(this.data, Object.assign(defaults, obj));
+    delete defaults.dailyData;
+    const { dailyData, ...rest } = obj;
+    Object.assign(this.data, Object.assign(defaults, rest));
+    if (dailyData && typeof dailyData === 'object') this.data.dailyData = dailyData;
   },
 
   clearAll() {
@@ -688,5 +746,7 @@ const Store = {
         Object.keys(this.data[k]).forEach(key => delete this.data[k][key]);
       }
     });
+    // 20261226f（方案A）：dailyData 为不可枚举访问器，需单独清空
+    this.data.dailyData = {};
   }
 };
