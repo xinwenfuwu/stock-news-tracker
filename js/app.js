@@ -13329,16 +13329,28 @@ const app = createApp({
     // 20261110k：窗口改为股市收盘窗口（tradingDayOffsetISO / rangeStartISO），按交易日而非自然日。
     const INFL_WINDOW_DAYS = 10;
     /** 影响力事件当前生效的窗口天数：选了「近 N 日」用它，未选则用默认 10 日 */
-    /** 20261222e：新闻池保留窗口（自然日，含今天）。
-     *  原为 30 天（dateOffsetISO(30) 起算共 31 天），四源快讯落盘后真实新闻池达 3.7 万条、
-     *  唯一文本 3.2 万条 → 分词缓存反复淘汰、点击按钮产生 98~114s 同步长任务。
-     *  20261222d 先收窄为 10 天；20261222e 按用户明确要求进一步收窄为 9 天。
-     *  语义：含今天共 9 个自然日，**按自然日计算、含非交易日**（周末/节假日同样计入这 9 天），
-     *  距今超过 9 天的新闻既不加载也不入池（池内时间闸再卡一道）。
-     *  仅改「加载哪些天」这一条，不动评分/排序/口径/分类/方向红绿/账号规则。 */
-    const NEWS_POOL_DAYS = 9;
-    /** 新闻池起点：今天往前 (NEWS_POOL_DAYS - 1) 天，与 NEWS_POOL_DAYS 天窗口对齐（含今天共 9 天） */
-    function newsPoolStartISO() { return dateOffsetISO(NEWS_POOL_DAYS - 1); }
+    /** 20261228b：新闻池保留窗口 = 含今天共 5 个 A 股交易日（用户明确要求，从 9 个自然日收窄）。
+     *  历史：30 天 → 20261222d 10 天 → 20261222e 9 个自然日 → 20261228b 5 个交易日。
+     *  口径（用户确认）：交易日按 A 股开市安排排除周末与法定节假日休市
+     *  （复用 20261124b 的 CN_MARKET_HOLIDAYS_2026 / isTradingDayCN / shiftTradingDayCN）；
+     *  窗口起点 = 今天往前数 (NEWS_POOL_TRADING_DAYS - 1) 个交易日，起点至今天之间的所有
+     *  自然日（含窗口内的周末/非交易日）快讯整段保留，超出起点的既不加载也不入池
+     *  （装载起点 + 池内时间闸双重卡口，落盘侧 BRIEF_KEEP_TRADING_DAYS 对齐清理）。
+     *  仅改「加载哪些天」，不动评分/排序/口径/分类/方向红绿/账号规则。 */
+    const NEWS_POOL_TRADING_DAYS = 5;
+    /** 新闻池起点：今天往前数 (NEWS_POOL_TRADING_DAYS - 1) 个交易日的日期（含今天共 5 个交易日） */
+    function newsPoolStartISO() {
+      const d = new Date(); d.setHours(12, 0, 0, 0);
+      const s = shiftTradingDayCN(d, -(NEWS_POOL_TRADING_DAYS - 1));
+      const p = n => (n < 10 ? '0' : '') + n;
+      return s.getFullYear() + '-' + p(s.getMonth() + 1) + '-' + p(s.getDate());
+    }
+    /** 窗口覆盖的自然日跨度（含周末/节假日），供分词缓存 TTL 与统计只读使用 */
+    function newsPoolSpanDays() {
+      const s = new Date(String(newsPoolStartISO()) + 'T12:00:00').getTime();
+      const e = new Date(String(dateOffsetISO(0)) + 'T12:00:00').getTime();
+      return Math.max(1, Math.round((e - s) / 86400000) + 1);
+    }
     function inflDays() { return Number(inflRangeDays.value) || INFL_WINDOW_DAYS; }
     /** 取「今天往前 daysAgo 天」的 YYYY-MM-DD（用正午时刻，规避时区/夏令时跨日） */
     function dateOffsetISO(daysAgo) {
@@ -13531,7 +13543,7 @@ const app = createApp({
       _inflNewsPromise = (async () => {
       _inflNewsLoading = true;
       try {
-        // 只加载最近 NEWS_POOL_DAYS 天（20261222d：用户明确要求 30 天 → 10 天，只保留距离今日最近的 10 天）。
+        // 只加载 newsPoolStartISO() 起的窗口（20261228b：含今天共 5 个 A 股交易日，窗口内周末整段保留）。
         // 20261128a：新闻集合在 11 平台每日快照之外，补充两类可筛选来源——
         //   ① 同花顺 7×24 实时快讯（StockAPI.fetchThsLiveBriefs，滚动缓冲约 2~3 周；更早日期仍由每日快照覆盖）；
         //   ② 今日头条新闻（briefs-今日头条-日期.json，按来源拆分的完整头条新闻集合）。
@@ -13646,11 +13658,10 @@ const app = createApp({
           seenNews.add(key);
           uniqFlat.push(it);
         }
-        // 20261222d：池内时间闸——池内只保留「距今日最近 NEWS_POOL_DAYS 天」的条目。
+        // 20261222d → 20261228b：池内时间闸——池内只保留「newsPoolStartISO() 起（含今天共 5 个交易日）」的条目。
         //   背景：抓取脚本对源站被拦截的源会沿用历史快照（fallbackItemsFromRecent），
-        //   于是每日快照里每天都夹带一批 11-24 的旧快讯（实测每天 50 条、去重后仍是同一批），
-        //   只收窄「加载哪些天的文件」并不能保证池内只有 10 天的内容。
-        //   这里按条目自身 time 再卡一道，使「只保留最近 10 天」在数据层严格成立。
+        //   于是每日快照里每天都夹带一批旧快讯，只收窄「加载哪些天的文件」并不能保证池内只有窗口内的内容。
+        //   这里按条目自身 time 再卡一道（d >= poolStartISO，含窗口内周末），使「只保留 5 个交易日」在数据层严格成立。
         //   热榜条目按快照时间计（无独立发布时间），不参与时间闸；时间不可解析的条目一律保留（不误杀）。
         const poolStartISO = newsPoolStartISO();
         const gatedFlat = uniqFlat.filter(it => {
@@ -13706,7 +13717,8 @@ const app = createApp({
         minDate: min,
         maxDate: max,
         poolStartISO: newsPoolStartISO(),
-        newsPoolDays: NEWS_POOL_DAYS
+        newsPoolTradingDays: NEWS_POOL_TRADING_DAYS,
+        newsPoolDays: newsPoolSpanDays()
       };
     }
 
@@ -13829,18 +13841,18 @@ const app = createApp({
     //       ≥2 条报道的语义簇视为一个「事件」，首报时间 = 簇内最早 time，标题取簇内最长报道。
     //       seed 与自动事件语义重复时保留 seed（字段更全）。中国/美国/全世界按关键词分区，
     //       概念映射到 CONCEPT_INDEX 词表，保证双指标（影响人数/股民数）照常计算。
-    // 20261226b：分词缓存统一「9 天保存、超过自动删除」——
-    //   与 9 天新闻池窗口一致，不再按容量 LRU 淘汰。
-    //   每个条目记录首次写入时刻，超过 9 天（9×24h）自动删除；
+    // 20261226b → 20261228b：分词缓存统一「与新闻池窗口一致、超过自动删除」——
+    //   与 5 个交易日新闻池窗口覆盖的自然日跨度一致，不再按容量 LRU 淘汰。
+    //   每个条目记录首次写入时刻，超过窗口跨度自动删除；
     //   避免全表扫描拖慢主线程：清理按写入节流摊销（每 512 次写入或距上次 >60s 扫一次）。
-    //   _SEM_TOK_CACHE_MAX 仅作内存安全兜底（9 天池唯一文本约 1.5 万，正常远达不到）。
+    //   _SEM_TOK_CACHE_MAX 仅作内存安全兜底（5 交易日池唯一文本约 1 万，正常远达不到）。
     const _semTokCache = new Map();          // text -> Set（值结构不变，所有调用方零改动）
     const _semTokCacheTs = new Map();        // text -> 首次写入时刻(ms)
-    const _SEM_TOK_CACHE_TTL_MS = NEWS_POOL_DAYS * 86400000;   // 9 天保存
-    const _SEM_TOK_CACHE_MAX = 70000;        // 内存安全兜底上限（主淘汰口径为 9 天 TTL）
+    const _SEM_TOK_CACHE_TTL_MS = newsPoolSpanDays() * 86400000;   // 与 5 交易日窗口覆盖跨度一致
+    const _SEM_TOK_CACHE_MAX = 70000;        // 内存安全兜底上限（主淘汰口径为窗口 TTL）
     let _semTokCacheSweepAt = 0;
     let _semTokCacheWrites = 0;
-    /** 清理超过 9 天的过期条目（超过自动删除）；仅当极端超出安全上限时兜底淘汰最旧一批 */
+    /** 清理超过窗口跨度的过期条目（超过自动删除）；仅当极端超出安全上限时兜底淘汰最旧一批 */
     function _semTokCacheTrim(now) {
       const t = now == null ? Date.now() : now;
       const cutoff = t - _SEM_TOK_CACHE_TTL_MS;
@@ -13860,7 +13872,7 @@ const app = createApp({
       const now = Date.now();
       let t = _semTokCache.get(k);
       if (t) {
-        // 命中但已超过 9 天保存期 → 自动删除并重新分词（超过自动删除）
+        // 命中但已超过窗口保存期 → 自动删除并重新分词（超过自动删除）
         if (now - (_semTokCacheTs.get(k) || 0) > _SEM_TOK_CACHE_TTL_MS) {
           _semTokCache.delete(k); _semTokCacheTs.delete(k); t = null;
         } else return t;

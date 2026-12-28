@@ -13,12 +13,51 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
 /** 快照保留天数（与前端 HT_SNAPSHOT_KEEP_DAYS 保持一致） */
 const HT_SNAPSHOT_KEEP_DAYS = 60;
-/** 格隆汇快讯保留天数：单日约 0.45MB，比热点快照大，单独控制以约束仓库体积。
- *  20261222d：用户明确要求「四源只保留距离今日最近的 10 天」——30 天 → 10 天。
- *  20261222e：用户进一步要求「四源 10 天改为四源 9 天，只保留最近九天的新闻，包括非交易日，
- *  超出距今九天的新闻自动删除」——10 天 → 9 天（按自然日，含今天共 9 天，含周末/节假日）。
- *  与前端 js/app.js 的 NEWS_POOL_DAYS 保持一致（两者同为「含今天共 9 天」）。 */
-const BRIEF_KEEP_DAYS = 9;
+/** 四源快讯保留窗口 = 含今天共 5 个 A 股交易日（20261228b，用户明确要求，从 9 个自然日收窄）。
+ *  历史：30 天 → 10 天(20261222d) → 9 个自然日(20261222e) → 5 个交易日(20261228b)。
+ *  口径（用户确认）：交易日按 A 股开市安排排除周末与法定节假日休市（与前端 js/app.js 的
+ *  CN_MARKET_HOLIDAYS_2026 / isTradingDayCN / shiftTradingDayCN 逐字一致）；
+ *  窗口起点 = DATE 往前数 (BRIEF_KEEP_TRADING_DAYS - 1) 个交易日，起点至今天之间的所有
+ *  自然日（含窗口内周末/非交易日）快讯整段保留，早于起点的自动删除。
+ *  与前端 js/app.js 的 NEWS_POOL_TRADING_DAYS 保持一致。 */
+const BRIEF_KEEP_TRADING_DAYS = 5;
+
+/** A 股交易日历，依据上交所《2026年休市安排》（2025-12-22 公告），与前端 js/app.js 逐字一致。
+ *  法定休市区间（周末由 getUTCDay 判定）：元旦 01-01~01-03 / 春节 02-15~02-23 / 清明 04-04~04-06
+ *   / 劳动节 05-01~05-05 / 端午 06-19~06-21 / 中秋 09-25~09-27 / 国庆 10-01~10-07。
+ *  以 UTC 正午解析 YYYY-MM-DD，规避 GitHub Actions UTC 运行器的时区跨日。 */
+const CN_MARKET_HOLIDAYS_2026 = [
+  ['2026-01-01', '2026-01-03'], ['2026-02-15', '2026-02-23'],
+  ['2026-04-04', '2026-04-06'], ['2026-05-01', '2026-05-05'],
+  ['2026-06-19', '2026-06-21'], ['2026-09-25', '2026-09-27'],
+  ['2026-10-01', '2026-10-07']
+];
+function isTradingDayCN(d) {
+  if (!d) return false;
+  const day = d.getUTCDay();
+  if (day === 0 || day === 6) return false;
+  const y = d.getUTCFullYear();
+  if (y === 2026) {
+    const p = n => (n < 10 ? '0' : '') + n;
+    const key = y + '-' + p(d.getUTCMonth() + 1) + '-' + p(d.getUTCDate());
+    for (const h of CN_MARKET_HOLIDAYS_2026) if (key >= h[0] && key <= h[1]) return false;
+  }
+  return true;
+}
+/** 按 A 股开市安排平移 n 个交易日；n=0 且当天休市时向前取最近交易日。 */
+function shiftTradingDayCN(d, n) {
+  const cur = new Date(d.getTime());
+  cur.setUTCHours(12, 0, 0, 0);
+  const step = n > 0 ? 1 : -1;
+  while (!isTradingDayCN(cur)) cur.setUTCDate(cur.getUTCDate() + step);
+  let left = Math.abs(n);
+  while (left > 0) {
+    cur.setUTCDate(cur.getUTCDate() + step);
+    while (!isTradingDayCN(cur)) cur.setUTCDate(cur.getUTCDate() + step);
+    left--;
+  }
+  return cur.toISOString().slice(0, 10);
+}
 /** 每个站点抓取并保留的热点条数。
  * batch16：以前固定 10 条，用户反馈「统计的还是前 10 个」；
  * 现在提高到 50 条，让跨站重合榜 / 主题分类统计能覆盖时间段内的更多实时快讯。
@@ -38,6 +77,8 @@ function todayStr(d = new Date()) {
   return `${y}-${m}-${day}`;
 }
 const DATE = process.argv[2] || todayStr();
+/** 快讯保留窗口起点：DATE 往前数 (BRIEF_KEEP_TRADING_DAYS - 1) 个交易日（含今天共 5 个交易日） */
+const BRIEF_CUTOFF_ISO = shiftTradingDayCN(new Date(DATE + 'T12:00:00Z'), -(BRIEF_KEEP_TRADING_DAYS - 1));
 
 /* 20261113a：Unix 秒/毫秒一律换算成**北京时间**。
  * 旧版直接 toISOString() 输出 UTC，比真实发生时刻早整整 8 小时：
@@ -640,7 +681,7 @@ async function fetchSinaBriefs(knownMaxTime) {
  * 现状：头条(briefs-今日头条-日期.json)/格隆汇(briefs-日期.json) 早已有独立全量落盘；
  *   同花顺、东财此前只有每日 Top50 快照，没有独立全量快讯文件，新闻池拿不到完整数据。
  * 这里补齐二者：与新浪同款「当天多页翻页 + 真实时间戳 + 按北京日过滤」，
- *   输出 briefs-同花顺-日期.json / briefs-东方财富-日期.json，统一纳入 BRIEF_KEEP_DAYS=30 保留。
+ *   输出 briefs-同花顺-日期.json / briefs-东方财富-日期.json，统一纳入 5 交易日窗口保留。
  * 二者接口都是实时滚动缓冲（同花顺约 2~3 周、东财约 9 天），故只当天落盘、不回溯历史日。
  * ============================================================ */
 const THS_BRIEF_BASE = 'https://news.10jqka.com.cn/tapp/news/push/stock/?page=1&tag=&track=website&pagesize=200';
@@ -995,33 +1036,35 @@ async function main() {
   briefsDates = briefsDates.filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d));
   if (briefs.length && briefsDates.indexOf(DATE) < 0) briefsDates.push(DATE);
   briefsDates.sort().reverse();
-  const keepBriefs = briefsDates.slice(0, BRIEF_KEEP_DAYS);
-  // 20261222d: keep only the nearest 10 days (today-9 .. today), aligned with
-  //   frontend js/app.js NEWS_POOL_DAYS. Calendar window, not "10 available dates".
-  const briefCutoffISO = (() => {
-    const d = new Date(DATE + 'T00:00:00Z');
-    d.setUTCDate(d.getUTCDate() - (BRIEF_KEEP_DAYS - 1));
-    return d.toISOString().slice(0, 10);
+  // 20261228b: 只保留「含今天共 5 个 A 股交易日」覆盖的自然日区间（起点至今天，含窗口内周末），
+  //   与前端 js/app.js newsPoolStartISO() 严格一致。按交易日算自然日跨度，不固定天数。
+  const briefCutoffISO = BRIEF_CUTOFF_ISO;
+  const briefsInWindow = briefsDates.filter(d => d >= briefCutoffISO);
+  const briefSpanDays = (() => {
+    const a = new Date(briefCutoffISO + 'T00:00:00Z').getTime();
+    const b = new Date(DATE + 'T00:00:00Z').getTime();
+    return Math.max(1, Math.round((b - a) / 86400000) + 1);
   })();
-  const briefsInWindow = keepBriefs.filter(d => d >= briefCutoffISO);
 
   writeFileSync(idxPath, JSON.stringify({
     updatedAt: new Date().toISOString(),
     latest: keep[0] || (isToday ? DATE : ''),
-    latestBriefs: briefsInWindow[0] || keepBriefs[0] || '',
+    latestBriefs: briefsInWindow[0] || briefsDates[0] || '',
     keepDays: HT_SNAPSHOT_KEEP_DAYS,
-    briefKeepDays: BRIEF_KEEP_DAYS,
+    briefKeepTradingDays: BRIEF_KEEP_TRADING_DAYS,
+    briefKeepDays: briefSpanDays,
+    briefCutoffISO: briefCutoffISO,
     dates: keep,
     briefsDates: briefsInWindow
   }, null, 2), 'utf8');
-  console.log(`已更新清单 ${idxPath}（快照 ${keep.length} 天，快讯 ${keepBriefs.length} 天，最新快讯 ${keepBriefs[0] || '-'}）`);
+  console.log(`已更新清单 ${idxPath}（快照 ${keep.length} 天，快讯 ${briefsInWindow.length} 天 / ${BRIEF_KEEP_TRADING_DAYS} 交易日，起点 ${briefCutoffISO}，最新快讯 ${briefsInWindow[0] || '-'}）`);
 
   // 清理超出保留期的历史文件，避免仓库无限增长
   const stale = dates.slice(HT_SNAPSHOT_KEEP_DAYS);
   for (const d of stale) {
     try { unlinkSync(join(dir, `${d}.json`)); console.log(`  清理过期快照 ${d}.json`); } catch (e) { /* ignore */ }
   }
-  for (const d of briefsDates.slice(BRIEF_KEEP_DAYS)) {
+  for (const d of briefsDates.filter(x => x < briefCutoffISO)) {
     const f = join(dir, `briefs-${d}.json`);
     if (existsSync(f)) { try { unlinkSync(f); console.log(`  清理过期快讯 briefs-${d}.json`); } catch (e) { /* ignore */ } }
     const tf = join(dir, `briefs-${TT_SOURCE_NAME}-${d}.json`);
