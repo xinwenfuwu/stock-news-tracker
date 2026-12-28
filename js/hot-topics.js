@@ -1892,6 +1892,24 @@
     const t = parseBriefTime(it && it.time);
     return t != null && inWindow(t, win.startMs, win.endMs);
   }
+
+  /* 20261228a：概念归类下「威胁银行金融安全」新闻互斥改判到「网络安全」子类。
+   *   用户在概念归类要求：所有威胁银行/金融安全的事件（黑客入侵、网络攻击、数据泄露、
+   *   勒索、漏洞、恶意代码，及针对银行业的网安威胁/防御/监管风险预警）归入 c_007 网络安全，
+   *   不再计入 c_164 银行；单纯银行业务/行情/「安全资产」等仍留银行。
+   *   仅在 briefStats 的 concept 维度生效，不动 theme/industry 维度与任何评分/排序/情绪口径。 */
+  const BANK_CONCEPT_KEY = 'c_164';
+  const CYBER_CONCEPT_KEY = 'c_007';
+  const BANK_SEC_SUBJ = /银行|银行业|金融机构|金融系统|金融业|金融控股|支付系统|清算|存户|储户|信贷机构|养老金机构|内银股|数字银行|数码银行/;
+  const BANK_SEC_ATTACK = /网络攻击|黑客|入侵|被[“"']?黑|遭[“"']?黑|数据泄露|信息泄露|资料泄露|资料外泄|勒索(?:病毒|软件)?|病毒|漏洞|恶意代码|后门|钓鱼|APT|零日|网络犯罪|未经授权转账|盗刷|系统被攻破|注入恶意|攻击事件|安全通报|护网|态势感知|防火墙/;
+  const BANK_SEC_THR = /网络安全(?:威胁|风险|防御|预算|开支|人员|考虑|保护|事件|投入|措施)|网安(?:威胁|风险|防御|预算|开支)|资安(?:威胁|风险)|网络威胁|网络入侵|加强(?:系统)?防御|银行[^。；]{0,18}(?:网络攻击|网络入侵|网络安全)|(?:网络攻击|黑客攻击)[^。；]{0,18}(?:银行|金融)/;
+  const BANK_SEC_EXCLUDE = /国家安全风险|国家安全顾问|金融安全底线|安全资产|避险资产|避险情绪|防御板块/;
+  function isBankSecurityThreat(t) {
+    const s = String(t || '');
+    if (!s || !BANK_SEC_SUBJ.test(s) || BANK_SEC_EXCLUDE.test(s)) return false;
+    return BANK_SEC_ATTACK.test(s) || BANK_SEC_THR.test(s);
+  }
+
   function briefStats(items, mode, win) {
     const m = (function () {
       for (const x of BRIEF_MODES) { if (x.key === mode) return x; }
@@ -1930,6 +1948,16 @@
         if (dkeys.length) { for (const k of dkeys) { if (bucket[k]) bucket[k].push(it); } continue; }
         if (rows.length === 0) { bucket[BRIEF_OTHER_KEY].push(it); continue; }  // 无部门、无子类 → 兜底
         for (const k of rows.map(r => r.key)) { if (bucket[k]) bucket[k].push(it); }
+        continue;
+      }
+      // 20261228a：概念归类下「威胁银行金融安全」的新闻互斥改判到「网络安全」子类
+      // （从 c_164 银行移除、确保归入 c_007 网络安全；其余命中子类与个股概念照常保留，但个股概念不得再把银行加回）
+      if (mode === 'concept' && isBankSecurityThreat(t)) {
+        const skeys = rows.map(r => r.key).filter(k => k !== BANK_CONCEPT_KEY);
+        if (skeys.indexOf(CYBER_CONCEPT_KEY) < 0) skeys.push(CYBER_CONCEPT_KEY);
+        const sk = stockConceptKeys(t, it.stocks);
+        for (const k of sk) { if (k !== BANK_CONCEPT_KEY && skeys.indexOf(k) < 0) skeys.push(k); }
+        for (const k of skeys) { if (bucket[k]) bucket[k].push(it); }
         continue;
       }
       if (rows.length === 0) { bucket[BRIEF_OTHER_KEY].push(it); continue; }  // 无具体子类 → 兜底
@@ -2121,7 +2149,7 @@
     classify, normalizeTitle, bigrams, jaccard, signalTokens, isSameTopic,
     clusterItems, clusterItemsGen, siteCategoryStats, siteThemeStats,
     THEME_DIMENSIONS, THEME_KEYWORDS, themeStats,
-    BRIEF_DIMENSIONS, BRIEF_KEYWORDS, briefStats, cleanBriefText,
+    BRIEF_DIMENSIONS, BRIEF_KEYWORDS, briefStats, cleanBriefText, isBankSecurityThreat,
     BRIEF_CONCEPT_DIMS, BRIEF_CONCEPT_KEYWORDS,
     BRIEF_INDUSTRY_DIMS, BRIEF_INDUSTRY_KEYWORDS,
     BRIEF_MODES, BRIEF_OTHER_KEY,
