@@ -1,20 +1,59 @@
 {
-  "generatedAt": "2026-12-28 13:53",
+  "generatedAt": "2026-12-28 15:42",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
-  "autoCount": 16,
+  "autoCount": 19,
   "events": [
     {
-      "id": "ap1dnwkou",
-      "title": "刚刚，OpenAI放出完整版BSD猜想证明！又一千禧年难题被破解？ - 创业邦",
+      "id": "apph2oyt",
+      "title": "继OpenAI和Anthropic后，谷歌限制Gemini用于破解现有密码学系统",
       "tag": "人物/OpenAI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-28 11:32",
-      "datetime": "2026-12-28 11:32",
+      "time": "2026-12-28 14:26",
+      "datetime": "2026-12-28 14:26",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqi0182499.shtml",
+      "summary": "12月27日，谷歌旗下人工智能研究机构DeepMind宣布，已开始为最新的Gemini Carbon及Neon模型部署专项安全防护措施，限制用户利用其人工智能模型破解广泛使用的密码学系统。...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 56,
+      "momentum": 26,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ap18jh96t",
+      "title": "Anthropic工程师：做开源模型的人，根本不相信超级智能 - 新浪网",
+      "tag": "人物/Anthropic",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-28 15:19",
+      "datetime": "2026-12-28 15:19",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1STGsybTN4MmNycWphb095UU8wNnllSHAxMFYtT2k0WENOenJXNlBpc2tKVGluVjVFZFJxaU9jd05iV3ROWEJWYzg0dC1MVC1Q?oc=5",
-      "summary": "刚刚，OpenAI放出完整版BSD猜想证明！又一千禧年难题被破解？ - 创业邦",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Qam1SaFM3UjdEenk1QjdhMENOenVDZENGZ0RVck0tdHhNNm1SUFBfN1U3MnJlLXZfdkFURlR0TldUNDlENE1BS3p1RXhwazJSN193bE5LWUREcmdYUUI3TjE5Zll1TWpMcWVjVG5MM2dIZXR5MWZzdlh5RHBiRjg?oc=5",
+      "summary": "Anthropic工程师：做开源模型的人，根本不相信超级智能 - 新浪网",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -31,86 +70,492 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
+      "heat": 60,
+      "momentum": 56,
+      "shockHint": 38,
+      "_auto": true
+    },
+    {
+      "id": "ap1sregxw",
+      "title": "12月28日，外交部发言人毛宁主持例行记者会。 有记者追问，美国总统特朗普在社交媒体发帖，指出台湾为中国的一部分，中方是否欢迎特朗普的表态？ 毛宁表示，世界上只有一个中国，台湾是…",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-28 15:24",
+      "datetime": "2026-12-28 15:24",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6080680.d.html",
+      "summary": "12月28日，外交部发言人毛宁主持例行记者会。 有记者追问，美国总统特朗普在社交媒体发帖，指出台湾为中国的一部分，中方是否欢迎特朗普的表态？ 毛宁表示，世界上只有一个中国，台湾是中国的一部分，一个中国原则也是中美三个联合公报确立的两国关系的政治基础。（北京日报）",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 73,
+      "momentum": 66,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1jco9gz",
+      "title": "据美国媒体报道，美国总统特朗普当地时间今天（12月28日）凌晨在佛罗里达州“海湖庄园”下令对古巴发动“有限打击”。美国国务卿鲁比奥当时也在场。（CCTV国际时讯）",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-28 15:39",
+      "datetime": "2026-12-28 15:39",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0248768.d.html",
+      "summary": "据美国媒体报道，美国总统特朗普当地时间今天（12月28日）凌晨在佛罗里达州“海湖庄园”下令对古巴发动“有限打击”。美国国务卿鲁比奥当时也在场。（CCTV国际时讯）",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 60,
+      "momentum": 51,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap10wn6i5",
+      "title": "Anthropic CEO达里奥利用Claude辅助公司决策",
+      "tag": "人物/Anthropic",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-28 15:34",
+      "datetime": "2026-12-28 15:34",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqf5188160.shtml",
+      "summary": "Anthropic首席执行官达里奥·阿莫代伊表示，他会向Claude征求有关公司决策的建议。 阿莫代伊称，Claude通常会向他列出相关决策的利弊。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
       "heat": 47,
-      "momentum": 18,
-      "shockHint": 50,
+      "momentum": 51,
+      "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "apg3zv9y",
-      "title": "马斯克反驳Naval“单一超级智能”论：光速限制决定了未来必将存在大量超级智能",
-      "tag": "人物/马斯克",
+      "id": "ap1ax5663",
+      "title": "三星 Galaxy S23 Ultra 国行版推送 One UI 9.0 版本：盖乐世 AI 升级，三星健康焕新",
+      "tag": "人物/三星",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-28 13:12",
-      "datetime": "2026-12-28 13:12",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfshhn6115222.d.html",
-      "summary": "【马斯克反驳Naval“单一超级智能”论：光速限制决定了未来必将存在大量超级智能】针对投资人Naval Ravikant提出的“首个实现人工超级智能（ASI）的主体将垄断控制权、ASI如同无法被摧毁的‘至尊魔戒’般形成单一霸权”的观点，埃隆·马斯克（Elon Musk）在社交平台X上回应称：“光速决定了未来必然会存在数量庞大的超级智能。”马斯克意指物理定律中的信息传输延迟，将…",
+      "time": "2026-12-28 15:28",
+      "datetime": "2026-12-28 15:28",
+      "source": "IT之家",
+      "url": "/1/048/466.htm",
+      "summary": "此次更新覆盖盖乐世 AI、快捷面板、隐私安全、三星健康、Bixby 及辅助功能。三星客服确认 S23 系列后续也将获推 One UI 9.0，且是该系列最后一次 Android 大版本升级。#三星S24# #OneUI9.0#",
       "relatedStocks": [
-        "AI应用",
-        "算力"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
         "人工智能",
         "AI算力",
+        "半导体",
         "国产替代"
       ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "AI应用",
-        "算力基础设施",
-        "计算机"
+      "bearConcepts": [
+        "传统软件"
       ],
-      "bearIndustries": [],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
       "heat": 24,
-      "momentum": 26,
-      "shockHint": 38,
+      "momentum": 36,
+      "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap18xrprc",
-      "title": "马斯克：光速保证了超级智能体的数量极其庞大。",
-      "tag": "人物/马斯克",
+      "id": "ap1lw2fkv",
+      "title": "微软CEO质疑AI能否让人类生活得更好",
+      "tag": "人物/微软",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-28 13:10",
-      "datetime": "2026-12-28 13:10",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfshhn6114408.d.html",
-      "summary": "马斯克：光速保证了超级智能体的数量极其庞大。",
+      "time": "2026-12-28 14:54",
+      "datetime": "2026-12-28 14:54",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqi0202903.shtml",
+      "summary": "微软首席执行官萨提亚·纳德拉周日谈及，人们未来将如何评价当前的人工智能热潮。 他在社交平台上发文，质疑AI究竟能否让人类的生活变得更好。",
       "relatedStocks": [
-        "AI应用",
-        "算力"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
         "人工智能",
         "AI算力",
+        "半导体",
         "国产替代"
       ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "AI应用",
-        "算力基础设施",
-        "计算机"
+      "bearConcepts": [
+        "传统软件"
       ],
-      "bearIndustries": [],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 38,
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 42,
+      "momentum": 36,
+      "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap18etc9t",
-      "title": "OpenAI四季度营收增长放缓 表现落后内部预期",
+      "id": "ap1jk9o8x",
+      "title": "爱立信CEO呼吁行业整合，以应对马斯克旗下星链的威胁",
+      "tag": "人物/SpaceX",
+      "region": "欧洲",
+      "concept": "macro",
+      "time": "2026-12-28 14:46",
+      "datetime": "2026-12-28 14:46",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqi0196681.shtml",
+      "summary": "爱立信首席执行官表示，欧洲电信企业应当通过整合增强竞争力，以应对埃隆·马斯克旗下星链（Starlink）的竞争。这是近期有关该卫星通信业务集团在欧洲影响力不断扩大的又一...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "卫星互联网",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "通信",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 38,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apwzsmmo",
+      "title": "王传福要求比亚迪所有高管“只能夸同行”：过头的话不能说，尽可能不要评价同行或者竞品",
+      "tag": "人物/比亚迪",
+      "region": "全球",
+      "concept": "green",
+      "time": "2026-12-28 14:49",
+      "datetime": "2026-12-28 14:49",
+      "source": "IT之家",
+      "url": "/1/048/450.htm",
+      "summary": "比亚迪集团-品牌及公关处总经理李云飞在接受采访时透露，集团董事长兼总裁王传福要求所有高管，无论是发布会还是采访，对外讲话一定要客观、要准确，过头的话不能说，尽可能不要评价同行或者竞品。根据要求，如果憋不住一定要说的话，那就去夸同行、去肯定同行。#比亚迪#",
+      "relatedStocks": [
+        "特斯拉",
+        "比亚迪"
+      ],
+      "bullConcepts": [
+        "智能驾驶",
+        "动力电池"
+      ],
+      "bearConcepts": [
+        "传统车企"
+      ],
+      "bullIndustries": [
+        "智能驾驶",
+        "锂电池"
+      ],
+      "bearIndustries": [
+        "传统汽车制造"
+      ],
+      "heat": 51,
+      "momentum": 31,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apyxf2oi",
+      "title": "小米预告手机专属设备：支持三挡 AI 降噪录音，多路音频同步接收",
+      "tag": "人物/小米",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-28 14:59",
+      "datetime": "2026-12-28 14:59",
+      "source": "IT之家",
+      "url": "/1/048/454.htm",
+      "summary": "据 @小米对讲机 预热海报，这款手机专属设备或为无线领夹麦克风，重约 10g，最大声压级 130dB，采用两发射四接收方案，可满足多人收音和多机位拍摄。#小米新品#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1pgq6n6",
+      "title": "马斯克：Grok 1.8T 芯片设计能力已达到或超越所有公开前沿模型",
+      "tag": "人物/xAI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-28 15:23",
+      "datetime": "2026-12-28 15:23",
+      "source": "IT之家",
+      "url": "/1/048/463.htm",
+      "summary": "马斯克在 X 平台透露，Grok 1.8T 在真实芯片设计任务中达到或超过公开前沿模型，编程与仿真领域同样表现强劲。内部测试得分 56.8，较 4.7 版大幅提升，但尚未向公众开放。#马斯克# #Grok#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apegu6zn",
+      "title": "李柯谈马斯克 2011 年嘲笑比亚迪：我不在乎，任何人都可以来挑战我们",
+      "tag": "人物/比亚迪",
+      "region": "全球",
+      "concept": "green",
+      "time": "2026-12-28 15:02",
+      "datetime": "2026-12-28 15:02",
+      "source": "IT之家",
+      "url": "/1/048/456.htm",
+      "summary": "比亚迪执行副总裁李柯在 CBS《60 分钟》节目中，回应马斯克 2011 年公开嘲讽比亚迪的言论，表示对此毫不在意，称任何人都可以来挑战我们。#比亚迪#",
+      "relatedStocks": [
+        "特斯拉",
+        "比亚迪"
+      ],
+      "bullConcepts": [
+        "智能驾驶",
+        "动力电池"
+      ],
+      "bearConcepts": [
+        "传统车企"
+      ],
+      "bullIndustries": [
+        "智能驾驶",
+        "锂电池"
+      ],
+      "bearIndustries": [
+        "传统汽车制造"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "aparqt5n",
+      "title": "消息称台积电2027年涨价方案确定 先进制程涨5-10%",
+      "tag": "人物/台积电",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-28 15:32",
+      "datetime": "2026-12-28 15:32",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2574400",
+      "summary": "【消息称台积电2027年涨价方案确定 先进制程涨5-10%】《科创板日报》28日讯，据业界消息，台积电2027年涨价方案已确定，依据个别客户采用制程与用量涨价幅度不一，先进制程定案涨幅约5-10%。台积电此前已多次对外指出，不评论价格问题，并强调定价以策略导向为主。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1xlheds",
+      "title": "英伟达股价在隔夜交易中跌3.5%。",
+      "tag": "人物/英伟达",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-28 15:34",
+      "datetime": "2026-12-28 15:34",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2574403",
+      "summary": "英伟达股价在隔夜交易中跌3.5%。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1poav67",
+      "title": "OpenAI坎坷的IPO之路：冲击万亿美元估值面临重重挑战",
       "tag": "人物/OpenAI",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-28 13:06",
-      "datetime": "2026-12-28 13:06",
+      "time": "2026-12-28 14:40",
+      "datetime": "2026-12-28 14:40",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfshhm0265027.shtml",
-      "summary": "据报道，OpenAI的营收增长自今年夏季突破500亿美元年化规模后明显放缓，第四季度业绩已落后于公司内部目标。截至11月底，其年化营收仍停滞在约500亿美元...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqi0192339.shtml",
+      "summary": "OpenAI的投资者表示，如果公司希望明年实现估值超过1万亿美元的首次公开募股（IPO），就必须削减成本，并证明自己有能力将庞大的用户群转化为实际收入。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 51,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1q6laxh",
+      "title": "马斯克预判2027年AI走向 - 新浪网",
+      "tag": "人物/马斯克",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-28 13:57",
+      "datetime": "2026-12-28 13:57",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fN251YUp2bXBqREx3X3Q5eklFTVh0SVkyWUhoVjJYSWJRajNVR1k0MUlyd192VnBhc2RwOVFsZm9oUmd6d0FRVkZiRDk5Ujk3MzU1QXp2VzJJUnRfSE9WV2UyVTZKb3hFMm90TUxUVTFOcWx1U0hoU3pJb3lxUQ?oc=5",
+      "summary": "马斯克预判2027年AI走向 - 新浪网",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -136,45 +581,6 @@
       ],
       "heat": 51,
       "momentum": 31,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1fc9yya",
-      "title": "“把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡",
-      "tag": "人物/华为",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-28 13:05",
-      "datetime": "2026-12-28 13:05",
-      "source": "IT之家",
-      "url": "/1/048/403.htm",
-      "summary": "DeepSeek 算子方面的研究员刘胜与在 9 月 14 日发文 《我不得不把才华埋葬在昨天》，引发网络热议，微信公众号获得 10 万 + 的阅读量，冲上了知乎热榜第一，并在 X 上也引发了不小的讨论。时隔三个多月，刘胜与 12 月 27 日晚再度发布长文，总结了自己的 2026 年，表示“2026 年的夏天是我工作以来最好的夏天”。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
@@ -212,125 +618,22 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 29,
-      "momentum": 31,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1oaod39",
-      "title": "宁德时代在宁德成立乾行能源科技公司 注册资本50亿",
-      "tag": "人物/宁德时代",
-      "region": "中国",
-      "concept": "elec",
-      "time": "2026-12-28 13:36",
-      "datetime": "2026-12-28 13:36",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfshhn6130246.d.html",
-      "summary": "【宁德时代在宁德成立乾行能源科技公司 注册资本50亿】天眼查App显示，近日，宁德时代乾行能源科技有限公司成立，法定代表人为郑舒，注册资本50亿人民币，经营范围包括电动汽车充电基础设施运营、蓄电池租赁、新能源汽车废旧动力蓄电池回收及梯次利用等，由宁德时代（300750）全资持股。",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap18xaxdt",
-      "title": "京东京造推出苹果 iPhone Duo 手机 Au99.99 黄金背壳：提供 10-100 克版本，8639-81199 元",
-      "tag": "人物/苹果",
-      "region": "全球",
-      "concept": "energy",
-      "time": "2026-12-28 11:52",
-      "datetime": "2026-12-28 11:52",
-      "source": "IT之家",
-      "url": "/1/048/362.htm",
-      "summary": "京东京造为苹果 iPhone Duo 打造 Au99.99 黄金背壳，提供 10 克到 100 克共五档版本，售价从 8639 元至 81199 元，金片可整套取出，厚度 14mm，但不覆盖正面外屏。#京东京造黄金手机壳#",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "贵金属",
-        "油气"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "有色金属",
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
       "heat": 24,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap1v9wimo",
-      "title": "英特尔酷睿 Ultra 9 4970K BFC 处理器现身零售商，售价 558 英镑",
-      "tag": "人物/英特尔",
-      "region": "欧洲",
-      "concept": "luxury",
-      "time": "2026-12-28 12:34",
-      "datetime": "2026-12-28 12:34",
-      "source": "IT之家",
-      "url": "/1/048/401.htm",
-      "summary": "英国零售商 LambdaTek 曾上架两款酷睿 Ultra 7/9 BFC 系列处理器，定价 399.94 至 557.99 英镑，目前已下架。酷睿 Ultra 9 4970K BFC 定位高端，28 核设计，最高 5.48GHz，Geekbench 跑分亮眼。#英特尔#",
-      "relatedStocks": [
-        "消费龙头"
-      ],
-      "bullConcepts": [
-        "内需消费"
-      ],
-      "bearConcepts": [
-        "高端可选消费"
-      ],
-      "bullIndustries": [
-        "零售",
-        "文旅"
-      ],
-      "bearIndustries": [
-        "奢侈品"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1bsj83x",
-      "title": "某厂母系骁龙 8E6 大屏旗舰曝光：双 2 亿影像、暂定 2027Q2，预计为小米 18 Max",
-      "tag": "人物/小米",
+      "id": "apuirbgx",
+      "title": "南方家庭闭眼囤：京东自营补贴 100 元，304 不锈钢刀架 129 → 29 元破冰新低",
+      "tag": "人物/京东",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-28 12:17",
-      "datetime": "2026-12-28 12:17",
+      "time": "2026-12-28 14:24",
+      "datetime": "2026-12-28 14:24",
       "source": "IT之家",
-      "url": "/1/048/398.htm",
-      "summary": "数码闲聊站爆料称，某厂骁龙 8E6 大屏旗舰工程机配双 2 亿像素影像，暂定 2027 年 Q2 排期，预计为小米 18 Max。#小米18Max#",
+      "url": "https://lapin.ithome.com/html/digi/1048424.htm",
+      "summary": "南方家庭闭眼囤：京东自营补贴 100 元，304 不锈钢刀架 129 → 29 元破冰新低",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -352,153 +655,23 @@
       "_auto": true
     },
     {
-      "id": "apvdkuki",
-      "title": "消息称三星电子完成 1.4nm 先进制程基础技术研发，即将进入量产转移阶段",
+      "id": "ap56c40h",
+      "title": "三星电子半导体部门遭黑客入侵，逾1600条个人信息泄露",
       "tag": "人物/三星",
       "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-28 11:36",
-      "datetime": "2026-12-28 11:36",
-      "source": "IT之家",
-      "url": "/1/048/359.htm",
-      "summary": "三星电子目标到 2029 年实现 SF1.4 节点的量产。小规模的中试线预计 2027H2 全面投运。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap19webtm",
-      "title": "锦鲤 / 国风礼盒装：天地壹号苹果醋饮料 2.2 元走亲访友速囤（京东 3.3 元）",
-      "tag": "人物/苹果",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-28 11:27",
-      "datetime": "2026-12-28 11:27",
-      "source": "IT之家",
-      "url": "https://lapin.ithome.com/html/digi/1048356.htm",
-      "summary": "锦鲤 / 国风礼盒装：天地壹号苹果醋饮料 2.2 元走亲访友速囤（京东 3.3 元）",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1kz018i",
-      "title": "89 元：小米推出米家电动清洁刷，配备 6 款磁吸可替换刷头",
-      "tag": "人物/小米",
-      "region": "全球",
-      "concept": "green",
-      "time": "2026-12-28 12:00",
-      "datetime": "2026-12-28 12:00",
-      "source": "IT之家",
-      "url": "/1/048/378.htm",
-      "summary": "小米米家电动清洁刷今日上架有品平台，定价 89 元，1 月 4 日开启众筹。新品配备 6 款可替换刷头，可清洁厨房、咖啡机、鱼缸、鞋子、汽车局部等场景；搭载强磁高速电机，瞬时扭矩 0.8 牛 · 米，支持智能压感、IPX7 防水、2000mAh 电池及 180 分钟续航。#小米米家电动清洁刷#",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
-      ],
-      "bearConcepts": [
-        "传统车企"
-      ],
-      "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
-      ],
-      "bearIndustries": [
-        "传统汽车制造"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap199974n",
-      "title": "特朗普加大对古巴施压引发军事冲突担忧，美国会两党议员纷纷反对",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-28 10:29",
-      "datetime": "2026-12-28 10:29",
+      "concept": "ai",
+      "time": "2026-12-28 14:19",
+      "datetime": "2026-12-28 14:19",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfrzym5236709.shtml",
-      "summary": "随着美国总统特朗普近期不断升级对古巴的强硬言辞，且有报道称美国海军军舰已出现在古巴附近海域，外界对美古爆发军事冲突的担忧急剧升温...",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 46,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apayfnyy",
-      "title": "特朗普称不会签署人工智能芯片管制法案 - 纽约时报中文网",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-28 10:10",
-      "datetime": "2026-12-28 10:10",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOUxrdVgyRndXel96YW1CWk1IYkpYX0F5X2ZZSzdKUjlDaTRzQV90bmsyNEI4TndxOWdxQnFnRm5EdGlPLTdQSXJ1WjgwbWRGMmxBTUo5cTl0T3psY1V2LXJfckQ1SHBTenQtd3g5dGg0bnhHeEl2aHF0Nm1sWXdmZlNDRV8?oc=5",
-      "summary": "特朗普称不会签署人工智能芯片管制法案 - 纽约时报中文网",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfshhm0307583.shtml",
+      "summary": "12月28日，三星电子半导体业务所在的设备解决方案（DS）部门因第三方供应商遭到黑客攻击，导致内部云系统被入侵，累计1625条个人信息泄露，涉及员工姓名及电话号码。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
+        "网络安全",
         "半导体",
         "AI算力",
         "国产替代"
@@ -507,6 +680,7 @@
         "传统软件"
       ],
       "bullIndustries": [
+        "计算机",
         "电子",
         "半导体",
         "AI应用",
@@ -515,47 +689,8 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 51,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apxvich8",
-      "title": "摩根士丹利：2031 年 Anthropic 企业 IT 支出占比将升至 11%",
-      "tag": "人物/Anthropic",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-28 11:24",
-      "datetime": "2026-12-28 11:24",
-      "source": "IT之家",
-      "url": "/1/048/354.htm",
-      "summary": "摩根士丹利预测 Anthropic 企业 IT 支出占比将从 2026 年的 1% 升至 2031 年的 11%，年营收有望达 9500 亿美元，五年复合年增长率达 78%。#AI行业动态#",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
       "heat": 24,
-      "momentum": 18,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
