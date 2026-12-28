@@ -2,6 +2,33 @@
  * 主应用 - Vue 3
  * 页面1：新闻追踪  页面2：股票池  页面3：热门板块
  */
+/* 20261228c：「刚进去可点击，过一会『1 个页面无响应』、按钮点不动」根因修复（等价、不改任何口径）。
+ *   首屏/装载阶段会并发拉取 30+ 个 JSON 快照（4 源快讯 × 7 日 + 每日热榜 YYYY-MM-DD.json +
+ *   breaking-events / index / toutiao-hotboard …）。原实现这些 `r.json()` 在 Promise.all 里
+ *   同时就绪后于同一微任务内连续同步 JSON.parse，LoAF 实测 invoker=Response.json.then
+ *   形成 1x ~1.9s / 8x ~3.8s 的单个长帧，恰好落在「页面已渲染后的后台装载」窗口，
+ *   慢设备/华为浏览器即弹出「1 个页面无响应」且点击排队。
+ *   这里把所有 Response.json() 解析收进一条全局串行队列，每解析完一个就「跨帧让出」
+ *   （前台等一个 rAF + 一个普通任务，确保浏览器完成一次绘制/输入处理；仅 MessageChannel
+ *   连续任务会被合并进同一渲染帧，实测仍形成 2.7s LoAF，故必须跨帧；后台标签页 rAF 被
+ *   节流，回落普通任务）。仅改变解析时机，返回内容与顺序、去重/首报/评分口径逐字节不变。 */
+(function () {
+  if (typeof Response === 'undefined' || !Response.prototype || Response.prototype.__sntFrameJson) return;
+  const origJson = Response.prototype.json;
+  let tail = Promise.resolve();
+  const yieldFrame = () => new Promise(resolve => {
+    if (typeof document !== 'undefined' && document.hidden) { setTimeout(resolve, 0); return; }
+    requestAnimationFrame(() => setTimeout(resolve, 0));
+  });
+  function frameJson(...args) {
+    const self = this;
+    const one = tail.then(() => origJson.apply(self, args));
+    tail = one.then(yieldFrame, yieldFrame);   // 无论成功/失败都继续推进队列
+    return one;                                // 原样返回 Promise，错误语义不变
+  }
+  frameJson.__sntFrameJson = true;
+  Response.prototype.json = frameJson;
+})();
 const { createApp, ref, reactive, computed, onMounted, watch, nextTick } = Vue;
 
 const app = createApp({
@@ -13562,6 +13589,10 @@ const app = createApp({
         // 20261226a：按用户要求，新闻池精简为 4 路快讯（同花顺 / 东方财富 / 格隆汇 + 今日头条实时快讯）。
         //   不再加载 11 平台每日热榜快照（YYYY-MM-DD.json）并入新闻池；该文件仍由抓取脚本生成，
         //   供「全球信息」页每日话题 / 火热话题 / 统计分析按需使用，功能保持完整。
+        // 20261228c：「刚进去可点击，过一会『1 个页面无响应』、按钮点不动」根因修复（等价，不改任何口径）。
+        //   `Response.prototype.json` 已在文件顶部统一包装为「串行 + 跨帧让出」调度，故这里及每日热榜
+        //   `YYYY-MM-DD.json`、breaking-events、index 等所有 JSON 响应解析都被打散到不同渲染帧，
+        //   不再把 30+ 个大快照的同步 JSON.parse 挤进同一个 2~4s 长帧。fetch 并发/cache 语义全不变。
         const toutiaoPromise = Promise.all(dates.map(async d => {
           try {
             const r = await fetch('./data/hot-topics/briefs-' + encodeURIComponent('今日头条') + '-' + d + '.json',
