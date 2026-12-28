@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-28 15:42",
+  "generatedAt": "2026-12-29 00:12",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
     {
-      "id": "ab18jh96t",
-      "title": "Anthropic工程师：做开源模型的人，根本不相信超级智能 - 新浪网",
+      "id": "ab1qnkqdm",
+      "title": "原来OpenAI找到了数学猜想的万能钥匙！ - ThePaper.cn",
       "tag": "科技/科学突破",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-28 15:19",
-      "datetime": "2026-12-28 15:19",
+      "time": "2026-12-28 13:39",
+      "datetime": "2026-12-28 13:39",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Qam1SaFM3UjdEenk1QjdhMENOenVDZENGZ0RVck0tdHhNNm1SUFBfN1U3MnJlLXZfdkFURlR0TldUNDlENE1BS3p1RXhwazJSN193bE5LWUREcmdYUUI3TjE5Zll1TWpMcWVjVG5MM2dIZXR5MWZzdlh5RHBiRjg?oc=5",
-      "summary": "Anthropic工程师：做开源模型的人，根本不相信超级智能 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHSHpNLWFRdW40cUJ1Z1ZfTHZ2T0x0NDRqRlZXTTJYeTR6MUxCcTlCLTYzaTlueS1fbXVhVHZYaEd2VkY4OVRraExsbFYtQlpBbURndW1KY1BoUVc4MVhvZA?oc=5",
+      "summary": "原来OpenAI找到了数学猜想的万能钥匙！ - ThePaper.cn",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -32,53 +32,21 @@
       ],
       "bearIndustries": [],
       "heat": 60,
-      "momentum": 56,
+      "momentum": 18,
       "shockHint": 38,
       "_auto": true
     },
     {
-      "id": "ab1ky3awa",
-      "title": "太平洋：予黄山旅游“增持”评级，天气扰动影响Q3盈利，客流韧性仍在",
-      "tag": "消费/零售",
-      "region": "全球",
-      "concept": "luxury",
-      "time": "2026-12-28 15:13",
-      "datetime": "2026-12-28 15:13",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0223393.d.html",
-      "summary": "【太平洋：予黄山旅游“增持”评级，天气扰动影响Q3盈利，客流韧性仍在】太平洋证券日前研报指出，天气扰动影响黄山旅游Q3盈利，客流韧性仍在。受厄尔尼诺现象影响，今年7–8月暑期旺季强降雨增多，叠加台风影响，景区临时闭园，损失暑期高峰期客流，直接压制门票、索道、山上酒店收入。客流端，前三季度进山游客386.48万人，同比+2.86%；其中Q3进山游客141.12万人，同比-5.4…",
-      "relatedStocks": [
-        "消费龙头"
-      ],
-      "bullConcepts": [
-        "内需消费"
-      ],
-      "bearConcepts": [
-        "高端可选消费"
-      ],
-      "bullIndustries": [
-        "零售",
-        "文旅"
-      ],
-      "bearIndustries": [
-        "奢侈品"
-      ],
-      "heat": 69,
-      "momentum": 56,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab7jh424",
-      "title": "市场消息：美国对古巴发动空袭，以摧毁其进攻性导弹和无人机，空袭于凌晨2点（北京时间15:00）开始，袭击了哈瓦那的四个仓库单元。",
+      "id": "ab1x1alek",
+      "title": "古巴驻联合国大使：古巴有权进行正当防卫，但从未制定过袭击美国的计划。",
       "tag": "地缘/政治",
       "region": "美国",
       "concept": "defense",
-      "time": "2026-12-28 15:26",
-      "datetime": "2026-12-28 15:26",
+      "time": "2026-12-29 00:08",
+      "datetime": "2026-12-29 00:08",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0235514.d.html",
-      "summary": "市场消息：美国对古巴发动空袭，以摧毁其进攻性导弹和无人机，空袭于凌晨2点（北京时间15:00）开始，袭击了哈瓦那的四个仓库单元。",
+      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftitx0086582.d.html",
+      "summary": "古巴驻联合国大使：古巴有权进行正当防卫，但从未制定过袭击美国的计划。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -91,7 +59,6 @@
         "风险资产"
       ],
       "bullIndustries": [
-        "国防军工",
         "军工",
         "黄金"
       ],
@@ -99,22 +66,360 @@
         "航空",
         "旅游"
       ],
-      "heat": 55,
+      "heat": 87,
+      "momentum": 96,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abiize0d",
+      "title": "斯洛伐克总理菲佐在与俄罗斯总统普京会晤后表示，在乌克兰战争问题会谈中，他提议像最近几周那样更频繁地停火并交换战俘。",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-28 23:33",
+      "datetime": "2026-12-28 23:33",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkftitv5017646.d.html",
+      "summary": "斯洛伐克总理菲佐在与俄罗斯总统普京会晤后表示，在乌克兰战争问题会谈中，他提议像最近几周那样更频繁地停火并交换战俘。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 29,
+      "momentum": 31,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1hxvi4b",
+      "title": "特朗普：我想，伊朗战争并不受欢迎。",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-28 23:39",
+      "datetime": "2026-12-28 23:39",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkftiua1548063.d.html",
+      "summary": "特朗普：我想，伊朗战争并不受欢迎。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 65,
+      "momentum": 61,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1w1o4c8",
+      "title": "特朗普：我们将在迈阿密对马杜罗提起另一起诉讼。",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-28 23:28",
+      "datetime": "2026-12-28 23:28",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkftitx0070972.d.html",
+      "summary": "特朗普：我们将在迈阿密对马杜罗提起另一起诉讼。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 65,
+      "momentum": 61,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1a8ij0y",
+      "title": "特朗普为袭击古巴辩护 称其武器计划直接威胁到美国本土",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-28 23:51",
+      "datetime": "2026-12-28 23:51",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkftity5928126.shtml",
+      "summary": "美国总统特朗普为其对古巴发动的袭击辩护，声称哈瓦那政府一直在秘密推进一项武器计划，对“美国的国土构成直接威胁”。 “古巴一直在秘密推进一项武器计划，制造...",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abpcxbqt",
+      "title": "美众议院民主党领袖：特朗普政府未向国会出示打击古巴相关证据",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-28 23:38",
+      "datetime": "2026-12-28 23:38",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkftitv5019367.d.html",
+      "summary": "【美众议院民主党领袖：特朗普政府未向国会出示打击古巴相关证据】将于明年1月3日成为美国众议院议长的众议院民主党领袖哈基姆·杰弗里斯28日在社交平台发文称，特朗普政府未向国会或美国民众出示证明对古巴军事打击具有正当性的证据。杰弗里斯表示，美国不应再发动一场战争，而应结束目前在中东的战争。他称，众议院有能力并将采取行动，阻止这种鲁莽且代价高昂的军事冒险。杰弗里斯未在该帖中公布具体…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 46,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab18pmfs5",
+      "title": "当被问及古巴政权下台的最后期限时，特朗普称不设定最后期限。",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-28 23:30",
+      "datetime": "2026-12-28 23:30",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkftitx0071630.d.html",
+      "summary": "当被问及古巴政权下台的最后期限时，特朗普称不设定最后期限。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 46,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1v75yjw",
+      "title": "索尼 A7S IV 微单谍照曝光，消息称明年 1 月发布",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-28 23:21",
+      "datetime": "2026-12-28 23:21",
+      "source": "IT之家",
+      "url": "/1/048/810.htm",
+      "summary": "SonyAlphaRumors 今日发布了索尼 α7S IV（A7S4）的实机泄露照片。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abfgx506",
+      "title": "美国多名国会议员批评特朗普政府军事打击古巴",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-29 00:03",
+      "datetime": "2026-12-29 00:03",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftitv5029855.d.html",
+      "summary": "【美国多名国会议员批评特朗普政府军事打击古巴】美国国会两党多名议员28日在社交媒体发文，对美军事打击古巴的行动表达不满，认为此次打击毫无必要，要求特朗普政府解释为何未经国会授权便动用军事力量。国会参议院民主党领袖查克·舒默批评说，特朗普政府“鲁莽的军事冒险主义如今已将我们带到了这样一种境地：在事先未提供任何证据证明正当性的情况下，便对一个邻国发动袭击”。来自俄勒冈州的民主党籍…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 46,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab95jrjz",
+      "title": "万斯对美国打击古巴没有异议",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-28 23:17",
+      "datetime": "2026-12-28 23:17",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkftcna6045422.shtml",
+      "summary": "据一位了解美国副总统万斯想法的人士称，由于此次打击行动规模有限，万斯对袭击古巴没有异议。 该记者称，万斯一直获得有关打击行动的情况通报...",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab19240t2",
+      "title": "是否会对古巴发动更多打击？特朗普：拭目以待",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-28 22:19",
+      "datetime": "2026-12-28 22:19",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/world/2026-12-28/doc-inkftcmx5102435.shtml",
+      "summary": "特朗普对媒体表示，他早已预判针对古巴的打击“会发生”，并且在袭击前通知了国会成员。 “我们这次行动清除了一大批他们持有的危险武器。他们手里的装备着实令人震惊。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 87,
       "momentum": 46,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "abe0v25s",
-      "title": "伊朗外交部发言人巴加埃：我们谴责美国对古巴的军事侵犯。美国对古巴的军事行动，明显违反了联合国宪章和国际法的基本原则。",
+      "id": "ab1rsken0",
+      "title": "美国袭击古巴引发欧洲政界反弹，法国谴责违反国际法，意大利要求停止军事行动",
       "tag": "地缘/政治",
       "region": "美国",
       "concept": "defense",
-      "time": "2026-12-28 15:26",
-      "datetime": "2026-12-28 15:26",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0235822.d.html",
-      "summary": "伊朗外交部发言人巴加埃：我们谴责美国对古巴的军事侵犯。美国对古巴的军事行动，明显违反了联合国宪章和国际法的基本原则。",
+      "time": "2026-12-28 20:26",
+      "datetime": "2026-12-28 20:26",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsxcz5159418.shtml",
+      "summary": "12月28日，美国对古巴发动军事打击后，欧洲多国政要相继作出回应。法国总统马克龙谴责美国的军事行动违反国际法，意大利政府要求华盛顿停止对古巴的袭击...",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -133,56 +438,23 @@
       "bearIndustries": [
         "航空",
         "旅游"
-      ],
-      "heat": 46,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1ns5zp",
-      "title": "美国防长谈打击古巴： 美军F‑35战斗机执行此次空袭任务",
-      "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-28 15:36",
-      "datetime": "2026-12-28 15:36",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4609670.d.html",
-      "summary": "【美国防长谈打击古巴： 美军F‑35战斗机执行此次空袭任务】美国防长赫格塞思：今晚对古巴哈瓦那一处海军造船厂实施的精准打击，摧毁了威胁美国的进攻性武器，即空中与海上攻击型无人机。我们掌握情报，古巴一直在秘密采购、组装、储存以及测试这类攻击无人机。美国绝不允许此类武器能够威胁到我国海岸与本土。本次打击由美国南方司令部主导，美军F‑35战斗机执行空袭任务。古巴军方应当清楚，任何报…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "军工",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
       ],
       "heat": 51,
-      "momentum": 41,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab92cj0v",
-      "title": "市场消息：鲁比奥在美国对古巴空袭期间与特朗普一同身在佛罗里达州海湖庄园。",
+      "id": "ab1cz3pwq",
+      "title": "涉嫌挪用资金，*ST高科两名实控人被刑拘，公司股价年内已跌超40%，被施以退市风险警示",
       "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-28 15:31",
-      "datetime": "2026-12-28 15:31",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6087278.d.html",
-      "summary": "市场消息：鲁比奥在美国对古巴空袭期间与特朗普一同身在佛罗里达州海湖庄园。",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-28 18:18",
+      "datetime": "2026-12-28 18:18",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-28/doc-inkfsswf0256486.shtml",
+      "summary": "涉嫌挪用资金，*ST高科两名实控人被刑拘；公司股价年内已跌超40%，去年净利润、扣非净利润均为负，被施以退市风险警示 红星资本局12月28日消息，今日...",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -197,352 +469,6 @@
       ],
       "bearIndustries": [
         "顺周期"
-      ],
-      "heat": 51,
-      "momentum": 41,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1fhwvak",
-      "title": "特朗普称，美国在酝酿数周后对古巴发动打击",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-28 15:32",
-      "datetime": "2026-12-28 15:32",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqi0241362.shtml",
-      "summary": "美国官员表示，在特朗普政府酝酿数周的行动之后，美国于夜间对古巴发动空袭。 特朗普在 “真实社交” 平台发文称：“我们摧毁了哈瓦那港的军事设施和造船厂。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 46,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1eq3757",
-      "title": "日本邮贮银行国际汇款服务遭入侵，739 名客户信息泄露",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-28 15:19",
-      "datetime": "2026-12-28 15:19",
-      "source": "IT之家",
-      "url": "/1/048/459.htm",
-      "summary": "日本邮贮银行上周确认国际汇款服务遭非法访问，部分客户信息泄露，已于 12 月 24 日起暂停该服务，恢复时间未定。目前涉事账户未发生未授权汇款行为，官方正调查事件详情，将逐一通知受影响客户。#日本邮贮银行信息泄露#",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab2fvyh8",
-      "title": "古巴首都响起爆炸声。（CCTV国际时讯）",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-28 15:15",
-      "datetime": "2026-12-28 15:15",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6072427.d.html",
-      "summary": "古巴首都响起爆炸声。（CCTV国际时讯）",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1s8m9ig",
-      "title": "涉非法经营犯罪、上市公司退市等 最高法发布指导性案例",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-28 15:01",
-      "datetime": "2026-12-28 15:01",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2574341",
-      "summary": "【涉非法经营犯罪、上市公司退市等 最高法发布指导性案例】财联社12月28日电，为进一步指导各级人民法院依法审理涉金融领域案件，依法惩治违法犯罪，妥善化解矛盾纠纷，不断筑牢金融安全法治屏障，服务防范化解金融风险，同时充分发挥司法裁判规范、教育、引领功能，促进金融市场健康发展，今天，最高人民法院发布6件维护金融安全专题指导性案例，涉及非法经营犯罪、金融机构破产清算、上市公司退市、…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abdrvnfh",
-      "title": "土耳其向被清算基金的投资者偿还了1995亿里拉。",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-28 15:38",
-      "datetime": "2026-12-28 15:38",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0248225.d.html",
-      "summary": "土耳其向被清算基金的投资者偿还了1995亿里拉。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abdc2dm1",
-      "title": "新华社记者28日凌晨在古巴首都哈瓦那听到爆炸声。",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-28 15:36",
-      "datetime": "2026-12-28 15:36",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2574410",
-      "summary": "新华社记者28日凌晨在古巴首都哈瓦那听到爆炸声。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "absp338i",
-      "title": "金价剧烈波动冲击印度千亿美元黄金贷款市场",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-28 15:14",
-      "datetime": "2026-12-28 15:14",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqk6071515.shtml",
-      "summary": "金价今年大幅震荡，令印度规模达1000亿美元的黄金抵押贷款市场陷入混乱。随着金价暴跌，数百万借款人被要求追加保证金，也加剧了这个全球人口最多经济体中消费者的压力。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "贵金属",
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "有色金属",
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1abh36o",
-      "title": "乌克兰称国产弹道导弹首次投入实战并取得突破",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-28 15:14",
-      "datetime": "2026-12-28 15:14",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqk6071005.shtml",
-      "summary": "乌克兰在一次针对俄罗斯工厂的袭击中使用了国产弹道导弹。此次行动正值乌克兰大力推进自主弹道导弹研发、努力缩小与俄罗斯军事实力差距之际。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1623kvt",
-      "title": "12月28日涨停分析",
-      "tag": "科技/量子",
-      "region": "全球",
-      "concept": "quantum",
-      "time": "2026-12-28 15:09",
-      "datetime": "2026-12-28 15:09",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2574356",
-      "summary": "财联社12月28日电，今日全市场共44股涨停，连板股总数6只，16股封板未遂，封板率为73%（不含ST股、退市股）。焦点股方面，量子科技概念股天融信9天5板。",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1vxpvr",
-      "title": "创维集团早盘涨逾17% 私有化先决条件期限12月31日届满 董事会将审议是否延长截止日期",
-      "tag": "能源/资源",
-      "region": "全球",
-      "concept": "energy",
-      "time": "2026-12-28 10:43",
-      "datetime": "2026-12-28 10:43",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-28/doc-inkfrzyi4667605.shtml",
-      "summary": "创维集团（00751）今日平开后震荡走高，截至发稿，股价上涨16.69%，现报3.53港元，成交额8276.09万港元。 此前12月16日，创维集团公告披露私有化退市与分拆创维光伏赴港上...",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "光伏",
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "电力设备",
-        "航空运输",
-        "化工"
       ],
       "heat": 29,
       "momentum": 18,
@@ -550,78 +476,136 @@
       "_auto": true
     },
     {
-      "id": "ab147qwl1",
-      "title": "网络安全公司Genians警告：明年AI自主黑客攻击或将蔓延",
-      "tag": "科技/AI",
+      "id": "ab1fc9z9q",
+      "title": "26万股民踩雷！002607，提示退市风险！昔日2600亿“教育茅”，4连跌停后股价仅剩不到1块",
+      "tag": "宏观/综合",
       "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-28 14:23",
-      "datetime": "2026-12-28 14:23",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqi0180174.shtml",
-      "summary": "有预测显示，明年，由人工智能（AI）智能体自主判断攻击路径与攻击手段的自主黑客攻击有望扩散。随着未经审批的 AI 工具和智能体使用增多...",
+      "concept": "macro",
+      "time": "2026-12-28 19:31",
+      "datetime": "2026-12-28 19:31",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-28/doc-inkfsxcz5127446.shtml",
+      "summary": "来源：华夏时报 12月28日，中公教育（002607.SZ）开盘即一字跌停，报0.92元。这家昔日被称为“教育茅”的行业巨头，从6年前2600亿元市值，跌到如今不到57亿元市值。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "网络安全",
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "防御板块"
       ],
       "bearConcepts": [
-        "传统软件"
+        "周期股"
       ],
       "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "公用事业"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "顺周期"
       ],
-      "heat": 33,
-      "momentum": 26,
+      "heat": 29,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "abjo0r8y",
-      "title": "金价暴跌35%后，2027年将逆转冲上5000美元？关键看美联储",
-      "tag": "金融/宏观",
+      "id": "ab12nxh52",
+      "title": "美国对古巴发动“精确打击” 局势急剧升级",
+      "tag": "宏观/综合",
       "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-28 10:46",
-      "datetime": "2026-12-28 10:46",
-      "source": "滚动播报",
-      "url": "https://finance.sina.com.cn/money/forex/hbfx/2026-12-28/doc-inkfrzyi4670636.shtml",
-      "summary": "文章来源：汇通财经 2027年黄金价格展望指向一种可能：金价或向每盎司5000美元附近复苏。经历金价创纪录上涨后又快速崩盘的惨淡一年后...",
+      "concept": "usMacro",
+      "time": "2026-12-28 18:29",
+      "datetime": "2026-12-28 18:29",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfssvz4623887.shtml",
+      "summary": "美国空袭一座官员称正在生产攻击无人机的古巴海军船厂，标志着特朗普政府削弱该国的行动出现重大升级。 美国总统唐纳德·特朗普在社群媒体发文称...",
       "relatedStocks": [
-        "美股科技",
-        "黄金"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "黄金",
         "防御板块"
       ],
       "bearConcepts": [
-        "贵金属",
-        "高估值成长股"
+        "周期股"
       ],
       "bullIndustries": [
-        "银行",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 64,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abijbbo0",
+      "title": "报道：特朗普政府官员一直向古巴领导人施压，要求其流亡土耳其",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-28 16:06",
+      "datetime": "2026-12-28 16:06",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqi0272985.shtml",
+      "summary": "据多名了解相关行动的人士透露，近几个月，特朗普政府向古巴高层领导人施压，要求他们前往土耳其流亡。 但古巴领导人不愿离开。他们认为，鉴于美国仍深陷对伊朗的战争...",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
         "黄金"
       ],
       "bearIndustries": [
-        "有色金属",
-        "高杠杆地产"
+        "航空",
+        "旅游"
       ],
-      "heat": 38,
+      "heat": 51,
       "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1e4ekrq",
+      "title": "加密货币交易平台Coinbase开盘下跌3.2%，此前该公司遭到黑客攻击。",
+      "tag": "数字货币",
+      "region": "全球",
+      "concept": "crypto",
+      "time": "2026-12-28 22:32",
+      "datetime": "2026-12-28 22:32",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2574938",
+      "summary": "加密货币交易平台Coinbase开盘下跌3.2%，此前该公司遭到黑客攻击。",
+      "relatedStocks": [
+        "Coinbase",
+        "MicroStrategy"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "数字货币",
+        "区块链",
+        "稳定币"
+      ],
+      "bearConcepts": [
+        "高杠杆投机"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "金融科技",
+        "区块链"
+      ],
+      "bearIndustries": [
+        "传统支付"
+      ],
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },

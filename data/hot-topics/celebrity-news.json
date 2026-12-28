@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-28 15:42",
+  "generatedAt": "2026-12-29 00:12",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
-  "autoCount": 19,
+  "autoCount": 23,
   "events": [
     {
-      "id": "apph2oyt",
-      "title": "继OpenAI和Anthropic后，谷歌限制Gemini用于破解现有密码学系统",
-      "tag": "人物/OpenAI",
+      "id": "apl32tnd",
+      "title": "谷歌禁止Gemini协助破解加密",
+      "tag": "人物/谷歌",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-28 14:26",
-      "datetime": "2026-12-28 14:26",
+      "time": "2026-12-28 17:12",
+      "datetime": "2026-12-28 17:12",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqi0182499.shtml",
-      "summary": "12月27日，谷歌旗下人工智能研究机构DeepMind宣布，已开始为最新的Gemini Carbon及Neon模型部署专项安全防护措施，限制用户利用其人工智能模型破解广泛使用的密码学系统。...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsswf0195602.shtml",
+      "summary": "在联邦机构警告 AI 正在削弱广泛使用的密码技术后，谷歌对 Carbon 和 Neon 模型新增安全防护 谷歌 DeepMind 周日表示，已开始在最新版 Gemini 模型 Carbon 和 Neon...",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -38,22 +38,22 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 56,
-      "momentum": 26,
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "ap18jh96t",
-      "title": "Anthropic工程师：做开源模型的人，根本不相信超级智能 - 新浪网",
-      "tag": "人物/Anthropic",
+      "id": "ap1qnkqdm",
+      "title": "原来OpenAI找到了数学猜想的万能钥匙！ - ThePaper.cn",
+      "tag": "人物/OpenAI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-28 15:19",
-      "datetime": "2026-12-28 15:19",
+      "time": "2026-12-28 13:39",
+      "datetime": "2026-12-28 13:39",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Qam1SaFM3UjdEenk1QjdhMENOenVDZENGZ0RVck0tdHhNNm1SUFBfN1U3MnJlLXZfdkFURlR0TldUNDlENE1BS3p1RXhwazJSN193bE5LWUREcmdYUUI3TjE5Zll1TWpMcWVjVG5MM2dIZXR5MWZzdlh5RHBiRjg?oc=5",
-      "summary": "Anthropic工程师：做开源模型的人，根本不相信超级智能 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHSHpNLWFRdW40cUJ1Z1ZfTHZ2T0x0NDRqRlZXTTJYeTR6MUxCcTlCLTYzaTlueS1fbXVhVHZYaEd2VkY4OVRraExsbFYtQlpBbURndW1KY1BoUVc4MVhvZA?oc=5",
+      "summary": "原来OpenAI找到了数学猜想的万能钥匙！ - ThePaper.cn",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -71,21 +71,21 @@
       ],
       "bearIndustries": [],
       "heat": 60,
-      "momentum": 56,
+      "momentum": 18,
       "shockHint": 38,
       "_auto": true
     },
     {
-      "id": "ap1sregxw",
-      "title": "12月28日，外交部发言人毛宁主持例行记者会。 有记者追问，美国总统特朗普在社交媒体发帖，指出台湾为中国的一部分，中方是否欢迎特朗普的表态？ 毛宁表示，世界上只有一个中国，台湾是…",
+      "id": "apkoe5d8",
+      "title": "美国总统特朗普28日在新闻发布会上说，美国国务卿鲁比奥“今天和明天”安排了一些“或许会举行的会谈，至少也是电话会谈”，会谈对象是古巴方面的高层人物。（新华社）",
       "tag": "人物/特朗普",
       "region": "美国",
       "concept": "usMacro",
-      "time": "2026-12-28 15:24",
-      "datetime": "2026-12-28 15:24",
+      "time": "2026-12-28 23:50",
+      "datetime": "2026-12-28 23:50",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6080680.d.html",
-      "summary": "12月28日，外交部发言人毛宁主持例行记者会。 有记者追问，美国总统特朗普在社交媒体发帖，指出台湾为中国的一部分，中方是否欢迎特朗普的表态？ 毛宁表示，世界上只有一个中国，台湾是中国的一部分，一个中国原则也是中美三个联合公报确立的两国关系的政治基础。（北京日报）",
+      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkftitv5025709.d.html",
+      "summary": "美国总统特朗普28日在新闻发布会上说，美国国务卿鲁比奥“今天和明天”安排了一些“或许会举行的会谈，至少也是电话会谈”，会谈对象是古巴方面的高层人物。（新华社）",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -101,22 +101,22 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 73,
-      "momentum": 66,
+      "heat": 91,
+      "momentum": 76,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap1jco9gz",
-      "title": "据美国媒体报道，美国总统特朗普当地时间今天（12月28日）凌晨在佛罗里达州“海湖庄园”下令对古巴发动“有限打击”。美国国务卿鲁比奥当时也在场。（CCTV国际时讯）",
+      "id": "ap1wnblqe",
+      "title": "美国总统特朗普今天（12月28日）在佛罗里达州海湖庄园举行的记者会上称，他可能与古巴领导人进行对话，并表示美国国务卿鲁比奥“将有重要的会议”，“至少今明两天计划与古巴方面通电话”…",
       "tag": "人物/特朗普",
       "region": "美国",
       "concept": "usMacro",
-      "time": "2026-12-28 15:39",
-      "datetime": "2026-12-28 15:39",
+      "time": "2026-12-28 23:37",
+      "datetime": "2026-12-28 23:37",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0248768.d.html",
-      "summary": "据美国媒体报道，美国总统特朗普当地时间今天（12月28日）凌晨在佛罗里达州“海湖庄园”下令对古巴发动“有限打击”。美国国务卿鲁比奥当时也在场。（CCTV国际时讯）",
+      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkftity5921408.d.html",
+      "summary": "美国总统特朗普今天（12月28日）在佛罗里达州海湖庄园举行的记者会上称，他可能与古巴领导人进行对话，并表示美国国务卿鲁比奥“将有重要的会议”，“至少今明两天计划与古巴方面通电话”。（CCTV国际时讯）",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -132,377 +132,43 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 60,
-      "momentum": 51,
+      "heat": 82,
+      "momentum": 56,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap10wn6i5",
-      "title": "Anthropic CEO达里奥利用Claude辅助公司决策",
-      "tag": "人物/Anthropic",
+      "id": "apiize0d",
+      "title": "斯洛伐克总理菲佐在与俄罗斯总统普京会晤后表示，在乌克兰战争问题会谈中，他提议像最近几周那样更频繁地停火并交换战俘。",
+      "tag": "人物/普京",
       "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-28 15:34",
-      "datetime": "2026-12-28 15:34",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqf5188160.shtml",
-      "summary": "Anthropic首席执行官达里奥·阿莫代伊表示，他会向Claude征求有关公司决策的建议。 阿莫代伊称，Claude通常会向他列出相关决策的利弊。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 47,
-      "momentum": 51,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1ax5663",
-      "title": "三星 Galaxy S23 Ultra 国行版推送 One UI 9.0 版本：盖乐世 AI 升级，三星健康焕新",
-      "tag": "人物/三星",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-28 15:28",
-      "datetime": "2026-12-28 15:28",
-      "source": "IT之家",
-      "url": "/1/048/466.htm",
-      "summary": "此次更新覆盖盖乐世 AI、快捷面板、隐私安全、三星健康、Bixby 及辅助功能。三星客服确认 S23 系列后续也将获推 One UI 9.0，且是该系列最后一次 Android 大版本升级。#三星S24# #OneUI9.0#",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1lw2fkv",
-      "title": "微软CEO质疑AI能否让人类生活得更好",
-      "tag": "人物/微软",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-28 14:54",
-      "datetime": "2026-12-28 14:54",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqi0202903.shtml",
-      "summary": "微软首席执行官萨提亚·纳德拉周日谈及，人们未来将如何评价当前的人工智能热潮。 他在社交平台上发文，质疑AI究竟能否让人类的生活变得更好。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 42,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1jk9o8x",
-      "title": "爱立信CEO呼吁行业整合，以应对马斯克旗下星链的威胁",
-      "tag": "人物/SpaceX",
-      "region": "欧洲",
       "concept": "macro",
-      "time": "2026-12-28 14:46",
-      "datetime": "2026-12-28 14:46",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqi0196681.shtml",
-      "summary": "爱立信首席执行官表示，欧洲电信企业应当通过整合增强竞争力，以应对埃隆·马斯克旗下星链（Starlink）的竞争。这是近期有关该卫星通信业务集团在欧洲影响力不断扩大的又一...",
+      "time": "2026-12-28 23:33",
+      "datetime": "2026-12-28 23:33",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkftitv5017646.d.html",
+      "summary": "斯洛伐克总理菲佐在与俄罗斯总统普京会晤后表示，在乌克兰战争问题会谈中，他提议像最近几周那样更频繁地停火并交换战俘。",
       "relatedStocks": [
-        "宽基指数"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "卫星互联网",
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "周期股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "通信",
-        "公用事业"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
+        "航空",
+        "旅游"
       ],
-      "heat": 38,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apwzsmmo",
-      "title": "王传福要求比亚迪所有高管“只能夸同行”：过头的话不能说，尽可能不要评价同行或者竞品",
-      "tag": "人物/比亚迪",
-      "region": "全球",
-      "concept": "green",
-      "time": "2026-12-28 14:49",
-      "datetime": "2026-12-28 14:49",
-      "source": "IT之家",
-      "url": "/1/048/450.htm",
-      "summary": "比亚迪集团-品牌及公关处总经理李云飞在接受采访时透露，集团董事长兼总裁王传福要求所有高管，无论是发布会还是采访，对外讲话一定要客观、要准确，过头的话不能说，尽可能不要评价同行或者竞品。根据要求，如果憋不住一定要说的话，那就去夸同行、去肯定同行。#比亚迪#",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
-      ],
-      "bearConcepts": [
-        "传统车企"
-      ],
-      "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
-      ],
-      "bearIndustries": [
-        "传统汽车制造"
-      ],
-      "heat": 51,
+      "heat": 29,
       "momentum": 31,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apyxf2oi",
-      "title": "小米预告手机专属设备：支持三挡 AI 降噪录音，多路音频同步接收",
-      "tag": "人物/小米",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-28 14:59",
-      "datetime": "2026-12-28 14:59",
-      "source": "IT之家",
-      "url": "/1/048/454.htm",
-      "summary": "据 @小米对讲机 预热海报，这款手机专属设备或为无线领夹麦克风，重约 10g，最大声压级 130dB，采用两发射四接收方案，可满足多人收音和多机位拍摄。#小米新品#",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1pgq6n6",
-      "title": "马斯克：Grok 1.8T 芯片设计能力已达到或超越所有公开前沿模型",
-      "tag": "人物/xAI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-28 15:23",
-      "datetime": "2026-12-28 15:23",
-      "source": "IT之家",
-      "url": "/1/048/463.htm",
-      "summary": "马斯克在 X 平台透露，Grok 1.8T 在真实芯片设计任务中达到或超过公开前沿模型，编程与仿真领域同样表现强劲。内部测试得分 56.8，较 4.7 版大幅提升，但尚未向公众开放。#马斯克# #Grok#",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "半导体",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "电子",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apegu6zn",
-      "title": "李柯谈马斯克 2011 年嘲笑比亚迪：我不在乎，任何人都可以来挑战我们",
-      "tag": "人物/比亚迪",
-      "region": "全球",
-      "concept": "green",
-      "time": "2026-12-28 15:02",
-      "datetime": "2026-12-28 15:02",
-      "source": "IT之家",
-      "url": "/1/048/456.htm",
-      "summary": "比亚迪执行副总裁李柯在 CBS《60 分钟》节目中，回应马斯克 2011 年公开嘲讽比亚迪的言论，表示对此毫不在意，称任何人都可以来挑战我们。#比亚迪#",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
-      ],
-      "bearConcepts": [
-        "传统车企"
-      ],
-      "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
-      ],
-      "bearIndustries": [
-        "传统汽车制造"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "aparqt5n",
-      "title": "消息称台积电2027年涨价方案确定 先进制程涨5-10%",
-      "tag": "人物/台积电",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-28 15:32",
-      "datetime": "2026-12-28 15:32",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2574400",
-      "summary": "【消息称台积电2027年涨价方案确定 先进制程涨5-10%】《科创板日报》28日讯，据业界消息，台积电2027年涨价方案已确定，依据个别客户采用制程与用量涨价幅度不一，先进制程定案涨幅约5-10%。台积电此前已多次对外指出，不评论价格问题，并强调定价以策略导向为主。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1xlheds",
-      "title": "英伟达股价在隔夜交易中跌3.5%。",
-      "tag": "人物/英伟达",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-28 15:34",
-      "datetime": "2026-12-28 15:34",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2574403",
-      "summary": "英伟达股价在隔夜交易中跌3.5%。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
@@ -540,22 +206,56 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 51,
+      "heat": 74,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apoq8ns5",
+      "title": "三星首款头戴耳机 Galaxy Studio 外观曝光，预计与 Galaxy S27 系列一同发布",
+      "tag": "人物/三星",
+      "region": "全球",
+      "concept": "green",
+      "time": "2026-12-28 22:36",
+      "datetime": "2026-12-28 22:36",
+      "source": "IT之家",
+      "url": "/1/048/785.htm",
+      "summary": "外观图显示其拥有黑、米双色可选，采用大尺寸缓冲耳罩与镀铬饰条头梁，耳罩支持旋转便于收纳，外侧配备音量摇杆与功能开关。#三星#爆料称该耳机将支持主动降噪、360 Audio 等功能，采用 870mAh 电池。",
+      "relatedStocks": [
+        "特斯拉",
+        "比亚迪"
+      ],
+      "bullConcepts": [
+        "智能驾驶",
+        "动力电池"
+      ],
+      "bearConcepts": [
+        "传统车企"
+      ],
+      "bullIndustries": [
+        "智能驾驶",
+        "锂电池"
+      ],
+      "bearIndustries": [
+        "传统汽车制造"
+      ],
+      "heat": 33,
       "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap1q6laxh",
-      "title": "马斯克预判2027年AI走向 - 新浪网",
-      "tag": "人物/马斯克",
+      "id": "apkq3jlo",
+      "title": "英伟达研究员透露公司正研发 2 万亿参数旗舰级 Nemotron 模型，预计 2027 年发布",
+      "tag": "人物/英伟达",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-28 13:57",
-      "datetime": "2026-12-28 13:57",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fN251YUp2bXBqREx3X3Q5eklFTVh0SVkyWUhoVjJYSWJRajNVR1k0MUlyd192VnBhc2RwOVFsZm9oUmd6d0FRVkZiRDk5Ujk3MzU1QXp2VzJJUnRfSE9WV2UyVTZKb3hFMm90TUxUVTFOcWx1U0hoU3pJb3lxUQ?oc=5",
-      "summary": "马斯克预判2027年AI走向 - 新浪网",
+      "time": "2026-12-28 22:07",
+      "datetime": "2026-12-28 22:07",
+      "source": "IT之家",
+      "url": "/1/048/780.htm",
+      "summary": "这款旗舰级 Nemotron 模型采用稀疏 MoE 架构，每次仅激活约 1000 亿参数，兼顾知识容量与推理速度。英伟达还针对 Vera Rubin 平台调优，目标实现 6 倍速度提升，单卡 Token 吞吐可达每秒 89500 个。#英伟达旗舰大模型# #AI前沿动态#",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -579,22 +279,103 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 51,
-      "momentum": 31,
+      "heat": 33,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap13ww28a",
-      "title": "亚马逊AI健康助手被曝安全漏洞 遭诱导列出自身代码缺陷",
-      "tag": "人物/亚马逊",
+      "id": "ap1vcqbrr",
+      "title": "台积电正构建CoPoS供应链，与多家供应商开展工艺测试，机构称CoPoS有望成为大芯片封装的关键技术平台，玻璃基板及相关设备是其主要增量，这家公司在配合头部玻璃基板客户测试",
+      "tag": "人物/台积电",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-28 13:07",
-      "datetime": "2026-12-28 13:07",
+      "time": "2026-12-28 22:54",
+      "datetime": "2026-12-28 22:54",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2574826",
+      "summary": "台积电正构建CoPoS供应链，与多家供应商开展工艺测试，机构称CoPoS有望成为大芯片封装的关键技术平台，玻璃基板及相关设备是其主要增量，这家公司在配合头部玻璃基板客户测试，另一家可提供玻璃基板、铝基板等多种产品。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1h01nkc",
+      "title": "华为鲲鹏+AI应用+数据要素+智能电网+国产软件！公司与华为在数据中心、鲲鹏生态等领域有长期业务合作",
+      "tag": "人物/华为",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-28 22:10",
+      "datetime": "2026-12-28 22:10",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2574895",
+      "summary": "①华为鲲鹏+AI应用+数据要素+智能电网+国产软件！这家公司与华为在数据中心、鲲鹏生态等领域有长期业务合作；②人形机器人+液冷+新能源汽车！这家公司产品应用于人形机器人灵巧手；③存储芯片+卫星导航+商业航天+第三代半导体！公司28nm逻辑芯片硅片已批量供货。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人形机器人",
+        "机器人",
+        "光伏",
+        "商业航天",
+        "数据要素",
+        "半导体"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "机械设备",
+        "电力设备",
+        "国防军工",
+        "计算机",
+        "电子",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap10wn6i5",
+      "title": "Anthropic CEO达里奥利用Claude辅助公司决策",
+      "tag": "人物/Anthropic",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-28 15:34",
+      "datetime": "2026-12-28 15:34",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfshhi5220642.shtml",
-      "summary": "据报道，以色列网络安全初创公司 Rein Security 在最新测试中成功操纵了亚马逊旗下的 AI 健康助手（Health AI），使其绕过安全防护机制，不仅泄露了内部专有信息...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqf5188160.shtml",
+      "summary": "Anthropic首席执行官达里奥·阿莫代伊表示，他会向Claude征求有关公司决策的建议。 阿莫代伊称，Claude通常会向他列出相关决策的利弊。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -617,6 +398,310 @@
       ],
       "bearIndustries": [
         "传统IT服务"
+      ],
+      "heat": 38,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap183nza1",
+      "title": "泸州老窖旗舰店：每瓶整根 5 年人参，泸州老窖人参酒 99 元 / 瓶自饮送礼都有面（京东 158 元）",
+      "tag": "人物/京东",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-28 16:50",
+      "datetime": "2026-12-28 16:50",
+      "source": "IT之家",
+      "url": "https://lapin.ithome.com/html/digi/1048575.htm",
+      "summary": "泸州老窖旗舰店：每瓶整根 5 年人参，泸州老窖人参酒 99 元 / 瓶自饮送礼都有面（京东 158 元）",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1jk9o8x",
+      "title": "爱立信CEO呼吁行业整合，以应对马斯克旗下星链的威胁",
+      "tag": "人物/SpaceX",
+      "region": "欧洲",
+      "concept": "macro",
+      "time": "2026-12-28 14:46",
+      "datetime": "2026-12-28 14:46",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqi0196681.shtml",
+      "summary": "爱立信首席执行官表示，欧洲电信企业应当通过整合增强竞争力，以应对埃隆·马斯克旗下星链（Starlink）的竞争。这是近期有关该卫星通信业务集团在欧洲影响力不断扩大的又一...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "卫星互联网",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "通信",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1wikimc",
+      "title": "腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人",
+      "tag": "人物/腾讯",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-28 22:47",
+      "datetime": "2026-12-28 22:47",
+      "source": "IT之家",
+      "url": "/1/048/787.htm",
+      "summary": "腾讯混元公布物理世界智能体 Hypa，基于 Hy4 基座训练的 Hy4-Hypa 复用成熟编程智能体框架操控机器人，仿真测试成功率提升 30.7 个百分点、成本降近六成，还展现出跨场景迁移能力，未来将开源统一框架推进真机验证。#腾讯混元#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1lw2fkv",
+      "title": "微软CEO质疑AI能否让人类生活得更好",
+      "tag": "人物/微软",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-28 14:54",
+      "datetime": "2026-12-28 14:54",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqi0202903.shtml",
+      "summary": "微软首席执行官萨提亚·纳德拉周日谈及，人们未来将如何评价当前的人工智能热潮。 他在社交平台上发文，质疑AI究竟能否让人类的生活变得更好。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1a6q27h",
+      "title": "华为应用市场面向开发者推出“预约 1v1 专家沟通服务”，提升上架效率",
+      "tag": "人物/华为",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-28 21:49",
+      "datetime": "2026-12-28 21:49",
+      "source": "IT之家",
+      "url": "/1/048/776.htm",
+      "summary": "华为应用市场面向 HarmonyOS 开发者推出预约 1v1 专家沟通服务，开发者可就应用审核等问题与专家交流，提升上架通过率。#华为应用市场#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apdpzr05",
+      "title": "字节跳动通报2026年三季度内部违规案例，有员工因传播谣言被通报",
+      "tag": "人物/字节跳动",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-28 19:30",
+      "datetime": "2026-12-28 19:30",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/cj/article/2026-12-28/doc-inkfsxee6026796.shtml",
+      "summary": "（来源：财菁在线）12月28日，字节跳动企业纪律与职业道德委员会发布中国大陆地区2026年第4号通报，披露第三季度内部违规案例及处理结果。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 46,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1v452ym",
+      "title": "英伟达据悉正在对负责测试其人工智能芯片的一个核心部门进行组织架构调整 - 东方财富",
+      "tag": "人物/英伟达",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-28 18:16",
+      "datetime": "2026-12-28 18:16",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmUk50aHNTWWRaUjJVb2ZKU01FUV9VOW1YTWtQdi11ME1rWW1RdUZ4Z0tmNlVRaW1DamNyRE9nV0pXYlRoc244X2hzNThza2hxX1hNVUNmMWhYVG11SHpGMQ?oc=5",
+      "summary": "英伟达据悉正在对负责测试其人工智能芯片的一个核心部门进行组织架构调整 - 东方财富",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "aphky70e",
+      "title": "2999 → 2238 元：苹果 Apple Watch S12 手表京东自营年末直降",
+      "tag": "人物/苹果",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-28 17:38",
+      "datetime": "2026-12-28 17:38",
+      "source": "IT之家",
+      "url": "/1/048/617.htm",
+      "summary": "苹果 Apple Watch Series 12 开售于 2026 年 9 月，铝金属 GPS 款 42mm 定价 2999 元，46mm 定价 3399 元。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apwm10si",
+      "title": "字节跳动押注微短剧，打造下一个全球爆款",
+      "tag": "人物/字节跳动",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-28 17:18",
+      "datetime": "2026-12-28 17:18",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsswc5145352.shtml",
+      "summary": "为了打造下一个全球爆款，TikTok 母公司字节跳动正在押注一种已席卷中国、并开始在国际市场流行的新型娱乐形式：连载式手机短剧，每集通常只有几分钟，并以悬念结尾。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
       ],
       "heat": 24,
       "momentum": 18,
@@ -650,47 +735,73 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap56c40h",
-      "title": "三星电子半导体部门遭黑客入侵，逾1600条个人信息泄露",
-      "tag": "人物/三星",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-28 14:19",
-      "datetime": "2026-12-28 14:19",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfshhm0307583.shtml",
-      "summary": "12月28日，三星电子半导体业务所在的设备解决方案（DS）部门因第三方供应商遭到黑客攻击，导致内部云系统被入侵，累计1625条个人信息泄露，涉及员工姓名及电话号码。",
+      "id": "ap1rj07n2",
+      "title": "002709，子公司拿下宁德时代大单",
+      "tag": "人物/宁德时代",
+      "region": "中国",
+      "concept": "crossEcom",
+      "time": "2026-12-28 21:20",
+      "datetime": "2026-12-28 21:20",
+      "source": "e公司",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-28/doc-inkftcne1597621.shtml",
+      "summary": "A股电解液巨头天赐材料（002709）（002709）12月28日晚间公告，公司全资子公司天赐供应链与宁德时代（300750）签订了《采购合作协议》。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "跨境电商",
+        "航运"
       ],
       "bullConcepts": [
-        "网络安全",
-        "半导体",
-        "AI算力",
+        "内需",
         "国产替代"
       ],
       "bearConcepts": [
-        "传统软件"
+        "出口链"
       ],
       "bullIndustries": [
-        "计算机",
-        "电子",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "跨境电商",
+        "内需消费"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "出口制造",
+        "航运"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap17j4dff",
+      "title": "亚马逊的黑箱",
+      "tag": "人物/亚马逊",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-28 17:14",
+      "datetime": "2026-12-28 17:14",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsswc5142397.shtml",
+      "summary": "圣诞节已经结束，真正的 “捡便宜” 才刚刚开始。考虑到这一点，不妨看看亚马逊的股票 —— 这里说的不是亚马逊网站上售卖的商品。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
