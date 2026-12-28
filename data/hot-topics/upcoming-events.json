@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29 00:12",
+  "generatedAt": "2026-12-29 01:26",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
   "sourceCount": 7,
   "calendarCount": 32,
   "seedCount": 6,
-  "autoCount": 11,
+  "autoCount": 10,
   "events": [
     {
       "id": "aua2apts",
@@ -121,22 +121,6 @@
         "美股",
         "黄金"
       ]
-    },
-    {
-      "id": "au9xlwpo",
-      "title": "美国总统特朗普28日在新闻发布会上说",
-      "tag": "宏观/综合/日程",
-      "date": "2026-12-30",
-      "region": "美国",
-      "scope": "us",
-      "concept": "usMacro",
-      "source": "新浪7×24",
-      "summary": "计划于 2026-12-30 举行或公布，来源：新浪7×24。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 62,
-      "_auto": true
     },
     {
       "id": "au1jxhqz7",

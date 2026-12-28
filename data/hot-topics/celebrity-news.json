@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29 00:12",
+  "generatedAt": "2026-12-29 01:26",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
-  "autoCount": 23,
+  "autoCount": 24,
   "events": [
     {
       "id": "apl32tnd",
@@ -70,84 +70,89 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 60,
+      "heat": 56,
       "momentum": 18,
       "shockHint": 38,
       "_auto": true
     },
     {
-      "id": "apkoe5d8",
-      "title": "美国总统特朗普28日在新闻发布会上说，美国国务卿鲁比奥“今天和明天”安排了一些“或许会举行的会谈，至少也是电话会谈”，会谈对象是古巴方面的高层人物。（新华社）",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-28 23:50",
-      "datetime": "2026-12-28 23:50",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkftitv5025709.d.html",
-      "summary": "美国总统特朗普28日在新闻发布会上说，美国国务卿鲁比奥“今天和明天”安排了一些“或许会举行的会谈，至少也是电话会谈”，会谈对象是古巴方面的高层人物。（新华社）",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 91,
-      "momentum": 76,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1wnblqe",
-      "title": "美国总统特朗普今天（12月28日）在佛罗里达州海湖庄园举行的记者会上称，他可能与古巴领导人进行对话，并表示美国国务卿鲁比奥“将有重要的会议”，“至少今明两天计划与古巴方面通电话”…",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-28 23:37",
-      "datetime": "2026-12-28 23:37",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkftity5921408.d.html",
-      "summary": "美国总统特朗普今天（12月28日）在佛罗里达州海湖庄园举行的记者会上称，他可能与古巴领导人进行对话，并表示美国国务卿鲁比奥“将有重要的会议”，“至少今明两天计划与古巴方面通电话”。（CCTV国际时讯）",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 82,
-      "momentum": 56,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apiize0d",
-      "title": "斯洛伐克总理菲佐在与俄罗斯总统普京会晤后表示，在乌克兰战争问题会谈中，他提议像最近几周那样更频繁地停火并交换战俘。",
+      "id": "apd59an3",
+      "title": "俄罗斯总统普京表示，他已请芬兰总统斯图布告知波兰方面，俄罗斯无人机不可能飞入波兰，因为其目标位于135公里外。",
       "tag": "人物/普京",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-28 23:33",
-      "datetime": "2026-12-28 23:33",
+      "time": "2026-12-29 00:41",
+      "datetime": "2026-12-29 00:41",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkftitv5017646.d.html",
-      "summary": "斯洛伐克总理菲佐在与俄罗斯总统普京会晤后表示，在乌克兰战争问题会谈中，他提议像最近几周那样更频繁地停火并交换战俘。",
+      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftiua1573053.d.html",
+      "summary": "俄罗斯总统普京表示，他已请芬兰总统斯图布告知波兰方面，俄罗斯无人机不可能飞入波兰，因为其目标位于135公里外。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 60,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apvcsod8",
+      "title": "当地时间12月28日，芬兰总统府发布通报称，芬兰总统斯图布当天同俄罗斯总统普京通电话，讨论了23日俄罗斯巡航导弹进入芬兰领空并被芬方击落一事。通报称，普京表示，俄罗斯导弹因技术故…",
+      "tag": "人物/普京",
+      "region": "欧洲",
+      "concept": "macro",
+      "time": "2026-12-29 00:47",
+      "datetime": "2026-12-29 00:47",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftity5949281.d.html",
+      "summary": "当地时间12月28日，芬兰总统府发布通报称，芬兰总统斯图布当天同俄罗斯总统普京通电话，讨论了23日俄罗斯巡航导弹进入芬兰领空并被芬方击落一事。通报称，普京表示，俄罗斯导弹因技术故障进入芬兰领空。斯图布表示，此类事件不应重演，芬兰将在国家层面以及与欧盟和北约盟友的协作层面，就后续行动作出决定。（央视新闻）",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 29,
+      "momentum": 31,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1k4ane6",
+      "title": "特朗普：将签署另一项针对袭击案件的禁止接触令法案。",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-29 00:36",
+      "datetime": "2026-12-29 00:36",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftitv5042999.d.html",
+      "summary": "特朗普：将签署另一项针对袭击案件的禁止接触令法案。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -167,22 +172,84 @@
         "航空",
         "旅游"
       ],
-      "heat": 29,
-      "momentum": 31,
+      "heat": 47,
+      "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap1poav67",
-      "title": "OpenAI坎坷的IPO之路：冲击万亿美元估值面临重重挑战",
-      "tag": "人物/OpenAI",
+      "id": "apijmo4p",
+      "title": "特朗普签署《凯莉法案》（H.R.8481）成为法律，该法案要求联邦法院对被判联邦暴力重罪或性犯罪的人员下达终身禁止接触令。",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-29 00:42",
+      "datetime": "2026-12-29 00:42",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftitv5045171.d.html",
+      "summary": "特朗普签署《凯莉法案》（H.R.8481）成为法律，该法案要求联邦法院对被判联邦暴力重罪或性犯罪的人员下达终身禁止接触令。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap14dofkk",
+      "title": "马斯克：大约三四年后，星舰一天送入轨道的有效载荷将超过地球上其他所有运载工具一年的总和。",
+      "tag": "人物/SpaceX",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-29 00:30",
+      "datetime": "2026-12-29 00:30",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftitv5040494.d.html",
+      "summary": "马斯克：大约三四年后，星舰一天送入轨道的有效载荷将超过地球上其他所有运载工具一年的总和。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apkhp302",
+      "title": "微软CEO纳德拉刚刚对AI投资热潮发出警告",
+      "tag": "人物/微软",
       "region": "美国",
       "concept": "aiCapex",
-      "time": "2026-12-28 14:40",
-      "datetime": "2026-12-28 14:40",
+      "time": "2026-12-29 00:28",
+      "datetime": "2026-12-29 00:28",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqi0192339.shtml",
-      "summary": "OpenAI的投资者表示，如果公司希望明年实现估值超过1万亿美元的首次公开募股（IPO），就必须削减成本，并证明自己有能力将庞大的用户群转化为实际收入。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftity5942052.shtml",
+      "summary": "微软（MSFT）CEO 萨提亚・纳德拉表示，AI 行业拥有万亿美元级的雄心，但接下来才是真正的难题。 在一篇文章中，纳德拉回顾了文艺复兴时期：米开朗基罗创作《大卫》...",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -206,8 +273,48 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 74,
-      "momentum": 18,
+      "heat": 29,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apwkcgu8",
+      "title": "OpenAI急着赚钱了！计划明年出售自研芯片：广告收入目标覆盖免费用户成本 - 驱动之家",
+      "tag": "人物/OpenAI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-29 00:05",
+      "datetime": "2026-12-29 00:05",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wNnJ0OUdtZTJtekxmZWhRTVFZU2ExdENLeFhadnRkSUtSTVQ1Ul9TWU5xTG5lVWJGc3A0aUk5ODF4cXQ5T3ZGTTNkdVpYWVVrODN2cHY2S0U?oc=5",
+      "summary": "OpenAI急着赚钱了！计划明年出售自研芯片：广告收入目标覆盖免费用户成本 - 驱动之家",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 56,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
@@ -241,7 +348,7 @@
         "传统汽车制造"
       ],
       "heat": 33,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
@@ -285,6 +392,45 @@
       "_auto": true
     },
     {
+      "id": "ap10wn6i5",
+      "title": "Anthropic CEO达里奥利用Claude辅助公司决策",
+      "tag": "人物/Anthropic",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-28 15:34",
+      "datetime": "2026-12-28 15:34",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqf5188160.shtml",
+      "summary": "Anthropic首席执行官达里奥·阿莫代伊表示，他会向Claude征求有关公司决策的建议。 阿莫代伊称，Claude通常会向他列出相关决策的利弊。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 64,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
       "id": "ap1vcqbrr",
       "title": "台积电正构建CoPoS供应链，与多家供应商开展工艺测试，机构称CoPoS有望成为大芯片封装的关键技术平台，玻璃基板及相关设备是其主要增量，这家公司在配合头部玻璃基板客户测试",
       "tag": "人物/台积电",
@@ -318,7 +464,7 @@
         "传统IT服务"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
@@ -366,45 +512,6 @@
       "_auto": true
     },
     {
-      "id": "ap10wn6i5",
-      "title": "Anthropic CEO达里奥利用Claude辅助公司决策",
-      "tag": "人物/Anthropic",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-28 15:34",
-      "datetime": "2026-12-28 15:34",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqf5188160.shtml",
-      "summary": "Anthropic首席执行官达里奥·阿莫代伊表示，他会向Claude征求有关公司决策的建议。 阿莫代伊称，Claude通常会向他列出相关决策的利弊。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 38,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
       "id": "ap183nza1",
       "title": "泸州老窖旗舰店：每瓶整根 5 年人参，泸州老窖人参酒 99 元 / 瓶自饮送礼都有面（京东 158 元）",
       "tag": "人物/京东",
@@ -431,39 +538,6 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1jk9o8x",
-      "title": "爱立信CEO呼吁行业整合，以应对马斯克旗下星链的威胁",
-      "tag": "人物/SpaceX",
-      "region": "欧洲",
-      "concept": "macro",
-      "time": "2026-12-28 14:46",
-      "datetime": "2026-12-28 14:46",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqi0196681.shtml",
-      "summary": "爱立信首席执行官表示，欧洲电信企业应当通过整合增强竞争力，以应对埃隆·马斯克旗下星链（Starlink）的竞争。这是近期有关该卫星通信业务集团在欧洲影响力不断扩大的又一...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "卫星互联网",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "通信",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 33,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -503,45 +577,6 @@
         "传统IT服务"
       ],
       "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1lw2fkv",
-      "title": "微软CEO质疑AI能否让人类生活得更好",
-      "tag": "人物/微软",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-28 14:54",
-      "datetime": "2026-12-28 14:54",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqi0202903.shtml",
-      "summary": "微软首席执行官萨提亚·纳德拉周日谈及，人们未来将如何评价当前的人工智能热潮。 他在社交平台上发文，质疑AI究竟能否让人类的生活变得更好。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 33,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -603,7 +638,7 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 46,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29 00:12",
+  "generatedAt": "2026-12-29 01:26",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
@@ -31,22 +31,22 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 60,
+      "heat": 56,
       "momentum": 18,
       "shockHint": 38,
       "_auto": true
     },
     {
-      "id": "ab1x1alek",
-      "title": "古巴驻联合国大使：古巴有权进行正当防卫，但从未制定过袭击美国的计划。",
+      "id": "ab10zfn70",
+      "title": "市场消息：美国民主党参议员、国会参议院外交委员会候任主席库恩斯将呼吁通过快速战争权力决议。",
       "tag": "地缘/政治",
       "region": "美国",
       "concept": "defense",
-      "time": "2026-12-29 00:08",
-      "datetime": "2026-12-29 00:08",
+      "time": "2026-12-29 00:53",
+      "datetime": "2026-12-29 00:53",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftitx0086582.d.html",
-      "summary": "古巴驻联合国大使：古巴有权进行正当防卫，但从未制定过袭击美国的计划。",
+      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftitx0104474.d.html",
+      "summary": "市场消息：美国民主党参议员、国会参议院外交委员会候任主席库恩斯将呼吁通过快速战争权力决议。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -66,22 +66,93 @@
         "航空",
         "旅游"
       ],
-      "heat": 87,
-      "momentum": 96,
+      "heat": 51,
+      "momentum": 51,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "abiize0d",
-      "title": "斯洛伐克总理菲佐在与俄罗斯总统普京会晤后表示，在乌克兰战争问题会谈中，他提议像最近几周那样更频繁地停火并交换战俘。",
+      "id": "abcbamlh",
+      "title": "在美国28日宣称古巴可能“直接威胁”美国并对古巴进行军事打击后，美多名前官员表示古巴并非美国的安全威胁。曾担任美国驻古巴使馆临时代办的杰弗里·德劳伦蒂斯对媒体表示，古巴经济形势严…",
+      "tag": "能源/资源",
+      "region": "美国",
+      "concept": "shale",
+      "time": "2026-12-29 01:09",
+      "datetime": "2026-12-29 01:09",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftitv5056245.d.html",
+      "summary": "在美国28日宣称古巴可能“直接威胁”美国并对古巴进行军事打击后，美多名前官员表示古巴并非美国的安全威胁。曾担任美国驻古巴使馆临时代办的杰弗里·德劳伦蒂斯对媒体表示，古巴经济形势严峻，电力非常紧张，难以对美国构成威胁。他说，美国对古军事行动“像是一种胁迫外交”，“先发动打击，再看看古巴人会作何反应”。（新华社）",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 46,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1wtgzcb",
+      "title": "胡塞武装称，过去24小时内，沙特战机对首都萨那以及塔伊兹、拉希季、马里卜、达马尔、萨达、焦夫、达利和奥姆兰等省的民用目标实施了204次空袭和导弹打击。",
       "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-28 23:33",
-      "datetime": "2026-12-28 23:33",
+      "time": "2026-12-29 00:42",
+      "datetime": "2026-12-29 00:42",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkftitv5017646.d.html",
-      "summary": "斯洛伐克总理菲佐在与俄罗斯总统普京会晤后表示，在乌克兰战争问题会谈中，他提议像最近几周那样更频繁地停火并交换战俘。",
+      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftitx0100271.d.html",
+      "summary": "胡塞武装称，过去24小时内，沙特战机对首都萨那以及塔伊兹、拉希季、马里卜、达马尔、萨达、焦夫、达利和奥姆兰等省的民用目标实施了204次空袭和导弹打击。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1k4ane6",
+      "title": "特朗普：将签署另一项针对袭击案件的禁止接触令法案。",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-29 00:36",
+      "datetime": "2026-12-29 00:36",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftitv5042999.d.html",
+      "summary": "特朗普：将签署另一项针对袭击案件的禁止接触令法案。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -100,6 +171,41 @@
       "bearIndustries": [
         "航空",
         "旅游"
+      ],
+      "heat": 47,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab5spd",
+      "title": "美国天然气价格创近一年来最大跌幅 天气转暖预期打压需求前景",
+      "tag": "能源/资源",
+      "region": "美国",
+      "concept": "shale",
+      "time": "2026-12-29 00:55",
+      "datetime": "2026-12-29 00:55",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftity5952953.shtml",
+      "summary": "美国天然气期货价格暴跌15%，创2月初以来最大跌幅，此前最新天气预报显示，未来几周气温将明显回升。 通常正值取暖需求高峰期的这一时段出现异常温暖的天气...",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
       ],
       "heat": 29,
       "momentum": 31,
@@ -107,214 +213,16 @@
       "_auto": true
     },
     {
-      "id": "ab1hxvi4b",
-      "title": "特朗普：我想，伊朗战争并不受欢迎。",
+      "id": "abmta5hc",
+      "title": "墨西哥总统辛鲍姆：我们拒绝并反对对古巴的这次军事袭击。任何问题都不能靠武力解决，一切都必须通过理性解决。这违反国际法。",
       "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-28 23:39",
-      "datetime": "2026-12-28 23:39",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkftiua1548063.d.html",
-      "summary": "特朗普：我想，伊朗战争并不受欢迎。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 65,
-      "momentum": 61,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1w1o4c8",
-      "title": "特朗普：我们将在迈阿密对马杜罗提起另一起诉讼。",
-      "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-28 23:28",
-      "datetime": "2026-12-28 23:28",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkftitx0070972.d.html",
-      "summary": "特朗普：我们将在迈阿密对马杜罗提起另一起诉讼。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 65,
-      "momentum": 61,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1a8ij0y",
-      "title": "特朗普为袭击古巴辩护 称其武器计划直接威胁到美国本土",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-28 23:51",
-      "datetime": "2026-12-28 23:51",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkftity5928126.shtml",
-      "summary": "美国总统特朗普为其对古巴发动的袭击辩护，声称哈瓦那政府一直在秘密推进一项武器计划，对“美国的国土构成直接威胁”。 “古巴一直在秘密推进一项武器计划，制造...",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abpcxbqt",
-      "title": "美众议院民主党领袖：特朗普政府未向国会出示打击古巴相关证据",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-28 23:38",
-      "datetime": "2026-12-28 23:38",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkftitv5019367.d.html",
-      "summary": "【美众议院民主党领袖：特朗普政府未向国会出示打击古巴相关证据】将于明年1月3日成为美国众议院议长的众议院民主党领袖哈基姆·杰弗里斯28日在社交平台发文称，特朗普政府未向国会或美国民众出示证明对古巴军事打击具有正当性的证据。杰弗里斯表示，美国不应再发动一场战争，而应结束目前在中东的战争。他称，众议院有能力并将采取行动，阻止这种鲁莽且代价高昂的军事冒险。杰弗里斯未在该帖中公布具体…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 46,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab18pmfs5",
-      "title": "当被问及古巴政权下台的最后期限时，特朗普称不设定最后期限。",
-      "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-28 23:30",
-      "datetime": "2026-12-28 23:30",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkftitx0071630.d.html",
-      "summary": "当被问及古巴政权下台的最后期限时，特朗普称不设定最后期限。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 46,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1v75yjw",
-      "title": "索尼 A7S IV 微单谍照曝光，消息称明年 1 月发布",
-      "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-28 23:21",
-      "datetime": "2026-12-28 23:21",
-      "source": "IT之家",
-      "url": "/1/048/810.htm",
-      "summary": "SonyAlphaRumors 今日发布了索尼 α7S IV（A7S4）的实机泄露照片。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abfgx506",
-      "title": "美国多名国会议员批评特朗普政府军事打击古巴",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-29 00:03",
-      "datetime": "2026-12-29 00:03",
+      "time": "2026-12-29 00:22",
+      "datetime": "2026-12-29 00:22",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftitv5029855.d.html",
-      "summary": "【美国多名国会议员批评特朗普政府军事打击古巴】美国国会两党多名议员28日在社交媒体发文，对美军事打击古巴的行动表达不满，认为此次打击毫无必要，要求特朗普政府解释为何未经国会授权便动用军事力量。国会参议院民主党领袖查克·舒默批评说，特朗普政府“鲁莽的军事冒险主义如今已将我们带到了这样一种境地：在事先未提供任何证据证明正当性的情况下，便对一个邻国发动袭击”。来自俄勒冈州的民主党籍…",
+      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftity5939851.d.html",
+      "summary": "墨西哥总统辛鲍姆：我们拒绝并反对对古巴的这次军事袭击。任何问题都不能靠武力解决，一切都必须通过理性解决。这违反国际法。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -334,42 +242,7 @@
         "航空",
         "旅游"
       ],
-      "heat": 46,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab95jrjz",
-      "title": "万斯对美国打击古巴没有异议",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-28 23:17",
-      "datetime": "2026-12-28 23:17",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkftcna6045422.shtml",
-      "summary": "据一位了解美国副总统万斯想法的人士称，由于此次打击行动规模有限，万斯对袭击古巴没有异议。 该记者称，万斯一直获得有关打击行动的情况通报...",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
+      "heat": 55,
       "momentum": 26,
       "shockHint": 6,
       "_auto": true
@@ -404,8 +277,8 @@
         "航空",
         "旅游"
       ],
-      "heat": 87,
-      "momentum": 46,
+      "heat": 69,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
@@ -538,41 +411,6 @@
       "_auto": true
     },
     {
-      "id": "abijbbo0",
-      "title": "报道：特朗普政府官员一直向古巴领导人施压，要求其流亡土耳其",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-28 16:06",
-      "datetime": "2026-12-28 16:06",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqi0272985.shtml",
-      "summary": "据多名了解相关行动的人士透露，近几个月，特朗普政府向古巴高层领导人施压，要求他们前往土耳其流亡。 但古巴领导人不愿离开。他们认为，鉴于美国仍深陷对伊朗的战争...",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 51,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
       "id": "ab1e4ekrq",
       "title": "加密货币交易平台Coinbase开盘下跌3.2%，此前该公司遭到黑客攻击。",
       "tag": "数字货币",
@@ -603,6 +441,177 @@
       ],
       "bearIndustries": [
         "传统支付"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1m7sls4",
+      "title": "美国众议院民主党领袖杰弗里斯表示，众议院将寻求阻止代价高昂的军事行动。",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-28 22:09",
+      "datetime": "2026-12-28 22:09",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2574913",
+      "summary": "美国众议院民主党领袖杰弗里斯表示，众议院将寻求阻止代价高昂的军事行动。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abdz5ooa",
+      "title": "拉响面值退市警报，中公教育紧急回购护盘！谁还打响了“保壳战”",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-28 20:21",
+      "datetime": "2026-12-28 20:21",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-28/doc-inkfsxec0213569.shtml",
+      "summary": "来源：资本秘闻 12月28日，“公考第一股”中公教育（002607）连续第四个交易日跌停，当日收于跌停价0.92元/股，正式拉响面值退市警报。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abpm4gcu",
+      "title": "古巴国家主席谴责美国军事袭击 称将捍卫自卫权",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-28 20:15",
+      "datetime": "2026-12-28 20:15",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/world/2026-12-28/doc-inkfsxcz5152600.shtml",
+      "summary": "古巴国家主席米格尔·迪亚斯-卡内尔在社交平台X上发帖称，古巴不会放弃自卫权，也不会放弃为此采取一切合法措施的权利。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 55,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abijbbo0",
+      "title": "报道：特朗普政府官员一直向古巴领导人施压，要求其流亡土耳其",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-28 16:06",
+      "datetime": "2026-12-28 16:06",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqi0272985.shtml",
+      "summary": "据多名了解相关行动的人士透露，近几个月，特朗普政府向古巴高层领导人施压，要求他们前往土耳其流亡。 但古巴领导人不愿离开。他们认为，鉴于美国仍深陷对伊朗的战争...",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 46,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1a8ij0y",
+      "title": "特朗普为袭击古巴辩护 称其武器计划直接威胁到美国本土",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-28 23:51",
+      "datetime": "2026-12-28 23:51",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkftity5928126.shtml",
+      "summary": "美国总统特朗普为其对古巴发动的袭击辩护，声称哈瓦那政府一直在秘密推进一项武器计划，对“美国的国土构成直接威胁”。 “古巴一直在秘密推进一项武器计划，制造...",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
       ],
       "heat": 24,
       "momentum": 26,
