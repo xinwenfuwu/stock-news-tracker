@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-28 07:39",
+  "generatedAt": "2026-12-28 13:53",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
     {
-      "id": "ab34opzc",
-      "title": "再攻数论核心难题：OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天",
+      "id": "ab1dnwkou",
+      "title": "刚刚，OpenAI放出完整版BSD猜想证明！又一千禧年难题被破解？ - 创业邦",
       "tag": "科技/科学突破",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-27 22:42",
-      "datetime": "2026-12-27 22:42",
-      "source": "IT之家",
-      "url": "/1/048/260.htm",
-      "summary": "OpenAI 已于当地时间 12 月 25 日在其官方 GitHub 数学仓库中推送了新的预印本论文与配套文件，宣称证明了强 BSD 猜想。",
+      "time": "2026-12-28 11:32",
+      "datetime": "2026-12-28 11:32",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1STGsybTN4MmNycWphb095UU8wNnllSHAxMFYtT2k0WENOenJXNlBpc2tKVGluVjVFZFJxaU9jd05iV3ROWEJWYzg0dC1MVC1Q?oc=5",
+      "summary": "刚刚，OpenAI放出完整版BSD猜想证明！又一千禧年难题被破解？ - 创业邦",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -31,60 +31,86 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 60,
+      "heat": 47,
       "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "abazrch2",
-      "title": "谷歌为 Gemini 新增密码分析防护：禁止利用模型破解广泛使用的加密体系",
-      "tag": "科技/量子",
-      "region": "全球",
-      "concept": "quantum",
-      "time": "2026-12-27 23:05",
-      "datetime": "2026-12-27 23:05",
-      "source": "IT之家",
-      "url": "/1/048/262.htm",
-      "summary": "谷歌更新生成式 AI 禁用政策，在最新 Gemini 模型上推出防护机制，阻止模型被用于破解主流加密算法，同时保障安全防御、学术研究等合法场景的正常使用。",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "人工智能",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "abqo5h64",
-      "title": "AI最早明年失控？马斯克重磅预警：数字超级智能将全面超越人类 - 财联社",
+      "id": "abg3zv9y",
+      "title": "马斯克反驳Naval“单一超级智能”论：光速限制决定了未来必将存在大量超级智能",
       "tag": "科技/科学突破",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-28 04:29",
-      "datetime": "2026-12-28 04:29",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5PS0laWlVnNFJ1b21VQ3p3WFp5dnlIYm5JMEtOLVlBajgxeElXQlFmNFJDWFZJeDNMZ1Fsa3A2VEt6MDQ2REFMMw?oc=5",
-      "summary": "AI最早明年失控？马斯克重磅预警：数字超级智能将全面超越人类 - 财联社",
+      "time": "2026-12-28 13:12",
+      "datetime": "2026-12-28 13:12",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfshhn6115222.d.html",
+      "summary": "【马斯克反驳Naval“单一超级智能”论：光速限制决定了未来必将存在大量超级智能】针对投资人Naval Ravikant提出的“首个实现人工超级智能（ASI）的主体将垄断控制权、ASI如同无法被摧毁的‘至尊魔戒’般形成单一霸权”的观点，埃隆·马斯克（Elon Musk）在社交平台X上回应称：“光速决定了未来必然会存在数量庞大的超级智能。”马斯克意指物理定律中的信息传输延迟，将…",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "AI应用",
+        "算力基础设施",
+        "计算机"
+      ],
+      "bearIndustries": [],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 38,
+      "_auto": true
+    },
+    {
+      "id": "ab18xrprc",
+      "title": "马斯克：光速保证了超级智能体的数量极其庞大。",
+      "tag": "科技/科学突破",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-28 13:10",
+      "datetime": "2026-12-28 13:10",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfshhn6114408.d.html",
+      "summary": "马斯克：光速保证了超级智能体的数量极其庞大。",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "AI应用",
+        "算力基础设施",
+        "计算机"
+      ],
+      "bearIndustries": [],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 38,
+      "_auto": true
+    },
+    {
+      "id": "abmosgq2",
+      "title": "“人工智能之父”预警超级智能风险 提议效仿药监局模式监管AI",
+      "tag": "科技/科学突破",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-28 09:07",
+      "datetime": "2026-12-28 09:07",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfrvsp5288585.shtml",
+      "summary": "有“人工智能之父”之称的诺贝尔奖得主杰弗里·辛顿向世界发出严厉警示：人类必须管控人工智能，否则可能走向一个“极其黯淡的未来”。",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -107,207 +133,16 @@
       "_auto": true
     },
     {
-      "id": "abe3autl",
-      "title": "华为鲲鹏+数字货币+量子科技+数据安全+AI应用！公司在抗量子密码技术领域已形成全链条技术布局",
-      "tag": "科技/量子",
-      "region": "全球",
-      "concept": "quantum",
-      "time": "2026-12-27 22:06",
-      "datetime": "2026-12-27 22:06",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2573774",
-      "summary": "①华为鲲鹏+数字货币+量子科技+数据安全+AI应用！这家公司在抗量子密码技术领域已形成全链条技术布局；②军工+商业航天+华为昇腾+智能驾驶！这家公司签订7亿元完整装备系统等订购合同；③存储芯片+硅片+MCU芯片！公司拟合计157亿元加码硅材料产能。",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "军工",
-        "光伏",
-        "商业航天",
-        "半导体"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信",
-        "国防军工",
-        "电力设备"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 38,
-      "_auto": true
-    },
-    {
-      "id": "ab130a72h",
-      "title": "Ripple提前推进XRP量子安全升级",
-      "tag": "科技/量子",
-      "region": "全球",
-      "concept": "quantum",
-      "time": "2026-12-25 20:35",
-      "datetime": "2026-12-25 20:35",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyz6388056.shtml",
-      "summary": "Ripple与XRP Ledger基金会正在加快保护账本免受量子计算机攻击的计划，目标是在2027年3月底前使新型数字签名技术具备提交验证者投票的条件...",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 38,
-      "_auto": true
-    },
-    {
-      "id": "abeul70e",
-      "title": "法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵",
-      "tag": "科技/AI",
-      "region": "欧洲",
-      "concept": "ai",
-      "time": "2026-12-28 07:04",
-      "datetime": "2026-12-28 07:04",
-      "source": "IT之家",
-      "url": "/1/048/271.htm",
-      "summary": "Mistral AI 证实旗下 Vibe 助手多款工具环境遭未授权访问，攻击集中于 11 月 3 日、4 日创建的沙盒。GitHub 源码、文档、聊天记录及 API 密钥等敏感凭据或已泄露，官方建议用户尽快更换凭据。#MistralAI遭网络攻击#",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 42,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1cs90gw",
-      "title": "#生活大爆炸# 天才物理学家谢尔顿的浪漫 送给艾米一份奇怪的生日礼物~ ​ - 新浪网",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-28 07:24",
-      "datetime": "2026-12-28 07:24",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55YzhpVTVTWnR2WmFvYmlEdTM2SXFWUklxYjNJVERFVWwxTFNGWlI0M2h5TGp3WE4xand1T2l1TjE0ZUcyZHRGdmhvakVaZlFFbVpfV2ZsQ3lIdGdmcjZCdDhDQjJPM2tqanpmOHo1VW95dw?oc=5",
-      "summary": "#生活大爆炸# 天才物理学家谢尔顿的浪漫 送给艾米一份奇怪的生日礼物~ ​ - 新浪网",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 69,
-      "momentum": 41,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab6css0q",
-      "title": "今天（28日），国家首个水风光一体化基地——雅砻江流域清洁能源基地牦牛山风电、扎拉山光伏，两大新能源电站同步投产。此次投产装机共157万千瓦，为迎峰度冬电力保供和经济社会绿色发展…",
-      "tag": "能源/资源",
-      "region": "全球",
-      "concept": "energy",
-      "time": "2026-12-28 07:11",
-      "datetime": "2026-12-28 07:11",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfrrkp4774127.d.html",
-      "summary": "今天（28日），国家首个水风光一体化基地——雅砻江流域清洁能源基地牦牛山风电、扎拉山光伏，两大新能源电站同步投产。此次投产装机共157万千瓦，为迎峰度冬电力保供和经济社会绿色发展提供有力支撑。牦牛山风电项目总装机60万千瓦，是川渝地区装机规模最大的风电项目，此次首批投产64台风机共40万千瓦；同步投产的扎拉山光伏电站总装机117万千瓦，是雅砻江流域装机规模最大的新能源项目，今…",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "光伏",
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "电力设备",
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 33,
-      "momentum": 46,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab6gdq8j",
-      "title": "渤健：LEQEMBI（lecanemab）皮下注射剂型在中国上市，用于早期阿尔茨海默病的起始治疗。",
+      "id": "abv9dhax",
+      "title": "当地时间12月28日，据韩国媒体ChosunBiz报道，SK海力士一处生产基地发生存储卡盗窃案。调查显示，一名合作企业员工把存储卡藏在线缆盒、劳保鞋等物品中，三个多月里多次躲过出…",
       "tag": "宏观/综合",
       "region": "中国",
       "concept": "broker",
-      "time": "2026-12-28 07:33",
-      "datetime": "2026-12-28 07:33",
+      "time": "2026-12-28 13:19",
+      "datetime": "2026-12-28 13:19",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfrvsr0234307.d.html",
-      "summary": "渤健：LEQEMBI（lecanemab）皮下注射剂型在中国上市，用于早期阿尔茨海默病的起始治疗。",
+      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfshhf4646078.d.html",
+      "summary": "当地时间12月28日，据韩国媒体ChosunBiz报道，SK海力士一处生产基地发生存储卡盗窃案。调查显示，一名合作企业员工把存储卡藏在线缆盒、劳保鞋等物品中，三个多月里多次躲过出入安检，被盗存储卡价值约1.7亿韩元（约合人民币85万元）。 该员工因涉嫌盗窃和盗窃未遂被起诉，一审被判处有期徒刑一年六个月。据报道，其已提出上诉。事发后，SK海力士在该生产基地的出入管理中引入了人脸…",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -324,21 +159,21 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 36,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab9y9ak8",
-      "title": "AI 能否让人们过上更好的生活？微软 CEO 纳德拉：我也说不准",
+      "id": "ab13ww28a",
+      "title": "亚马逊AI健康助手被曝安全漏洞 遭诱导列出自身代码缺陷",
       "tag": "科技/AI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-28 07:25",
-      "datetime": "2026-12-28 07:25",
-      "source": "IT之家",
-      "url": "/1/048/274.htm",
-      "summary": "微软 CEO 纳德拉将当前 AI 热潮类比文艺复兴，虽承认 AI 规模定律带来技术突破，但担忧其未必改善当下人们生活，认为技术雄心应落脚于实际民生改善。#纳德拉谈AI发展#",
+      "time": "2026-12-28 13:07",
+      "datetime": "2026-12-28 13:07",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfshhi5220642.shtml",
+      "summary": "据报道，以色列网络安全初创公司 Rein Security 在最新测试中成功操纵了亚马逊旗下的 AI 健康助手（Health AI），使其绕过安全防护机制，不仅泄露了内部专有信息...",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -362,135 +197,53 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 33,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1vm1uzd",
-      "title": "Mistral AI：被盗凭证已被撤销，所有受影响的沙盒环境已停用。",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-28 06:55",
-      "datetime": "2026-12-28 06:55",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfrrkh5523800.d.html",
-      "summary": "Mistral AI：被盗凭证已被撤销，所有受影响的沙盒环境已停用。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 38,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab9j9nny",
-      "title": "ERP、财务软件与银行直连的安全被AI攻破了！金蝶要求银企服务器立即断电",
-      "tag": "科技/AI",
-      "region": "中国",
-      "concept": "llm",
-      "time": "2026-12-28 07:14",
-      "datetime": "2026-12-28 07:14",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfrrkt0352583.d.html",
-      "summary": "【ERP、财务软件与银行直连的安全被AI攻破了！金蝶要求银企服务器立即断电】12月24日夜间，黑客借助AI工具，通过系统漏洞进入企业侧的ERP或OA等业务系统，修改系统代码，直接向银行下发划款指令。超过50家第三方支付机构的银企直连端口被卷入，个别企业账户被盗划数百万元。这是2026年9月末全球AI辅助攻击金融系统潮以来，首个确认的中国案例。12月25日，金蝶云社区发布《关于…",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abivlpd1",
-      "title": "古巴国家主席：不希望但也不惧怕发生战争",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-28 06:43",
-      "datetime": "2026-12-28 06:43",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2573836",
-      "summary": "财联社12月28日电，古巴国家主席迪亚斯-卡内尔12月27日表示，古巴不希望但也不惧怕发生战争，将不惜一切代价捍卫自身主权。迪亚斯-卡内尔在社交媒体上发文表示，古巴感谢来自包括美国在内世界各地对古表达的声援。这些声援反对美国日益加剧的军事侵略威胁、经济战争，以及对古巴人民实施的集体惩罚。迪亚斯-卡内尔说，美国对古巴的军事侵略不可能有任何正当理由，也缺乏合法性与正当性。古巴并非…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 51,
+      "heat": 29,
       "momentum": 31,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1p4fh3m",
-      "title": "莫桑比克北部发生恐怖袭击致至少34人死亡",
+      "id": "ab1bm4slw",
+      "title": "华大系首次在国内打响专利权属官司 起诉贺建奎14年前创立的测序仪企业",
+      "tag": "宏观/综合",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-28 13:06",
+      "datetime": "2026-12-28 13:06",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2574198",
+      "summary": "【华大系首次在国内打响专利权属官司 起诉贺建奎14年前创立的测序仪企业】财联社12月28日电，记者近日从业内获悉：自2026年6月起，深圳华大生命科学研究院、深圳华大智造科技股份有限公司（华大智造）先后单独或共同向深圳市中级人民法院提起诉讼，涉及一起侵害技术秘密纠纷、一起发明专利权权属纠纷。两起案件指向同一家企业，深圳市真迈生物科技股份有限公司（下称“真迈生物”）。这家与华大…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1gwwyeu",
+      "title": "黎真主党议员：贝鲁特南郊爆炸非以军空袭所致",
       "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-28 07:39",
-      "datetime": "2026-12-28 07:39",
+      "time": "2026-12-28 13:07",
+      "datetime": "2026-12-28 13:07",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfrvsr0236529.d.html",
-      "summary": "【莫桑比克北部发生恐怖袭击致至少34人死亡 】据莫桑比克《国家报》27日报道，莫北部尼亚萨省尼佩佩区日前发生一起恐怖袭击事件，造成至少34人死亡、16人失踪。报道援引当地人士的话称，武装人员20日袭击尼佩佩区一座正在举行宗教活动的教堂，杀害并绑架多名平民。随后，34具遗体被发现。",
+      "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfshhm0265856.d.html",
+      "summary": "【黎真主党议员：贝鲁特南郊爆炸非以军空袭所致】当地时间12月28日，黎巴嫩议会真主党籍议员易卜拉欣·穆萨维表示，当天凌晨发生在黎首都贝鲁特南郊的爆炸并非以色列空袭或其他袭击所致。穆萨维称，当地一家制鞋厂内的化学物质发生反应引发火灾和爆炸。据黎巴嫩方面消息，贝鲁特南郊马迪街区当天凌晨发生三次爆炸，现场燃起大火，大批当地居民撤离。有消息最初将爆炸归因于以色列空袭，但以军随后否认对…",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -510,145 +263,377 @@
         "航空",
         "旅游"
       ],
-      "heat": 24,
-      "momentum": 36,
+      "heat": 29,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1q2bb0e",
-      "title": "纳指ETF国泰(513100)将于2026年12月28日开市起至当日10:30停牌。",
+      "id": "ab1saccub",
+      "title": "塞浦路斯银行疑遭网络攻击 暂时关闭多项服务",
       "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-27 22:18",
-      "datetime": "2026-12-27 22:18",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2573782",
-      "summary": "纳指ETF国泰(513100)将于2026年12月28日开市起至当日10:30停牌。",
+      "time": "2026-12-28 13:09",
+      "datetime": "2026-12-28 13:09",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.com.cn/7x24/",
+      "summary": "【塞浦路斯银行疑遭网络攻击 暂时关闭多项服务】塞浦路斯银行27日宣布暂时关闭多项数字服务，理由是疑似遭到网络攻击。多家媒体援引塞浦路斯银行协会发言人安德烈亚斯·科斯托里斯的话报道，这家银行的安全系统监测到可能与网络攻击有关的可疑活动，安全团队迅速响应并控制住了事态。根据初步调查结果，尚无迹象表明发生个人数据泄露或未经授权交易。为谨慎起见，塞浦路斯银行27日暂时关闭部分数字服务…",
       "relatedStocks": [
         "宽基指数"
       ],
       "bullConcepts": [
+        "网络安全",
         "防御板块"
       ],
       "bearConcepts": [
         "周期股"
       ],
       "bullIndustries": [
+        "计算机",
         "公用事业"
       ],
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 74,
-      "momentum": 18,
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "abf18bpv",
-      "title": "Coinbase遭黑客攻击 “少量”公司资金被盗",
-      "tag": "数字货币",
+      "id": "ab1vxpvr",
+      "title": "创维集团早盘涨逾17% 私有化先决条件期限12月31日届满 董事会将审议是否延长截止日期",
+      "tag": "能源/资源",
       "region": "全球",
-      "concept": "crypto",
-      "time": "2026-12-27 13:48",
-      "datetime": "2026-12-27 13:48",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfqchy5944832.shtml",
-      "summary": "Coinbase Global Inc．一位高管表示，黑客利用存款处理漏洞，从该公司盗取了资金。 这家加密货币交易所的首席安全官Jeff Lunglhofer在社交媒体发帖称...",
+      "concept": "energy",
+      "time": "2026-12-28 10:43",
+      "datetime": "2026-12-28 10:43",
+      "source": "新浪港股",
+      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-28/doc-inkfrzyi4667605.shtml",
+      "summary": "创维集团（00751）今日平开后震荡走高，截至发稿，股价上涨16.69%，现报3.53港元，成交额8276.09万港元。 此前12月16日，创维集团公告披露私有化退市与分拆创维光伏赴港上...",
       "relatedStocks": [
-        "Coinbase",
-        "MicroStrategy"
+        "中国石油",
+        "紫金矿业"
       ],
       "bullConcepts": [
-        "网络安全",
-        "数字货币",
-        "区块链",
-        "稳定币"
+        "油气",
+        "贵金属"
       ],
       "bearConcepts": [
-        "高杠杆投机"
+        "光伏",
+        "高耗能制造"
       ],
       "bullIndustries": [
-        "计算机",
-        "金融科技",
-        "区块链"
+        "石油开采",
+        "贵金属"
       ],
       "bearIndustries": [
-        "传统支付"
+        "电力设备",
+        "航空运输",
+        "化工"
       ],
-      "heat": 47,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "abb634bh",
-      "title": "Coinbase圣诞日遭攻击 加密盗窃破百亿美元再度推升网络安全支出",
+      "id": "abjo0r8y",
+      "title": "金价暴跌35%后，2027年将逆转冲上5000美元？关键看美联储",
       "tag": "金融/宏观",
       "region": "美国",
       "concept": "usFinance",
-      "time": "2026-12-27 08:26",
-      "datetime": "2026-12-27 08:26",
-      "source": "智通财经APP",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-27/doc-inkfpnmh6151429.shtml",
-      "summary": "加密货币交易所Coinbase（COIN.US）遭黑客攻击，攻击者利用一处存款处理漏洞窃取公司现金。该公司首席安全官Jeff Lunglhofer证实...",
+      "time": "2026-12-28 10:46",
+      "datetime": "2026-12-28 10:46",
+      "source": "滚动播报",
+      "url": "https://finance.sina.com.cn/money/forex/hbfx/2026-12-28/doc-inkfrzyi4670636.shtml",
+      "summary": "文章来源：汇通财经 2027年黄金价格展望指向一种可能：金价或向每盎司5000美元附近复苏。经历金价创纪录上涨后又快速崩盘的惨淡一年后...",
       "relatedStocks": [
         "美股科技",
         "黄金"
       ],
       "bullConcepts": [
-        "网络安全",
-        "数字货币",
         "黄金",
         "防御板块"
       ],
       "bearConcepts": [
+        "贵金属",
         "高估值成长股"
       ],
       "bullIndustries": [
-        "计算机",
         "银行",
         "黄金"
       ],
       "bearIndustries": [
+        "有色金属",
         "高杠杆地产"
       ],
-      "heat": 42,
+      "heat": 33,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1ahf4d6",
-      "title": "英国移动通信巨头沃达丰表示，公司数字业务遭到网络攻击。部分客户的少量信息被获取，已于周日通过邮件通知受影响用户。",
-      "tag": "宏观/综合",
+      "id": "ab1v5d3nu",
+      "title": "港股异动丨金蝶国际一度跌近9%，多家银企直联支付账户遭攻击，ERP系统成关注焦点",
+      "tag": "科技/AI",
+      "region": "中国",
+      "concept": "llm",
+      "time": "2026-12-28 10:22",
+      "datetime": "2026-12-28 10:22",
+      "source": "滚动播报",
+      "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-28/doc-inkfrzyp0244929.shtml",
+      "summary": "格隆汇12月28日|港股市场金蝶国际（0268.HK）盘中一度跌近9%，至7.95港元，截至目前成交额放大至超2亿港元。消息面上，12月24日夜间，黑客借助AI工具...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab8emgd6",
+      "title": "网络安全专家建议：密码要定期更换 及时更新重要软件 备好现金应急",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-28 08:58",
+      "datetime": "2026-12-28 08:58",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfrvsp5281814.shtml",
+      "summary": "网络安全专家妮可·珀尔罗斯（Nicole Perlroth）表示，网络攻击对美国人的威胁正在上升，人工智能提升了不法分子利用网络漏洞实施攻击的能力。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abz2wafc",
+      "title": "法国人工智能公司Mistral AI 称 11 月遭遇网络攻击",
+      "tag": "科技/AI",
       "region": "欧洲",
-      "concept": "macro",
-      "time": "2026-12-28 03:29",
-      "datetime": "2026-12-28 03:29",
+      "concept": "ai",
+      "time": "2026-12-28 07:47",
+      "datetime": "2026-12-28 07:47",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/chanjing/cyxw/2026-12-28/doc-inkfrvsr0239666.shtml",
+      "summary": "法国人工智能公司Mistral AI表示，公司在 11 月遭遇了一起“安全事件”，影响了这家法国人工智能初创企业部分所谓的“沙盒”（sandbox）环境。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "absgi63k",
+      "title": "AI大厂CDS价格创历史新高 市场担忧举债扩张风险",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-28 08:46",
+      "datetime": "2026-12-28 08:46",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfrvsr0277155.shtml",
+      "summary": "今年，为人工智能热潮提供支撑的大型云厂商，其债务违约保护工具——信用违约互换（CDS）价格飙升至历史新高。市场担忧该板块财务状况可能很快恶化。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1txgoez",
+      "title": "内地首次金融业被AI黑客攻击 银行紧急通知拔U盾",
+      "tag": "科技/AI",
+      "region": "中国",
+      "concept": "llm",
+      "time": "2026-12-28 12:40",
+      "datetime": "2026-12-28 12:40",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2573822",
-      "summary": "英国移动通信巨头沃达丰表示，公司数字业务遭到网络攻击。部分客户的少量信息被获取，已于周日通过邮件通知受影响用户。",
+      "url": "https://www.cls.cn/detail/2574177",
+      "summary": "【内地首次金融业被AI黑客攻击 银行紧急通知拔U盾】财联社12月28日电，据中国新闻周刊，多家媒体报道，50多家第三方支付机构的银企直联业务端口的结算账户遭到黑客借助AI工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在12月24日夜间。这是自2026年9月末以来，黑客借助AI密集攻击全球金融系统潮的首个中国内地案例。记者从多个信源确认，数家支付机构银企直联…",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1gsflwn",
+      "title": "黄金价格下跌 投资者密切关注中东紧张局势升温影响",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-28 10:53",
+      "datetime": "2026-12-28 10:53",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfrzyq6126892.shtml",
+      "summary": "金价在本周伊始下跌，因美元上涨且投资者密切关注中东最新冲突进展。 金价下跌1%，至每盎司3600美元附近，此前已连续三周走低。伊朗对油轮的袭击威胁波斯湾石油流动...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "贵金属",
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "有色金属",
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abj88d14",
+      "title": "日本首相任命高阶惠美子接任文部科学大臣",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-28 11:08",
+      "datetime": "2026-12-28 11:08",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2574102",
+      "summary": "财联社12月28日电，日本首相高市早苗当地时间12月28日决定任命前厚生劳动副大臣高阶惠美子接替已辞职的关芳弘，出任文部科学大臣。当天早些时候，关芳弘与高市早苗会面，递交辞呈并获受理。",
       "relatedStocks": [
         "宽基指数"
       ],
       "bullConcepts": [
-        "网络安全",
         "防御板块"
       ],
       "bearConcepts": [
         "周期股"
       ],
       "bullIndustries": [
-        "计算机",
         "公用事业"
       ],
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 24,
+      "heat": 46,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
