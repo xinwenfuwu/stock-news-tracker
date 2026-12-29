@@ -1,303 +1,35 @@
 {
-  "generatedAt": "2026-12-29 15:53",
+  "generatedAt": "2026-12-29 17:22",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 7,
-  "autoCount": 20,
+  "sourceCount": 6,
+  "autoCount": 8,
   "events": [
     {
-      "id": "ap12ubgd",
-      "title": "“大空头”伯里：AI泡沫已破裂，资本支出一年内或见顶，等待时机做空英伟达",
-      "tag": "人物/英伟达",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-29 15:02",
-      "datetime": "2026-12-29 15:02",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfurpq1891314.shtml",
-      "summary": "电影《大空头》原型人物迈克尔·伯里认为，人工智能泡沫已经破裂，针对该技术的支出即将迎来长期的下滑。 AI资本支出或在一年内见顶 在当地时间周一发表的一篇采访中...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 33,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1nbdhp0",
-      "title": "1、特朗普宣布应他本人指示，美国军方已对古巴发动精确打击。 2、特朗普表示，预计不会对古巴实施进一步打击。但如果古巴试图报复，那美国的姿态很可能改变。在当天晚上的记者会中，特朗普…",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-29 15:43",
-      "datetime": "2026-12-29 15:43",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuvve9747854.d.html",
-      "summary": "1、特朗普宣布应他本人指示，美国军方已对古巴发动精确打击。 2、特朗普表示，预计不会对古巴实施进一步打击。但如果古巴试图报复，那美国的姿态很可能改变。在当天晚上的记者会中，特朗普又改称美国对古巴的打击“可能还会有更多”。 3、特朗普称美军空袭哈瓦那前数小时已通知古巴领导层，在打击古巴后表示准备与古巴进行对话。 4、特朗普称鲁比奥与古巴方面进行了交谈，并表示古巴人告诉鲁比奥他们…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 46,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1nk8z58",
-      "title": "曝英特尔计划 2028 年推出 Xe5 数据中心推理 GPU，采用 Intel 18A-P 工艺",
-      "tag": "人物/英特尔",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-29 15:15",
-      "datetime": "2026-12-29 15:15",
-      "source": "IT之家",
-      "url": "/1/049/107.htm",
-      "summary": "该产品代号 \"Explorer Island\"，是即将正式发布的 \"Crescent Island\" 的继任者。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "算力",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "通信",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 29,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap2vrupo",
-      "title": "京东四大全球运控中心落地宿迁，包括智能体、机器人、无人车等",
+      "id": "apwtqel7",
+      "title": "海信电视京东送装引争议：安装后前倾，自备挂架被贬低，京东、海信客服回应",
       "tag": "人物/京东",
       "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-29 15:30",
-      "datetime": "2026-12-29 15:30",
-      "source": "IT之家",
-      "url": "/1/049/134.htm",
-      "summary": "京东宣布在江苏宿迁落地智能体、机器人、无人车、无人机四大全球运控中心。未来五年京东将完成超百亿次真实世界任务，采购 300 万台机器人等自动化设备，同时通过岗位培训降低技术普及对一线员工的冲击。#京东智能化布局#",
+      "concept": "luxury",
+      "time": "2026-12-29 17:09",
+      "datetime": "2026-12-29 17:09",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuvve9816716.d.html",
+      "summary": "【海信电视京东送装引争议：安装后前倾，自备挂架被贬低，京东、海信客服回应】今日，有消费者在社交平台发帖表示，“在京东买的电视套餐只有送装一体，我一直以为是海信售后送装一起的，结果是京东的送货的给安装，体验真的是非常差劲 ！”对此情况，在该帖评论区，京东服务客服专线回应称，“给您带来的不便我们深感歉意，为了给您带来更好的服务体验，我们会跟进解决您的需求。”此外，海信家电管家表示…",
       "relatedStocks": [
-        "宽基指数"
+        "消费龙头"
       ],
       "bullConcepts": [
-        "防御板块"
+        "内需消费"
       ],
       "bearConcepts": [
-        "周期股"
+        "高端可选消费"
       ],
       "bullIndustries": [
-        "公用事业"
+        "零售",
+        "文旅"
       ],
       "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1q7bcqi",
-      "title": "消息称某系列机型将走向阔直板方案设计，网友猜测为小米 MIX",
-      "tag": "人物/小米",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-29 15:35",
-      "datetime": "2026-12-29 15:35",
-      "source": "IT之家",
-      "url": "/1/049/149.htm",
-      "summary": "博主 @数码闲聊站 刚刚发文，爆料了某个系列机型的走势为：全面屏 → 屏下摄像头 → 小折叠 → 阔直板。博主并未提及该系列机型的归属，评论区有网友猜测是小米 MIX。#小米MIX#",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1d4p2ks",
-      "title": "美团宣布 2027 年继续加大骑手社保补贴，升级养老保险缴费服务机制",
-      "tag": "人物/美团",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-29 15:17",
-      "datetime": "2026-12-29 15:17",
-      "source": "IT之家",
-      "url": "/1/049/110.htm",
-      "summary": "/br/ 美团宣布 2027 年将加码骑手福利，升级养老保险缴费服务机制、拓宽社保覆盖面，同时扩大骑手大病关怀计划覆盖病症范围。#美团骑手福利升级#",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 46,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apxjdzu4",
-      "title": "特朗普押注打击古巴能迫使对手屈服 后续行动却疑云重重",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-29 14:58",
-      "datetime": "2026-12-29 14:58",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfurpk5681245.shtml",
-      "summary": "周日晚间，佛罗里达州海峡上空乌云密布，美军已悄然行动起来，将舰艇、侦察机和空中加油机调往加勒比海地区，获取最终的目标定位数据。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap10322u5",
-      "title": "普京会见斯洛伐克总理 讨论双边关系及能源安全",
-      "tag": "人物/普京",
-      "region": "欧洲",
-      "concept": "energy",
-      "time": "2026-12-29 15:49",
-      "datetime": "2026-12-29 15:49",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2575658",
-      "summary": "【普京会见斯洛伐克总理 讨论双边关系及能源安全】财联社12月29日电，俄罗斯克里姆林宫发布消息称，俄总统普京28日在克里姆林宫会见斯洛伐克总理菲佐，双方围绕双边关系、经贸合作、能源安全及乌克兰局势等交换意见。普京说，两国政府间委员会已恢复工作，俄方愿尽一切努力扭转贸易下滑局面，推动双边关系特别是经贸关系发展。他认为，菲佐此访有助于维护双边关系，并可能“为俄罗斯同欧洲国家恢复关…",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apnbtmvm",
-      "title": "三星生物制剂签署2738亿韩元合同。",
-      "tag": "人物/三星",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-29 15:40",
-      "datetime": "2026-12-29 15:40",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2575645",
-      "summary": "三星生物制剂签署2738亿韩元合同。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
+        "奢侈品"
       ],
       "heat": 29,
       "momentum": 41,
@@ -305,16 +37,51 @@
       "_auto": true
     },
     {
-      "id": "apqc29k1",
-      "title": "京东自营 62 元：沃隆每日坚果礼盒 43 元 1.5 斤刚需速囤",
-      "tag": "人物/京东",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-29 15:08",
-      "datetime": "2026-12-29 15:08",
-      "source": "IT之家",
-      "url": "https://lapin.ithome.com/html/digi/1049106.htm",
-      "summary": "京东自营 62 元：沃隆每日坚果礼盒 43 元 1.5 斤刚需速囤",
+      "id": "apwxz76w",
+      "title": "克里姆林宫：特朗普未告知普京袭击古巴的计划。",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-29 17:20",
+      "datetime": "2026-12-29 17:20",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuvvh5673150.d.html",
+      "summary": "克里姆林宫：特朗普未告知普京袭击古巴的计划。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 51,
+      "momentum": 41,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap89azj2",
+      "title": "马斯克和SpaceX将向400万个账户存入SpaceX股票",
+      "tag": "人物/SpaceX",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-29 17:13",
+      "datetime": "2026-12-29 17:13",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuvvh5667449.d.html",
+      "summary": "【马斯克和SpaceX将向400万个账户存入SpaceX股票】美国财政部长贝森特当地时间12月29日表示，随着又有约400万个“特朗普账户”完成开通，马斯克和旗下太空探索技术公司SpaceX将于本周三，也就是30日向这些账户存入SpaceX股票，每个账户两股。“特朗普账户”是美国面向18岁以下未成年人设立的税收优惠投资账户，旨在帮助儿童积累长期储蓄。（央视财经）",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -331,7 +98,7 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
@@ -369,41 +136,7 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 69,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap14pvujk",
-      "title": "富瑞：比亚迪股份维持“持有”评级 H股目标价106港元",
-      "tag": "人物/比亚迪",
-      "region": "中国",
-      "concept": "nev",
-      "time": "2026-12-29 09:13",
-      "datetime": "2026-12-29 09:13",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-29/doc-inkfuexm4775650.shtml",
-      "summary": "富瑞发布研报称，维持比亚迪股份（01211）“持有”评级，H股目标价106港元，A股（002594）目标价93元人民币。比亚迪股份于12月27日举行智能科技发布会...",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
-      ],
-      "bearConcepts": [
-        "传统车企"
-      ],
-      "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
-      ],
-      "bearIndustries": [
-        "传统汽车制造"
-      ],
-      "heat": 87,
+      "heat": 56,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -442,210 +175,22 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 51,
+      "heat": 47,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "apmsnpgf",
-      "title": "Anthropic被指未经同意采集用户键盘数据 官方回应：仅为测试内容 现已关闭",
-      "tag": "人物/Anthropic",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-29 14:23",
-      "datetime": "2026-12-29 14:23",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfurpq1864746.shtml",
-      "summary": "Anthropic 被发现通过其人工智能模型 “Claude” 的电脑端应用，在未获授权的情况下采集用户键盘、鼠标活动等敏感信息。 一名开发者在分析 Windows 版 Claude 桌面应用时...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 33,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1tayjb3",
-      "title": "“大空头”迈克尔·伯里最新发声：AI泡沫已破裂，英伟达请回黄仁勋是“软弱体现”",
-      "tag": "人物/英伟达",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-29 11:22",
-      "datetime": "2026-12-29 11:22",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfumfs1875025.shtml",
-      "summary": "近日，电影《大空头》原型人物、知名逆向投资者迈克尔·伯里（Michael Burry）在接受媒体专访时，对人工智能板块发出了迄今为止最严厉的警告。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1ll1kay",
-      "title": "马斯克预言手机将消失，AI抢芯致手机涨价 - 新浪网",
-      "tag": "人物/马斯克",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-29 14:41",
-      "datetime": "2026-12-29 14:41",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zekctZFRFYTNMUE5Iamp5bHdXNktkbTFPUFhDZEdlNXlPcFpTaThSelZaU1pRanZDdnpBalJjNjZFMW9hYk4yVDhkNUJtZ0NxczlKdEpWZXVFLUM2RlBBNzV0Q0cxOWlQd0FiaGwwb2sxcTAtR3lqLWVkYkZwUjQ?oc=5",
-      "summary": "马斯克预言手机将消失，AI抢芯致手机涨价 - 新浪网",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 78,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap2a4gea",
-      "title": "马斯克泼冷水：Grok 4.8仍处内部封测阶段，预测市场发布概率瞬间暴跌",
-      "tag": "人物/xAI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-29 11:13",
-      "datetime": "2026-12-29 11:13",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfumfn5661857.shtml",
-      "summary": "12月29日，埃隆·马斯克在社交平台X上亲自下场，浇灭了市场对xAI新一代大模型Grok 4.8于当日正式上线的预期。 此前，去中心化预测平台Polymarket上关于“下一代Grok模型（4...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apak6u6q",
-      "title": "三星电子将在CES展示其扶持的15家初创企业产品",
-      "tag": "人物/三星",
-      "region": "全球",
-      "concept": "luxury",
-      "time": "2026-12-29 12:59",
-      "datetime": "2026-12-29 12:59",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfumfq1365880.shtml",
-      "summary": "三星电子公司周二表示，将支持参与其创业孵化项目的韩国初创企业在明年的国际消费类电子产品展览会（CES）上实现全球化拓展。",
-      "relatedStocks": [
-        "消费龙头"
-      ],
-      "bullConcepts": [
-        "内需消费"
-      ],
-      "bearConcepts": [
-        "高端可选消费"
-      ],
-      "bullIndustries": [
-        "零售",
-        "文旅"
-      ],
-      "bearIndustries": [
-        "奢侈品"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apvchh1n",
-      "title": "马斯克盛赞星舰第16次试飞“双捕获”：史上最棒的一年",
-      "tag": "人物/SpaceX",
+      "id": "ap1f483x2",
+      "title": "雷克沙 Muse 缪斯移动固态硬盘上市：号称全球最薄，支持苹果 ProRes 4K 120 帧视频直录",
+      "tag": "人物/苹果",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-29 12:55",
-      "datetime": "2026-12-29 12:55",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfumfk9891085.shtml",
-      "summary": "SpaceX官方账号发布动态，展示了星舰第16次试飞中，星舰基地（Starbase）2号发射塔成功捕获超重型助推器（Super Heavy）与星舰（Starship）飞船的画面。",
+      "time": "2026-12-29 16:02",
+      "datetime": "2026-12-29 16:02",
+      "source": "IT之家",
+      "url": "/1/049/175.htm",
+      "summary": "雷克沙今日正式推出 Muse 缪斯超薄移动固态硬盘，采用卡片式机身设计，配备磁吸数据接口，目前已在全国 300 余家 Apple 授权专营店独家发售",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -662,40 +207,77 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 18,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "api3u99k",
-      "title": "美联邦法官关闭马斯克与特斯拉4000万美元和解赔偿基金",
+      "id": "ap14uchq6",
+      "title": "马斯克：特斯拉 Cybercab 将迎来多项小改进，包括加装上下车扶手",
       "tag": "人物/特斯拉",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-29 14:50",
-      "datetime": "2026-12-29 14:50",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfurpk5675156.shtml",
-      "summary": "美国一名联邦法官下令关闭埃隆·马斯克（Elon Musk）与特斯拉（TSLA）就证券欺诈案达成和解后设立的投资者赔偿基金。这一裁定为始于2018年特斯拉私有化风波的相关监管善后程...",
+      "region": "全球",
+      "concept": "green",
+      "time": "2026-12-29 15:59",
+      "datetime": "2026-12-29 15:59",
+      "source": "IT之家",
+      "url": "/1/049/171.htm",
+      "summary": "特斯拉 Cybercab 工程负责人埃里克 · 厄尔利确认，该车正在为辅助上下车的扶手做最后研发收尾。此前首位私人车主分享母亲乘车视频引发网友呼吁，官方回应称这是面向所有人的自动驾驶理念的体现。#特斯拉Cybercab#",
       "relatedStocks": [
-        "美股科技",
-        "黄金"
+        "特斯拉",
+        "比亚迪"
       ],
       "bullConcepts": [
-        "黄金",
-        "防御板块"
+        "智能驾驶",
+        "动力电池"
       ],
       "bearConcepts": [
-        "高估值成长股"
+        "传统车企"
       ],
       "bullIndustries": [
-        "银行",
-        "黄金"
+        "智能驾驶",
+        "锂电池"
       ],
       "bearIndustries": [
-        "高杠杆地产"
+        "传统汽车制造"
       ],
       "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1fnb3hv",
+      "title": "就差高刷屏：消息称苹果 iPhone 18e 模具升级，或增设相机控制按钮",
+      "tag": "人物/苹果",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-29 15:58",
+      "datetime": "2026-12-29 15:58",
+      "source": "IT之家",
+      "url": "/1/049/170.htm",
+      "summary": "博主 @数码闲聊站 今日发文，爆料了 iPhone Air 2、iPhone 18 标准版和 iPhone 18e 的部分信息。博主提到，iPhone Air 2 的 48Mp 双摄增加一颗超广角，其它就是换 2nm 芯加大电池；18e 升级模具，疑似加了拍照键，但是否升级高刷存疑。#iPhone18e# #苹果#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
       "momentum": 26,
       "shockHint": 6,
       "_auto": true
