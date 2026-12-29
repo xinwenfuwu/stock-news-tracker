@@ -1,41 +1,9 @@
 {
-  "generatedAt": "2026-12-30 01:51",
+  "generatedAt": "2026-12-30 07:23",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 7,
+  "sourceCount": 6,
   "autoCount": 18,
   "events": [
-    {
-      "id": "ab1kw6t9a",
-      "title": "2连板兰石重装：无与可控核聚变商业化有关业务",
-      "tag": "科技/科学突破",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-29 22:06",
-      "datetime": "2026-12-29 22:06",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2576197",
-      "summary": "【2连板兰石重装：无与可控核聚变商业化有关业务】财联社12月29日电，兰石重装(603169.SH)发布异动公告，公司关注到近期市场对可控核聚变等概念关注度较高。经核实，公司无与可控核聚变商业化有关业务，无对应客户及在手订单；仅少量微通道、板式换热器产品应用于可控核聚变科研试验装置配套，相关业务收入累计金额为500.3万元（未经审计），对公司营业收入及利润增长没有实质或重大影…",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
     {
       "id": "abljsmpg",
       "title": "OpenAI发8篇论文宣称完整证明BSD猜想 - 新浪网",
@@ -63,215 +31,86 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 74,
+      "heat": 87,
       "momentum": 18,
       "shockHint": 38,
       "_auto": true
     },
     {
-      "id": "abgaqrsl",
-      "title": "胡塞武装称，过去24小时内，沙特对民用设施发动了238次空袭和导弹袭击。上述袭击已造成数十人伤亡，其中包括妇女和儿童。自冲突升级以来，沙特-美国联军累计发动的空袭和导弹袭击已达1…",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-30 01:23",
-      "datetime": "2026-12-30 01:23",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.com.cn/7x24/",
-      "summary": "胡塞武装称，过去24小时内，沙特对民用设施发动了238次空袭和导弹袭击。上述袭击已造成数十人伤亡，其中包括妇女和儿童。自冲突升级以来，沙特-美国联军累计发动的空袭和导弹袭击已达10,072次；自2015年侵略开始以来，这一总数为284,374次。",
+      "id": "ab1v758dz",
+      "title": "美四州起诉AI巨头 七研究员披露降安全标准 - 新浪网",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-30 07:15",
+      "datetime": "2026-12-30 07:15",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YdFN5dF9JQ0VNdlRleDNvZmdmR2dDWTFLcmNlODFQcEk4VE9pS1dtMS1aMHFrMWdkd3NWbDVDamtOZC02am1HX1JJZmFkbGlVdEtBYldTWmI4OTFXbGRkVjAzLTU3NWpnZDRELTFLblF6UQ?oc=5",
+      "summary": "美四州起诉AI巨头 七研究员披露降安全标准 - 新浪网",
       "relatedStocks": [
-        "军工",
-        "黄金"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "军工",
-        "避险资产"
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "风险资产"
+        "传统软件"
       ],
       "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "航空",
-        "旅游"
+        "传统IT服务"
       ],
-      "heat": 24,
-      "momentum": 36,
+      "heat": 87,
+      "momentum": 46,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1jlnfjq",
-      "title": "美国总统特朗普28日下令空袭古巴军事目标。多国政府发声谴责美国发动的这一军事行动。（新华社）",
-      "tag": "地缘/政治",
+      "id": "ab16zjbi4",
+      "title": "周三你需要知道的隔夜全球要闻：马斯克等五大科技公司CEO将于2月9日出席听证会；欧股连涨8日创去年5月以来最长连涨纪录；FBI正在调查谷歌遭受的网络攻击",
+      "tag": "科技/AI",
       "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-30 00:54",
-      "datetime": "2026-12-30 00:54",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyw5433964.d.html",
-      "summary": "美国总统特朗普28日下令空袭古巴军事目标。多国政府发声谴责美国发动的这一军事行动。（新华社）",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 51,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1wz1sdc",
-      "title": "美国司法部表示，一名与马杜罗政权有关联的委内瑞拉商人被国土安全部特遣队逮捕，罪名是涉嫌参与委内瑞拉食品合同和石油相关的洗钱活动。",
-      "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-30 01:08",
-      "datetime": "2026-12-30 01:08",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyy1065864.d.html",
-      "summary": "美国司法部表示，一名与马杜罗政权有关联的委内瑞拉商人被国土安全部特遣队逮捕，罪名是涉嫌参与委内瑞拉食品合同和石油相关的洗钱活动。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1kily7w",
-      "title": "欧洲股市逼近纪录高位 银行和能源股领涨",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-30 01:42",
-      "datetime": "2026-12-30 01:42",
+      "concept": "aiCapex",
+      "time": "2026-12-30 06:19",
+      "datetime": "2026-12-30 06:19",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2576276",
-      "summary": "财联社12月30日电，在银行和能源股引领下，欧洲股市连续第八个交易日上涨，创2025年5月以来最长连涨纪录。斯托克欧洲600指数盘中基本持稳，收盘上涨0.07%，略低于11月13日创下的纪录高位。该指数今年迄今已上涨约12%。年末交投清淡，成交量仅为20日均值的三分之一左右。斯托克600科技股指数上涨0.3%。随着中东航运持续遭到袭击，布伦特原油价格在每桶90美元附近交投，能…",
+      "url": "https://www.cls.cn/detail/2576312",
+      "summary": "【周三你需要知道的隔夜全球要闻：马斯克等五大科技公司CEO将于2月9日出席听证会；欧股连涨8日创去年5月以来最长连涨纪录；FBI正在调查谷歌遭受的网络攻击】 1、美国众议院将就AI安全举行听证会，马斯克等五大科技公司CEO出席。 2、美国联邦调查局（FBI）正在调查谷歌遭遇的网络攻击事件，此前谷歌两款顶级AI模型的专有代码遭黑客窃取。 3、SpaceX申请建设月球通信网络Lu…",
       "relatedStocks": [
-        "美股科技",
-        "黄金"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "石油",
-        "黄金",
-        "防御板块"
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "高估值成长股"
+        "网络安全",
+        "传统软件"
       ],
       "bullIndustries": [
-        "石油石化",
-        "银行",
-        "黄金"
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "高杠杆地产"
+        "传统IT服务"
       ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1rzjftp",
-      "title": "斯洛伐克批评欧盟未就美国对古巴的非法袭击追究美方责任。",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-30 00:56",
-      "datetime": "2026-12-30 00:56",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyy1060703.d.html",
-      "summary": "斯洛伐克批评欧盟未就美国对古巴的非法袭击追究美方责任。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 46,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1wf7p2f",
-      "title": "联合国秘书长古特雷斯：对快速支援部队对苏丹加达雷夫州境内地点发动跨境地面攻势及无人机袭击的报道深感担忧，关注冲突对边境两侧社区造成的影响。呼吁立即停止敌对行动，敦促各方遵守国际法…",
-      "tag": "地缘/政治",
-      "region": "中国",
-      "concept": "core",
-      "time": "2026-12-30 00:49",
-      "datetime": "2026-12-30 00:49",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsza1638936.d.html",
-      "summary": "联合国秘书长古特雷斯：对快速支援部队对苏丹加达雷夫州境内地点发动跨境地面攻势及无人机袭击的报道深感担忧，关注冲突对边境两侧社区造成的影响。呼吁立即停止敌对行动，敦促各方遵守国际法规定的义务。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 33,
+      "heat": 29,
       "momentum": 26,
       "shockHint": 6,
       "_auto": true
@@ -345,7 +184,7 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -384,7 +223,73 @@
       "bearIndustries": [
         "传统IT服务"
       ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1b0l28u",
+      "title": "中公教育打响1元保卫战：帮人“上岸”，自己却到了退市边缘",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-29 21:33",
+      "datetime": "2026-12-29 21:33",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvhma5596615.shtml",
+      "summary": "12月29日上午，中公教育（002607.SZ）开盘即封死跌停，股价0.83元。这是它自12月23日以来的第五个跌停。截至10时42分，跌停板上的卖单超过590万手，想走的人排着长队...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
       "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab16dqnlu",
+      "title": "英法常驻联合国代表：不支持美国对古巴发动军事打击",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-30 03:55",
+      "datetime": "2026-12-30 03:55",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2576297",
+      "summary": "【英法常驻联合国代表：不支持美国对古巴发动军事打击】财联社12月30日电，联合国安理会当地时间12月29日就美国对古巴发动军事打击举行紧急会议。英国和法国代表在会上均表示，不支持美国对古巴采取军事行动。法国常驻联合国代表援引法国总统马克龙此前的表态称，马克龙对美国针对古巴采取的军事行动表示遗憾，认为此举违反国际法。英国常驻联合国代表麦金托什表示，英方尚未看到能够证明美方12月…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 46,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -489,22 +394,57 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 46,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "abwjlb2i",
-      "title": "特朗普称美国已“完全控制”霍尔木兹海峡 伊朗质疑美方谈判诚意",
+      "id": "ab1nk3nre",
+      "title": "胡塞武装称实施4次军事行动 打击沙特境内多个目标",
+      "tag": "能源/资源",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2026-12-30 05:27",
+      "datetime": "2026-12-30 05:27",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2576304",
+      "summary": "【胡塞武装称实施4次军事行动 打击沙特境内多个目标】财联社12月30日电，也门胡塞武装发言人叶海亚·萨雷亚发表声明称，为回应沙特对也门发动的军事打击以及对也门石油设施的袭击，也门胡塞武装实施了四次军事行动，打击沙特境内多个目标。叶海亚·萨雷亚说，第一轮行动打击了沙特纳季兰地区一处能源储存设施，袭击精准命中目标并引发大规模火灾；第二轮行动打击了沙特吉赞地区马达亚的一处能源储存设…",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab15o9cqc",
+      "title": "古巴称绝不放弃自卫权 武装部队处于全面战备状态",
       "tag": "地缘/政治",
       "region": "美国",
       "concept": "defense",
-      "time": "2026-12-29 14:23",
-      "datetime": "2026-12-29 14:23",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfurpn1284235.shtml",
-      "summary": "美国总统特朗普周一表示，美国已“完全控制”霍尔木兹海峡。与此同时，海事机构仍不断报告这一重要石油运输通道及其周边海域发生船只遇袭事件。",
+      "time": "2026-12-30 02:26",
+      "datetime": "2026-12-30 02:26",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2576283",
+      "summary": "【古巴称绝不放弃自卫权 武装部队处于全面战备状态】财联社12月30日电，联合国安理会就美国对古巴发动军事打击举行紧急会议。古巴常驻联合国代表索韦龙在会上以最强烈的措辞谴责美方此次袭击，称这是一次毫无正当理由的军事侵略，严重违反国际法和《联合国宪章》的宗旨和原则。索韦龙称，美国为军事行动提出的理由“完全是诽谤和虚假的”。古方同时强调，古巴既未获取也未研发任何用于攻击美国的进攻性…",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -530,21 +470,22 @@
       "_auto": true
     },
     {
-      "id": "ab19uhocu",
-      "title": "美国袭击古巴引发财政与通胀担忧，美债收益率走高",
+      "id": "ab1kily7w",
+      "title": "欧洲股市逼近纪录高位 银行和能源股领涨",
       "tag": "金融/宏观",
       "region": "美国",
       "concept": "usFinance",
-      "time": "2026-12-29 14:18",
-      "datetime": "2026-12-29 14:18",
-      "source": "智通财经APP",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-29/doc-inkfurpn1288660.shtml",
-      "summary": "美国国债12月29日全线下跌，美国对古巴发动军事打击，加剧了市场对美国财政健康状况与通胀前景的担忧。2年期美债收益率上升4个基点至4.88%...",
+      "time": "2026-12-30 01:42",
+      "datetime": "2026-12-30 01:42",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2576276",
+      "summary": "财联社12月30日电，在银行和能源股引领下，欧洲股市连续第八个交易日上涨，创2025年5月以来最长连涨纪录。斯托克欧洲600指数盘中基本持稳，收盘上涨0.07%，略低于11月13日创下的纪录高位。该指数今年迄今已上涨约12%。年末交投清淡，成交量仅为20日均值的三分之一左右。斯托克600科技股指数上涨0.3%。随着中东航运持续遭到袭击，布伦特原油价格在每桶90美元附近交投，能…",
       "relatedStocks": [
         "美股科技",
         "黄金"
       ],
       "bullConcepts": [
+        "石油",
         "黄金",
         "防御板块"
       ],
@@ -552,11 +493,47 @@
         "高估值成长股"
       ],
       "bullIndustries": [
+        "石油石化",
         "银行",
         "黄金"
       ],
       "bearIndustries": [
         "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abtwd20r",
+      "title": "英国外交大臣：无法支持美国对古巴实施打击",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-29 19:28",
+      "datetime": "2026-12-29 19:28",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvaca9792021.shtml",
+      "summary": "英国外交大臣埃德·米利班德表示，英国无法支持昨日凌晨美国对古巴发动的打击。 米利班德对媒体称：“我们尚未看到能够依据国际法证明此次军事行动具备正当性的证据...",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
       ],
       "heat": 51,
       "momentum": 18,
@@ -564,16 +541,87 @@
       "_auto": true
     },
     {
-      "id": "abcb9cgf",
-      "title": "麦思智能美股盘中暴跌近35% 市值降至58.5亿美元",
+      "id": "abwhl2fe",
+      "title": "胡塞武装称24小时内沙特对也门多地发动238次袭击",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-30 02:40",
+      "datetime": "2026-12-30 02:40",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2576287",
+      "summary": "【胡塞武装称24小时内沙特对也门多地发动238次袭击】财联社12月30日电，也门胡塞武装发言人叶海亚·萨雷亚表示，过去24小时内，沙特战机发动238次空袭和导弹袭击，造成数十人死伤，其中包括妇女和儿童。叶海亚·萨雷亚说，沙特方面的袭击目标包括也门首都萨那以及塔伊兹、拉赫季、萨达、哈杰、荷台达、伊卜、阿姆兰、扎马尔和达利阿等省份的民用设施。他表示，沙特战机从海米斯穆谢特和塔伊夫…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab12xzy83",
+      "title": "3家A股公司，提示退市风险",
+      "tag": "能源/资源",
+      "region": "中国",
+      "concept": "elec",
+      "time": "2026-12-29 22:06",
+      "datetime": "2026-12-29 22:06",
+      "source": "21世纪经济报道",
+      "url": "https://finance.sina.com.cn/wm/2026-12-29/doc-inkfvnsw9641612.shtml",
+      "summary": "据21财经雷达，12月29日晚，三家A股公司均提示股票可能被终止上市。其中，兴源环境、永泰能源均公告股票收盘价低于1元存在可能被终止上市风险；*ST晶华公告称...",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab19u1iwp",
+      "title": "地缘政治担忧推动美国和欧洲国债收益率走高",
       "tag": "金融/宏观",
       "region": "美国",
       "concept": "usFinance",
-      "time": "2026-12-29 23:13",
-      "datetime": "2026-12-29 23:13",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2576227",
-      "summary": "【麦思智能美股盘中暴跌近35% 市值降至58.5亿美元】财联社12月29日电，麦思智能（MAAS）美股盘中大幅下挫，跌幅一度扩大至34.92%，报13.23美元，较前一交易日收盘价20.33美元下跌7.10美元。盘中最低触及13.20美元，最新总市值约58.5亿美元，成交量约20.95万股。",
+      "time": "2026-12-29 21:21",
+      "datetime": "2026-12-29 21:21",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhmh1790684.shtml",
+      "summary": "中东地区再度发生袭击事件，加之美国对古巴发动军事打击，地缘政治担忧重燃，推动美国和欧洲国债收益率周二双双上涨。 伦敦证券交易所集团数据显示...",
       "relatedStocks": [
         "美股科技",
         "黄金"
@@ -591,41 +639,6 @@
       ],
       "bearIndustries": [
         "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abqtyj0z",
-      "title": "特朗普：俄乌新年停火将于莫斯科时间12月31日零时01分开始",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-29 22:23",
-      "datetime": "2026-12-29 22:23",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2576208",
-      "summary": "【特朗普：俄乌新年停火将于莫斯科时间12月31日零时01分开始】财联社12月29日电，美国总统特朗普表示，新年停火将于莫斯科时间12月31日凌晨零时01分开始。其团队在阿布扎比斡旋达成的俄乌协议所涵盖的最后一批1400名战俘（俄乌双方各700人），将于12月30日至31日在白俄罗斯交换并获释。特朗普表示，他希望双方全面履行已达成的承诺。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
       ],
       "heat": 24,
       "momentum": 18,

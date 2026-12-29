@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-30 01:51",
+  "generatedAt": "2026-12-30 07:23",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 7,
-  "autoCount": 21,
+  "sourceCount": 6,
+  "autoCount": 24,
   "events": [
     {
       "id": "apljsmpg",
@@ -31,57 +31,22 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 74,
+      "heat": 87,
       "momentum": 18,
       "shockHint": 38,
       "_auto": true
     },
     {
-      "id": "ap1jlnfjq",
-      "title": "美国总统特朗普28日下令空袭古巴军事目标。多国政府发声谴责美国发动的这一军事行动。（新华社）",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-30 00:54",
-      "datetime": "2026-12-30 00:54",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyw5433964.d.html",
-      "summary": "美国总统特朗普28日下令空袭古巴军事目标。多国政府发声谴责美国发动的这一军事行动。（新华社）",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 51,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap18a5wi3",
-      "title": "消息人士称，Alphabet旗下谷歌预计2027年芯片产量将与英伟达持平。",
+      "id": "ap1ao9ji6",
+      "title": "谷歌 AI 芯片产量明年或将追平英伟达，消息称 Meta 已同意大笔 TPU 算力订单",
       "tag": "人物/谷歌",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-30 01:01",
-      "datetime": "2026-12-30 01:01",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsza1643021.d.html",
-      "summary": "消息人士称，Alphabet旗下谷歌预计2027年芯片产量将与英伟达持平。",
+      "time": "2026-12-30 07:03",
+      "datetime": "2026-12-30 07:03",
+      "source": "IT之家",
+      "url": "/1/049/442.htm",
+      "summary": "知情人士透露谷歌将扩大自研 AI 芯片对外销售规模，明年在台积电的新品产量预计与英伟达大致持平。Meta 已租下 Crux AI 2027 年大部分 TPU 算力，企业开始转向 AI 芯片备选方案。##谷歌##",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -89,6 +54,8 @@
       ],
       "bullConcepts": [
         "半导体",
+        "人工智能",
+        "算力",
         "AI算力",
         "国产替代"
       ],
@@ -97,6 +64,8 @@
       ],
       "bullIndustries": [
         "电子",
+        "计算机",
+        "通信",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -104,37 +73,72 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 51,
-      "momentum": 31,
+      "heat": 33,
+      "momentum": 41,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "apg3ljhy",
-      "title": "消息人士称，英伟达芯片的客户越来越愿意讨论将谷歌和超威半导体作为替代方案。",
-      "tag": "人物/谷歌",
+      "id": "ap9lyfbm",
+      "title": "微软 XBOX 推出农历新年特别版手柄：1 月 26 日发售，79.99 美元",
+      "tag": "人物/微软",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-30 06:46",
+      "datetime": "2026-12-30 06:46",
+      "source": "IT之家",
+      "url": "/1/049/440.htm",
+      "summary": "新手柄以农历新年为灵感，红色主调搭配金色斑纹，十字键亮面金色设计。配置与普通 Xbox Series 手柄一致，支持多平台与自定义按键映射。#微软Xbox# #农历新年手柄#",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 47,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1yhw01k",
+      "title": "Anthropic 工程师就 Claude 桌面版“越界”防欺诈测试致歉：大家完全有理由生气",
+      "tag": "人物/Anthropic",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-30 01:01",
-      "datetime": "2026-12-30 01:01",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyu9589181.d.html",
-      "summary": "消息人士称，英伟达芯片的客户越来越愿意讨论将谷歌和超威半导体作为替代方案。",
+      "time": "2026-12-30 07:13",
+      "datetime": "2026-12-30 07:13",
+      "source": "IT之家",
+      "url": "/1/049/444.htm",
+      "summary": "Claude Code 团队工程师艾迪 · 奥斯马尼表示，用户发现了这样的代码，公司又没有充分沟通，大家完全有理由生气。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "半导体",
+        "人工智能",
         "AI算力",
+        "半导体",
         "国产替代"
       ],
       "bearConcepts": [
         "传统软件"
       ],
       "bullIndustries": [
-        "电子",
+        "计算机",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -143,38 +147,121 @@
         "传统IT服务"
       ],
       "heat": 29,
-      "momentum": 31,
+      "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "apvprmlq",
-      "title": "古巴国家主席：与俄罗斯总统普京进行了电话交谈。代表我国人民，感谢俄罗斯这一兄弟国家在过去数小时里向我们表达的诸多支持与声援。",
-      "tag": "人物/普京",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-30 00:23",
-      "datetime": "2026-12-30 00:23",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvnsy5554127.d.html",
-      "summary": "古巴国家主席：与俄罗斯总统普京进行了电话交谈。代表我国人民，感谢俄罗斯这一兄弟国家在过去数小时里向我们表达的诸多支持与声援。",
+      "id": "ap1cm139s",
+      "title": "Meta 首席 AI 官汪滔被曝私下称“人类太蠢了”，本人回应遭断章取义",
+      "tag": "人物/Meta",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-30 07:19",
+      "datetime": "2026-12-30 07:19",
+      "source": "IT之家",
+      "url": "/1/049/445.htm",
+      "summary": "录音显示汪滔在闭门活动中称人类“太蠢”，认为 AI 创业将胜过人类，还谈及有效利他主义与 AI 财富再分配。他随后回应称是辩论式发言，部分内容遭断章取义。##Meta## ##人工智能##",
       "relatedStocks": [
-        "宽基指数"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "防御板块"
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "周期股"
+        "传统软件"
       ],
       "bullIndustries": [
-        "公用事业"
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "顺周期"
+        "传统IT服务"
       ],
-      "heat": 64,
-      "momentum": 26,
+      "heat": 29,
+      "momentum": 41,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap60atay",
+      "title": "谷歌披露Gemini模型测试环境遭网络入侵 攻击者窃取两个模型版本的代码",
+      "tag": "人物/谷歌",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-30 07:00",
+      "datetime": "2026-12-30 07:00",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2576323",
+      "summary": "【谷歌披露Gemini模型测试环境遭网络入侵 攻击者窃取两个模型版本的代码】财联社12月30日电，谷歌当地时间12月29日披露，12月24日至25日，公司一个托管Gemini模型的独立云端测试环境遭未经授权访问。攻击者利用涉及员工凭证的漏洞，获取了两个已广泛提供的AI模型版本——Gemini 4 Hydrogen和Gemini 4 Carbon的代码副本。谷歌表示，安全团队已…",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apnrztv9",
+      "title": "补齐最大短板：iPhone Duo 3 有望首发苹果二代屏下摄像头",
+      "tag": "人物/苹果",
+      "region": "全球",
+      "concept": "trade",
+      "time": "2026-12-30 07:06",
+      "datetime": "2026-12-30 07:06",
+      "source": "IT之家",
+      "url": "/1/049/443.htm",
+      "summary": "消息源 yeux1122 昨日（12 月 29 日）在 Naver 平台爆料，援引供应链消息，苹果正在研发第二代 iPhone 屏下摄像头，目标是在 2028 年或 2029 年推出。",
+      "relatedStocks": [
+        "跨境电商",
+        "航运"
+      ],
+      "bullConcepts": [
+        "内需",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "出口链"
+      ],
+      "bullIndustries": [
+        "跨境电商",
+        "内需消费"
+      ],
+      "bearIndustries": [
+        "出口制造",
+        "航运"
+      ],
+      "heat": 24,
+      "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
@@ -212,46 +299,7 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 38,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apnt6wjs",
-      "title": "OpenAI、谷歌、Meta及特斯拉等公司高管将于2月9日出席听证会",
-      "tag": "人物/OpenAI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-29 23:35",
-      "datetime": "2026-12-29 23:35",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2576232",
-      "summary": "【OpenAI、谷歌、Meta及特斯拉等公司高管将于2月9日出席听证会】财联社12月29日电，美国众议员帕隆（Frank Pallone）表示，OpenAI首席执行官萨姆·奥尔特曼（Sam Altman）、谷歌首席执行官桑达尔·皮查伊（Sundar Pichai）、Meta首席执行官马克·扎克伯格（Mark Zuckerberg）、Anthropic首席执行官达里奥·阿莫代伊…",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 38,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -288,47 +336,55 @@
       "_auto": true
     },
     {
-      "id": "ap1foynwj",
-      "title": "SpaceX申请建设月球通信网络Lunarlink 拟部署605颗卫星",
-      "tag": "人物/SpaceX",
+      "id": "apnnbh9y",
+      "title": "华尔街2027年融资压力料将持续：政府债与AI企业债齐发 OpenAI为市场风向标",
+      "tag": "人物/OpenAI",
       "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-29 23:42",
-      "datetime": "2026-12-29 23:42",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2576243",
-      "summary": "【SpaceX申请建设月球通信网络Lunarlink 拟部署605颗卫星】财联社12月29日电，SpaceX向美国联邦通信委员会（FCC）提交申请，计划建设名为Lunarlink的月球通信网络，最多部署605颗卫星。其中，288颗卫星计划运行于月球轨道，为月球表面提供通信服务；另外317颗部署于地月空间，为往返地月的星舰及其他航天器提供通信支持。根据申请方案，Lunarlin…",
+      "concept": "aiCapex",
+      "time": "2026-12-29 20:31",
+      "datetime": "2026-12-29 20:31",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhme1177567.shtml",
+      "summary": "2026年，华尔街上演了一场历史性的资本争夺战。而第二回合的竞争，恐怕会更加激烈。 人工智能投资热潮与巨额联邦财政赤字叠加，今年市场消化了创纪录的3...",
       "relatedStocks": [
-        "宽基指数"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "防御板块"
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "周期股"
+        "传统软件"
       ],
       "bullIndustries": [
-        "公用事业"
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "顺周期"
+        "传统IT服务"
       ],
-      "heat": 33,
+      "heat": 55,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "appyzn3r",
-      "title": "美国民主党参议员Hickenlooper致信总统特朗普，要求其就古巴相关问题作出回应。",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-29 23:42",
-      "datetime": "2026-12-29 23:42",
+      "id": "ap15i450s",
+      "title": "Moderna表示，公司继续积极执行和维护其知识产权组合，包括对辉瑞和BioNTech等其他市场参与者提起主动索赔。",
+      "tag": "人物/辉瑞",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-30 02:09",
+      "datetime": "2026-12-30 02:09",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2576242",
-      "summary": "美国民主党参议员Hickenlooper致信总统特朗普，要求其就古巴相关问题作出回应。",
+      "url": "https://www.cls.cn/detail/2576279",
+      "summary": "Moderna表示，公司继续积极执行和维护其知识产权组合，包括对辉瑞和BioNTech等其他市场参与者提起主动索赔。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -346,6 +402,43 @@
       ],
       "heat": 24,
       "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap68jjkh",
+      "title": "京东打造六大中心 推进人工智能向善向实 - 东方财富",
+      "tag": "人物/京东",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-30 06:05",
+      "datetime": "2026-12-30 06:05",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EUU1LbFNicVhXcmc2NzhSaG1hd2R1QW5pODU3N0ZJU1ZZSUxSVm4tZDdIRUhRZDRQTjdROEtoWnp3OGgzay00YUxWWlhjUmJzU2xfbHN6N3JvTzF2N2tiUlBmYnc1dw?oc=5",
+      "summary": "京东打造六大中心 推进人工智能向善向实 - 东方财富",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
@@ -379,6 +472,45 @@
         "传统汽车制造"
       ],
       "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1cyqfpj",
+      "title": "Salesforce首席执行官称利用AI智能体清理X关注列表 仅保留马斯克一人",
+      "tag": "人物/马斯克",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-29 20:15",
+      "datetime": "2026-12-29 20:15",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhmh1745501.shtml",
+      "summary": "马克·贝尼奥夫列了一份名单，反复检查后，取消了对除埃隆·马斯克之外所有人的关注。 Salesforce首席执行官贝尼奥夫表示，他对一个AI智能体进行了编程...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -423,40 +555,32 @@
       "_auto": true
     },
     {
-      "id": "apmsnpgf",
-      "title": "Anthropic被指未经同意采集用户键盘数据 官方回应：仅为测试内容 现已关闭",
-      "tag": "人物/Anthropic",
+      "id": "ap1qs0aa1",
+      "title": "三星为Galaxy Buds Pro推出助听器功能。",
+      "tag": "人物/三星",
       "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-29 14:23",
-      "datetime": "2026-12-29 14:23",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfurpq1864746.shtml",
-      "summary": "Anthropic 被发现通过其人工智能模型 “Claude” 的电脑端应用，在未获授权的情况下采集用户键盘、鼠标活动等敏感信息。 一名开发者在分析 Windows 版 Claude 桌面应用时...",
+      "concept": "macro",
+      "time": "2026-12-30 03:50",
+      "datetime": "2026-12-30 03:50",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2576296",
+      "summary": "三星为Galaxy Buds Pro推出助听器功能。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "防御板块"
       ],
       "bearConcepts": [
-        "传统软件"
+        "周期股"
       ],
       "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "公用事业"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "顺周期"
       ],
-      "heat": 24,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -531,16 +655,89 @@
       "_auto": true
     },
     {
-      "id": "ap1vzhlky",
-      "title": "SpaceX涨幅扩大至2%，刷新日高。",
-      "tag": "人物/SpaceX",
+      "id": "ap1hp9ybk",
+      "title": "Anthropic再度透支信任：私自扫描设备 重度用户不满退订",
+      "tag": "人物/Anthropic",
       "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-29 23:20",
-      "datetime": "2026-12-29 23:20",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2576230",
-      "summary": "SpaceX涨幅扩大至2%，刷新日高。",
+      "concept": "ai",
+      "time": "2026-12-29 22:22",
+      "datetime": "2026-12-29 22:22",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnta1116679.shtml",
+      "summary": "Anthropic为防止其强大AI模型被滥用而采取的管控措施，引发了严重的隐私与监视方面的担忧，也动摇了一部分忠实老客户对它的信任。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apbyuayf",
+      "title": "美国监管部门升级特斯拉电子门把手调查 涉约370万辆车",
+      "tag": "人物/特斯拉",
+      "region": "美国",
+      "concept": "evTax",
+      "time": "2026-12-29 20:35",
+      "datetime": "2026-12-29 20:35",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhma5554723.shtml",
+      "summary": "美国国家公路交通安全管理局（NHTSA）推进对特斯拉电子门把手的调查。在收到更多相关投诉——门把手失效、可能困住车内人员后，调查范围扩大至更多车型。",
+      "relatedStocks": [
+        "特斯拉",
+        "比亚迪"
+      ],
+      "bullConcepts": [
+        "智能驾驶",
+        "动力电池"
+      ],
+      "bearConcepts": [
+        "传统车企"
+      ],
+      "bullIndustries": [
+        "智能驾驶",
+        "锂电池"
+      ],
+      "bearIndustries": [
+        "传统汽车制造"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apxjdzu4",
+      "title": "特朗普押注打击古巴能迫使对手屈服 后续行动却疑云重重",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-29 14:58",
+      "datetime": "2026-12-29 14:58",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfurpk5681245.shtml",
+      "summary": "周日晚间，佛罗里达州海峡上空乌云密布，美军已悄然行动起来，将舰艇、侦察机和空中加油机调往加勒比海地区，获取最终的目标定位数据。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -556,39 +753,42 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 33,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "apak6u6q",
-      "title": "三星电子将在CES展示其扶持的15家初创企业产品",
-      "tag": "人物/三星",
-      "region": "全球",
-      "concept": "luxury",
-      "time": "2026-12-29 12:59",
-      "datetime": "2026-12-29 12:59",
+      "id": "apj0qnmp",
+      "title": "英国外交大臣称英国无法支持特朗普对古巴的军事打击",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-29 18:19",
+      "datetime": "2026-12-29 18:19",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfumfq1365880.shtml",
-      "summary": "三星电子公司周二表示，将支持参与其创业孵化项目的韩国初创企业在明年的国际消费类电子产品展览会（CES）上实现全球化拓展。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvaca9741706.shtml",
+      "summary": "英国外交大臣埃德·米利班德表示，英国无法支持唐纳德·特朗普对古巴采取的军事行动，也没有看到依据国际法可以证明这些打击合理的证据；跨大西洋关系再现紧张的迹象。",
       "relatedStocks": [
-        "消费龙头"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "内需消费"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "高端可选消费"
+        "风险资产"
       ],
       "bullIndustries": [
-        "零售",
-        "文旅"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "奢侈品"
+        "航空",
+        "旅游"
       ],
-      "heat": 24,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -625,50 +825,16 @@
       "_auto": true
     },
     {
-      "id": "apgv05sn",
-      "title": "强生推进55亿美元滑石粉和解",
-      "tag": "人物/强生",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-30 00:25",
-      "datetime": "2026-12-30 00:25",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2576264",
-      "summary": "财联社12月30日电，强生公司表示，正推进一项55亿美元的和解协议，以解决数万起指控其婴儿爽身粉及其他滑石粉产品导致卵巢癌的诉讼，并称该和解方案已获得这些案件中几乎所有原告的支持。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap3qbag3",
-      "title": "俄罗斯总统普京与古巴领导人讨论了两国双边关系。",
-      "tag": "人物/普京",
+      "id": "ap1x8j22d",
+      "title": "马斯克称三到四年后星舰单日入轨载荷有望超过全球其他火箭一年总和",
+      "tag": "人物/SpaceX",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-29 22:46",
-      "datetime": "2026-12-29 22:46",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2576217",
-      "summary": "俄罗斯总统普京与古巴领导人讨论了两国双边关系。",
+      "time": "2026-12-29 16:03",
+      "datetime": "2026-12-29 16:03",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfuvvn1818393.shtml",
+      "summary": "SpaceX首席执行官埃隆·马斯克周一预测，到2030年，“星舰”（Starship）单日可向轨道运送的货物总量，将超过全球其他所有发射服务提供商全年运送量的总和。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -683,40 +849,6 @@
       ],
       "bearIndustries": [
         "顺周期"
-      ],
-      "heat": 46,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "api3u99k",
-      "title": "美联邦法官关闭马斯克与特斯拉4000万美元和解赔偿基金",
-      "tag": "人物/特斯拉",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-29 14:50",
-      "datetime": "2026-12-29 14:50",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfurpk5675156.shtml",
-      "summary": "美国一名联邦法官下令关闭埃隆·马斯克（Elon Musk）与特斯拉（TSLA）就证券欺诈案达成和解后设立的投资者赔偿基金。这一裁定为始于2018年特斯拉私有化风波的相关监管善后程...",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
       ],
       "heat": 24,
       "momentum": 18,
