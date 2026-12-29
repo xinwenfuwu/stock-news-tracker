@@ -1,41 +1,9 @@
 {
-  "generatedAt": "2026-12-29 23:33",
+  "generatedAt": "2026-12-30 01:51",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
-    {
-      "id": "ab1xhxb47",
-      "title": "“诺瓦一号”首次点亮，可控核聚变产业链从实验验证迈向燃烧实验，分析师指出氚工厂需求有望迎来从0到1的变化；2027年央行会降息吗",
-      "tag": "科技/科学突破",
-      "region": "中国",
-      "concept": "llm",
-      "time": "2026-12-29 21:51",
-      "datetime": "2026-12-29 21:51",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2575677",
-      "summary": "①2027年央行会降息吗；②“诺瓦一号”首次点亮，可控核聚变产业链从实验验证迈向燃烧实验，分析师指出氚工厂需求有望迎来从0到1的变化；③今日全市场机构研报共发布1020篇，洽洽食品评级得到上调，21家公司获得首度覆盖，其中金丹科技、航亚科技获新财富分析师深度覆盖；④在个股机构关注度排行中，朗高科技首次上榜，前五名依次为贵州茅台>羲禾科技>九目化学>浦发银行>朗高科技。",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 46,
-      "momentum": 26,
-      "shockHint": 50,
-      "_auto": true
-    },
     {
       "id": "ab1kw6t9a",
       "title": "2连板兰石重装：无与可控核聚变商业化有关业务",
@@ -64,128 +32,89 @@
       ],
       "bearIndustries": [],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "ab1ahv0ty",
-      "title": "国民技术午前涨超12% 公司具备后量子密码相关能力芯片已批量出货",
-      "tag": "科技/量子",
+      "id": "abljsmpg",
+      "title": "OpenAI发8篇论文宣称完整证明BSD猜想 - 新浪网",
+      "tag": "科技/科学突破",
       "region": "全球",
-      "concept": "quantum",
-      "time": "2026-12-29 11:58",
-      "datetime": "2026-12-29 11:58",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-29/doc-inkfumfk9850218.shtml",
-      "summary": "国民技术（02701）今早一度涨超13%，截至发稿，股价上涨12.14%，现报6.28港元，成交额7530.54万港元。 近期全球网络安全风险升温，多家企业紧急追加网络安全预算。",
+      "concept": "ai",
+      "time": "2026-12-29 23:32",
+      "datetime": "2026-12-29 23:32",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLYUVtM0ZMRXk4WDJ0VU1Fa0pUTEswYU43M28wWEJmZUhoTEEtaTlaYVFBSlhqWEVxQ1oxS3otTDQ5N1o2dXhCMlBSUDNmUllobW9SVm1fYjNPOElwTkJocXROc2czSndDU3JQSGV3bm9oQQ?oc=5",
+      "summary": "OpenAI发8篇论文宣称完整证明BSD猜想 - 新浪网",
       "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
+        "AI应用",
+        "算力"
       ],
       "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "半导体",
+        "人工智能",
+        "AI算力",
         "国产替代"
       ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
+      "bearConcepts": [],
       "bullIndustries": [
-        "电子",
         "计算机",
-        "通信"
+        "AI应用",
+        "算力基础设施"
       ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
+      "bearIndustries": [],
+      "heat": 74,
       "momentum": 18,
       "shockHint": 38,
       "_auto": true
     },
     {
-      "id": "abxhw5pm",
-      "title": "联合国秘书长古特雷斯：所有相关方必须停止进一步军事行动，保持克制。",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-29 23:12",
-      "datetime": "2026-12-29 23:12",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfvnta1150653.d.html",
-      "summary": "联合国秘书长古特雷斯：所有相关方必须停止进一步军事行动，保持克制。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 74,
-      "momentum": 86,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab143964b",
-      "title": "古巴袭击事件引发财政与通胀担忧，美国国债价格下跌。",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-29 23:04",
-      "datetime": "2026-12-29 23:04",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfvnta1147115.d.html",
-      "summary": "古巴袭击事件引发财政与通胀担忧，美国国债价格下跌。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 47,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab12yy4vy",
-      "title": "伊朗最高国家安全委员会秘书雷扎伊表示，对古巴的非法且作秀式的袭击以毫无根据的借口为幌子，首先暴露了华盛顿试图摆脱伊朗战争泥潭的绝望。美国袭击古巴旨在恢复其丧失的信誉，结果却进一步…",
+      "id": "abgaqrsl",
+      "title": "胡塞武装称，过去24小时内，沙特对民用设施发动了238次空袭和导弹袭击。上述袭击已造成数十人伤亡，其中包括妇女和儿童。自冲突升级以来，沙特-美国联军累计发动的空袭和导弹袭击已达1…",
       "tag": "地缘/政治",
       "region": "美国",
       "concept": "defense",
-      "time": "2026-12-29 23:06",
-      "datetime": "2026-12-29 23:06",
+      "time": "2026-12-30 01:23",
+      "datetime": "2026-12-30 01:23",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfvnte1728524.d.html",
-      "summary": "伊朗最高国家安全委员会秘书雷扎伊表示，对古巴的非法且作秀式的袭击以毫无根据的借口为幌子，首先暴露了华盛顿试图摆脱伊朗战争泥潭的绝望。美国袭击古巴旨在恢复其丧失的信誉，结果却进一步损害了自身形象。",
+      "url": "https://finance.sina.com.cn/7x24/",
+      "summary": "胡塞武装称，过去24小时内，沙特对民用设施发动了238次空袭和导弹袭击。上述袭击已造成数十人伤亡，其中包括妇女和儿童。自冲突升级以来，沙特-美国联军累计发动的空袭和导弹袭击已达10,072次；自2015年侵略开始以来，这一总数为284,374次。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1jlnfjq",
+      "title": "美国总统特朗普28日下令空袭古巴军事目标。多国政府发声谴责美国发动的这一军事行动。（新华社）",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-30 00:54",
+      "datetime": "2026-12-30 00:54",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyw5433964.d.html",
+      "summary": "美国总统特朗普28日下令空袭古巴军事目标。多国政府发声谴责美国发动的这一军事行动。（新华社）",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -205,129 +134,22 @@
         "航空",
         "旅游"
       ],
-      "heat": 46,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab68oe7q",
-      "title": "利空！1500亿面板龙头，墨西哥工厂突发火灾，最高损失达6500万美元，扩产前夜交付承压",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-29 22:42",
-      "datetime": "2026-12-29 22:42",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvnsw9670819.shtml",
-      "summary": "来源：上市之家 12月29日晚间，京东方A（000725）发布公告称，公司下属全资子公司京东方视讯科技墨西哥有限公司位于墨西哥下加利福尼亚州罗萨里托阿蒂萨工业区的二期整机工...",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 24,
+      "heat": 51,
       "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1hyshyq",
-      "title": "韩国警方破获利用 AI 参与美国大学入学考试作弊案，30 人被移送检方",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-29 22:43",
-      "datetime": "2026-12-29 22:43",
-      "source": "IT之家",
-      "url": "/1/049/427.htm",
-      "summary": "涉案人员包括留学机构院长、中间人、考生及家长，涉嫌提前泄露 ACT、AP 试题或替考。部分“枪手”代登录账号参加考试，外部解题人利用 AI 生成答案回传。有家长签协议，约定录取前支付高达 1 亿韩元咨询费。#韩国作弊案#",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 29,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abcb9cgf",
-      "title": "麦思智能美股盘中暴跌近35% 市值降至58.5亿美元",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-29 23:13",
-      "datetime": "2026-12-29 23:13",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2576227",
-      "summary": "【麦思智能美股盘中暴跌近35% 市值降至58.5亿美元】财联社12月29日电，麦思智能（MAAS）美股盘中大幅下挫，跌幅一度扩大至34.92%，报13.23美元，较前一交易日收盘价20.33美元下跌7.10美元。盘中最低触及13.20美元，最新总市值约58.5亿美元，成交量约20.95万股。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 29,
-      "momentum": 41,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1wzq9pp",
-      "title": "退市！603213，2027年1月6日告别A股",
+      "id": "ab1wz1sdc",
+      "title": "美国司法部表示，一名与马杜罗政权有关联的委内瑞拉商人被国土安全部特遣队逮捕，罪名是涉嫌参与委内瑞拉食品合同和石油相关的洗钱活动。",
       "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-29 22:37",
-      "datetime": "2026-12-29 22:37",
-      "source": "每日经济新闻",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvnsy5508931.shtml",
-      "summary": "记者|黄胜 编辑|何小桃陈俊杰易启江校对|金冥羽 12月29日盘后，镇洋发展（603213.SH，股价14.75元）公告称收到上海证券交易所出具的决定...",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-30 01:08",
+      "datetime": "2026-12-30 01:08",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyy1065864.d.html",
+      "summary": "美国司法部表示，一名与马杜罗政权有关联的委内瑞拉商人被国土安全部特遣队逮捕，罪名是涉嫌参与委内瑞拉食品合同和石油相关的洗钱活动。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -343,7 +165,113 @@
       "bearIndustries": [
         "顺周期"
       ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1kily7w",
+      "title": "欧洲股市逼近纪录高位 银行和能源股领涨",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-30 01:42",
+      "datetime": "2026-12-30 01:42",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2576276",
+      "summary": "财联社12月30日电，在银行和能源股引领下，欧洲股市连续第八个交易日上涨，创2025年5月以来最长连涨纪录。斯托克欧洲600指数盘中基本持稳，收盘上涨0.07%，略低于11月13日创下的纪录高位。该指数今年迄今已上涨约12%。年末交投清淡，成交量仅为20日均值的三分之一左右。斯托克600科技股指数上涨0.3%。随着中东航运持续遭到袭击，布伦特原油价格在每桶90美元附近交投，能…",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "石油",
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "石油石化",
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1rzjftp",
+      "title": "斯洛伐克批评欧盟未就美国对古巴的非法袭击追究美方责任。",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-30 00:56",
+      "datetime": "2026-12-30 00:56",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsyy1060703.d.html",
+      "summary": "斯洛伐克批评欧盟未就美国对古巴的非法袭击追究美方责任。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
       "heat": 46,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1wf7p2f",
+      "title": "联合国秘书长古特雷斯：对快速支援部队对苏丹加达雷夫州境内地点发动跨境地面攻势及无人机袭击的报道深感担忧，关注冲突对边境两侧社区造成的影响。呼吁立即停止敌对行动，敦促各方遵守国际法…",
+      "tag": "地缘/政治",
+      "region": "中国",
+      "concept": "core",
+      "time": "2026-12-30 00:49",
+      "datetime": "2026-12-30 00:49",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvsza1638936.d.html",
+      "summary": "联合国秘书长古特雷斯：对快速支援部队对苏丹加达雷夫州境内地点发动跨境地面攻势及无人机袭击的报道深感担忧，关注冲突对边境两侧社区造成的影响。呼吁立即停止敌对行动，敦促各方遵守国际法规定的义务。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 33,
       "momentum": 26,
       "shockHint": 6,
       "_auto": true
@@ -378,39 +306,8 @@
         "航空",
         "旅游"
       ],
-      "heat": 51,
+      "heat": 55,
       "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1b0l28u",
-      "title": "中公教育打响1元保卫战：帮人“上岸”，自己却到了退市边缘",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-29 21:33",
-      "datetime": "2026-12-29 21:33",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvhma5596615.shtml",
-      "summary": "12月29日上午，中公教育（002607.SZ）开盘即封死跌停，股价0.83元。这是它自12月23日以来的第五个跌停。截至10时42分，跌停板上的卖单超过590万手，想走的人排着长队...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
@@ -425,6 +322,45 @@
       "source": "央视",
       "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuvvk1239309.shtml",
       "summary": "来源：央视网 央视网消息：公安部刑侦局微信公众号发文，近日，网络黑客借助AI攻击全球金融系统，多家支付机构的银企直联业务端口遭到入侵，已有企业账户资金被盗。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1hyshyq",
+      "title": "韩国警方破获利用 AI 参与美国大学入学考试作弊案，30 人被移送检方",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-29 22:43",
+      "datetime": "2026-12-29 22:43",
+      "source": "IT之家",
+      "url": "/1/049/427.htm",
+      "summary": "涉案人员包括留学机构院长、中间人、考生及家长，涉嫌提前泄露 ACT、AP 试题或替考。部分“枪手”代登录账号参加考试，外部解题人利用 AI 生成答案回传。有家长签协议，约定录取前支付高达 1 亿韩元咨询费。#韩国作弊案#",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -594,6 +530,74 @@
       "_auto": true
     },
     {
+      "id": "ab19uhocu",
+      "title": "美国袭击古巴引发财政与通胀担忧，美债收益率走高",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-29 14:18",
+      "datetime": "2026-12-29 14:18",
+      "source": "智通财经APP",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-29/doc-inkfurpn1288660.shtml",
+      "summary": "美国国债12月29日全线下跌，美国对古巴发动军事打击，加剧了市场对美国财政健康状况与通胀前景的担忧。2年期美债收益率上升4个基点至4.88%...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 51,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abcb9cgf",
+      "title": "麦思智能美股盘中暴跌近35% 市值降至58.5亿美元",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-29 23:13",
+      "datetime": "2026-12-29 23:13",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2576227",
+      "summary": "【麦思智能美股盘中暴跌近35% 市值降至58.5亿美元】财联社12月29日电，麦思智能（MAAS）美股盘中大幅下挫，跌幅一度扩大至34.92%，报13.23美元，较前一交易日收盘价20.33美元下跌7.10美元。盘中最低触及13.20美元，最新总市值约58.5亿美元，成交量约20.95万股。",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
       "id": "abqtyj0z",
       "title": "特朗普：俄乌新年停火将于莫斯科时间12月31日零时01分开始",
       "tag": "地缘/政治",
@@ -624,7 +628,7 @@
         "旅游"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
