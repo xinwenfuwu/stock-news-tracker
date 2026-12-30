@@ -1,20 +1,55 @@
 {
-  "generatedAt": "2026-12-30 15:35",
+  "generatedAt": "2026-12-30 22:00",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 7,
+  "sourceCount": 6,
   "autoCount": 18,
   "events": [
     {
-      "id": "ab12695cy",
-      "title": "不止 Android 18：谷歌将为 Android 12 及以上设备引入抗量子加密技术",
-      "tag": "科技/量子",
-      "region": "全球",
-      "concept": "quantum",
-      "time": "2026-12-30 14:44",
-      "datetime": "2026-12-30 14:44",
+      "id": "abr188f2",
+      "title": "微软 AI 掌舵者苏莱曼预测超级智能有望在 2027 年底前出现、明年有超 10 万台人形机器人出货，大多数在中国制造",
+      "tag": "科技/科学突破",
+      "region": "中国",
+      "concept": "llm",
+      "time": "2026-12-30 21:14",
+      "datetime": "2026-12-30 21:14",
       "source": "IT之家",
-      "url": "/1/049/699.htm",
-      "summary": "该升级覆盖 Android 12 及更高版本，部分老设备也能受益。谷歌将 X25519MLKEM768 混合密钥交换设为 TLS 1.3 首选方案，用户无需手动设置即可自动获得保护，后续还将引入抗量子数字签名。#安卓抗量子加密#",
+      "url": "/1/050/027.htm",
+      "summary": "苏莱曼发布 2027 年 AI 发展 15 项预测，涵盖超级智能落地、人形机器人出货、AI 医疗突破及就业市场冲击等核心趋势，呼吁加强全球 AI 安全协作。#AI发展预测#",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人形机器人",
+        "机器人",
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "机械设备",
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 46,
+      "momentum": 26,
+      "shockHint": 50,
+      "_auto": true
+    },
+    {
+      "id": "ab1pnots5",
+      "title": "天津市量子科技产业联盟成立，量子密码服务平台同步发布，机构称AI+量子威胁加速密码迁移，它主要研发后量子安全密码产品和服务",
+      "tag": "科技/量子",
+      "region": "中国",
+      "concept": "quantum",
+      "time": "2026-12-30 21:05",
+      "datetime": "2026-12-30 21:05",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2577091",
+      "summary": "①天津市量子科技产业联盟成立，量子密码服务平台同步发布，机构称AI+量子威胁加速密码迁移，这家公司是领先的网络安全解决方案提供商，主要研发后量子安全密码产品和服务； ②网易称2026中国办公Agent四季度算力消耗达一季度的397.1倍，机构看好芯片迭代与超节点建设共振带来的算力产业机会，这家公司是国内具备全栈AI训练能力的国产GPU厂商； ③这家公司构建起覆盖人工智能、大数…",
       "relatedStocks": [
         "国盾量子",
         "光迅科技",
@@ -23,6 +58,9 @@
       "bullConcepts": [
         "量子科技",
         "网络安全",
+        "半导体",
+        "人工智能",
+        "算力",
         "国产替代"
       ],
       "bearConcepts": [
@@ -38,97 +76,57 @@
       ],
       "heat": 24,
       "momentum": 26,
-      "shockHint": 38,
+      "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "abmqunun",
-      "title": "小摩：美国空袭古巴为油轮船运再添脆弱因素，重申中远海能H股“增持”评级",
-      "tag": "能源/资源",
-      "region": "美国",
-      "concept": "shale",
-      "time": "2026-12-30 15:22",
-      "datetime": "2026-12-30 15:22",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwyun1395646.d.html",
-      "summary": "【小摩：美国空袭古巴为油轮船运再添脆弱因素，重申中远海能H股“增持”评级】摩根大通发表研报指，美国周一对古巴发动空袭，目标据称为无人机制造设施，并警告若谈判失败将采取进一步军事行动。鉴于古巴邻近佛罗里达海峡及尤卡坦海峡(美国墨西哥湾能源出口两大海上通道)，航运投资者密切关注。该行主要观点包括：商业航运大致未受影响，基本情景为不会出现重大中断；若佛罗里达海峡受阻，将较大影响运往…",
+      "id": "ab1li5is6",
+      "title": "马斯克画饼的Grok版《奥德赛》去哪儿了？",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-30 21:34",
+      "datetime": "2026-12-30 21:34",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxrse1290261.shtml",
+      "summary": "Grok版《奥德赛》或许真的要像它的名字一样，成为一场漫长的旅程。 埃隆·马斯克今年7月表示，Grok Imagine将制作一部长篇荷马史诗改编作品。",
       "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "油气",
-        "贵金属"
+        "防御板块"
       ],
       "bearConcepts": [
-        "高耗能制造"
+        "周期股"
       ],
       "bullIndustries": [
-        "石油开采",
-        "贵金属"
+        "公用事业"
       ],
       "bearIndustries": [
-        "航空运输",
-        "化工"
+        "顺周期"
       ],
-      "heat": 38,
-      "momentum": 41,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1um662e",
-      "title": "29日，巴西、阿根廷、法国、塞浦路斯等多国民众举行示威活动，抗议美国对古巴采取军事行动，表达对古巴人民的声援。（央视新闻）",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-30 15:27",
-      "datetime": "2026-12-30 15:27",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwyuh5194049.d.html",
-      "summary": "29日，巴西、阿根廷、法国、塞浦路斯等多国民众举行示威活动，抗议美国对古巴采取军事行动，表达对古巴人民的声援。（央视新闻）",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
+      "heat": 29,
       "momentum": 36,
-      "shockHint": 6,
+      "shockHint": 16,
       "_auto": true
     },
     {
-      "id": "ab9a0gea",
-      "title": "樟宜机场、银行、博彩公司接连中招，新加坡遭遇大规模 AI 辅助网络攻击",
+      "id": "abs93w6i",
+      "title": "马斯克又“画饼”？承诺年内推出的 AI 版《奥德赛》悬了",
       "tag": "科技/AI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-30 15:14",
-      "datetime": "2026-12-30 15:14",
+      "time": "2026-12-30 20:53",
+      "datetime": "2026-12-30 20:53",
       "source": "IT之家",
-      "url": "/1/049/748.htm",
-      "summary": "樟宜机场 170 万乘客护照信息被窃，新加坡博彩 49.4 万人资料泄露，IHH 医疗及多家金融机构遭入侵，政府已上调网络威胁警戒级别。#新加坡网络安全# #AI黑客攻击#",
+      "url": "/1/050/019.htm",
+      "summary": "马斯克 7 月曾承诺 Grok Imagine 将在年底前推出完整 AI 版《奥德赛》，如今期限仅剩一天，作品仍未见踪影。10 月上线的 7 分钟片段口碑惨淡，被讽为“AI 无聊赛”。#马斯克AI奥德赛# 截至 12 月 23 日，预测市场上年底上映概率已跌至 1%。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "网络安全",
         "人工智能",
         "AI算力",
         "半导体",
@@ -146,22 +144,96 @@
       "bearIndustries": [
         "传统IT服务"
       ],
+      "heat": 29,
+      "momentum": 26,
+      "shockHint": 16,
+      "_auto": true
+    },
+    {
+      "id": "aby6s739",
+      "title": "美国总统特朗普表示，他刚刚与俄罗斯总统普京通电话，并称自己强烈感觉普京希望结束战争。",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-30 21:51",
+      "datetime": "2026-12-30 21:51",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2577692",
+      "summary": "美国总统特朗普表示，他刚刚与俄罗斯总统普京通电话，并称自己强烈感觉普京希望结束战争。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
       "heat": 24,
       "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1m0hyqa",
-      "title": "Apache 软件基金会遭黑客入侵，管理员应立即更新 Syncope 软件",
-      "tag": "宏观/综合",
+      "id": "abuidk98",
+      "title": "谷歌首次披露：两款AI模型代码被盗 - 新浪网",
+      "tag": "科技/AI",
       "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-30 14:56",
-      "datetime": "2026-12-30 14:56",
-      "source": "IT之家",
-      "url": "/1/049/704.htm",
-      "summary": "近日 Apache 软件基金会遭黑客入侵，源头是公开的 Syncope 演示环境，攻击者借管理员权限组件突破内部系统。目前基金会已封堵路径，旗下核心项目源代码未受影响，官方提醒用户升级至最新版本并清理残留组件。#Apache安全事件#",
+      "concept": "ai",
+      "time": "2026-12-30 21:43",
+      "datetime": "2026-12-30 21:43",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBETmNtNHM1end0emFRa0Y4eDM1YkR4bHZ6ejdaWGVjUmtMVzRCb1pZTDRRRXgwLUx3d3dUS0g1Tnp5eVMtem5ZdUJ0WlZSZ09rcDQ1UkE2dVpXX3ljeEs3dTQtSXc4MERaRlFRbTNDcGprUQ?oc=5",
+      "summary": "谷歌首次披露：两款AI模型代码被盗 - 新浪网",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 56,
+      "momentum": 46,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abmnbl25",
+      "title": "中国地震台网自动测定：12月30日21时08分在阿根廷附近（南纬23.98度，西经66.91度）发生6.2级左右地震，最终结果以正式速报为准。",
+      "tag": "宏观/综合",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-30 21:24",
+      "datetime": "2026-12-30 21:24",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2577672",
+      "summary": "中国地震台网自动测定：12月30日21时08分在阿根廷附近（南纬23.98度，西经66.91度）发生6.2级左右地震，最终结果以正式速报为准。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -183,16 +255,51 @@
       "_auto": true
     },
     {
-      "id": "abzvs223",
-      "title": "一系列迹象白哦名，美考虑重启对伊朗大规模军事行动",
+      "id": "abbehdcs",
+      "title": "泽连斯基表示，俄罗斯袭击电网，导致大范围停电。",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-30 21:21",
+      "datetime": "2026-12-30 21:21",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2577671",
+      "summary": "泽连斯基表示，俄罗斯袭击电网，导致大范围停电。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1xt3aaa",
+      "title": "古巴国家主席称，美军空袭后不会 “向帝国下跪”",
       "tag": "地缘/政治",
       "region": "美国",
       "concept": "defense",
-      "time": "2026-12-30 14:44",
-      "datetime": "2026-12-30 14:44",
+      "time": "2026-12-30 21:14",
+      "datetime": "2026-12-30 21:14",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwyun1361389.shtml",
-      "summary": "当地时间12月29日，美国副总统万斯在俄亥俄州辛辛那提与以色列国家安全顾问尼赞·阿隆举行会谈，双方重点讨论了伊朗战争及中东地区安全问题。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxrrw9224302.shtml",
+      "summary": "古巴国家主席米格尔・迪亚斯 - 卡内尔周三表示，古巴不会 “向帝国下跪”。这一强硬表态表明，在美国对该岛发动袭击后，这个共产主义政府不会屈从于美国的要求。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -218,140 +325,16 @@
       "_auto": true
     },
     {
-      "id": "ab2dv8hp",
-      "title": "莱克电气：徐殿青辞任董秘 董事长倪祖根代行职责",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-30 15:34",
-      "datetime": "2026-12-30 15:34",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwyuh5200048.d.html",
-      "summary": "【莱克电气：徐殿青辞任董秘 董事长倪祖根代行职责】莱克电气公告称，公司董事会近日收到董事会秘书、财务总监徐殿青的书面辞职报告，因同时担任董秘与财务总监不符合相关监管规则要求，徐殿青申请辞去董事会秘书职务，辞职后仍继续担任公司财务总监职务，辞职报告自送达董事会之日起生效。在聘任新的董事会秘书之前，暂由公司董事长、总经理倪祖根代行董事会秘书职责，公司将尽快完成董秘选聘工作。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1qlas06",
-      "title": "江苏新能：张颖辞任董事会秘书 仍任财务总监",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-30 15:33",
-      "datetime": "2026-12-30 15:33",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwyuh5200007.d.html",
-      "summary": "【江苏新能：张颖辞任董事会秘书 仍任财务总监】江苏新能公告称，公司董事会近日收到董事会秘书、财务总监张颖的书面辞职报告，张颖因工作变动申请辞去董事会秘书职务，辞任自辞职报告送达董事会之日起生效，辞任后张颖继续担任公司财务总监职务。在聘任新的董事会秘书之前，暂由公司董事长陈华代行董事会秘书职责，公司将尽快完成董事会秘书选聘工作。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abn9pa2k",
-      "title": "航天长峰：连续十二个月累计诉讼仲裁涉案金额1.54亿元",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-30 15:33",
-      "datetime": "2026-12-30 15:33",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwyuh5199537.d.html",
-      "summary": "【航天长峰：连续十二个月累计诉讼仲裁涉案金额1.54亿元】航天长峰公告，公司及合并报表范围内分子公司连续十二个月内尚未披露的诉讼、仲裁案件共计53起（其中撤诉11起），累计涉案金额合计1.54亿元（其中撤诉金额24531455.71元），占公司最近一期经审计归属于上市公司股东净资产的10.74%。其中，浙江长峰因合同纠纷起诉航天长峰及长峰科技，涉案金额5481.9万元，该案已…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abmczonk",
-      "title": "秘鲁政府扩大暴雨灾害紧急状态范围",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-30 15:34",
-      "datetime": "2026-12-30 15:34",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2577070",
-      "summary": "财联社12月30日电，秘鲁政府12月29日召开会议，宣布针对暴雨及厄尔尼诺灾害的应对措施。会议宣布紧急状态覆盖地区由174个扩大至195个，并加强人员疏散、人道主义援助、道路抢修及供水保障工作。秘鲁政府还批准向受影响地区超过66万户家庭发放预防性补贴，并表示将进一步扩大紧急状态覆盖范围，调集全国资源支援受灾地区，呼吁民众远离泥石流和洪水危险区域，配合政府疏散安排及卫生防疫工作。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab10s6ozy",
-      "title": "美参议院民主党人要求停止对古巴采取进一步军事行动",
+      "id": "ab1mzhna7",
+      "title": "乌克兰基辅一办公楼发生爆炸",
       "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-30 15:25",
-      "datetime": "2026-12-30 15:25",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-30 21:56",
+      "datetime": "2026-12-30 21:56",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2577049",
-      "summary": "【美参议院民主党人要求停止对古巴采取进一步军事行动】财联社12月30日电，美国参议院民主党人29日联名致信美国总统特朗普，要求停止对古巴采取任何进一步非法军事行动，并就28日军事行动的合法性提供正当理由。这封联署信由18位参议院民主党人签署，包括参议院民主党领袖查克·舒默。他们要求政府在2027年1月4日前，书面答复对古巴发动军事行动的“法律依据”、可能引发进一步军事行动的因…",
+      "url": "https://www.cls.cn/detail/2577695",
+      "summary": "财联社12月30日电，总台记者当地时间12月30日获悉，乌克兰警方称，基辅一办公楼内发生爆炸。据悉，爆炸发生时，当地没有发布空袭警报。目前警方、救援人员和医务人员已赶赴现场，执法人员正在调查爆炸发生的具体情况，并核实是否有人员受伤",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -377,33 +360,119 @@
       "_auto": true
     },
     {
-      "id": "ab1m8lrg2",
-      "title": "12月30日涨停分析",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-30 15:23",
-      "datetime": "2026-12-30 15:23",
+      "id": "ab1jpo0rw",
+      "title": "财联社12月30日晚间新闻精选",
+      "tag": "科技/AI",
+      "region": "中国",
+      "concept": "llm",
+      "time": "2026-12-30 21:40",
+      "datetime": "2026-12-30 21:40",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2577037",
-      "summary": "财联社12月30日电，今日全市场共41股涨停，连板股总数8只，18股封板未遂，封板率为69%（不含ST股、退市股）。焦点股方面，网络安全概念股启明星辰8天4板、榕基软件4天3板，剥离地产业务的天地源3连板。",
+      "url": "https://www.cls.cn/detail/2577685",
+      "summary": "1、中国国新：坚决当好央企常态化稳市的战略资本力量，更大力度支持科技类央企上市公司。 2、中国诚通：已累计使用回购增持再贷款资金增持股票超600亿元，将加大力度支持央企科技上市公司。 3、上海：到2030年，全市智能算力规模力争突破500 EFlops（FP16）。 4、新加坡多行业接连遭遇网络攻击；专家警告：数据泄露隐患或持续数年。 5、外卖补贴“十条”落地，外卖平台投入资…",
       "relatedStocks": [
-        "宽基指数"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "防御板块"
+        "网络安全",
+        "算力",
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "周期股"
+        "传统软件"
       ],
       "bullIndustries": [
-        "公用事业"
+        "计算机",
+        "通信",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "顺周期"
+        "传统IT服务"
       ],
       "heat": 24,
       "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab12rbv27",
+      "title": "OpenAI的IPO会成为加州的税收意外之财吗？",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-30 18:11",
+      "datetime": "2026-12-30 18:11",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfae5206459.shtml",
+      "summary": "Anthropic 上个月的重磅 IPO 对投资者来说是一次大获成功，也让许多员工一夜暴富。加州和纽约市同样受益。 加州立法分析师办公室表示...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 87,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab18gveqo",
+      "title": "美国战争部广泛使用生成式人工智能，实际成效仍待评估 - 安全内参",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-30 16:01",
+      "datetime": "2026-12-30 16:01",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nLTNObWh5d1NueU1SS2MyNUZPdUxGYTFfUmNnVDVSWFR4YkxDa1VWOFY0OEdkeUpfRjBhcVR0WnplWmU4WU1EV3lKZDRjQQ?oc=5",
+      "summary": "美国战争部广泛使用生成式人工智能，实际成效仍待评估 - 安全内参",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 47,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
@@ -439,126 +508,28 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 56,
+      "heat": 51,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab9q3mn7",
-      "title": "日本今年IPO募资额缩水七成 退市数创下纪录",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-30 14:28",
-      "datetime": "2026-12-30 14:28",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2576935",
-      "summary": "【日本今年IPO募资额缩水七成 退市数创下纪录】财联社12月30日电，日本IPO市场正经历十多年来最差的一年，募资额下降逾70%。据日本证券交易所集团（Japan Exchange Group）的数据，预计到今年年底，日本仅有56家公司上市，为2013年以来最低，低于2025年的66家。此外安永（Ernst & Young）测算，IPO募资额预计从去年的1.3万亿日元降至约3…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 47,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abmo3i8s",
-      "title": "中远海能早盘涨逾6% 机构预计油运市场景气度有望大幅提升",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-30 10:16",
-      "datetime": "2026-12-30 10:16",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-30/doc-inkfwqek9375005.shtml",
-      "summary": "中远海能（01138）早盘涨逾6%，截至发稿，股价上涨5.86%，现报16.79港元，成交额1.29亿港元。 油运运价止跌反弹。中东货盘回暖叠加霍尔木兹海峡周边袭击事件频发...",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abcr2lnu",
-      "title": "美军空袭古巴引发外交与航空市场连锁反应，白宫面临举证压力",
-      "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-30 10:57",
-      "datetime": "2026-12-30 10:57",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwqeq0886260.shtml",
-      "summary": "美国对古巴发动空袭并导致古巴宣布与美断交后，多家航空公司暂停或调整涉古航线，白宫因缺乏古巴构成紧迫无人机威胁的证据而面临国内外强烈质疑。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abtzolcn",
-      "title": "谷歌云端测试环境遭渗透，AI大模型研发敲响“凭证安全”警钟",
+      "id": "abwkiu1u",
+      "title": "一场隐蔽的“SaaS 崩盘”正在冲击Salesforce和ServiceNow",
       "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-30 10:38",
-      "datetime": "2026-12-30 10:38",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-30 20:27",
+      "datetime": "2026-12-30 20:27",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwqeq0868443.shtml",
-      "summary": "在人工智能商业化加速落地的背景下，头部科技巨头的研发基础设施正成为网络攻击的重点目标。谷歌母公司 Alphabet 周二向美国证券交易委员会（SEC）提交重大事件报告...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxmiy9321756.shtml",
+      "summary": "今年 2 月，投资者看了一眼 Anthropic 推出的办公 AI，便纷纷抛售软件股。而自 8 月下旬以来，他们则在悄悄离场。 你可能没有注意到这一点。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "网络安全",
         "人工智能",
         "AI算力",
         "半导体",
@@ -577,21 +548,53 @@
         "传统IT服务"
       ],
       "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab8ljaev",
+      "title": "古驰CEO回应争议视频：措辞不够谨慎，被断章取义",
+      "tag": "消费/零售",
+      "region": "欧洲",
+      "concept": "luxury",
+      "time": "2026-12-30 15:49",
+      "datetime": "2026-12-30 15:49",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwyue9368456.shtml",
+      "summary": "法国奢侈品巨头开云集团旗下古驰（Gucci）首席执行官弗朗西斯卡·贝莱蒂尼（Francesca Bellettini）表示，她对自己在一段泄露视频中的措辞感到后悔。",
+      "relatedStocks": [
+        "消费龙头"
+      ],
+      "bullConcepts": [
+        "内需消费"
+      ],
+      "bearConcepts": [
+        "高端可选消费"
+      ],
+      "bullIndustries": [
+        "零售",
+        "文旅"
+      ],
+      "bearIndustries": [
+        "奢侈品"
+      ],
+      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab19o1koh",
-      "title": "油市过于冷静？美国石油大亨：古巴冲突风险被严重低估，关键在航运！",
+      "id": "abxhrfp0",
+      "title": "这位分析师精准预判了伊朗战争对油价的影响。她认为接下来会怎样？",
       "tag": "能源/资源",
-      "region": "美国",
-      "concept": "shale",
-      "time": "2026-12-30 10:15",
-      "datetime": "2026-12-30 10:15",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwqes1429076.shtml",
-      "summary": "来源：财联社 财联社12月30日讯（编辑 黄君芝）本周一（12月28日），美国空袭古巴的消息一度推升油价，但市场很快回归基本面。布伦特原油当天收跌0.7%，报每桶90...",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2026-12-30 17:34",
+      "datetime": "2026-12-30 17:34",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfae5175253.shtml",
+      "summary": "原油仍在通过霍尔木兹海峡运输，预计明年将出现供应过剩 快速摘要 石油分析师 Kathleen Kelley 正确预测，今年早些时候霍尔木兹海峡关闭后，世界会迅速适应。",
       "relatedStocks": [
         "中国石油",
         "紫金矿业"
@@ -612,6 +615,41 @@
       "bearIndustries": [
         "航空运输",
         "化工"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abzvs223",
+      "title": "一系列迹象白哦名，美考虑重启对伊朗大规模军事行动",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-30 14:44",
+      "datetime": "2026-12-30 14:44",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwyun1361389.shtml",
+      "summary": "当地时间12月29日，美国副总统万斯在俄亥俄州辛辛那提与以色列国家安全顾问尼赞·阿隆举行会谈，双方重点讨论了伊朗战争及中东地区安全问题。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
       ],
       "heat": 24,
       "momentum": 18,
