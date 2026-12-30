@@ -1,9 +1,52 @@
 {
-  "generatedAt": "2026-12-30 22:00",
+  "generatedAt": "2026-12-30 22:49",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 6,
+  "sourceCount": 7,
   "autoCount": 24,
   "events": [
+    {
+      "id": "apuema4c",
+      "title": "网络安全+华为鲲鹏+量子科技+数字货币+商业航天！公司陆续推出抗量子安全身份认证网关等抗量子密码系列产品",
+      "tag": "人物/华为",
+      "region": "全球",
+      "concept": "quantum",
+      "time": "2026-12-30 22:08",
+      "datetime": "2026-12-30 22:08",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2577684",
+      "summary": "①网络安全+华为鲲鹏+量子科技+数字货币+商业航天！这家公司陆续推出抗量子安全身份认证网关等抗量子密码系列产品；②液冷+人形机器人+数据中心+新能源车+储能！这家公司通过核心客户资质认证并拿下机器人关节执行器定点项目；③算力+新能源汽车+大飞机！公司签署合计约31亿元算力大单。",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "人形机器人",
+        "机器人",
+        "储能",
+        "商业航天"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信",
+        "机械设备",
+        "电力设备",
+        "国防军工"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 50,
+      "_auto": true
+    },
     {
       "id": "apr188f2",
       "title": "微软 AI 掌舵者苏莱曼预测超级智能有望在 2027 年底前出现、明年有超 10 万台人形机器人出货，大多数在中国制造",
@@ -40,32 +83,31 @@
       "_auto": true
     },
     {
-      "id": "aps93w6i",
-      "title": "马斯克又“画饼”？承诺年内推出的 AI 版《奥德赛》悬了",
-      "tag": "人物/马斯克",
+      "id": "ap15gdanx",
+      "title": "英特尔CEO谈及一项初创公司收购，或助力扭转CPU颓势",
+      "tag": "人物/英特尔",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-30 20:53",
-      "datetime": "2026-12-30 20:53",
-      "source": "IT之家",
-      "url": "/1/050/019.htm",
-      "summary": "马斯克 7 月曾承诺 Grok Imagine 将在年底前推出完整 AI 版《奥德赛》，如今期限仅剩一天，作品仍未见踪影。10 月上线的 7 分钟片段口碑惨淡，被讽为“AI 无聊赛”。#马斯克AI奥德赛# 截至 12 月 23 日，预测市场上年底上映概率已跌至 1%。",
+      "time": "2026-12-30 22:16",
+      "datetime": "2026-12-30 22:16",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxrrw9260176.shtml",
+      "summary": "英特尔首席执行官陈立武上月在一场活动中接受投资者加文·贝克采访时，谈到一家尚未公开名称、已发展至141人的半导体初创公司。他暗示，英特尔最终可能收购该公司...",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
         "半导体",
+        "AI算力",
         "国产替代"
       ],
       "bearConcepts": [
         "传统软件"
       ],
       "bullIndustries": [
-        "计算机",
+        "电子",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -73,9 +115,102 @@
       "bearIndustries": [
         "传统IT服务"
       ],
+      "heat": 42,
+      "momentum": 41,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1jrxllf",
+      "title": "SpaceX涨0.14%，Rocket Lab跌0.02%，Planet Labs跌0.34%，AST SpaceMobile跌1.78%，Intuitive Machines跌…",
+      "tag": "人物/SpaceX",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-30 22:30",
+      "datetime": "2026-12-30 22:30",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxrsa0741411.d.html",
+      "summary": "SpaceX涨0.14%，Rocket Lab跌0.02%，Planet Labs跌0.34%，AST SpaceMobile跌1.78%，Intuitive Machines跌1.02%。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 33,
+      "momentum": 41,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1bz6yse",
+      "title": "壹号掌机 OneXPlayer 3 EVA 初号机联名版预售：英特尔 G3 Extreme 处理器、32GB+2TB 存储，首发 12999 元",
+      "tag": "人物/英特尔",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-30 22:33",
+      "datetime": "2026-12-30 22:33",
+      "source": "IT之家",
+      "url": "/1/050/049.htm",
+      "summary": "壹号本推出 OneXPlayer 3 EVA 初号机联名限量版游戏掌机，采用 8.8 英寸 OLED 原生横屏与三合一变形设计，首发售价 12999 元。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
       "heat": 29,
-      "momentum": 26,
-      "shockHint": 16,
+      "momentum": 41,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap6p56m8",
+      "title": "华为 nova 17 标准版手机现身官网：四色高清外观图公开，1 月 5 日发布",
+      "tag": "人物/华为",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-30 22:24",
+      "datetime": "2026-12-30 22:24",
+      "source": "IT之家",
+      "url": "/1/050/048.htm",
+      "summary": "华为 nova 17 系列及全场景新品发布会已定档 2027 年 1 月 5 日 14:30 举行。华为官方昨日也公布了 nova 17 标准版的外观。IT之家注意到，目前 nova 17 标准版已现身华为官网，并公布了部分配置信息。#华为nova17#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 36,
+      "shockHint": 6,
       "_auto": true
     },
     {
@@ -109,21 +244,89 @@
         "旅游"
       ],
       "heat": 24,
-      "momentum": 36,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap169xzyq",
-      "title": "不用折腾 Home Assistant：飞牛 NAS 新支持小米米家设备接入苹果家庭，实现 iPhone 原生控制",
-      "tag": "人物/苹果",
+      "id": "apsab9mi",
+      "title": "英伟达股价下跌2%，报137.250美元/股，总市值报3.29万亿美元。",
+      "tag": "人物/英伟达",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-30 22:41",
+      "datetime": "2026-12-30 22:41",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2577722",
+      "summary": "英伟达股价下跌2%，报137.250美元/股，总市值报3.29万亿美元。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 38,
+      "momentum": 41,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1vjb8sz",
+      "title": "索罗斯将开放社会基金会（Open Society Foundations）的家族办公室控制权移交。",
+      "tag": "人物/索罗斯",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-30 21:45",
-      "datetime": "2026-12-30 21:45",
-      "source": "IT之家",
-      "url": "/1/050/033.htm",
-      "summary": "飞牛 fnOS 官方宣布，飞牛应用生态开发者最新为飞牛 NAS 开发了“家联 HomeLink ”应用，不用折腾 Home Assistant，可以将受支持的智能设备接入苹果家庭。在完成设置后，用户就能在 iPhone 的家庭 App 中查看控制设备，使用 Siri 唤醒。#飞牛NAS# #小米米家# #苹果家庭#",
+      "time": "2026-12-30 22:03",
+      "datetime": "2026-12-30 22:03",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2577701",
+      "summary": "索罗斯将开放社会基金会（Open Society Foundations）的家族办公室控制权移交。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apr1abuq",
+      "title": "礼来涨0.03%，强生跌0.03%，Moderna涨1.10%，诺和诺德跌0.12%，艾伯维涨%，默沙东涨0.30%。",
+      "tag": "人物/强生",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-30 22:30",
+      "datetime": "2026-12-30 22:30",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxrsa0741417.d.html",
+      "summary": "礼来涨0.03%，强生跌0.03%，Moderna涨1.10%，诺和诺德跌0.12%，艾伯维涨%，默沙东涨0.30%。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -145,135 +348,16 @@
       "_auto": true
     },
     {
-      "id": "apuidk98",
-      "title": "谷歌首次披露：两款AI模型代码被盗 - 新浪网",
-      "tag": "人物/谷歌",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-30 21:43",
-      "datetime": "2026-12-30 21:43",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBETmNtNHM1end0emFRa0Y4eDM1YkR4bHZ6ejdaWGVjUmtMVzRCb1pZTDRRRXgwLUx3d3dUS0g1Tnp5eVMtem5ZdUJ0WlZSZ09rcDQ1UkE2dVpXX3ljeEs3dTQtSXc4MERaRlFRbTNDcGprUQ?oc=5",
-      "summary": "谷歌首次披露：两款AI模型代码被盗 - 新浪网",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 56,
-      "momentum": 46,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1nadu8a",
-      "title": "OpenAI董事长称人工智能可能取代销售开发人员",
-      "tag": "人物/OpenAI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-30 21:39",
-      "datetime": "2026-12-30 21:39",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxrsa0712958.shtml",
-      "summary": "布雷特·泰勒认为，未来人工智能将接管大量电话销售工作。 在周日发布的播客节目中，OpenAI董事长、Sierra联合创始人泰勒表示，企业可以保留销售团队...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 78,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap4fp457",
-      "title": "苹果转向自研基带 + 安卓市场疲软，分析师预测高通 2026 年手机芯片业务双重承压",
-      "tag": "人物/苹果",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-30 21:33",
-      "datetime": "2026-12-30 21:33",
-      "source": "IT之家",
-      "url": "/1/050/030.htm",
-      "summary": "/br/ 高通手机芯片业务遭遇安卓与苹果市场双重压力，分析师预计其 2026 年安卓处理器收入降 24%、苹果业务收入降 21%。苹果自研基带替代加速，安卓市场受内存短缺、竞争加剧影响承压，高通正发力数据中心等业务对冲。#高通手机芯片业务承压#",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "算力",
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "电子",
-        "计算机",
-        "通信",
-        "传统IT服务"
-      ],
-      "heat": 46,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apdpqziw",
-      "title": "美团：坚决落实《外卖平台补贴行为规范十条》，自觉抵制“内卷式”竞争",
-      "tag": "人物/美团",
+      "id": "apvwi9ti",
+      "title": "甲骨文涨0.81%，CoreWeave涨0.67%，Nebius涨0.95%，IREN涨2.05%，Applied Digital跌0.51%。",
+      "tag": "人物/甲骨文",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-30 20:27",
-      "datetime": "2026-12-30 20:27",
-      "source": "IT之家",
-      "url": "/1/050/013.htm",
-      "summary": "国家市场监督管理总局今晚发布《外卖平台补贴行为规范十条》。",
+      "time": "2026-12-30 22:30",
+      "datetime": "2026-12-30 22:30",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxrry5115319.d.html",
+      "summary": "甲骨文涨0.81%，CoreWeave涨0.67%，Nebius涨0.95%，IREN涨2.05%，Applied Digital跌0.51%。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -289,43 +373,180 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 100,
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap3gpjyz",
+      "title": "马斯克：特斯拉将允许乘客携带宠物乘坐Cybercab",
+      "tag": "人物/特斯拉",
+      "region": "全球",
+      "concept": "green",
+      "time": "2026-12-30 22:11",
+      "datetime": "2026-12-30 22:11",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxrrw9257775.d.html",
+      "summary": "【马斯克：特斯拉将允许乘客携带宠物乘坐Cybercab】12月30日，马斯克在社交平台上表示，特斯拉将调整服务条款，允许乘客携带宠物乘坐Cybercab无人驾驶出租车，无论其宠物是否为服务性动物。乘客仍有责任在乘车结束后保持车内清洁，但能够携带宠物出行非常重要。",
+      "relatedStocks": [
+        "特斯拉",
+        "比亚迪"
+      ],
+      "bullConcepts": [
+        "智能驾驶",
+        "动力电池"
+      ],
+      "bearConcepts": [
+        "传统车企"
+      ],
+      "bullIndustries": [
+        "智能驾驶",
+        "锂电池"
+      ],
+      "bearIndustries": [
+        "传统汽车制造"
+      ],
+      "heat": 29,
       "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "apbehdcs",
-      "title": "泽连斯基表示，俄罗斯袭击电网，导致大范围停电。",
+      "id": "ap19v4b32",
+      "title": "Meta首席AI官汪滔因将人类称为“弱智”的言论公开道歉",
+      "tag": "人物/Meta",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-30 22:29",
+      "datetime": "2026-12-30 22:29",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxrrw9267609.d.html",
+      "summary": "【Meta首席AI官汪滔因将人类称为“弱智”的言论公开道歉】今日，Meta首席AI官Alexandr Wang去年夏天在一场私人闭门活动中对初创企业创始人中的录音泄露， 这段长达45分钟的录音中。他提到 ，人工智能在创建和发展企业方面将超越人类，并最终取代劳动者。他还使用“弱智”和“愚蠢”等词汇形容人类。目前，Wang已就相关言论道歉。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apg0lryo",
+      "title": "索罗斯重组家族办公室 计划成立“量子”信托",
+      "tag": "人物/索罗斯",
+      "region": "全球",
+      "concept": "quantum",
+      "time": "2026-12-30 22:27",
+      "datetime": "2026-12-30 22:27",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2577712",
+      "summary": "【索罗斯重组家族办公室 计划成立“量子”信托】财联社12月30日电，乔治·索罗斯计划成立一项信托来管理索罗斯基金管理公司（Soros Fund Management），该机构将归入其旗下的非营利组织开放社会基金会（Open Society Foundations）旗下。计划将这家家族办公室更名为“量子基金管理公司”（Quantum Fund Management），相关变更预…",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apz1p4i6",
+      "title": "乌克兰总统泽连斯基表示，乌克兰已将350名军人从俄罗斯的关押中接回。",
       "tag": "人物/泽连斯基",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-30 21:21",
-      "datetime": "2026-12-30 21:21",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2577671",
-      "summary": "泽连斯基表示，俄罗斯袭击电网，导致大范围停电。",
+      "time": "2026-12-30 22:17",
+      "datetime": "2026-12-30 22:17",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxrrw9261236.d.html",
+      "summary": "乌克兰总统泽连斯基表示，乌克兰已将350名军人从俄罗斯的关押中接回。",
       "relatedStocks": [
-        "军工",
-        "黄金"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "军工",
-        "避险资产"
+        "防御板块"
       ],
       "bearConcepts": [
-        "风险资产"
+        "周期股"
       ],
       "bullIndustries": [
-        "军工",
-        "黄金"
+        "公用事业"
       ],
       "bearIndustries": [
-        "航空",
-        "旅游"
+        "顺周期"
       ],
       "heat": 24,
       "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apb9kn9y",
+      "title": "特朗普对古巴的打击，抬高了鲁比奥在2028年的赌注",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-30 22:48",
+      "datetime": "2026-12-30 22:48",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxrse1338431.shtml",
+      "summary": "要点三名共和党捐赠人 —— 其中包括两名私下敦促马尔科・鲁比奥参选总统的大额捐赠人 ——表示，古巴问题取得突破可能提升他在 2028 年的前景。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
@@ -363,7 +584,7 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 100,
+      "heat": 87,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -404,22 +625,54 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 96,
+      "heat": 78,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap53thak",
-      "title": "2027年AI将向何处去？微软人工智能CEO预测：有望推动生物学迎来突破、智能体或引发严重失控事件 - ThePaper.cn",
-      "tag": "人物/微软",
+      "id": "ap1z11d44",
+      "title": "京东外卖坚决拥护《外卖平台补贴行为规范十条》：抵制“内卷式”竞争，保障商户与骑手权益",
+      "tag": "人物/京东",
+      "region": "全球",
+      "concept": "luxury",
+      "time": "2026-12-30 20:58",
+      "datetime": "2026-12-30 20:58",
+      "source": "IT之家",
+      "url": "/1/050/023.htm",
+      "summary": "京东外卖发布声明坚决拥护《外卖平台补贴行为规范十条》，将逐条对照自查，抵制非理性内卷竞争，聚焦品质、服务与创新，保障消费者、商户及骑手合法权益，推动行业高质量发展。#京东外卖#",
+      "relatedStocks": [
+        "消费龙头"
+      ],
+      "bullConcepts": [
+        "内需消费"
+      ],
+      "bearConcepts": [
+        "高端可选消费"
+      ],
+      "bullIndustries": [
+        "零售",
+        "文旅"
+      ],
+      "bearIndustries": [
+        "奢侈品"
+      ],
+      "heat": 64,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1mm2224",
+      "title": "OpenAI董事长预言：一线电销岗位将被AI取代！单通电话成本降低两个数量级 - 驱动之家",
+      "tag": "人物/OpenAI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-30 19:24",
-      "datetime": "2026-12-30 19:24",
+      "time": "2026-12-30 19:50",
+      "datetime": "2026-12-30 19:50",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvU1JWeEd6MnBZa2JsRmN4RDhWLVBlcVpiN3RJRDdkcFgwRWdfUGhUVllvY0RGbXZELTJRbkJacVdKYURSWUI0NmZpQkpOVVJLbGo4QnE4MW9pQ2c5cEE0cA?oc=5",
-      "summary": "2027年AI将向何处去？微软人工智能CEO预测：有望推动生物学迎来突破、智能体或引发严重失控事件 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FdkhhYjBMejZDcnNFV1ZSY2dHS09lMUhVVlJUVHNBNW1hYmNHcFVsckNHTFMwWC1BTFI2TmJRdDUyTHhhMFZaQXZFX21NQWg5MTNqcU5qdk4?oc=5",
+      "summary": "OpenAI董事长预言：一线电销岗位将被AI取代！单通电话成本降低两个数量级 - 驱动之家",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -443,7 +696,7 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 51,
+      "heat": 74,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -482,22 +735,22 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 87,
+      "heat": 60,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap6ly4az",
-      "title": "华为 HarmonyOS 7 鸿蒙平板键鼠共享升级：打通与手机协同，支持跨端拖拽内容、键盘跨设备输入",
-      "tag": "人物/华为",
+      "id": "ap169xzyq",
+      "title": "不用折腾 Home Assistant：飞牛 NAS 新支持小米米家设备接入苹果家庭，实现 iPhone 原生控制",
+      "tag": "人物/苹果",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-30 20:57",
-      "datetime": "2026-12-30 20:57",
+      "time": "2026-12-30 21:45",
+      "datetime": "2026-12-30 21:45",
       "source": "IT之家",
-      "url": "/1/050/021.htm",
-      "summary": "华为官方今日宣布，在 HarmonyOS 7 系统上，鸿蒙平板的键鼠共享功能迎来大版本升级，打通了平板与手机之间的协同链路，光标可以在两台设备之间自由穿越，支持跨端拖拽内容、键盘跨设备输入等。#HarmonyOS#",
+      "url": "/1/050/033.htm",
+      "summary": "飞牛 fnOS 官方宣布，飞牛应用生态开发者最新为飞牛 NAS 开发了“家联 HomeLink ”应用，不用折腾 Home Assistant，可以将受支持的智能设备接入苹果家庭。在完成设置后，用户就能在 iPhone 的家庭 App 中查看控制设备，使用 Siri 唤醒。#飞牛NAS# #小米米家# #苹果家庭#",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -514,6 +767,45 @@
         "顺周期"
       ],
       "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apuidk98",
+      "title": "谷歌首次披露：两款AI模型代码被盗 - 新浪网",
+      "tag": "人物/谷歌",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-30 21:43",
+      "datetime": "2026-12-30 21:43",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBETmNtNHM1end0emFRa0Y4eDM1YkR4bHZ6ejdaWGVjUmtMVzRCb1pZTDRRRXgwLUx3d3dUS0g1Tnp5eVMtem5ZdUJ0WlZSZ09rcDQ1UkE2dVpXX3ljeEs3dTQtSXc4MERaRlFRbTNDcGprUQ?oc=5",
+      "summary": "谷歌首次披露：两款AI模型代码被盗 - 新浪网",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 56,
       "momentum": 26,
       "shockHint": 6,
       "_auto": true
@@ -550,313 +842,7 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 51,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "aptks1s3",
-      "title": "记者30日从特斯拉中国获悉，特斯拉上海超级工厂2026年产量创下新高，首次突破百万辆。",
-      "tag": "人物/特斯拉",
-      "region": "中国",
-      "concept": "nev",
-      "time": "2026-12-30 20:48",
-      "datetime": "2026-12-30 20:48",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2577597",
-      "summary": "记者30日从特斯拉中国获悉，特斯拉上海超级工厂2026年产量创下新高，首次突破百万辆。",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
-      ],
-      "bearConcepts": [
-        "传统车企"
-      ],
-      "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
-      ],
-      "bearIndustries": [
-        "传统汽车制造"
-      ],
-      "heat": 46,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1ujy6a7",
-      "title": "宁德时代午后涨近5% 蔚来与宁德时代全面深化战略合作",
-      "tag": "人物/宁德时代",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-30 13:34",
-      "datetime": "2026-12-30 13:34",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-30/doc-inkfwunn0866727.shtml",
-      "summary": "宁德时代（03750）盘中涨超5%。截至发稿，股价上涨4.74%，现报313.80港元，成交额6.60亿港元。 近日，蔚来和宁德时代同步官宣全面深化战略合作...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apq05jf7",
-      "title": "SpaceX申请FCC批准建设由605颗卫星组成的月球网络",
-      "tag": "人物/SpaceX",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-30 18:02",
-      "datetime": "2026-12-30 18:02",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfae5198010.shtml",
-      "summary": "SpaceX 已向美国联邦通信委员会（FCC）申请许可，发射并运营 Lunarlink。这是一个由 605 颗卫星组成的网络，公司称其将成为 “月球表面的通信骨干”。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap3c5iio",
-      "title": "AI前景疑虑加深 三星电子股价创26年来最大季度跌幅",
-      "tag": "人物/三星",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-30 17:03",
-      "datetime": "2026-12-30 17:03",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/world/2026-12-30/doc-inkfxfae5150720.shtml",
-      "summary": "随着市场对人工智能（AI）的投资情绪恶化，存储芯片利润前景蒙上阴影，三星电子股价创下2000年以来最差季度表现。 周三是首尔股市今年最后一个交易日，三星电子股价下跌2...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "半导体",
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 33,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apwblv5j",
-      "title": "特朗普称美国正与古巴进行“极其顺利的谈判”，地缘局势出现新动向",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-30 15:11",
-      "datetime": "2026-12-30 15:11",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwyue9331636.shtml",
-      "summary": "在强硬军事施压与外交博弈交织的背景下，美国与古巴之间长达数十年的紧张关系在2026年末迎来了出人意料的戏剧性转折。据报道，美国总统特朗普公开表示...",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1x1lbqc",
-      "title": "以低价闻名的亚马逊，如今却因涉嫌抬高商品售价而走上被告席",
-      "tag": "人物/亚马逊",
-      "region": "美国",
-      "concept": "retail",
-      "time": "2026-12-30 14:18",
-      "datetime": "2026-12-30 14:18",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwyun1343622.shtml",
-      "summary": "以低价策略闻名的美国电商巨头亚马逊，即将因涉嫌人为抬高商品售价而接受反垄断审判。美国加利福尼亚州针对亚马逊提起的价格操纵诉讼将于2027年初开庭。",
-      "relatedStocks": [
-        "消费龙头"
-      ],
-      "bullConcepts": [
-        "内需消费"
-      ],
-      "bearConcepts": [
-        "高端可选消费"
-      ],
-      "bullIndustries": [
-        "零售",
-        "文旅"
-      ],
-      "bearIndustries": [
-        "奢侈品"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1o45ct8",
-      "title": "马斯克回应知名博主MKBHD收到特斯拉Cybercab",
-      "tag": "人物/特斯拉",
-      "region": "全球",
-      "concept": "green",
-      "time": "2026-12-30 14:02",
-      "datetime": "2026-12-30 14:02",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwunh9410468.shtml",
-      "summary": "当地时间周二，特斯拉CEO埃隆·马斯克向知名科技类视频博主马克斯·布朗利（网名MKBHD）表示祝贺，祝贺他收到了属于自己的Cybercab。",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
-      ],
-      "bearConcepts": [
-        "传统车企"
-      ],
-      "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
-      ],
-      "bearIndustries": [
-        "传统汽车制造"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1euijqd",
-      "title": "Niles清仓英伟达后再发声：“我对它不感兴趣”",
-      "tag": "人物/英伟达",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-30 15:37",
-      "datetime": "2026-12-30 15:37",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwyuk0829572.shtml",
-      "summary": "最近清仓英伟达的Niles Investment Management 创始人Dan Niles表示，他看好微处理器和存储芯片领域；与此同时，英伟达正面临市场份额流失以及行业向“芯片租赁”模式转变的...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "半导体",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "电子",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1pichii",
-      "title": "京东自营 39.9 元：卡夫多款洗发水 13.9 元 / 斤闭眼囤（多多 26 元）",
-      "tag": "人物/京东",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-30 15:23",
-      "datetime": "2026-12-30 15:23",
-      "source": "IT之家",
-      "url": "https://lapin.ithome.com/html/digi/1049770.htm",
-      "summary": "京东自营 39.9 元：卡夫多款洗发水 13.9 元 / 斤闭眼囤（多多 26 元）",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
+      "heat": 56,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
