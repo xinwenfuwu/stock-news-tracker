@@ -1,39 +1,82 @@
 {
-  "generatedAt": "2026-12-31 23:00",
+  "generatedAt": "2027-01-01 04:52",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
     {
-      "id": "abminfv0",
-      "title": "微软AI负责人展望2027年：超级智能加速到来，人类或面临重大AI失控事件",
-      "tag": "科技/科学突破",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-31 15:30",
-      "datetime": "2026-12-31 15:30",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzize4688967.shtml",
-      "summary": "微软人工智能业务首席执行官穆斯塔法·苏莱曼（Mustafa Suleyman）近日发布了对2027年人工智能行业的15项预测。他认为，到2027年底...",
+      "id": "ab7rixai",
+      "title": "美国白宫经济顾问哈塞特谈网络安全问题时表示，正尽可能密切地关注事态发展；建议转向后量子加密技术。",
+      "tag": "科技/量子",
+      "region": "美国",
+      "concept": "quantum",
+      "time": "2026-12-31 23:17",
+      "datetime": "2026-12-31 23:17",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2578996",
+      "summary": "美国白宫经济顾问哈塞特谈网络安全问题时表示，正尽可能密切地关注事态发展；建议转向后量子加密技术。",
       "relatedStocks": [
-        "AI应用",
-        "算力"
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
+        "量子科技",
+        "网络安全",
         "国产替代"
       ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
+      "bearConcepts": [
+        "传统加密体系"
       ],
-      "bearIndustries": [],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 38,
+      "_auto": true
+    },
+    {
+      "id": "abbwl47j",
+      "title": "抗量子安全方案初现共识，比特币2026年收官日短暂重返5万美元关口",
+      "tag": "科技/量子",
+      "region": "美国",
+      "concept": "quantum",
+      "time": "2027-01-01 01:08",
+      "datetime": "2027-01-01 01:08",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafew0196312.shtml",
+      "summary": "在2026年最后一个交易日，受底层安全升级方案有望达成共识的消息提振，比特币一度收复50，000美元重要心理关口。但受宏观避险情绪升温及地缘政治风险影响...",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "数字货币",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
       "heat": 46,
       "momentum": 18,
-      "shockHint": 50,
+      "shockHint": 38,
       "_auto": true
     },
     {
@@ -107,16 +150,16 @@
       "_auto": true
     },
     {
-      "id": "ab1qxx1by",
-      "title": "P-256 正式被弃用！美国五部门点名 4 类高危加密算法，2027 年底后禁用",
+      "id": "abq9qz6w",
+      "title": "哈塞特：AI网络安全风险已较此前下降 美国政府正大规模加固网络防线",
       "tag": "科技/量子",
       "region": "美国",
       "concept": "quantum",
-      "time": "2026-12-31 20:19",
-      "datetime": "2026-12-31 20:19",
-      "source": "IT之家",
-      "url": "/1/050/635.htm",
-      "summary": "NSA 联合 ODNI、ONCD、CISA、NIST 发布联合声明，要求国家安全系统业主加速淘汰 DSA、弃用的 Diffie-Hellman 群等 4 类脆弱算法，并给出 NIST 最新的过渡时间表。#后量子密码#",
+      "time": "2027-01-01 04:01",
+      "datetime": "2027-01-01 04:01",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2579071",
+      "summary": "【哈塞特：AI网络安全风险已较此前下降 美国政府正大规模加固网络防线】财联社1月1日电，面对人工智能(AI)技术突破引发的网络安全担忧，美国白宫国家经济委员会主任凯文·哈塞特表示，过去几周美国政府已经采取大规模行动应对潜在威胁，目前网络安全风险较最初发现问题时有所下降。与此同时，美国国家安全局(NSA)最新发布的警告却显示，传统加密体系仍面临严峻挑战，企业需要加快升级安全基础…",
       "relatedStocks": [
         "国盾量子",
         "光迅科技",
@@ -125,6 +168,7 @@
       "bullConcepts": [
         "量子科技",
         "网络安全",
+        "人工智能",
         "国产替代"
       ],
       "bearConcepts": [
@@ -138,126 +182,54 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 46,
+      "heat": 29,
+      "momentum": 26,
+      "shockHint": 16,
+      "_auto": true
+    },
+    {
+      "id": "ab1pyz54h",
+      "title": "Meta AI 负责人因外泄言论向员工致歉",
+      "tag": "科技/科学突破",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2027-01-01 02:35",
+      "datetime": "2027-01-01 02:35",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhamnu0106417.d.html",
+      "summary": "【Meta AI 负责人因外泄言论向员工致歉】在一份内部备忘录中，亚历山大·王会向员工表示，他并不认为人类 “愚笨、可以被取代”。据报道，Meta 平台首席人工智能官亚历山大·王在一场私人人工智能聚会上发表争议言论。随后，他在内部向员工表示，自己并不认为人类 “愚笨、可以被取代”。根据亚历山大周三发给员工的内容。他写道：“如果我不相信个人超级智能会给世界带来积极影响，我就不会…",
+      "relatedStocks": [
+        "AI应用",
+        "算力"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [],
+      "bullIndustries": [
+        "计算机",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [],
+      "heat": 51,
       "momentum": 18,
       "shockHint": 16,
       "_auto": true
     },
     {
-      "id": "ab18bb3v3",
-      "title": "12月31日，美国视觉内容服务商盖蒂图片社（Getty Images）发布公告称，特拉华州美国破产法院已批准其预先打包的重组计划，为公司于2027年1月初退出《破产法》第11章程…",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-31 22:45",
-      "datetime": "2026-12-31 22:45",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyxa0832588.d.html",
-      "summary": "12月31日，美国视觉内容服务商盖蒂图片社（Getty Images）发布公告称，特拉华州美国破产法院已批准其预先打包的重组计划，为公司于2027年1月初退出《破产法》第11章程序铺平道路。根据获批计划，盖蒂家族（Getty Family）与科赫股权发展公司（Koch Equity Development）将提供最高5.33亿美元的新股权投资，用于大幅削减盖蒂图片社未偿债务，…",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 55,
-      "momentum": 46,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1aedvvm",
-      "title": "总台记者当地时间12月31日获悉，截至目前，印度东北部梅加拉亚邦一处煤矿12月24日发生的爆炸事故已造成13人死亡。（央视新闻）",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-31 22:24",
-      "datetime": "2026-12-31 22:24",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyww4606161.d.html",
-      "summary": "总台记者当地时间12月31日获悉，截至目前，印度东北部梅加拉亚邦一处煤矿12月24日发生的爆炸事故已造成13人死亡。（央视新闻）",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ablrf62g",
-      "title": "中国驻刚果（金）使馆紧急提醒：在南基伍省瓦伦古等地采金的中国公民立即撤离矿区",
-      "tag": "地缘/政治",
-      "region": "中国",
-      "concept": "core",
-      "time": "2026-12-31 22:52",
-      "datetime": "2026-12-31 22:52",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2578987",
-      "summary": "【中国驻刚果（金）使馆紧急提醒：在南基伍省瓦伦古等地采金的中国公民立即撤离矿区】财联社12月31日电，中国驻刚果（金）使馆发布紧急提醒称，近期，刚果（金）东部安全形势持续恶化，政府军与反政府武装在多地激烈交火，无人机袭击、炮击等事件频发，部分矿区随时可能受到战火波及，在当地从事采金及相关活动的中国公民生命安全面临严重的威胁。2025年11月21日，南基伍省图宾比地区（Tubi…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1envyvm",
-      "title": "股价只剩5毛钱，退市！603359，2027年1月8日告别A股",
+      "id": "aba9w2of",
+      "title": "中国地震台网自动测定：01月01日04时37分在四川甘孜州康定市附近（北纬29.92度，东经101.97度）发生4.0级左右地震，最终结果以正式速报为准。",
       "tag": "宏观/综合",
       "region": "中国",
       "concept": "broker",
-      "time": "2026-12-31 22:07",
-      "datetime": "2026-12-31 22:07",
-      "source": "每日经济新闻",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzyxa0806939.shtml",
-      "summary": "记者|黄胜 编辑|何小桃陈俊杰向江林校对|金冥羽 12月31日晚，*ST东珠（603359.SH，股价0.50元）收到上海证券交易所出具的股票终止上市决定。",
+      "time": "2027-01-01 04:40",
+      "datetime": "2027-01-01 04:40",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2579074",
+      "summary": "中国地震台网自动测定：01月01日04时37分在四川甘孜州康定市附近（北纬29.92度，东经101.97度）发生4.0级左右地震，最终结果以正式速报为准。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -274,21 +246,21 @@
         "顺周期"
       ],
       "heat": 51,
-      "momentum": 26,
+      "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1xvlpjd",
-      "title": "山鹰国际：股票触及终止上市情形 1月4日起停牌",
+      "id": "ab19iplb1",
+      "title": "Datadog发言人表示，由于一名员工的凭证泄露，公司已通知少数合作伙伴，涉及Datadog合作伙伴网络的部分账户受到影响。",
       "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-31 22:52",
-      "datetime": "2026-12-31 22:52",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzywy0257693.d.html",
-      "summary": "【山鹰国际：股票触及终止上市情形 1月4日起停牌】山鹰国际公告称，截至2026年12月31日，公司股票已连续20个交易日每日收盘价均低于1元，触及终止上市情形。公司股票自2027年1月4日开市起停牌，上交所上市委员会将在相关期限届满或听证程序结束后15个交易日内，审议是否终止公司股票上市。公司已收到上交所下发的终止上市相关事项监管工作函，需尽快聘请主办券商，确保股票摘牌之日起…",
+      "time": "2027-01-01 04:32",
+      "datetime": "2027-01-01 04:32",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2579073",
+      "summary": "Datadog发言人表示，由于一名员工的凭证泄露，公司已通知少数合作伙伴，涉及Datadog合作伙伴网络的部分账户受到影响。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -304,45 +276,39 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 24,
-      "momentum": 36,
+      "heat": 33,
+      "momentum": 41,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1mmmcvq",
-      "title": "澳企CEO辞职 人工智能接管管理工作 - 新浪网",
-      "tag": "科技/AI",
+      "id": "abxmwp0k",
+      "title": "乌克兰总统网站12月31日发布消息说，乌总统泽连斯基当天签署命令，解除扎卢日内的乌克兰驻大不列颠及北爱尔兰联合王国特命全权大使职务和乌克兰驻国际海事组织常驻代表职务。据乌媒此前报…",
+      "tag": "宏观/综合",
       "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-31 17:59",
-      "datetime": "2026-12-31 17:59",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LYUlWVzNUNU4wNTBxM1gtZ090V0x3T3I3MTNoWDBzWHNncWxrb0RwemRSNFlJbTRmdDZwWVdnbWJIdkdZZEFYblVjejRyeHN5dVgzU0JBNC1zcFBvSFlFUUVSWkVMNkh6SkU1YTVWbmd0Rm1rWVY1WFpha2lQZw?oc=5",
-      "summary": "澳企CEO辞职 人工智能接管管理工作 - 新浪网",
+      "concept": "macro",
+      "time": "2027-01-01 04:41",
+      "datetime": "2027-01-01 04:41",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhamnw0733517.d.html",
+      "summary": "乌克兰总统网站12月31日发布消息说，乌总统泽连斯基当天签署命令，解除扎卢日内的乌克兰驻大不列颠及北爱尔兰联合王国特命全权大使职务和乌克兰驻国际海事组织常驻代表职务。据乌媒此前报道，扎卢日内已提交辞职申请。他的发言人奥克萨娜·托罗普称，扎卢日内在拒绝泽连斯基提出的一项“联合政治计划”后请辞。（新华社）",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "防御板块"
       ],
       "bearConcepts": [
-        "传统软件"
+        "周期股"
       ],
       "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "公用事业"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "顺周期"
       ],
-      "heat": 87,
-      "momentum": 18,
+      "heat": 29,
+      "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
@@ -381,7 +347,7 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 65,
+      "heat": 60,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -413,39 +379,39 @@
       "bearIndustries": [
         "奢侈品"
       ],
-      "heat": 42,
+      "heat": 64,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "abyx5xxq",
-      "title": "澳大利亚最大零售商伍尔沃斯集团周四发布公告称，本月早些时候接连遭遇网络攻击后，集团在23天内损失约10亿澳元销售额。",
-      "tag": "消费/零售",
-      "region": "全球",
-      "concept": "luxury",
-      "time": "2026-12-31 21:03",
-      "datetime": "2026-12-31 21:03",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2578930",
-      "summary": "澳大利亚最大零售商伍尔沃斯集团周四发布公告称，本月早些时候接连遭遇网络攻击后，集团在23天内损失约10亿澳元销售额。",
+      "id": "ab1w1tlx3",
+      "title": "激进投资者伊坎（Carl Icahn）旗下公司伊坎企业（Icahn Enterprises，IEP）的股价今年已暴跌69.5%，包括盘中走势据LSEG数据显示，这是IEP有史以来…",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2027-01-01 03:13",
+      "datetime": "2027-01-01 03:13",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhamnw0701006.d.html",
+      "summary": "激进投资者伊坎（Carl Icahn）旗下公司伊坎企业（Icahn Enterprises，IEP）的股价今年已暴跌69.5%，包括盘中走势据LSEG数据显示，这是IEP有史以来表现第二差的一年，仅次于2008年——当年股价暴跌79.6%。此次抛售发生在IEP债务不断累积之际。该公司今年早些时候曾警告称，无法保证能够以可接受的条款——甚至根本无法——对约14亿美元、2027年…",
       "relatedStocks": [
-        "消费龙头"
+        "美股科技",
+        "黄金"
       ],
       "bullConcepts": [
-        "网络安全",
-        "内需消费"
+        "黄金",
+        "防御板块"
       ],
       "bearConcepts": [
-        "高端可选消费"
+        "高估值成长股"
       ],
       "bullIndustries": [
-        "计算机",
-        "零售",
-        "文旅"
+        "银行",
+        "黄金"
       ],
       "bearIndustries": [
-        "奢侈品"
+        "高杠杆地产"
       ],
       "heat": 24,
       "momentum": 26,
@@ -453,47 +419,123 @@
       "_auto": true
     },
     {
-      "id": "ab13eyl8z",
-      "title": "*ST益通已被立案，股民索赔持续征集",
-      "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-31 15:20",
-      "datetime": "2026-12-31 15:20",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/observe/2026-12-31/doc-inkfzizk0900256.shtml",
-      "summary": "*ST益通因涉嫌信息披露违法违规被证监会立案，叠加2025年年报“无法表示意见”与内控“否定意见”，公司同时面临财务类退市与重大违法强制退市双重风险。",
+      "id": "ab42pr8p",
+      "title": "乌克兰军方总参谋部表示，新年停火期间有3人死亡，并指出俄罗斯方面有3940次违反停火行为。",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2027-01-01 03:15",
+      "datetime": "2027-01-01 03:15",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhamns4494916.d.html",
+      "summary": "乌克兰军方总参谋部表示，新年停火期间有3人死亡，并指出俄罗斯方面有3940次违反停火行为。",
       "relatedStocks": [
-        "宽基指数"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "周期股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "公用事业"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
+        "航空",
+        "旅游"
       ],
-      "heat": 47,
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1aokkgj",
+      "title": "委内瑞拉原油追踪：2026年出口量达94.3万桶/日，创八年新高",
+      "tag": "能源/资源",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2027-01-01 02:50",
+      "datetime": "2027-01-01 02:50",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamnu0113351.shtml",
+      "summary": "根据汇编的港口文件和船舶动态数据，在尼古拉斯·马杜罗下台后的第一年，委内瑞拉原油出口量创下了自2018年以来的最高水平。",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "石油",
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油石化",
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 51,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "abx13vgb",
-      "title": "厄瓜多尔强降雨致112人死亡 最大炼油厂发生油污泄漏",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-31 21:08",
-      "datetime": "2026-12-31 21:08",
+      "id": "ablrf62g",
+      "title": "中国驻刚果（金）使馆紧急提醒：在南基伍省瓦伦古等地采金的中国公民立即撤离矿区",
+      "tag": "地缘/政治",
+      "region": "中国",
+      "concept": "core",
+      "time": "2026-12-31 22:52",
+      "datetime": "2026-12-31 22:52",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2578932",
-      "summary": "【厄瓜多尔强降雨致112人死亡 最大炼油厂发生油污泄漏】财联社12月31日电，据厄瓜多尔国家风险管理秘书处最新数据，自8月29日以来，该国持续强降雨及引发的洪水、山体滑坡等灾害已造成112人死亡、3人失踪、93人受伤，近40万人受到影响，498栋房屋被毁。政府已要求对全国13个省的65处高风险区域实施预防性强制疏散，涉及超15.7万名居民。在受灾严重的埃斯梅拉达斯省，持续降雨…",
+      "url": "https://www.cls.cn/detail/2578987",
+      "summary": "【中国驻刚果（金）使馆紧急提醒：在南基伍省瓦伦古等地采金的中国公民立即撤离矿区】财联社12月31日电，中国驻刚果（金）使馆发布紧急提醒称，近期，刚果（金）东部安全形势持续恶化，政府军与反政府武装在多地激烈交火，无人机袭击、炮击等事件频发，部分矿区随时可能受到战火波及，在当地从事采金及相关活动的中国公民生命安全面临严重的威胁。2025年11月21日，南基伍省图宾比地区（Tubi…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1envyvm",
+      "title": "股价只剩5毛钱，退市！603359，2027年1月8日告别A股",
+      "tag": "宏观/综合",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-31 22:07",
+      "datetime": "2026-12-31 22:07",
+      "source": "每日经济新闻",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzyxa0806939.shtml",
+      "summary": "记者|黄胜 编辑|何小桃陈俊杰向江林校对|金冥羽 12月31日晚，*ST东珠（603359.SH，股价0.50元）收到上海证券交易所出具的股票终止上市决定。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -509,8 +551,8 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 29,
-      "momentum": 26,
+      "heat": 51,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
@@ -543,7 +585,7 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
@@ -574,37 +616,6 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab13kr9do",
-      "title": "*ST元成索赔时效剩一个月 受损股民仍可起诉",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-31 16:44",
-      "datetime": "2026-12-31 16:44",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/observe/2026-12-31/doc-inkfzizh0382536.shtml",
-      "summary": "近日，投资者诉元成环境股份有限公司（代码：400284 、603388， 简称：*ST元成、元成环境、R元成1）证券虚假陈述案持续推进。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
