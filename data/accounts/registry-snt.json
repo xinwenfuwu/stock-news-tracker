@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": 1797180590184,
+  "updatedAt": 1798706335362,
   "accounts": {
     "181": {
       "hash": "pbkdf2$150000$KjYyYMWup5jVGwvFBcCcOQ==$3U/UO6mfq2XHtEoimjRCc/0rz4seqfPAhnrte+JrXlw=",
@@ -646,6 +646,26 @@
       "placeholder": false,
       "createdAt": 1797180588163,
       "updatedAt": 1797180590184
+    },
+    "可爱小脑袋": {
+      "hash": "pbkdf2$150000$tYhbsOoeOdcQVNHri2EqHw==$Mf4Rdt3VIxkcDUYjSia/p79irPLpd6KfI718FoG99EA=",
+      "pwSeal": "JyxCctvnjLnoRg==",
+      "role": "user",
+      "status": "active",
+      "disabled": false,
+      "trialUntil": 1798792734294,
+      "trialDays": 1,
+      "quotaMonths": 0,
+      "disableDate": "",
+      "registerDate": "2026-12-31",
+      "payMembershipUntil": 0,
+      "paidAt": 0,
+      "paidPlan": "",
+      "paidAmount": 0,
+      "paidClaimIds": [],
+      "placeholder": false,
+      "createdAt": 1798706334294,
+      "updatedAt": 1798706335362
     }
   }
 }
