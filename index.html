@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
@@ -10,13 +10,22 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <title>股市信息分析系统</title>
+  <!-- 20261231a：提前与加速域名完成 DNS/TCP/TLS 握手，让后续 80+ 个静态资源与
+       data 快照请求命中已建立的连接，减少首屏排队等待（纯传输层，零口径变化）。 -->
+  <link rel="preconnect" href="https://sichina.dpdns.org">
+  <link rel="dns-prefetch" href="https://sichina.dpdns.org">
   <!-- 20261224c：data 快照也走 Cloudflare 边缘缓存加速（sichina.dpdns.org/acc/）。
        背景：20261224b 只加速了 css/js/图片，首屏 9 天 × 6 路 ≈ 54 个 data 文件仍直连 github.io，
        同域 6 连接排队 + 国内链路慢，实测池就绪 60s+ 甚至卡住。
        策略（页面 origin 保持 github.io，账号/登录态/数据零影响）：
          · 历史日快照（内容不可变）→ 稳定 URL，边缘缓存全站共享，1000 用户只回源 1 次；
          · 当天文件 / 高频事件文件 → 5 分钟分桶参数 _b，兼顾 5 分钟新鲜度与全站共享；
-         · 加速域名不可达时自动回退 github.io 原地址，功能不回退。 -->
+         · 加速域名不可达时自动回退 github.io 原地址，功能不回退。
+       20261231a：同 URL 的 in-flight 请求去重 + 历史日不可变快照的会话内内存缓存。
+         实测首屏/切页存在 2~3 个重复并发请求（index.json / 当天 briefs / 热榜快照），
+         且多个模块各自重拉同一历史日文件；这里把「同一 accUrl」的并发请求合并成一次
+         网络往返，并把历史日（内容不可变、抓取脚本只写当天永不回写）的 Response 缓存
+         到会话内，后续直接 clone 复用。仅改变网络与解析次数，返回内容与口径逐字节不变。 -->
   <script>
   (function () {
     var _origFetch = window.fetch;
@@ -26,6 +35,17 @@
     var DATE_IN_NAME = /(\d{4}-\d{2}-\d{2})/;
     function bjToday() { return new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10); }
     window.__SNT_DATA_ACCEL__ = true;
+    var inflight = Object.create(null);   // accUrl -> Promise<Response>（并发去重）
+    var snapCache = Object.create(null);  // accUrl -> Response（仅历史日不可变快照，会话内复用）
+    var cacheOrder = [];
+    var CACHE_MAX = 60;                   // 上限，避免长会话内存膨胀
+    function cacheClone(u, r) {
+      try {
+        snapCache[u] = r.clone();
+        cacheOrder.push(u);
+        while (cacheOrder.length > CACHE_MAX) delete snapCache[cacheOrder.shift()];
+      } catch (e) { /* body 已被消费则跳过缓存，不影响本次请求 */ }
+    }
     window.fetch = function (input, init) {
       var self = this;
       var u = typeof input === 'string' ? input : (input && input.url) || '';
@@ -37,6 +57,28 @@
         var m = DATE_IN_NAME.exec(path);
         var isToday = (m && m[1] === bjToday()) || HI_FREQ.test(path);
         var accUrl = ACC + path + (isToday ? '?_b=' + Math.floor(Date.now() / 300000) : '');
+        // 仅 GET 请求去重/缓存（带 method/body/signal 的写请求或中止请求原样透传）
+        var method = (init && init.method) || (input && input.method) || 'GET';
+        var plain = String(method).toUpperCase() === 'GET' && !(init && init.signal) && !(init && init.body);
+        if (plain) {
+          if (!isToday && snapCache[accUrl]) {
+            return Promise.resolve(snapCache[accUrl].clone());
+          }
+          if (inflight[accUrl]) {
+            return inflight[accUrl].then(function (r) { return r.clone(); });
+          }
+          var p = _origFetch.call(self, accUrl, init).catch(function (e) {
+            return _origFetch.call(self, input, init);
+          });
+          inflight[accUrl] = p;
+          p.then(function (r) {
+            if (inflight[accUrl] === p) delete inflight[accUrl];
+            if (!isToday) cacheClone(accUrl, r);
+          }, function () {
+            if (inflight[accUrl] === p) delete inflight[accUrl];
+          });
+          return p;
+        }
         return _origFetch.call(self, accUrl, init).catch(function (e) {
           return _origFetch.call(self, input, init);
         });
@@ -47,12 +89,12 @@
   </script>
   <!-- 静态资源走 Cloudflare 加速域名（sichina.dpdns.org/acc/ 反代同源 GitHub Pages 文件 + 边缘缓存）。
        页面 origin 仍是 github.io，账号/登录态/数据完全不受影响；仅静态资源下载提速。 -->
-  <link rel="stylesheet" href="https://sichina.dpdns.org/acc/css/style.css?v=20261228c">
+  <link rel="stylesheet" href="https://sichina.dpdns.org/acc/css/style.css?v=20261231a">
   <!-- Vue 3 全局构建版（v3.4.21 · 自托管）
        原先走 unpkg.com CDN：国内网络对 unpkg 的连通性不稳定，一旦该请求长时间挂起，
        <head> 里的阻塞脚本会让整页停在白屏、后续 auth-boot.js 根本不会执行。
        改为同源托管后，启动链路不再依赖任何第三方 CDN。 -->
-  <script src="https://sichina.dpdns.org/acc/js/vue.global.prod.js?v=20261228c"></script>
+  <script src="https://sichina.dpdns.org/acc/js/vue.global.prod.js?v=20261231a"></script>
 </head>
 <body class="auth-locked">
   <!-- ===== 登录关卡：登录通过前业务脚本不会被加载 ===== -->
@@ -138,7 +180,7 @@
         <input class="auth-input" type="text" id="auth-renew-user" placeholder="用户名（你注册时用的）" maxlength="20" autocomplete="off">
         <div class="auth-renew-plans" id="auth-renew-plans"></div>
         <div class="auth-renew-qr" id="auth-renew-qr">
-          <div class="auth-renew-qrbox"><img id="auth-renew-wx" src="https://sichina.dpdns.org/acc/assets/wechat-pay-qr.jpg?v=20261228c" alt="微信支付收款码"><span>微信支付（扫码支付）</span></div>
+          <div class="auth-renew-qrbox"><img id="auth-renew-wx" src="https://sichina.dpdns.org/acc/assets/wechat-pay-qr.jpg?v=20261231a" alt="微信支付收款码"><span>微信支付（扫码支付）</span></div>
           <div class="muted small" style="margin-top:6px;color:#c2410c;font-weight:600">支付时请添加会员备注，付款成功截图保存</div>
         </div>
         <input class="auth-input" type="text" id="auth-renew-amount" inputmode="decimal" placeholder="支付金额（必填，如 1000）" autocomplete="off">
@@ -1752,7 +1794,7 @@
                   <div class="qr-row">
                     <div class="qr-box">
                       <div class="qr-cap">推荐使用微信支付</div>
-                      <img src="https://sichina.dpdns.org/acc/assets/wechat-pay-qr.jpg?v=20261228c" alt="微信支付收款码" class="qr-pay-img" loading="lazy">
+                      <img src="https://sichina.dpdns.org/acc/assets/wechat-pay-qr.jpg?v=20261231a" alt="微信支付收款码" class="qr-pay-img" loading="lazy">
                       <div class="qr-cap" style="margin-top:6px;color:#c2410c;font-weight:600">支付时请添加会员备注，付款成功截图保存</div>
                       <div class="qr-cap muted small">火柴盒网络服务</div>
                     </div>
@@ -6798,14 +6840,14 @@
     </transition>
   </div>
 
-  <script src="https://sichina.dpdns.org/acc/js/auth.js?v=20261228c"></script>
-  <script src="https://sichina.dpdns.org/acc/js/auth-sync.js?v=20261228c"></script>
+  <script src="https://sichina.dpdns.org/acc/js/auth.js?v=20261231a"></script>
+  <script src="https://sichina.dpdns.org/acc/js/auth-sync.js?v=20261231a"></script>
   <!-- 边缘加速默认站点（batch37 治本：Cloudflare Worker 代理东财/腾讯，缓解 JSONP 限流误报）。
        若你所在地区 workers.dev 访问慢，可在「设置 → 行情加速地址」清空即恢复纯直连。 -->
   <script>window.__SNT_ACCEL__ = 'https://sichina.dpdns.org';</script>
   <!-- 扫码支付二维码渲染库（第三方 qrcodejs，本地托管避免外链失效）。renderQr 会先检测全局 QRCode 是否存在。 -->
-  <script src="https://sichina.dpdns.org/acc/assets/qrcode.min.js?v=20261228c"></script>
-  <script src="https://sichina.dpdns.org/acc/js/auth-boot.js?v=20261228c"></script>
+  <script src="https://sichina.dpdns.org/acc/assets/qrcode.min.js?v=20261231a"></script>
+  <script src="https://sichina.dpdns.org/acc/js/auth-boot.js?v=20261231a"></script>
   <!-- store / stock-api / hot-topics / app 由 auth-boot.js 在登录通过后动态装载，
        未登录时它们不会被下载，业务数据也不会进入内存 -->
 </body>
