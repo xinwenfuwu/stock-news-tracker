@@ -1,46 +1,9 @@
 {
-  "generatedAt": "2026-12-31 20:06",
+  "generatedAt": "2026-12-31 23:00",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
-    {
-      "id": "ab6r48a6",
-      "title": "ST信安：在抗量子密码迁移项目方面尚未形成规模化收入 占前三季度营收比例不足1%",
-      "tag": "科技/量子",
-      "region": "全球",
-      "concept": "quantum",
-      "time": "2026-12-31 18:45",
-      "datetime": "2026-12-31 18:45",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2578782",
-      "summary": "【ST信安：在抗量子密码迁移项目方面尚未形成规模化收入 占前三季度营收比例不足1%】财联社12月31日电，ST信安(688201.SH)发布股票交易异常波动公告，公司注意到，近期抗量子密码相关媒体报道引发了大量关注和讨论，公司在抗量子密码迁移项目方面尚未形成规模化收入，占2026年前三季度营业收入的比例不足1%，短期内对公司营业收入和利润贡献有限。公司郑重提示，相关业务拓展进…",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 50,
-      "_auto": true
-    },
     {
       "id": "abminfv0",
       "title": "微软AI负责人展望2027年：超级智能加速到来，人类或面临重大AI失控事件",
@@ -144,16 +107,53 @@
       "_auto": true
     },
     {
-      "id": "ab13x4s9f",
-      "title": "智能戒指制造商Oura提交空白招股书，21亿美元IPO重启在即",
+      "id": "ab1qxx1by",
+      "title": "P-256 正式被弃用！美国五部门点名 4 类高危加密算法，2027 年底后禁用",
+      "tag": "科技/量子",
+      "region": "美国",
+      "concept": "quantum",
+      "time": "2026-12-31 20:19",
+      "datetime": "2026-12-31 20:19",
+      "source": "IT之家",
+      "url": "/1/050/635.htm",
+      "summary": "NSA 联合 ODNI、ONCD、CISA、NIST 发布联合声明，要求国家安全系统业主加速淘汰 DSA、弃用的 Diffie-Hellman 群等 4 类脆弱算法，并给出 NIST 最新的过渡时间表。#后量子密码#",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 46,
+      "momentum": 18,
+      "shockHint": 16,
+      "_auto": true
+    },
+    {
+      "id": "ab18bb3v3",
+      "title": "12月31日，美国视觉内容服务商盖蒂图片社（Getty Images）发布公告称，特拉华州美国破产法院已批准其预先打包的重组计划，为公司于2027年1月初退出《破产法》第11章程…",
       "tag": "金融/宏观",
       "region": "美国",
       "concept": "usFinance",
-      "time": "2026-12-31 19:41",
-      "datetime": "2026-12-31 19:41",
+      "time": "2026-12-31 22:45",
+      "datetime": "2026-12-31 22:45",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4765202.d.html",
-      "summary": "【智能戒指制造商Oura提交空白招股书，21亿美元IPO重启在即】智能戒指制造商 Oura(OURA.US) 在周三提交了一份新的空白申报文件(指 SEC 允许发行人在正式提交招股书前，先以空白形式提交注册文件，保留后续填写发行条款的灵活性)，撤回了此前 21 亿美元 IPO 的定价条款。据了解，这家总部位于旧金山、2013 年成立于芬兰的健康科技公司三个月前刚刚在距离敲钟仅…",
+      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyxa0832588.d.html",
+      "summary": "12月31日，美国视觉内容服务商盖蒂图片社（Getty Images）发布公告称，特拉华州美国破产法院已批准其预先打包的重组计划，为公司于2027年1月初退出《破产法》第11章程序铺平道路。根据获批计划，盖蒂家族（Getty Family）与科赫股权发展公司（Koch Equity Development）将提供最高5.33亿美元的新股权投资，用于大幅削减盖蒂图片社未偿债务，…",
       "relatedStocks": [
         "美股科技",
         "黄金"
@@ -172,22 +172,22 @@
       "bearIndustries": [
         "高杠杆地产"
       ],
-      "heat": 87,
-      "momentum": 51,
+      "heat": 55,
+      "momentum": 46,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ablvwcgg",
-      "title": "在战争与极端天气的双重影响下，全球农产品价格在2026年录得五年来最大年度涨幅。彭博社追踪10种主要农作物价格的彭博农业现货指数预计在2026年上涨约9%，为2021年以来最大年…",
+      "id": "ab1aedvvm",
+      "title": "总台记者当地时间12月31日获悉，截至目前，印度东北部梅加拉亚邦一处煤矿12月24日发生的爆炸事故已造成13人死亡。（央视新闻）",
       "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-31 19:58",
-      "datetime": "2026-12-31 19:58",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-31 22:24",
+      "datetime": "2026-12-31 22:24",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzure0851016.d.html",
-      "summary": "在战争与极端天气的双重影响下，全球农产品价格在2026年录得五年来最大年度涨幅。彭博社追踪10种主要农作物价格的彭博农业现货指数预计在2026年上涨约9%，为2021年以来最大年度涨幅。由于大宗商品价格向零售价格传导存在滞后性，全球消费者明年在超市可能感受到更大的压力。大米是今年涨幅最突出的品种。市场担忧主要生产国恶劣天气将导致供应短缺，推动美国大米期货今年年底较年初上涨逾一…",
+      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyww4606161.d.html",
+      "summary": "总台记者当地时间12月31日获悉，截至目前，印度东北部梅加拉亚邦一处煤矿12月24日发生的爆炸事故已造成13人死亡。（央视新闻）",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -207,112 +207,40 @@
         "航空",
         "旅游"
       ],
-      "heat": 46,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1xzmvl1",
-      "title": "境外AI攻击从企业蔓延至个人 信用卡“猜号撞库”风险抬头",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-31 19:22",
-      "datetime": "2026-12-31 19:22",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2578828",
-      "summary": "【境外AI攻击从企业蔓延至个人 信用卡“猜号撞库”风险抬头】财联社12月31日电，2026年9月末以来，借助AI工具的网络攻击潮从境外兴起，韩国、新加坡等地金融机构接连中招。12月，该攻击波蔓延至中国内地，多家机构的银企直联业务端口遭到入侵。公安部刑侦局及多地网信办已发布预警。在境外，信用卡数据成为黑客“战利品”，美国网络安全公司SOCRadar披露摩根大通约92万张、美国银…",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
       "heat": 24,
       "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "absiexfe",
-      "title": "纳斯达克ETF华夏(513300)将于2027年1月4日开市起至当日10:30停牌。",
-      "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-31 19:18",
-      "datetime": "2026-12-31 19:18",
+      "id": "ablrf62g",
+      "title": "中国驻刚果（金）使馆紧急提醒：在南基伍省瓦伦古等地采金的中国公民立即撤离矿区",
+      "tag": "地缘/政治",
+      "region": "中国",
+      "concept": "core",
+      "time": "2026-12-31 22:52",
+      "datetime": "2026-12-31 22:52",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2578822",
-      "summary": "纳斯达克ETF华夏(513300)将于2027年1月4日开市起至当日10:30停牌。",
+      "url": "https://www.cls.cn/detail/2578987",
+      "summary": "【中国驻刚果（金）使馆紧急提醒：在南基伍省瓦伦古等地采金的中国公民立即撤离矿区】财联社12月31日电，中国驻刚果（金）使馆发布紧急提醒称，近期，刚果（金）东部安全形势持续恶化，政府军与反政府武装在多地激烈交火，无人机袭击、炮击等事件频发，部分矿区随时可能受到战火波及，在当地从事采金及相关活动的中国公民生命安全面临严重的威胁。2025年11月21日，南基伍省图宾比地区（Tubi…",
       "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 46,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abzj5djt",
-      "title": "美国股指期货小幅走低 明年美股恐面临更复杂的投资环境",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-31 19:50",
-      "datetime": "2026-12-31 19:50",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzure0846967.d.html",
-      "summary": "【美国股指期货小幅走低 明年美股恐面临更复杂的投资环境】年内最后一天，美国股指期货和美国国债下跌，原油价格飙升，一系列风险给2027年前景蒙上阴影，包括中东紧张局势可能升级、美国将征收新关税以及美联储加息的前景。纽约时间6:30，美国三大股指期货下跌约0.4%。标普500指数恐在2026年最后一天连续第四日收跌，不过今年以来仍上涨7.1%。随着年末临近，美联储进一步收紧政策的…",
-      "relatedStocks": [
-        "美股科技",
+        "军工",
         "黄金"
       ],
       "bullConcepts": [
-        "黄金",
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "石油",
-        "高估值成长股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "银行",
+        "军工",
         "黄金"
       ],
       "bearIndustries": [
-        "石油石化",
-        "高杠杆地产"
+        "航空",
+        "旅游"
       ],
       "heat": 24,
       "momentum": 36,
@@ -320,16 +248,16 @@
       "_auto": true
     },
     {
-      "id": "abv4xuf7",
-      "title": "上交所：本周对*ST航图等退市风险警示股票进行重点监控",
+      "id": "ab1envyvm",
+      "title": "股价只剩5毛钱，退市！603359，2027年1月8日告别A股",
       "tag": "宏观/综合",
       "region": "中国",
       "concept": "broker",
-      "time": "2026-12-31 19:08",
-      "datetime": "2026-12-31 19:08",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2578813",
-      "summary": "【上交所：本周对*ST航图等退市风险警示股票进行重点监控】财联社12月31日电，上交所公告，2026年12月28日至2026年12月31日，上交所对79起拉抬打压、虚假申报等证券异常交易行为采取了自律监管措施，对*ST航图等退市风险警示股票进行重点监控，对16起上市公司重大事项等进行专项核查，向证监会上报涉嫌违法违规案件线索1起。",
+      "time": "2026-12-31 22:07",
+      "datetime": "2026-12-31 22:07",
+      "source": "每日经济新闻",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzyxa0806939.shtml",
+      "summary": "记者|黄胜 编辑|何小桃陈俊杰向江林校对|金冥羽 12月31日晚，*ST东珠（603359.SH，股价0.50元）收到上海证券交易所出具的股票终止上市决定。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -345,22 +273,22 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 29,
-      "momentum": 31,
+      "heat": 51,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "abrvtmru",
-      "title": "美国地质调查局：印度尼西亚比亚克东南偏东248公里处发生5.1级地震。",
+      "id": "ab1xvlpjd",
+      "title": "山鹰国际：股票触及终止上市情形 1月4日起停牌",
       "tag": "宏观/综合",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-31 19:57",
-      "datetime": "2026-12-31 19:57",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-31 22:52",
+      "datetime": "2026-12-31 22:52",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzura0269753.d.html",
-      "summary": "美国地质调查局：印度尼西亚比亚克东南偏东248公里处发生5.1级地震。",
+      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzywy0257693.d.html",
+      "summary": "【山鹰国际：股票触及终止上市情形 1月4日起停牌】山鹰国际公告称，截至2026年12月31日，公司股票已连续20个交易日每日收盘价均低于1元，触及终止上市情形。公司股票自2027年1月4日开市起停牌，上交所上市委员会将在相关期限届满或听证程序结束后15个交易日内，审议是否终止公司股票上市。公司已收到上交所下发的终止上市相关事项监管工作函，需尽快聘请主办券商，确保股票摘牌之日起…",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -453,8 +381,8 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 56,
-      "momentum": 26,
+      "heat": 65,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
@@ -491,32 +419,35 @@
       "_auto": true
     },
     {
-      "id": "ab1n4201i",
-      "title": "谷歌披露双子座两模型代码被盗 - 新浪网",
-      "tag": "宏观/综合",
+      "id": "abyx5xxq",
+      "title": "澳大利亚最大零售商伍尔沃斯集团周四发布公告称，本月早些时候接连遭遇网络攻击后，集团在23天内损失约10亿澳元销售额。",
+      "tag": "消费/零售",
       "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-31 18:53",
-      "datetime": "2026-12-31 18:53",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iX1ZFbWVkTVZTUVVkNTRkUmZhSFVWZFRkc002NDd0ZFRvZTIyQldOS2NXd08yamp2TWVPWURZOEF0c1FqU1cxX2M2OEY5SjhpeDdiRG1QX0U5bGdxaWo1WVNhWl9feWVpSjdkMW4xZi1CU0RRVXRfUmJtVWtwR1k?oc=5",
-      "summary": "谷歌披露双子座两模型代码被盗 - 新浪网",
+      "concept": "luxury",
+      "time": "2026-12-31 21:03",
+      "datetime": "2026-12-31 21:03",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2578930",
+      "summary": "澳大利亚最大零售商伍尔沃斯集团周四发布公告称，本月早些时候接连遭遇网络攻击后，集团在23天内损失约10亿澳元销售额。",
       "relatedStocks": [
-        "宽基指数"
+        "消费龙头"
       ],
       "bullConcepts": [
-        "防御板块"
+        "网络安全",
+        "内需消费"
       ],
       "bearConcepts": [
-        "周期股"
+        "高端可选消费"
       ],
       "bullIndustries": [
-        "公用事业"
+        "计算机",
+        "零售",
+        "文旅"
       ],
       "bearIndustries": [
-        "顺周期"
+        "奢侈品"
       ],
-      "heat": 87,
+      "heat": 24,
       "momentum": 26,
       "shockHint": 6,
       "_auto": true
@@ -553,16 +484,16 @@
       "_auto": true
     },
     {
-      "id": "ab147djtc",
-      "title": "演员袁某某偷税致新剧无法上映，影视制作公司获赔2489万余元，细节披露",
+      "id": "abx13vgb",
+      "title": "厄瓜多尔强降雨致112人死亡 最大炼油厂发生油污泄漏",
       "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-31 13:12",
-      "datetime": "2026-12-31 13:12",
-      "source": "21世纪经济报道",
-      "url": "https://finance.sina.com.cn/wm/2026-12-31/doc-inkfzcte8881229.shtml",
-      "summary": "近日，上海二中院审理一起影视演员涉税违约纠纷案。 法院最终判决袁某某赔偿补拍损失2489万余元，并承担律师费、公证费、鉴定费等相关费用。",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-31 21:08",
+      "datetime": "2026-12-31 21:08",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2578932",
+      "summary": "【厄瓜多尔强降雨致112人死亡 最大炼油厂发生油污泄漏】财联社12月31日电，据厄瓜多尔国家风险管理秘书处最新数据，自8月29日以来，该国持续强降雨及引发的洪水、山体滑坡等灾害已造成112人死亡、3人失踪、93人受伤，近40万人受到影响，498栋房屋被毁。政府已要求对全国13个省的65处高风险区域实施预防性强制疏散，涉及超15.7万名居民。在受灾严重的埃斯梅拉达斯省，持续降雨…",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -578,8 +509,41 @@
       "bearIndustries": [
         "顺周期"
       ],
+      "heat": 29,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab19tmp4i",
+      "title": "新加坡总理黄循财警告网络威胁日益严峻 明年经济增长恐放缓",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-31 21:59",
+      "datetime": "2026-12-31 21:59",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/world/2026-12-31/doc-inkfzure0928206.shtml",
+      "summary": "新加坡总理黄循财警告称，网络攻击日益复杂、就业市场趋软，以及全球不确定性不断加剧，该国正为2027年经济增长放缓做准备。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
       "heat": 24,
-      "momentum": 18,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
@@ -610,6 +574,37 @@
         "顺周期"
       ],
       "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab13kr9do",
+      "title": "*ST元成索赔时效剩一个月 受损股民仍可起诉",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-31 16:44",
+      "datetime": "2026-12-31 16:44",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/observe/2026-12-31/doc-inkfzizh0382536.shtml",
+      "summary": "近日，投资者诉元成环境股份有限公司（代码：400284 、603388， 简称：*ST元成、元成环境、R元成1）证券虚假陈述案持续推进。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true

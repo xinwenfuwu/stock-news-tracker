@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31 20:06",
+  "generatedAt": "2026-12-31 23:00",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 24,
@@ -37,91 +37,55 @@
       "_auto": true
     },
     {
-      "id": "ap1c6mvv0",
-      "title": "据永福股份消息，12月31日，永福股份与华为数字能源技术有限公司（简称“华为数字能源”）签署战略合作协议。双方将建立战略合作伙伴关系，在全球光储及AIDC电力能源业务领域开展全方…",
-      "tag": "人物/华为",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-31 19:55",
-      "datetime": "2026-12-31 19:55",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzuqy4643167.d.html",
-      "summary": "据永福股份消息，12月31日，永福股份与华为数字能源技术有限公司（简称“华为数字能源”）签署战略合作协议。双方将建立战略合作伙伴关系，在全球光储及AIDC电力能源业务领域开展全方位合作。",
+      "id": "apr8h2r8",
+      "title": "Anthropic股价下跌超3%，报148.55美元/股，总市值报1.99万亿美元。",
+      "tag": "人物/Anthropic",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-31 22:38",
+      "datetime": "2026-12-31 22:38",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2578982",
+      "summary": "Anthropic股价下跌超3%，报148.55美元/股，总市值报1.99万亿美元。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "算力",
         "AI算力",
         "半导体",
         "国产替代"
       ],
       "bearConcepts": [
+        "人工智能",
         "传统软件"
       ],
       "bullIndustries": [
-        "计算机",
-        "通信",
         "半导体",
         "AI应用",
         "算力基础设施"
       ],
       "bearIndustries": [
+        "计算机",
         "传统IT服务"
       ],
-      "heat": 24,
-      "momentum": 36,
+      "heat": 83,
+      "momentum": 66,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "apzolimu",
-      "title": "美银：SpaceX技术优势扩大，政府采购多元化或惠及竞争对手",
-      "tag": "人物/SpaceX",
+      "id": "ap1vybhln",
+      "title": "美国“七大巨头”预计将在2026年整体下跌——这将是自2012年它们开始一同交易以来，除2022年外仅有的一次根据伦敦证券交易所集团截至上一交易日收盘的数据，谷歌母公司Alpha…",
+      "tag": "人物/谷歌",
       "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-31 19:46",
-      "datetime": "2026-12-31 19:46",
+      "concept": "aiCapex",
+      "time": "2026-12-31 22:56",
+      "datetime": "2026-12-31 22:56",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzura0264260.d.html",
-      "summary": "【美银：SpaceX技术优势扩大，政府采购多元化或惠及竞争对手】当地时间12月28日，美国银行发布研报指出，SpaceX在火箭回收技术上取得重大突破，有望降低太空发射成本，推动商业航天市场扩容。不过，星链在乌克兰的服务限制争议也凸显了过度依赖单一商业供应商的风险，或促使各国政府加快推进航天领域的供应商多元化，为SpaceX的竞争对手创造机会。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "卫星互联网",
-        "商业航天",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "通信",
-        "国防军工",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 33,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap11bvfzd",
-      "title": "近日，摩根士丹利发布研报指出，尽管电力供应、融资成本及地缘政治风险给AI需求前景带来不确定性，但台积电2027年的晶圆代工订单需求预计仍将远超其产能，资本开支扩张势头料不会放缓，…",
-      "tag": "人物/台积电",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-31 19:45",
-      "datetime": "2026-12-31 19:45",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzuqy4636956.d.html",
-      "summary": "近日，摩根士丹利发布研报指出，尽管电力供应、融资成本及地缘政治风险给AI需求前景带来不确定性，但台积电2027年的晶圆代工订单需求预计仍将远超其产能，资本开支扩张势头料不会放缓，先进制程晶圆价格有望上涨5%至10%。该行对设备供应商的最新调研显示，台积电2027年极紫外光刻机（EUV）预订量预计将同比翻倍，2028年有望进一步增长25%至30%。因此，该行维持对台积电2027…",
+      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzywu8787696.d.html",
+      "summary": "美国“七大巨头”预计将在2026年整体下跌——这将是自2012年它们开始一同交易以来，除2022年外仅有的一次根据伦敦证券交易所集团截至上一交易日收盘的数据，谷歌母公司Alphabet、亚马逊、苹果、Meta、微软、英伟达和特斯拉今年市值总计料蒸发逾1,370亿美元。芯片巨头英伟达表现最为落后，今年迄今已下跌逾25%。苹果领跑，年初至今涨幅超过25%。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -129,7 +93,6 @@
       ],
       "bullConcepts": [
         "半导体",
-        "人工智能",
         "AI算力",
         "国产替代"
       ],
@@ -138,7 +101,6 @@
       ],
       "bullIndustries": [
         "电子",
-        "计算机",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -146,133 +108,53 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 46,
-      "momentum": 36,
+      "heat": 64,
+      "momentum": 56,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "apvx6zb6",
-      "title": "开发者注意：谷歌 Gemini 3.8 Flash、3.6 Flash API 明日起涨价 100%，输入输出全部恢复标准价",
-      "tag": "人物/谷歌",
+      "id": "ap1rp0yy0",
+      "title": "SpaceX涨0.78%，Rocket Lab涨0.01%，Planet Labs跌0.43%，AST SpaceMobile涨0.04%，Intuitive Machines跌…",
+      "tag": "人物/SpaceX",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-31 19:39",
-      "datetime": "2026-12-31 19:39",
-      "source": "IT之家",
-      "url": "/1/050/618.htm",
-      "summary": "br / 谷歌宣布 Gemini 3.8 Flash、3.6 Flash 等多款模型付费价格将于 2027 年 1 月 1 日起翻倍，输入输出、缓存及语音模型费用均同步上涨，依赖这些模型的开发者将面临成本大幅增加。#谷歌API涨价#",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap16xt9wn",
-      "title": "美团：穆荣均辞任执行董事，其他职务不变，将投入更多时间专注公司业务发展",
-      "tag": "人物/美团",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-31 19:27",
-      "datetime": "2026-12-31 19:27",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2578833",
-      "summary": "【美团：穆荣均辞任执行董事，其他职务不变，将投入更多时间专注公司业务发展】财联社12月31日电，美团发布公告，为投入更多时间专注美团的业务发展和经营事务，公司联合创始人穆荣均辞任公司执行董事，将继续担任美团高级副总裁。 据知情人士透露，穆荣均其他职务保持不变，辞任执行董事后，将聚焦于公司组织人才和文化建设、安全合规和社会责任、AI转型和发展等方向。 近年来，港交所持续通过相关…",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap2c5xm4",
-      "title": "高盛：亚马逊AI 2028年营收与盈利堪比去年整个AWS部门",
-      "tag": "人物/亚马逊",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-31 19:43",
-      "datetime": "2026-12-31 19:43",
+      "time": "2026-12-31 22:30",
+      "datetime": "2026-12-31 22:30",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0973116.d.html",
-      "summary": "【高盛：亚马逊AI 2028年营收与盈利堪比去年整个AWS部门】亚马逊一直向AI基础设施投入数十亿美元，而高盛已给出一个数字，说明这项投资最终可能带来多少回报。投资人Shay Boloor转发并重点介绍了高盛的预测：到2028年，亚马逊年度AI营收约为1370亿美元。这比AWS在2025年全业务的营收还要高。但高盛这一预测中更令人印象深刻的，或许不是营收规模，而是这些营收能带…",
+      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzywu8762695.d.html",
+      "summary": "SpaceX涨0.78%，Rocket Lab涨0.01%，Planet Labs跌0.43%，AST SpaceMobile涨0.04%，Intuitive Machines跌0.65%。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "防御板块"
       ],
       "bearConcepts": [
-        "传统软件"
+        "周期股"
       ],
       "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "公用事业"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "顺周期"
       ],
-      "heat": 24,
-      "momentum": 36,
+      "heat": 33,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "apm06b64",
-      "title": "天华新能：子公司天华时代增资扩股 宁德时代以6.94亿元认购6.5亿元注册资本",
-      "tag": "人物/宁德时代",
+      "id": "apacy9sb",
+      "title": "乌克兰总统泽连斯基：与爱沙尼亚总理进行了会谈。双方敲定了共同工作任务。我们详细磋商了将于明年在爱沙尼亚举办的乌克兰重建大会的筹备工作。",
+      "tag": "人物/泽连斯基",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-31 19:31",
-      "datetime": "2026-12-31 19:31",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2578840",
-      "summary": "【天华新能：子公司天华时代增资扩股 宁德时代以6.94亿元认购6.5亿元注册资本】财联社12月31日电，天华新能(300390.SZ)公告称，公司控股子公司天华时代拟增资扩股，宁德时代与望千领鑫合计以14.95亿元增资价款认购新增注册资本14亿元，其中关联方宁德时代以6.94亿元认购6.5亿元注册资本。公司不参与本次增资并放弃优先认购权。增资完成后，天华时代注册资本增至30亿…",
+      "time": "2026-12-31 22:26",
+      "datetime": "2026-12-31 22:26",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzywy0233672.d.html",
+      "summary": "乌克兰总统泽连斯基：与爱沙尼亚总理进行了会谈。双方敲定了共同工作任务。我们详细磋商了将于明年在爱沙尼亚举办的乌克兰重建大会的筹备工作。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -294,16 +176,144 @@
       "_auto": true
     },
     {
-      "id": "ap1vx9yv6",
-      "title": "比亚迪李慧称腾势 Z 研发难度堪比 C919 大飞机：没有多年造车积累根本不敢想",
+      "id": "ap1qxlgr5",
+      "title": "特朗普对精炼铜征收15%关税，铜价飙升8%",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "antitrust",
+      "time": "2026-12-31 22:12",
+      "datetime": "2026-12-31 22:12",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzywu8751638.shtml",
+      "summary": "核心要点特朗普宣布自 2027 年 1 月 1 日起，对进口精炼铜征收 15% 关税；一年后将提高至 30%。消息公布后，铜价大涨。白宫表示，依赖进口会威胁美国国家安全。",
+      "relatedStocks": [
+        "跨境电商",
+        "航运"
+      ],
+      "bullConcepts": [
+        "内需",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "出口链"
+      ],
+      "bullIndustries": [
+        "跨境电商",
+        "内需消费"
+      ],
+      "bearIndustries": [
+        "出口制造",
+        "航运"
+      ],
+      "heat": 38,
+      "momentum": 31,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1faujtc",
+      "title": "甲骨文跌0.11%，CoreWeave跌0.84%，Nebius涨0.15%，IREN涨0.08%，Applied Digital跌0.16%。",
+      "tag": "人物/甲骨文",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-31 22:30",
+      "datetime": "2026-12-31 22:30",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyww4609865.d.html",
+      "summary": "甲骨文跌0.11%，CoreWeave跌0.84%，Nebius涨0.15%，IREN涨0.08%，Applied Digital跌0.16%。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apnf8za3",
+      "title": "礼来跌0.06%，强生跌0.16%，Moderna涨0.80%，诺和诺德跌0.25%，艾伯维跌0.10%，默沙东涨0.04%。",
+      "tag": "人物/强生",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-31 22:30",
+      "datetime": "2026-12-31 22:30",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyww4609858.d.html",
+      "summary": "礼来跌0.06%，强生跌0.16%，Moderna涨0.80%，诺和诺德跌0.25%，艾伯维跌0.10%，默沙东涨0.04%。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap17ub3c",
+      "title": "小米 SU7 年度限定色“薰衣草紫”0 点开售：比霞光紫更淡",
+      "tag": "人物/小米",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-31 22:07",
+      "datetime": "2026-12-31 22:07",
+      "source": "IT之家",
+      "url": "/1/050/658.htm",
+      "summary": "/br/ 小米 SU7 年度限定色“薰衣草紫”将于 2027 年 1 月 1 日 0 点正式开售，该色调比现有霞光紫更淡，搭配同色系光环轮毂，参考现有付费车漆选装价预计在 7000-9000 元区间。#小米SU7#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1gyyq2w",
+      "title": "比亚迪电子：执行董事江向荣被刑事拘留",
       "tag": "人物/比亚迪",
       "region": "全球",
       "concept": "green",
-      "time": "2026-12-31 19:14",
-      "datetime": "2026-12-31 19:14",
-      "source": "IT之家",
-      "url": "/1/050/599.htm",
-      "summary": "腾势 Z 正式上市，研发耗时超十年，自研七项赛道级技术，以交付规格在纽北跑出 6 分 50 秒 964，位列量产电动车圈速第一。#比亚迪腾势Z#",
+      "time": "2026-12-31 22:05",
+      "datetime": "2026-12-31 22:05",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2578962",
+      "summary": "财联社12月31日电，比亚迪电子在港交所公告称，本公司执行董事、本公司提名委员会成员、本公司战略及可持续发展委员会成员江向荣目前被中华人民共和国公安局刑事拘留。董事会理解，有关当局正进行调查，而江向荣将就该事宜寻求法律意见。于本公告日期，根据董事会可得的资料，该指称事宜并不涉及本公司或其任何附属公司，亦与本集团的营运、业务活动或财务事务无关。董事会预计此事不会对本集团的营运或…",
       "relatedStocks": [
         "特斯拉",
         "比亚迪"
@@ -324,107 +334,6 @@
       ],
       "heat": 24,
       "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap6ghuyk",
-      "title": "京东自营 19 元：欧倍青 C1 洗发水 9.9 元官方半价冲量闭眼囤",
-      "tag": "人物/京东",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-31 19:13",
-      "datetime": "2026-12-31 19:13",
-      "source": "IT之家",
-      "url": "https://lapin.ithome.com/html/digi/1050598.htm",
-      "summary": "京东自营 19 元：欧倍青 C1 洗发水 9.9 元官方半价冲量闭眼囤",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1bykdl8",
-      "title": "美国总统特朗普签署航空安全法案。",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-31 20:01",
-      "datetime": "2026-12-31 20:01",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzuqy4645047.d.html",
-      "summary": "美国总统特朗普签署航空安全法案。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "aprnsa5r",
-      "title": "Meta人工智能负责人称人类 “愚蠢”，并预言AI时代人类将不再工作 - 新浪网",
-      "tag": "人物/Meta",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-31 17:01",
-      "datetime": "2026-12-31 17:01",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcFFXYXhJd21vZFB6dGMwbmV3Unp3aHVTSWlfZ0tQeHY1cU42eHFrRnU0XzlVTi1qUEV2ZzZtcFFCR2EtRDZrU2d4N0IycEhzZm9wTmxEdmV2NVpDVVZPRkh1TlRlbmd1TnBuOEVYZGd4Y0FuUDZYVGZqZ3dDSDFMc2NiQUJYR3FKSWUyNWtrZw?oc=5",
-      "summary": "Meta人工智能负责人称人类 “愚蠢”，并预言AI时代人类将不再工作 - 新浪网",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
@@ -463,8 +372,8 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 56,
-      "momentum": 26,
+      "heat": 65,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
@@ -500,7 +409,44 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 42,
+      "heat": 47,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1gptmsg",
+      "title": "阿里巴巴入选证券之星2026年度“未来力量”人工智能科技榜_公司新闻 - 证券之星",
+      "tag": "人物/阿里巴巴",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-31 20:36",
+      "datetime": "2026-12-31 20:36",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wZzQwNFpUS1RwZWthc3FYbTV3SHJjbnUyMWEtSTlsRERUcnpSUjhMMUxqbkNkMDZJcWdUNzFGQk1SZFNlMWNGRHN5OHZVMlVITWNnWWdMczU0T2VuYUpPbl9R?oc=5",
+      "summary": "阿里巴巴入选证券之星2026年度“未来力量”人工智能科技榜_公司新闻 - 证券之星",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 73,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -543,56 +489,22 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 38,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap1w90e8t",
-      "title": "特斯拉申请扩建德国柏林超级工厂，拟投 30 亿欧元建百万辆级 Cybercab 车间",
-      "tag": "人物/特斯拉",
-      "region": "欧洲",
-      "concept": "green",
-      "time": "2026-12-31 18:54",
-      "datetime": "2026-12-31 18:54",
-      "source": "IT之家",
-      "url": "/1/050/595.htm",
-      "summary": "特斯拉已向德国勃兰登堡州环境局提交柏林超级工厂扩建的分项许可申请，新车间将专门生产无方向盘、无踏板的两座自动驾驶出租车 Cybercab，规划年产能最高 100 万辆。新车间接近主厂房 2.5 倍，计划 2029 年 1 月投运，并最早 2029 年启动 Cybercab 生产。#特斯拉# #Cybercab#",
-      "relatedStocks": [
-        "特斯拉",
-        "比亚迪"
-      ],
-      "bullConcepts": [
-        "智能驾驶",
-        "动力电池"
-      ],
-      "bearConcepts": [
-        "传统车企"
-      ],
-      "bullIndustries": [
-        "智能驾驶",
-        "锂电池"
-      ],
-      "bearIndustries": [
-        "传统汽车制造"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1n4201i",
-      "title": "谷歌披露双子座两模型代码被盗 - 新浪网",
-      "tag": "人物/谷歌",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-31 18:53",
-      "datetime": "2026-12-31 18:53",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iX1ZFbWVkTVZTUVVkNTRkUmZhSFVWZFRkc002NDd0ZFRvZTIyQldOS2NXd08yamp2TWVPWURZOEF0c1FqU1cxX2M2OEY5SjhpeDdiRG1QX0U5bGdxaWo1WVNhWl9feWVpSjdkMW4xZi1CU0RRVXRfUmJtVWtwR1k?oc=5",
-      "summary": "谷歌披露双子座两模型代码被盗 - 新浪网",
+      "id": "apbvfxxe",
+      "title": "特朗普签署法案禁止中国汽车进入美国市场，中方：强烈不满，坚决反对",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-31 15:17",
+      "datetime": "2026-12-31 15:17",
+      "source": "北京日报客户端",
+      "url": "https://finance.sina.com.cn/china/2026-12-31/doc-inkfzizh0302132.shtml",
+      "summary": "#中方回应特朗普签署中国汽车禁令# 【特朗普签署法案禁止中国汽车进入美国市场，中方：强烈不满，坚决反对】#特朗普禁止中国汽车进入美国市场# 12月31日...",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -608,8 +520,8 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 87,
-      "momentum": 26,
+      "heat": 38,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
@@ -655,6 +567,71 @@
       "_auto": true
     },
     {
+      "id": "ap17b0m2g",
+      "title": "特斯拉汽车销量料结束连续两年下滑 全年交付量有望突破180万辆",
+      "tag": "人物/特斯拉",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-31 20:53",
+      "datetime": "2026-12-31 20:53",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzuqy4682368.shtml",
+      "summary": "特斯拉的汽车销量很大程度上依赖一款车型：广受欢迎的跨界运动型多用途车（SUV） Model Y。 根据分析师预估，华尔街预计这家总部位于奥斯汀的公司第四季度将在全球销售481...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1tdwfs6",
+      "title": "小米澎程 2027 年 1-2 月限时权益公布：珍珠白车漆、砂陶米 / 摩卡棕双色内饰等免费送",
+      "tag": "人物/小米",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-31 20:20",
+      "datetime": "2026-12-31 20:20",
+      "source": "IT之家",
+      "url": "/1/050/636.htm",
+      "summary": "小米澎程官方今晚公布了 2027 年 1 月 1 日-2 月 28 日下定可享的限时权益。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 46,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
       "id": "ap1mmsmpr",
       "title": "Meta AI 主管汪滔为“人类愚蠢”言论致歉 - BBC",
       "tag": "人物/Meta",
@@ -688,8 +665,79 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 33,
+      "heat": 29,
       "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap11xui70",
+      "title": "苹果高管詹妮弗·纽斯特德出售2480股公司股票 套现约85.4万美元",
+      "tag": "人物/苹果",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-31 21:53",
+      "datetime": "2026-12-31 21:53",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2578954",
+      "summary": "【苹果高管詹妮弗·纽斯特德出售2480股公司股票 套现约85.4万美元】财联社12月31日电，苹果公司当地时间12月30日披露的文件显示，苹果公司高级副总裁、总法律顾问兼政府事务负责人詹妮弗·纽斯特德（Jennifer Newstead）于12月29日出售2480股苹果普通股，成交价格为每股344.24美元，交易金额约85.37万美元。交易完成后，纽斯特德直接持有苹果公司24…",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1gay8lw",
+      "title": "英伟达失去股市“王冠”，但历史显示，这通常会以反弹收场",
+      "tag": "人物/英伟达",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-31 21:45",
+      "datetime": "2026-12-31 21:45",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzura0339153.shtml",
+      "summary": "英伟达在 2026 年失去了美国股市市值第一的位置。过去四家遭遇类似重创的巨头中，有三家在次年重新上涨；第四家是 IBM，随后又下跌了 43%。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
@@ -728,57 +776,59 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 33,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1y51e1j",
-      "title": "瑞银：新能源汽车补贴较预期慷慨 利好比亚迪股份等大众市场车企",
-      "tag": "人物/比亚迪",
-      "region": "中国",
-      "concept": "elec",
-      "time": "2026-12-31 13:35",
-      "datetime": "2026-12-31 13:35",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-31/doc-inkfzcth4728509.shtml",
-      "summary": "瑞银发布研报称，国家发改委与财政部于12月29日晚公布2027年汽车消费补贴政策，整体对新能源汽车支持较市场预期更慷慨，对燃油车则较预期更严苛...",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 46,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "apnrk1jx",
-      "title": "马斯克发文猛烈抨击《纽约时报》，称其已“堕落腐烂”",
-      "tag": "人物/马斯克",
+      "id": "apc5kjhw",
+      "title": "美众议员呼吁扎克伯格解雇Meta人工智能负责人",
+      "tag": "人物/Meta",
       "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-31 12:37",
-      "datetime": "2026-12-31 12:37",
+      "concept": "aiCapex",
+      "time": "2026-12-31 15:51",
+      "datetime": "2026-12-31 15:51",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyxmn0449367.shtml",
-      "summary": "12月31日，埃隆·马斯克（Elon Musk）在社交媒体平台X上转发了一则关于《纽约时报》的贴文，并直接发表评论称：“《纽约时报》是堕落腐烂的毒瘤（NY Times is a depraved...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfziza8864039.shtml",
+      "summary": "美国民主党众议员罗·卡纳呼吁Meta首席执行官马克·扎克伯格解雇该公司人工智能主管亚历山大·王（中文名汪滔），此前王发表了关于人类智能和人工智能的争议性言论。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap12ww0s7",
+      "title": "走亲访友备一盒：苏阿哥新会老陈皮 35 元半斤大促（京东 169 元）",
+      "tag": "人物/京东",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-30 09:15",
+      "datetime": "2026-12-30 09:15",
+      "source": "IT之家",
+      "url": "https://lapin.ithome.com/html/digi/1049465.htm",
+      "summary": "走亲访友备一盒：苏阿哥新会老陈皮 35 元半斤大促（京东 169 元）",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -794,83 +844,7 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1cm6p1k",
-      "title": "油价因特朗普据称考虑对伊朗发动新一轮大规模打击而跳涨，有望创下五年来最大年度涨幅",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "shale",
-      "time": "2026-12-31 17:27",
-      "datetime": "2026-12-31 17:27",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqia4657703.shtml",
-      "summary": "核心要点周四，《纽约时报》报道称，美国总统特朗普正在考虑对伊朗发动新一轮大规模打击，布伦特原油和 WTI 原油期货应声上涨。据报道...",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "石油",
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "石油石化",
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
       "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1rlojpb",
-      "title": "马斯克母亲怒批《纽约时报》：“充满恶意且不诚实”",
-      "tag": "人物/马斯克",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-31 14:36",
-      "datetime": "2026-12-31 14:36",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzcte8922176.shtml",
-      "summary": "当地时间周三，马斯克在社交媒体平台X上猛烈抨击了主流媒体。此前，《纽约时报》报道称，SpaceX的工程师曾试图通过提取Anthropic旗下人工智能模型Claude的数据...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
