@@ -1,58 +1,20 @@
 {
-  "generatedAt": "2026-12-31 07:27",
+  "generatedAt": "2026-12-31 10:24",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
     {
-      "id": "ab1w4kkyx",
-      "title": "美国政府再次敦促企业加快向后量子密码迁移",
-      "tag": "科技/量子",
-      "region": "美国",
-      "concept": "quantum",
-      "time": "2026-12-31 06:26",
-      "datetime": "2026-12-31 06:26",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2577832",
-      "summary": "财联社12月31日电，美国国家安全局等部门在针对12月2日联合声明发布的补充指引中称，美国前沿SI（AI）实验室的数学新发现给部分传统公钥密码技术带来风险，敦促私营部门加快采用美国国家标准与技术研究院（NIST）的后量子密码（PQC）标准，保护敏感信息和系统。指引称，数字签名算法（DSA）、已弃用的Diffie-Hellman群（如IKE第22、23和24组）及基于椭圆曲线配…",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "人工智能",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 50,
-      "_auto": true
-    },
-    {
-      "id": "abe3jnr7",
-      "title": "菲尔兹奖得主、中国科学院外籍院士埃菲·杰曼诺夫：中国深厚教育传统滋养数学创新|外国专家看中国 - 中国科技网",
+      "id": "ab1gxu8w0",
+      "title": "困扰教授40年猜想被AI找到反例 - 新浪网",
       "tag": "科技/科学突破",
-      "region": "中国",
-      "concept": "llm",
-      "time": "2026-12-31 02:02",
-      "datetime": "2026-12-31 02:02",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-31 10:14",
+      "datetime": "2026-12-31 10:14",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqR0k2NVVYeDFxYWxHVGd4eHJFclhPRllaa0FheUpLNndwU0ozZHFRazUtZWh5SVp1NUkxWmRPamdDQVp1cGpXaUZoclJaVTcxTmdSQUpqZFphR09XVXAxa3R5S2lMOExuOEYzNTBxTDY?oc=5",
-      "summary": "菲尔兹奖得主、中国科学院外籍院士埃菲·杰曼诺夫：中国深厚教育传统滋养数学创新|外国专家看中国 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jRDRBWllBNFVEVDkzYzEzaktMSktXcDZtN0lkWlM4X05IZWFuTWh4d2JVQzh0ekJZNFBJdC1SanRlNUdjeWczcmFfZkZ5akZTeDA3VFhtbFVidGJMTnlVQkx5NmFjcGpGV1o0ckQzQjhncXc?oc=5",
+      "summary": "困扰教授40年猜想被AI找到反例 - 新浪网",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -69,22 +31,124 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 29,
-      "momentum": 18,
+      "heat": 87,
+      "momentum": 71,
       "shockHint": 38,
       "_auto": true
     },
     {
-      "id": "ab1li5is6",
-      "title": "马斯克画饼的Grok版《奥德赛》去哪儿了？",
+      "id": "abtfo2f0",
+      "title": "12月28日，美国以所谓“古巴对美国构成威胁”为名对古巴发动军事行动，并宣称“摧毁了古巴导弹计划以及数量众多且威力强大的攻击型无人机”。针对此次美国对古巴发动的军事行动，知名民调…",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-31 10:13",
+      "datetime": "2026-12-31 10:13",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfytcq0460408.d.html",
+      "summary": "12月28日，美国以所谓“古巴对美国构成威胁”为名对古巴发动军事行动，并宣称“摧毁了古巴导弹计划以及数量众多且威力强大的攻击型无人机”。针对此次美国对古巴发动的军事行动，知名民调机构舆观（YouGov）从12月29日至30日密集在美开展民调，累计调查样本量13930人次。第一轮民调（对象3891名美国成年人）主要针对美军行动的支持度。调查结果显示，52%的受访者反对美国对古巴…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 46,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1nyk0m8",
+      "title": "德国地球科学研究中心（GFZ）：印度尼西亚爪哇岛以南发生6.28级地震。",
       "tag": "宏观/综合",
+      "region": "欧洲",
+      "concept": "macro",
+      "time": "2026-12-31 10:23",
+      "datetime": "2026-12-31 10:23",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.com.cn/7x24/",
+      "summary": "德国地球科学研究中心（GFZ）：印度尼西亚爪哇岛以南发生6.28级地震。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 41,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abjm6lhr",
+      "title": "当地时间12月30日，阿联酋联邦总检察院表示，总检察长哈马德·赛义夫·沙姆西已下令将此前在迪拜航空公司客机飞行途中袭击机长的阿曼籍副驾驶移交法院。",
+      "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-30 21:34",
-      "datetime": "2026-12-30 21:34",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxrse1290261.shtml",
-      "summary": "Grok版《奥德赛》或许真的要像它的名字一样，成为一场漫长的旅程。 埃隆·马斯克今年7月表示，Grok Imagine将制作一部长篇荷马史诗改编作品。",
+      "time": "2026-12-31 10:07",
+      "datetime": "2026-12-31 10:07",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfytck8981498.d.html",
+      "summary": "当地时间12月30日，阿联酋联邦总检察院表示，总检察长哈马德·赛义夫·沙姆西已下令将此前在迪拜航空公司客机飞行途中袭击机长的阿曼籍副驾驶移交法院。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 29,
+      "momentum": 41,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abqwgfeg",
+      "title": "星环科技盘中涨超26% 星环科技助力银行加强数据安全管理",
+      "tag": "宏观/综合",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-31 09:51",
+      "datetime": "2026-12-31 09:51",
+      "source": "新浪港股",
+      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-31/doc-inkfytcn4813511.shtml",
+      "summary": "星环科技（06727）早盘一度涨超26%。截至发稿，股价上涨19.70%，现报20.48港元，成交额4979.437万港元。 近期中国支付清算协会将向银行机构和支付机构提示风险...",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -101,28 +165,28 @@
         "顺周期"
       ],
       "heat": 33,
-      "momentum": 18,
-      "shockHint": 16,
+      "momentum": 36,
+      "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab17mmd2x",
-      "title": "黑客盯上的不只谷歌最强 AI 模型？曝 Anthropic 也发现并挫败类似入侵企图",
+      "id": "abun35mf",
+      "title": "金价势创2013年以来最差年度表现 战争及加息带来双重打击",
       "tag": "科技/AI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-31 07:05",
-      "datetime": "2026-12-31 07:05",
-      "source": "IT之家",
-      "url": "/1/050/069.htm",
-      "summary": "当地时间 30 日，据路透社援引知情人士消息称，继谷歌 29 日披露 AI 模型代码失窃事件后，Anthropic 也发现并挫败了多起类似的入侵企图，暂未发现有任何东西被盗。",
+      "time": "2026-12-31 09:25",
+      "datetime": "2026-12-31 09:25",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfytcn4786323.shtml",
+      "summary": "金价势将创2013年以来最大年跌幅，为动荡的一年画上句号。在这一年中，美伊战争、人工智能押注冲击、全球货币政策趋紧，都加剧了贵金属价格的急剧转向。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "人工智能",
+        "贵金属",
         "AI算力",
         "半导体",
         "国产替代"
@@ -131,7 +195,7 @@
         "传统软件"
       ],
       "bullIndustries": [
-        "计算机",
+        "有色金属",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -139,43 +203,74 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 87,
-      "momentum": 46,
+      "heat": 33,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1kv5nxs",
-      "title": "胡塞武装：此举是对沙特方面针对民众的屠杀以及袭击工厂、学校、住宅、港口等民用设施的回应。",
-      "tag": "贸易/供应链",
+      "id": "ab1ps990n",
+      "title": "佳源服务公布于12月31日上午起短暂停牌",
+      "tag": "宏观/综合",
       "region": "全球",
-      "concept": "trade",
-      "time": "2026-12-31 06:50",
-      "datetime": "2026-12-31 06:50",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfynvq4803943.d.html",
-      "summary": "胡塞武装：此举是对沙特方面针对民众的屠杀以及袭击工厂、学校、住宅、港口等民用设施的回应。",
+      "concept": "macro",
+      "time": "2026-12-31 09:26",
+      "datetime": "2026-12-31 09:26",
+      "source": "新浪港股",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-31/doc-inkfytcn4787030.shtml",
+      "summary": "佳源服务（01153）发布公告，佳源服务控股有限公司的股份（证券代号：01153）将于今天（2026年12月31日）上午九时正起短暂停止买卖。",
       "relatedStocks": [
-        "跨境电商",
-        "航运"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "内需",
-        "国产替代"
+        "防御板块"
       ],
       "bearConcepts": [
-        "出口链"
+        "周期股"
       ],
       "bullIndustries": [
-        "跨境电商",
-        "内需消费"
+        "公用事业"
       ],
       "bearIndustries": [
-        "出口制造",
-        "航运"
+        "顺周期"
       ],
-      "heat": 29,
-      "momentum": 31,
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abua6nrj",
+      "title": "生活大爆炸 物理学家在漂亮女孩面前比公式深奥 - 新浪网",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-31 09:12",
+      "datetime": "2026-12-31 09:12",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYbjgxNzZ3UUFQaDVhS3owVVlySGVuVGNtSUlPd3ZQZmViUEwtUFJZYjhKS2ZQRVRNVDB6S0JNd1Z0MXMxcUNxNXJ6OXM2OXQ5NDBnRFdfVVZwTnRyMGhJYXVWSzBnQlY3eUx6czNZaFpPQTg?oc=5",
+      "summary": "生活大爆炸 物理学家在漂亮女孩面前比公式深奥 - 新浪网",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 87,
+      "momentum": 41,
       "shockHint": 6,
       "_auto": true
     },
@@ -212,255 +307,7 @@
         "传统IT服务"
       ],
       "heat": 87,
-      "momentum": 56,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abr0vp39",
-      "title": "在美国对古巴发动军事行动后，美国国会两党多名议员对美国政府相关行动表达了不满。共和党籍参议员杰里·莫兰日前呼吁美国政府向国会提供证据，他希望在下周能够看到一些事实，证明此次军事行…",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-31 06:35",
-      "datetime": "2026-12-31 06:35",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfynvn8948707.d.html",
-      "summary": "在美国对古巴发动军事行动后，美国国会两党多名议员对美国政府相关行动表达了不满。共和党籍参议员杰里·莫兰日前呼吁美国政府向国会提供证据，他希望在下周能够看到一些事实，证明此次军事行动是重要的而且时机是对的。此外，美国参议院民主党人29日联名致信美国总统特朗普，要求停止对古巴采取任何进一步非法军事行动，并就28日军事行动的合法性提供正当理由。这封联署信由18位参议院民主党人签署，…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 46,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1vo7ny2",
-      "title": "胡塞武装呼吁民众立即撤离沙特利雅得马吉杜尔商业大厦",
-      "tag": "贸易/供应链",
-      "region": "全球",
-      "concept": "trade",
-      "time": "2026-12-31 07:01",
-      "datetime": "2026-12-31 07:01",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2577840",
-      "summary": "【胡塞武装呼吁民众立即撤离沙特利雅得马吉杜尔商业大厦】财联社12月31日电，当地时间12月31日，也门胡塞武装发言人叶海亚·萨雷亚发表声明，呼吁民众立即撤离沙特阿拉伯首都利雅得的马吉杜尔商业大厦，并要求大厦内所有工作人员及附近民众尽快撤离。声明称，该大厦已成为也门胡塞武装的打击目标。胡塞武装表示，此举是为了回应沙特方面对也门工厂、学校、住宅、港口等民用设施的袭击。",
-      "relatedStocks": [
-        "跨境电商",
-        "航运"
-      ],
-      "bullConcepts": [
-        "内需",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "出口链"
-      ],
-      "bullIndustries": [
-        "跨境电商",
-        "内需消费"
-      ],
-      "bearIndustries": [
-        "出口制造",
-        "航运"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab17pl3jm",
-      "title": "开云CEO为称古驰豪客是“疯子”的言论公开道歉 承认自己言辞过火",
-      "tag": "消费/零售",
-      "region": "欧洲",
-      "concept": "luxury",
-      "time": "2026-12-31 02:56",
-      "datetime": "2026-12-31 02:56",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2577803",
-      "summary": "【开云CEO为称古驰豪客是“疯子”的言论公开道歉 承认自己言辞过火】财联社12月31日电，法国奢侈品巨头开云集团首席执行官Luca de Meo就其涉及高端客户的言论道歉，承认自己的言辞过火且有失妥当。De Meo在其主页发布的视频中表示，对暗示富裕客户是“等着被挤奶的奶牛”的言论“深感抱歉”。这位去年接掌古驰母公司的首席执行官表示，自己当时其实是要批评公司对待这些客户的方式…",
-      "relatedStocks": [
-        "消费龙头"
-      ],
-      "bullConcepts": [
-        "内需消费"
-      ],
-      "bearConcepts": [
-        "高端可选消费"
-      ],
-      "bullIndustries": [
-        "零售",
-        "文旅"
-      ],
-      "bearIndustries": [
-        "奢侈品"
-      ],
-      "heat": 56,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1hx3sln",
-      "title": "首次公开披露，谷歌确认两款人工智能模型代码被盗， 美国联邦调查局已介入调查 - 新浪网",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-31 00:52",
-      "datetime": "2026-12-31 00:52",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NNnJjVF8tUjktN0pIWmpnOGdJd1JKYmlyS0kyam4zLVhpRlczLU1ScTFodjZBNURWd0ktbVNYSC0zR3YxVU53eHpxX0VGUlcxa2IxZ3dlX3FDRXpYakNNTGVfMUI0R1ZnWk1ILTJ6RFBlQQ?oc=5",
-      "summary": "首次公开披露，谷歌确认两款人工智能模型代码被盗， 美国联邦调查局已介入调查 - 新浪网",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab113n96q",
-      "title": "拓竹 CEO 陶冶回应大疆前员工竞业纠纷，晒出自己与大疆签的竞业协议、名单涉 202 家企业",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-30 23:39",
-      "datetime": "2026-12-30 23:39",
-      "source": "IT之家",
-      "url": "/1/050/059.htm",
-      "summary": "针对大疆前员工跳槽拓竹引发的竞业纠纷，拓竹 CEO 陶冶 12 月 30 日晚在知乎发文回应。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 42,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab12rbv27",
-      "title": "OpenAI的IPO会成为加州的税收意外之财吗？",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-30 18:11",
-      "datetime": "2026-12-30 18:11",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfae5206459.shtml",
-      "summary": "Anthropic 上个月的重磅 IPO 对投资者来说是一次大获成功，也让许多员工一夜暴富。加州和纽约市同样受益。 加州立法分析师办公室表示...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab198ngtj",
-      "title": "黑客在入侵谷歌的同时曾试图攻破Anthropic 但未能成功",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-31 02:34",
-      "datetime": "2026-12-31 02:34",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2577796",
-      "summary": "消息人士称，黑客在入侵谷歌的同时曾试图攻破Anthropic，但未能成功。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 18,
+      "momentum": 38,
       "shockHint": 6,
       "_auto": true
     },
@@ -498,7 +345,7 @@
         "化工"
       ],
       "heat": 38,
-      "momentum": 26,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
@@ -539,6 +386,38 @@
       "_auto": true
     },
     {
+      "id": "abfy36x2",
+      "title": "开云CEO为称古驰大客户是“疯子”的言论公开道歉 承认自己言辞过火",
+      "tag": "消费/零售",
+      "region": "欧洲",
+      "concept": "luxury",
+      "time": "2026-12-31 01:55",
+      "datetime": "2026-12-31 01:55",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyafu4947665.shtml",
+      "summary": "法国奢侈品巨头开云集团首席执行官Luca de Meo就其涉及高端客户的言论道歉，承认自己的言辞过火且有失妥当。 De Meo在其领英主页发布的视频中表示...",
+      "relatedStocks": [
+        "消费龙头"
+      ],
+      "bullConcepts": [
+        "内需消费"
+      ],
+      "bearConcepts": [
+        "高端可选消费"
+      ],
+      "bullIndustries": [
+        "零售",
+        "文旅"
+      ],
+      "bearIndustries": [
+        "奢侈品"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
       "id": "abddzzug",
       "title": "报告披露用户押注美国打击古巴，Polymarket平台受到更多审视",
       "tag": "地缘/政治",
@@ -569,7 +448,38 @@
         "旅游"
       ],
       "heat": 24,
-      "momentum": 26,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1cn19lc",
+      "title": "史上最强厄尔尼诺来袭！全球气温再破纪录 粮食供应与矿业生产面临冲击",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-31 03:01",
+      "datetime": "2026-12-31 03:01",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfyafs9124185.shtml",
+      "summary": "来源：财联社 财联社12月31日讯（编辑 牛占林）随着一轮创纪录的厄尔尼诺现象持续发酵，全球气温再度升至工业化前水平以上2℃，太平洋沿岸多个国家同时遭遇洪水...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
@@ -608,47 +518,106 @@
       "bearIndustries": [
         "传统IT服务"
       ],
+      "heat": 46,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abbxoh5q",
+      "title": "黑客利用网银身份验证漏洞转走客户资金 马来亚银行已赔偿损失",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-31 08:31",
+      "datetime": "2026-12-31 08:31",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfytcq0365441.shtml",
+      "summary": "新加坡当局表示，有黑客上周利用马来亚银行的当地平台的安全漏洞，未经授权转走客户资金。 新加坡网络安全局和银行业监管机构金融管理局周三晚间发表联合声明称...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abtod9zk",
+      "title": "特朗普签署法案，禁止在预测市场针对战争、死亡相关事件下注",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-31 04:38",
+      "datetime": "2026-12-31 04:38",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfyhpw1076374.shtml",
+      "summary": "白宫周二晚间消息，特朗普于周一签署法案，禁止在受联邦监管的预测市场上押注战争、死亡或恐怖袭击相关事件。这是本届国会首个参众两院均通过...",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
       "heat": 24,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "abey1xsz",
-      "title": "三星电子 2026 年第四季度股价累计下跌 34%，创 26 年来最大单季跌幅",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-30 23:05",
-      "datetime": "2026-12-30 23:05",
-      "source": "IT之家",
-      "url": "/1/050/054.htm",
-      "summary": "受 AI 前景担忧加剧、芯片价格走弱预期影响，三星电子 Q4 股价累计下跌 34%，SK 海力士跌至 2008 年以来最大单季跌幅，KOSPI 也录得 26 年来最差单季表现。分析师已下调 2027 至 2028 年盈利预期，市场几乎看不到抄底迹象。#三星电子股价暴跌# #AI存储芯片前景堪忧#",
+      "id": "ab4hjtd2",
+      "title": "谷歌发布正式报告：Gemini遭黑客入侵事件具有重大性",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-31 02:37",
+      "datetime": "2026-12-31 02:37",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyafu4964100.shtml",
+      "summary": "Alphabet周二采取了更为正式的方式报告一起发生在圣诞假期期间的黑客入侵事件，通过向美国证券交易委员会（SEC）提交文件告知投资者。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "半导体",
         "人工智能",
-        "AI算力",
-        "国产替代"
+        "防御板块"
       ],
       "bearConcepts": [
-        "传统软件"
+        "周期股"
       ],
       "bullIndustries": [
-        "电子",
         "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "公用事业"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "顺周期"
       ],
-      "heat": 51,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
