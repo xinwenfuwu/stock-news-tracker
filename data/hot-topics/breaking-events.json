@@ -1,9 +1,46 @@
 {
-  "generatedAt": "2026-12-31 15:39",
+  "generatedAt": "2026-12-31 20:06",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
+    {
+      "id": "ab6r48a6",
+      "title": "ST信安：在抗量子密码迁移项目方面尚未形成规模化收入 占前三季度营收比例不足1%",
+      "tag": "科技/量子",
+      "region": "全球",
+      "concept": "quantum",
+      "time": "2026-12-31 18:45",
+      "datetime": "2026-12-31 18:45",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2578782",
+      "summary": "【ST信安：在抗量子密码迁移项目方面尚未形成规模化收入 占前三季度营收比例不足1%】财联社12月31日电，ST信安(688201.SH)发布股票交易异常波动公告，公司注意到，近期抗量子密码相关媒体报道引发了大量关注和讨论，公司在抗量子密码迁移项目方面尚未形成规模化收入，占2026年前三季度营业收入的比例不足1%，短期内对公司营业收入和利润贡献有限。公司郑重提示，相关业务拓展进…",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 50,
+      "_auto": true
+    },
     {
       "id": "abminfv0",
       "title": "微软AI负责人展望2027年：超级智能加速到来，人类或面临重大AI失控事件",
@@ -31,22 +68,22 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 51,
-      "momentum": 36,
+      "heat": 46,
+      "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "ab1gxu8w0",
-      "title": "困扰教授40年猜想被AI找到反例 - 新浪网",
+      "id": "abxowdo1",
+      "title": "对话｜数学史家曲安京：AI证明黎曼猜想意味着什么 - 财新",
       "tag": "科技/科学突破",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-31 10:14",
-      "datetime": "2026-12-31 10:14",
+      "time": "2026-12-31 16:21",
+      "datetime": "2026-12-31 16:21",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jRDRBWllBNFVEVDkzYzEzaktMSktXcDZtN0lkWlM4X05IZWFuTWh4d2JVQzh0ekJZNFBJdC1SanRlNUdjeWczcmFfZkZ5akZTeDA3VFhtbFVidGJMTnlVQkx5NmFjcGpGV1o0ckQzQjhncXc?oc=5",
-      "summary": "困扰教授40年猜想被AI找到反例 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05LTZ3RDRqUlFyYVpkNU53cmw4RGpIS2hvQ3BCc2xsWF9YUTZ5aHc4d2lpcVcxZlAzR2d4d19IbW1xbnE4UDZqZlQxam5Velg2YVJYRFgtT2s1eF9fSWp2S0hB?oc=5",
+      "summary": "对话｜数学史家曲安京：AI证明黎曼猜想意味着什么 - 财新",
       "relatedStocks": [
         "AI应用",
         "算力"
@@ -63,84 +100,94 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 83,
-      "momentum": 23,
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 38,
       "_auto": true
     },
     {
-      "id": "abzze8pl",
-      "title": "上海机电公告称，公司董事会近日收到董事长兼总经理庄华、副董事长万忠培、副总经理葛志伟的辞职报告，辞职报告自送达董事会之日起生效，不会影响公司正常经营。庄华辞职后不再担任公司任何职…",
-      "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-31 15:33",
-      "datetime": "2026-12-31 15:33",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzizh0318075.d.html",
-      "summary": "上海机电公告称，公司董事会近日收到董事长兼总经理庄华、副董事长万忠培、副总经理葛志伟的辞职报告，辞职报告自送达董事会之日起生效，不会影响公司正常经营。庄华辞职后不再担任公司任何职务，万忠培、葛志伟分别在子公司任党委书记、总经理兼法定代表人。经十一届二十四次董事会审议通过，丁宇清任公司董事长及法定代表人；张佶毅、张伟为第十一届董事会董事候选人，尚需提交股东会审议；张伟任公司总经…",
+      "id": "ab1ls9mgl",
+      "title": "比特币受量子安全共识预期推动，年末反弹",
+      "tag": "科技/量子",
+      "region": "美国",
+      "concept": "quantum",
+      "time": "2026-12-31 16:19",
+      "datetime": "2026-12-31 16:19",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfziza8885722.shtml",
+      "summary": "周四，比特币上演年末反弹，在开发者就该技术的抗量子改造形成更多共识的信号出现后，价格突破 5.1 万美元。 这一加密货币风向标上涨 6%，报 51153 美元...",
       "relatedStocks": [
-        "宽基指数"
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
       ],
       "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "数字货币",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 38,
+      "_auto": true
+    },
+    {
+      "id": "ab13x4s9f",
+      "title": "智能戒指制造商Oura提交空白招股书，21亿美元IPO重启在即",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-31 19:41",
+      "datetime": "2026-12-31 19:41",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqia4765202.d.html",
+      "summary": "【智能戒指制造商Oura提交空白招股书，21亿美元IPO重启在即】智能戒指制造商 Oura(OURA.US) 在周三提交了一份新的空白申报文件(指 SEC 允许发行人在正式提交招股书前，先以空白形式提交注册文件，保留后续填写发行条款的灵活性)，撤回了此前 21 亿美元 IPO 的定价条款。据了解，这家总部位于旧金山、2013 年成立于芬兰的健康科技公司三个月前刚刚在距离敲钟仅…",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
         "防御板块"
       ],
       "bearConcepts": [
-        "周期股"
+        "高估值成长股"
       ],
       "bullIndustries": [
-        "公用事业"
+        "银行",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
+        "高杠杆地产"
       ],
-      "heat": 42,
-      "momentum": 56,
+      "heat": 87,
+      "momentum": 51,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1ptrf9o",
-      "title": "上海亚虹公告称，公司董事会近日收到常务副总经理谢佳维递交的书面辞职报告，谢佳维因个人原因辞去公司常务副总经理一职，离任时间为2026年12月31日，原定任期到期日为2027年2月…",
-      "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-31 15:39",
-      "datetime": "2026-12-31 15:39",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzizk0905676.d.html",
-      "summary": "上海亚虹公告称，公司董事会近日收到常务副总经理谢佳维递交的书面辞职报告，谢佳维因个人原因辞去公司常务副总经理一职，离任时间为2026年12月31日，原定任期到期日为2027年2月25日，辞职后不再担任公司其他职务。其辞职不会对公司正常生产经营带来重大影响，已完成工作交接。截至公告披露日，谢佳维未持有公司股份，不存在未履行完毕的公开承诺。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 55,
-      "momentum": 46,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab14yxgwz",
-      "title": "针对近期美方向古巴发动袭击。国防部新闻发言人张晓刚大校表示，中方谴责一切公然违反国际法的行径，支持古巴捍卫国家主权和尊严，美方应当立即停止对古巴的军事行动，避免紧张局势进一步升级…",
+      "id": "ablvwcgg",
+      "title": "在战争与极端天气的双重影响下，全球农产品价格在2026年录得五年来最大年度涨幅。彭博社追踪10种主要农作物价格的彭博农业现货指数预计在2026年上涨约9%，为2021年以来最大年…",
       "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-31 15:24",
-      "datetime": "2026-12-31 15:24",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2026-12-31 19:58",
+      "datetime": "2026-12-31 19:58",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzizk0889860.d.html",
-      "summary": "针对近期美方向古巴发动袭击。国防部新闻发言人张晓刚大校表示，中方谴责一切公然违反国际法的行径，支持古巴捍卫国家主权和尊严，美方应当立即停止对古巴的军事行动，避免紧张局势进一步升级。（央视军事）",
+      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzure0851016.d.html",
+      "summary": "在战争与极端天气的双重影响下，全球农产品价格在2026年录得五年来最大年度涨幅。彭博社追踪10种主要农作物价格的彭博农业现货指数预计在2026年上涨约9%，为2021年以来最大年度涨幅。由于大宗商品价格向零售价格传导存在滞后性，全球消费者明年在超市可能感受到更大的压力。大米是今年涨幅最突出的品种。市场担忧主要生产国恶劣天气将导致供应短缺，推动美国大米期货今年年底较年初上涨逾一…",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -153,7 +200,6 @@
         "风险资产"
       ],
       "bullIndustries": [
-        "国防军工",
         "军工",
         "黄金"
       ],
@@ -161,22 +207,191 @@
         "航空",
         "旅游"
       ],
-      "heat": 33,
-      "momentum": 46,
+      "heat": 46,
+      "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1wu5803",
-      "title": "Meta 被指借 AI 开展裁员，25 名前员工申请暂时复职却遭法院驳回",
+      "id": "ab1xzmvl1",
+      "title": "境外AI攻击从企业蔓延至个人 信用卡“猜号撞库”风险抬头",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-31 19:22",
+      "datetime": "2026-12-31 19:22",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2578828",
+      "summary": "【境外AI攻击从企业蔓延至个人 信用卡“猜号撞库”风险抬头】财联社12月31日电，2026年9月末以来，借助AI工具的网络攻击潮从境外兴起，韩国、新加坡等地金融机构接连中招。12月，该攻击波蔓延至中国内地，多家机构的银企直联业务端口遭到入侵。公安部刑侦局及多地网信办已发布预警。在境外，信用卡数据成为黑客“战利品”，美国网络安全公司SOCRadar披露摩根大通约92万张、美国银…",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "absiexfe",
+      "title": "纳斯达克ETF华夏(513300)将于2027年1月4日开市起至当日10:30停牌。",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-31 19:18",
+      "datetime": "2026-12-31 19:18",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2578822",
+      "summary": "纳斯达克ETF华夏(513300)将于2027年1月4日开市起至当日10:30停牌。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 46,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abzj5djt",
+      "title": "美国股指期货小幅走低 明年美股恐面临更复杂的投资环境",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2026-12-31 19:50",
+      "datetime": "2026-12-31 19:50",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzure0846967.d.html",
+      "summary": "【美国股指期货小幅走低 明年美股恐面临更复杂的投资环境】年内最后一天，美国股指期货和美国国债下跌，原油价格飙升，一系列风险给2027年前景蒙上阴影，包括中东紧张局势可能升级、美国将征收新关税以及美联储加息的前景。纽约时间6:30，美国三大股指期货下跌约0.4%。标普500指数恐在2026年最后一天连续第四日收跌，不过今年以来仍上涨7.1%。随着年末临近，美联储进一步收紧政策的…",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "石油",
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "石油石化",
+        "高杠杆地产"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abv4xuf7",
+      "title": "上交所：本周对*ST航图等退市风险警示股票进行重点监控",
+      "tag": "宏观/综合",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-31 19:08",
+      "datetime": "2026-12-31 19:08",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2578813",
+      "summary": "【上交所：本周对*ST航图等退市风险警示股票进行重点监控】财联社12月31日电，上交所公告，2026年12月28日至2026年12月31日，上交所对79起拉抬打压、虚假申报等证券异常交易行为采取了自律监管措施，对*ST航图等退市风险警示股票进行重点监控，对16起上市公司重大事项等进行专项核查，向证监会上报涉嫌违法违规案件线索1起。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 31,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abrvtmru",
+      "title": "美国地质调查局：印度尼西亚比亚克东南偏东248公里处发生5.1级地震。",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-31 19:57",
+      "datetime": "2026-12-31 19:57",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzura0269753.d.html",
+      "summary": "美国地质调查局：印度尼西亚比亚克东南偏东248公里处发生5.1级地震。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1mmmcvq",
+      "title": "澳企CEO辞职 人工智能接管管理工作 - 新浪网",
       "tag": "科技/AI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-31 15:03",
-      "datetime": "2026-12-31 15:03",
-      "source": "IT之家",
-      "url": "/1/050/363.htm",
-      "summary": "这起诉讼始于今年 7 月，是最早对雇主使用 AI 软件提出法律挑战的案件之一。此次裁决也折射出劳动者因企业使用 AI 而诉诸法律时可能面临的维权难题。",
+      "time": "2026-12-31 17:59",
+      "datetime": "2026-12-31 17:59",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LYUlWVzNUNU4wNTBxM1gtZ090V0x3T3I3MTNoWDBzWHNncWxrb0RwemRSNFlJbTRmdDZwWVdnbWJIdkdZZEFYblVjejRyeHN5dVgzU0JBNC1zcFBvSFlFUUVSWkVMNkh6SkU1YTVWbmd0Rm1rWVY1WFpha2lQZw?oc=5",
+      "summary": "澳企CEO辞职 人工智能接管管理工作 - 新浪网",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -188,7 +403,6 @@
         "国产替代"
       ],
       "bearConcepts": [
-        "人工智能",
         "传统软件"
       ],
       "bullIndustries": [
@@ -197,10 +411,112 @@
         "算力基础设施"
       ],
       "bearIndustries": [
-        "计算机",
         "传统IT服务"
       ],
-      "heat": 33,
+      "heat": 87,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab6a8rx3",
+      "title": "Anthropic CEO达里奥・阿莫代伊：安全是“最高优先级”",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-31 18:17",
+      "datetime": "2026-12-31 18:17",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqhy8854702.shtml",
+      "summary": "他在针对谷歌 Gemini 模型的黑客攻击事件后表示，如果模型可以被窃取，“领先毫无意义”。 正文 Anthropic 首席执行官达里奥・阿莫代伊周三在社交平台 X...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 56,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1nyio3n",
+      "title": "开云CEO称高奢消费者是“疯子”后道歉 分析师：古驰和开云将遭反噬",
+      "tag": "消费/零售",
+      "region": "全球",
+      "concept": "luxury",
+      "time": "2026-12-31 17:24",
+      "datetime": "2026-12-31 17:24",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfziza8938748.shtml",
+      "summary": "开云集团首席执行官卢卡·德·梅奥周三公开致歉。他此前在古驰员工会上称，高消费奢侈品顾客被“像奶牛一样榨取”，承认企业一直把最忠实的客户视作理所当然。",
+      "relatedStocks": [
+        "消费龙头"
+      ],
+      "bullConcepts": [
+        "内需消费"
+      ],
+      "bearConcepts": [
+        "高端可选消费"
+      ],
+      "bullIndustries": [
+        "零售",
+        "文旅"
+      ],
+      "bearIndustries": [
+        "奢侈品"
+      ],
+      "heat": 42,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1n4201i",
+      "title": "谷歌披露双子座两模型代码被盗 - 新浪网",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-31 18:53",
+      "datetime": "2026-12-31 18:53",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iX1ZFbWVkTVZTUVVkNTRkUmZhSFVWZFRkc002NDd0ZFRvZTIyQldOS2NXd08yamp2TWVPWURZOEF0c1FqU1cxX2M2OEY5SjhpeDdiRG1QX0U5bGdxaWo1WVNhWl9feWVpSjdkMW4xZi1CU0RRVXRfUmJtVWtwR1k?oc=5",
+      "summary": "谷歌披露双子座两模型代码被盗 - 新浪网",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 87,
       "momentum": 26,
       "shockHint": 6,
       "_auto": true
@@ -231,403 +547,69 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 42,
-      "momentum": 56,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1ribi6b",
-      "title": "众泰汽车股票收盘价首次低于 1 元：受短期市场情绪影响，整车复产按计划推进",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-31 14:54",
-      "datetime": "2026-12-31 14:54",
-      "source": "IT之家",
-      "url": "/1/050/335.htm",
-      "summary": "众泰汽车发布《致全体员工的一封信》，称股价波动主要受短期市场情绪影响，整车复产、海外业务及零部件生产正按计划推进。此前公告显示，公司股票收盘价首次低于 1 元，面临终止上市风险。#众泰汽车# #退市风险#",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1cihquo",
-      "title": "特朗普签署法案禁止预测市场提供战争、暗杀等投注产品",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-31 15:30",
-      "datetime": "2026-12-31 15:30",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfziza8841172.shtml",
-      "summary": "美国总统唐纳德・特朗普已签署《死亡赌注法案》（Death Bets Act），正式成为法律。这意味着预测市场不得再提供与战争、其他军事行动、恐怖主义...",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 51,
-      "momentum": 41,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1shi42n",
-      "title": "特朗普与团队商讨对伊朗行动 权衡近日是否重启大规模军事行动",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-31 15:13",
-      "datetime": "2026-12-31 15:13",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzizk0878071.shtml",
-      "summary": "两名美国官员称，美国总统特朗普于当地时间周三晚间与其国家安全团队会面，商讨针对伊朗的下一步行动。 消息人士表示，特朗普正在权衡未来几天是否重启针对伊朗的大规模军...",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab30mqr",
-      "title": "美议员提案要求下载开源 AI 模型前“实名登记”，以防止黑客滥用",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-31 14:48",
-      "datetime": "2026-12-31 14:48",
-      "source": "IT之家",
-      "url": "/1/050/312.htm",
-      "summary": "这项《TRACE 法案》提出，提供 AI 模型服务的平台须收集并保存用户在上传或下载特定人工智能模型、智能体和工具时提供的注册信息，并用于其他目的。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abjoxai0",
-      "title": "六国化工：董事、总经理及法定代表人马健离任",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-31 15:32",
-      "datetime": "2026-12-31 15:32",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzizh0317867.d.html",
-      "summary": "【六国化工：董事、总经理及法定代表人马健离任】六国化工公告称，公司董事会于2026年12月31日收到董事、总经理、法定代表人马健的书面辞职报告，马健因工作调整申请辞去上述职务，辞职报告自送达公司之日起生效，其原定任期到期日为2028年6月17日，离任后不在上市公司及其控股子公司任职。马健未持有公司股票，不存在未履行完毕的公开承诺。本次离任不会导致公司董事会成员低于法定人数，不…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abbvu443",
-      "title": "意大利政府警告：近三个月来遭遇的网络攻击次数超去年同期 10 倍",
-      "tag": "宏观/综合",
-      "region": "欧洲",
-      "concept": "macro",
-      "time": "2026-12-31 15:32",
-      "datetime": "2026-12-31 15:32",
-      "source": "IT之家",
-      "url": "/1/050/387.htm",
-      "summary": "当地时间 30 日，意大利情报及网络安全部门负责人召开会议。会后，总理焦尔吉娅 · 梅洛尼办公室发表声明称，今年 10 月 1 日至 12 月 28 日，意大利政府共记录 1422 起网络安全事件，去年同期仅有 137 起。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1cn6jau",
-      "title": "工信部发布关于防范攻击篡改银企直联支付指令实施资金盗转的风险提示",
-      "tag": "科技/AI",
-      "region": "中国",
-      "concept": "llm",
-      "time": "2026-12-31 15:27",
-      "datetime": "2026-12-31 15:27",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2578435",
-      "summary": "【工信部发布关于防范攻击篡改银企直联支付指令实施资金盗转的风险提示】财联社12月31日电，近日，工业和信息化部网络安全威胁和漏洞信息共享平台（NVDB）监测发现，有攻击者借助人工智能等攻击工具，利用暴露在公共互联网的办公系统、财务系统、银企直联系统及基础软件等高危漏洞，以及相关系统API接口无认证或弱鉴权等缺陷实施网络攻击，伪造付款指令并通过银企直联通道盗转企业和机构账户资金…",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab14bd1t",
-      "title": "有报道称2026年加密货币被盗金额达100亿美元",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-31 14:55",
-      "datetime": "2026-12-31 14:55",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2578372",
-      "summary": "【有报道称2026年加密货币被盗金额达100亿美元】财联社12月31日电，据美国消费者新闻与商业频道(CNBC)当地时间12月30日消息，2026年加密货币被盗金额创纪录，比去年的三倍还多。去中心化金融分析和数据聚合商DefiLlama预计，2026年加密货币被盗金额达90.6亿美元，去年为27.2亿美元。区块链分析公司Chainalysis则估计，从1月到12月初，加密货币…",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "数字货币",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 46,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1wtle9n",
-      "title": "金价创2013年以来最大年度跌幅，印度2240亿美元黄金贷款行业陷入抵押品缩水与违约风险",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2026-12-31 11:21",
-      "datetime": "2026-12-31 11:21",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyxmn0390663.shtml",
-      "summary": "随着国际黄金价格在2026年录得自2013年以来的最差年度表现，印度规模高达2240亿美元的零售黄金贷款行业正面临严峻的信用与流动性考验。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "贵金属",
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "有色金属",
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 42,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abun35mf",
-      "title": "金价势创2013年以来最差年度表现 战争及加息带来双重打击",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-31 09:25",
-      "datetime": "2026-12-31 09:25",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfytcn4786323.shtml",
-      "summary": "金价势将创2013年以来最大年跌幅，为动荡的一年画上句号。在这一年中，美伊战争、人工智能押注冲击、全球货币政策趋紧，都加剧了贵金属价格的急剧转向。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "贵金属",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "有色金属",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
       "heat": 47,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab14zc2zg",
-      "title": "泄露录音称人类“愚蠢”并使用侮辱性言辞 Meta AI主管致歉 - BBC",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-31 12:48",
-      "datetime": "2026-12-31 12:48",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GMDMxLUc5Y2VqT29adW1fM2VhNEhqZXlGS3lBRnhVRGl2eDhCZl9yT0hGeGJzdFYwR2NiWkhtNEpPWjdoa21LbXhJNmhuYm90TTVUYzdJNFV4RHc4SmItZ2tteFkyQjDSAWxBVV95cUxQcmtyVGloYkVGcG1fenJ0aVFTTzdCcDJoNHdyTWYwS01URHVYVmhpUkYzOF9MVjFPd2VWVGJWZ3hRS3pjR0tmRE5FV1RrZzlTX0lVTnpGSERjQ1VSNVhNWF9VaDFnMlVLdlZ3QUo?oc=5",
-      "summary": "泄露录音称人类“愚蠢”并使用侮辱性言辞 Meta AI主管致歉 - BBC",
+      "id": "ab147djtc",
+      "title": "演员袁某某偷税致新剧无法上映，影视制作公司获赔2489万余元，细节披露",
+      "tag": "宏观/综合",
+      "region": "中国",
+      "concept": "broker",
+      "time": "2026-12-31 13:12",
+      "datetime": "2026-12-31 13:12",
+      "source": "21世纪经济报道",
+      "url": "https://finance.sina.com.cn/wm/2026-12-31/doc-inkfzcte8881229.shtml",
+      "summary": "近日，上海二中院审理一起影视演员涉税违约纠纷案。 法院最终判决袁某某赔偿补拍损失2489万余元，并承担律师费、公证费、鉴定费等相关费用。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "防御板块"
       ],
       "bearConcepts": [
-        "传统软件"
+        "周期股"
       ],
       "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "公用事业"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "顺周期"
       ],
-      "heat": 33,
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abu3iljh",
+      "title": "*ST禾信：财务总监孙建德辞职 总经理周振暂代职责",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-31 17:10",
+      "datetime": "2026-12-31 17:10",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/china/2026-12-31/doc-inkfziza8927043.shtml",
+      "summary": "12月31日，*ST禾信（688622）发布公告，公司财务总监孙建德因个人原因辞职，之后将不再担任公司任何职务。为确保财务管理工作的平稳运行...",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true

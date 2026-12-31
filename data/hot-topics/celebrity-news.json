@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31 15:39",
+  "generatedAt": "2026-12-31 20:06",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 24,
@@ -31,186 +31,37 @@
         "算力基础设施"
       ],
       "bearIndustries": [],
-      "heat": 51,
-      "momentum": 36,
+      "heat": 46,
+      "momentum": 18,
       "shockHint": 50,
       "_auto": true
     },
     {
-      "id": "apozam3d",
-      "title": "OpenAI与Anthropic硅谷AI圈囤物资建地堡 - 新浪网",
-      "tag": "人物/OpenAI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2026-12-31 15:03",
-      "datetime": "2026-12-31 15:03",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zbDZCdUhrYVRQQ2FpQi16dFN0RzItRG44SWd5YmFXeHBlVC1HdGtnZkZ3MGl3V3d5Q0ZUanAtTE02dzN5MTlQSGpxMUEyWTRDaVN5Mjd1cC1vN19BYjFwdk5XRnhDdy1mMElTWklSSzVXOTg?oc=5",
-      "summary": "OpenAI与Anthropic硅谷AI圈囤物资建地堡 - 新浪网",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 87,
-      "momentum": 51,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1vuqc7l",
-      "title": "三星电子计划验证High-NA EUV技术 瞄准2028年DRAM量产",
-      "tag": "人物/三星",
+      "id": "ap1c6mvv0",
+      "title": "据永福股份消息，12月31日，永福股份与华为数字能源技术有限公司（简称“华为数字能源”）签署战略合作协议。双方将建立战略合作伙伴关系，在全球光储及AIDC电力能源业务领域开展全方…",
+      "tag": "人物/华为",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-31 15:03",
-      "datetime": "2026-12-31 15:03",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2578386",
-      "summary": "【三星电子计划验证High-NA EUV技术 瞄准2028年DRAM量产】财联社12月31日电，据报道，三星电子正在推进一项战略，计划率先在DRAM生产中引入高数值孔径（High-NA）极紫外（EUV）光刻设备——该设备代表了当前半导体行业的最尖端技术，此举旨在减少日益复杂的工艺步骤。预计明年将作为该工艺的验证期，为随后一年的全面量产做准备。业内人士12月31日透露，三星电子…",
+      "time": "2026-12-31 19:55",
+      "datetime": "2026-12-31 19:55",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzuqy4643167.d.html",
+      "summary": "据永福股份消息，12月31日，永福股份与华为数字能源技术有限公司（简称“华为数字能源”）签署战略合作协议。双方将建立战略合作伙伴关系，在全球光储及AIDC电力能源业务领域开展全方位合作。",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
-        "半导体",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "电子",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 42,
-      "momentum": 46,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1nl8s12",
-      "title": "Anthropic 被曝悄悄引入电脑信息收集工具，引发众怒后又紧急停用",
-      "tag": "人物/Anthropic",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-31 15:24",
-      "datetime": "2026-12-31 15:24",
-      "source": "IT之家",
-      "url": "/1/050/382.htm",
-      "summary": "Anthropic 在 Claude 桌面应用中悄悄加入了一款收集用户电脑信息的工具，曝光后引发众怒，被指形同间谍软件。随后，Anthropic 停用了这款工具。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 42,
-      "momentum": 41,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apbvfxxe",
-      "title": "特朗普签署法案禁止中国汽车进入美国市场，中方：强烈不满，坚决反对",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "usMacro",
-      "time": "2026-12-31 15:17",
-      "datetime": "2026-12-31 15:17",
-      "source": "北京日报客户端",
-      "url": "https://finance.sina.com.cn/china/2026-12-31/doc-inkfzizh0302132.shtml",
-      "summary": "#中方回应特朗普签署中国汽车禁令# 【特朗普签署法案禁止中国汽车进入美国市场，中方：强烈不满，坚决反对】#特朗普禁止中国汽车进入美国市场# 12月31日...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 60,
-      "momentum": 51,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1r70fkf",
-      "title": "算力碾压同行：SpaceX 成全球最大 AI 超算巨头，马斯克晒 120 万块英伟达 Blackwell 芯片家底",
-      "tag": "人物/英伟达",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-31 14:49",
-      "datetime": "2026-12-31 14:49",
-      "source": "IT之家",
-      "url": "/1/050/315.htm",
-      "summary": "全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 30 日）在回应 Epoch AI 的数据中心排名时，表示 SpaceX 目前已有超过 120 万块 Blackwell GPU 投入运行，其中 100 万块为 GB300。这一数字较今年 9 月的 58 万块增长一倍以上。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "半导体",
-        "人工智能",
         "算力",
         "AI算力",
+        "半导体",
         "国产替代"
       ],
       "bearConcepts": [
         "传统软件"
       ],
       "bullIndustries": [
-        "电子",
         "计算机",
         "通信",
         "半导体",
@@ -220,198 +71,57 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 29,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1sdc6ab",
-      "title": "特斯拉亚洲官方社交媒体账号发文宣布，上海超级工厂2026年第100万辆汽车正式下线。特斯拉首席执行官马斯克随后转发该消息并表示：“特斯拉上海太了不起了（ Tesla Shangh…",
-      "tag": "人物/特斯拉",
-      "region": "中国",
-      "concept": "llm",
-      "time": "2026-12-31 15:19",
-      "datetime": "2026-12-31 15:19",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzizk0884280.d.html",
-      "summary": "特斯拉亚洲官方社交媒体账号发文宣布，上海超级工厂2026年第100万辆汽车正式下线。特斯拉首席执行官马斯克随后转发该消息并表示：“特斯拉上海太了不起了（ Tesla Shanghai is incredible ）。”",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 46,
+      "heat": 24,
       "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap1wu5803",
-      "title": "Meta 被指借 AI 开展裁员，25 名前员工申请暂时复职却遭法院驳回",
-      "tag": "人物/Meta",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-31 15:03",
-      "datetime": "2026-12-31 15:03",
-      "source": "IT之家",
-      "url": "/1/050/363.htm",
-      "summary": "这起诉讼始于今年 7 月，是最早对雇主使用 AI 软件提出法律挑战的案件之一。此次裁决也折射出劳动者因企业使用 AI 而诉诸法律时可能面临的维权难题。",
+      "id": "apzolimu",
+      "title": "美银：SpaceX技术优势扩大，政府采购多元化或惠及竞争对手",
+      "tag": "人物/SpaceX",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-31 19:46",
+      "datetime": "2026-12-31 19:46",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzura0264260.d.html",
+      "summary": "【美银：SpaceX技术优势扩大，政府采购多元化或惠及竞争对手】当地时间12月28日，美国银行发布研报指出，SpaceX在火箭回收技术上取得重大突破，有望降低太空发射成本，推动商业航天市场扩容。不过，星链在乌克兰的服务限制争议也凸显了过度依赖单一商业供应商的风险，或促使各国政府加快推进航天领域的供应商多元化，为SpaceX的竞争对手创造机会。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "卫星互联网",
+        "商业航天",
+        "防御板块"
       ],
       "bearConcepts": [
-        "人工智能",
-        "传统软件"
+        "周期股"
       ],
       "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "通信",
+        "国防军工",
+        "公用事业"
       ],
       "bearIndustries": [
-        "计算机",
-        "传统IT服务"
+        "顺周期"
       ],
       "heat": 33,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apyem36i",
-      "title": "新鲜：179 元买票进了电影院 IMAX 厅，再把 Apple Vison Pro 扣头上",
-      "tag": "人物/苹果",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-31 14:49",
-      "datetime": "2026-12-31 14:49",
-      "source": "IT之家",
-      "url": "/1/050/316.htm",
-      "summary": "与通过银幕观看演唱会影像的方式不同，观众将佩戴 Apple Vision Pro 体验沉浸影片，在影院中共同参与⼀场以个人设备呈现的音乐观影活动。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apqeecvh",
-      "title": "中华老字号：稻香村凤梨酥等糕点 5.9 元 / 盒官方半价（京东 11.9 元）",
-      "tag": "人物/京东",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2026-12-31 15:11",
-      "datetime": "2026-12-31 15:11",
-      "source": "IT之家",
-      "url": "https://lapin.ithome.com/html/digi/1050375.htm",
-      "summary": "中华老字号：稻香村凤梨酥等糕点 5.9 元 / 盒官方半价（京东 11.9 元）",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 41,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apudvu3y",
-      "title": "确保芯片基板供应：消息称英伟达将斥资 9 万亿韩元支持三星电机扩产",
-      "tag": "人物/英伟达",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-31 15:10",
-      "datetime": "2026-12-31 15:10",
-      "source": "IT之家",
-      "url": "/1/050/370.htm",
-      "summary": "根据双方此前达成的合作，两家企业将共同出资提升三星电机位于韩国世宗市和釜山市的两座生产基地的基板产能。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "半导体",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "电子",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
       "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap1kmuy5k",
-      "title": "“对标苹果”：消息称 2027 年国产手机也要上 QLC 闪存",
-      "tag": "人物/苹果",
+      "id": "ap11bvfzd",
+      "title": "近日，摩根士丹利发布研报指出，尽管电力供应、融资成本及地缘政治风险给AI需求前景带来不确定性，但台积电2027年的晶圆代工订单需求预计仍将远超其产能，资本开支扩张势头料不会放缓，…",
+      "tag": "人物/台积电",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-31 14:59",
-      "datetime": "2026-12-31 14:59",
-      "source": "IT之家",
-      "url": "/1/050/354.htm",
-      "summary": "QLC 与 TLC 的核心区别在于每单元存储位数，在相同芯片面积下，QLC 理论存储密度高约 33%，代价是擦写寿命更短。",
+      "time": "2026-12-31 19:45",
+      "datetime": "2026-12-31 19:45",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzuqy4636956.d.html",
+      "summary": "近日，摩根士丹利发布研报指出，尽管电力供应、融资成本及地缘政治风险给AI需求前景带来不确定性，但台积电2027年的晶圆代工订单需求预计仍将远超其产能，资本开支扩张势头料不会放缓，先进制程晶圆价格有望上涨5%至10%。该行对设备供应商的最新调研显示，台积电2027年极紫外光刻机（EUV）预订量预计将同比翻倍，2028年有望进一步增长25%至30%。因此，该行维持对台积电2027…",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -419,6 +129,7 @@
       ],
       "bullConcepts": [
         "半导体",
+        "人工智能",
         "AI算力",
         "国产替代"
       ],
@@ -427,6 +138,7 @@
       ],
       "bullIndustries": [
         "电子",
+        "计算机",
         "半导体",
         "AI应用",
         "算力基础设施"
@@ -435,21 +147,132 @@
         "传统IT服务"
       ],
       "heat": 46,
-      "momentum": 26,
+      "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "apxp6pak",
-      "title": "安卓稳定版谷歌 Chrome 浏览器上线隐藏 Flag，可解锁彩色设置界面",
+      "id": "apvx6zb6",
+      "title": "开发者注意：谷歌 Gemini 3.8 Flash、3.6 Flash API 明日起涨价 100%，输入输出全部恢复标准价",
       "tag": "人物/谷歌",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-31 14:57",
-      "datetime": "2026-12-31 14:57",
+      "time": "2026-12-31 19:39",
+      "datetime": "2026-12-31 19:39",
       "source": "IT之家",
-      "url": "/1/050/346.htm",
-      "summary": "科技媒体 Android Authority 昨日（12 月 30 日）发布博文，报道称在安卓稳定版谷歌 Chrome 浏览器中，用户只需要修改一个实验性 Flag，就能体验彩色版设置界面。",
+      "url": "/1/050/618.htm",
+      "summary": "br / 谷歌宣布 Gemini 3.8 Flash、3.6 Flash 等多款模型付费价格将于 2027 年 1 月 1 日起翻倍，输入输出、缓存及语音模型费用均同步上涨，依赖这些模型的开发者将面临成本大幅增加。#谷歌API涨价#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap16xt9wn",
+      "title": "美团：穆荣均辞任执行董事，其他职务不变，将投入更多时间专注公司业务发展",
+      "tag": "人物/美团",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-31 19:27",
+      "datetime": "2026-12-31 19:27",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2578833",
+      "summary": "【美团：穆荣均辞任执行董事，其他职务不变，将投入更多时间专注公司业务发展】财联社12月31日电，美团发布公告，为投入更多时间专注美团的业务发展和经营事务，公司联合创始人穆荣均辞任公司执行董事，将继续担任美团高级副总裁。 据知情人士透露，穆荣均其他职务保持不变，辞任执行董事后，将聚焦于公司组织人才和文化建设、安全合规和社会责任、AI转型和发展等方向。 近年来，港交所持续通过相关…",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap2c5xm4",
+      "title": "高盛：亚马逊AI 2028年营收与盈利堪比去年整个AWS部门",
+      "tag": "人物/亚马逊",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-31 19:43",
+      "datetime": "2026-12-31 19:43",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqih0973116.d.html",
+      "summary": "【高盛：亚马逊AI 2028年营收与盈利堪比去年整个AWS部门】亚马逊一直向AI基础设施投入数十亿美元，而高盛已给出一个数字，说明这项投资最终可能带来多少回报。投资人Shay Boloor转发并重点介绍了高盛的预测：到2028年，亚马逊年度AI营收约为1370亿美元。这比AWS在2025年全业务的营收还要高。但高盛这一预测中更令人印象深刻的，或许不是营收规模，而是这些营收能带…",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apm06b64",
+      "title": "天华新能：子公司天华时代增资扩股 宁德时代以6.94亿元认购6.5亿元注册资本",
+      "tag": "人物/宁德时代",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-31 19:31",
+      "datetime": "2026-12-31 19:31",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2578840",
+      "summary": "【天华新能：子公司天华时代增资扩股 宁德时代以6.94亿元认购6.5亿元注册资本】财联社12月31日电，天华新能(300390.SZ)公告称，公司控股子公司天华时代拟增资扩股，宁德时代与望千领鑫合计以14.95亿元增资价款认购新增注册资本14亿元，其中关联方宁德时代以6.94亿元认购6.5亿元注册资本。公司不参与本次增资并放弃优先认购权。增资完成后，天华时代注册资本增至30亿…",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -471,51 +294,16 @@
       "_auto": true
     },
     {
-      "id": "ap1cihquo",
-      "title": "特朗普签署法案禁止预测市场提供战争、暗杀等投注产品",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2026-12-31 15:30",
-      "datetime": "2026-12-31 15:30",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfziza8841172.shtml",
-      "summary": "美国总统唐纳德・特朗普已签署《死亡赌注法案》（Death Bets Act），正式成为法律。这意味着预测市场不得再提供与战争、其他军事行动、恐怖主义...",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 51,
-      "momentum": 41,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "appuhpfa",
-      "title": "宁德时代展示业内首个电池包热电等效平台：可模拟零下 50℃、10 级大风环境",
-      "tag": "人物/宁德时代",
+      "id": "ap1vx9yv6",
+      "title": "比亚迪李慧称腾势 Z 研发难度堪比 C919 大飞机：没有多年造车积累根本不敢想",
+      "tag": "人物/比亚迪",
       "region": "全球",
       "concept": "green",
-      "time": "2026-12-31 15:26",
-      "datetime": "2026-12-31 15:26",
+      "time": "2026-12-31 19:14",
+      "datetime": "2026-12-31 19:14",
       "source": "IT之家",
-      "url": "/1/050/383.htm",
-      "summary": "该平台可模拟零下 50℃ 低温和 10 级大风等极端环境，将电池温度模拟偏差控制在 3℃ 以内，测试精度提升 67% 以上，帮助研发人员更准确估算整车冬季续航里程。#宁德时代电池包热电等效平台#",
+      "url": "/1/050/599.htm",
+      "summary": "腾势 Z 正式上市，研发耗时超十年，自研七项赛道级技术，以交付规格在纽北跑出 6 分 50 秒 964，位列量产电动车圈速第一。#比亚迪腾势Z#",
       "relatedStocks": [
         "特斯拉",
         "比亚迪"
@@ -535,21 +323,52 @@
         "传统汽车制造"
       ],
       "heat": 24,
-      "momentum": 36,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap1ch3uns",
-      "title": "京东物流推出行业首个一站式个人仓储服务，“京小仓”已率先落地北京",
+      "id": "ap6ghuyk",
+      "title": "京东自营 19 元：欧倍青 C1 洗发水 9.9 元官方半价冲量闭眼囤",
       "tag": "人物/京东",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2026-12-31 15:10",
-      "datetime": "2026-12-31 15:10",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-31 19:13",
+      "datetime": "2026-12-31 19:13",
       "source": "IT之家",
-      "url": "/1/050/371.htm",
-      "summary": "京东物流宣布京小仓一站式个人仓储服务在北京开放，面向装修暂存、搬家存储、换季收纳等场景，按实物体积和天数计费，1 立方米存 3 个月约百元。用户可在京东快递 App 或小程序下单，#京小仓# 提供上门揽收、专用仓库保管及 211 当日次日配送服务，后续将扩展至全国。",
+      "url": "https://lapin.ithome.com/html/digi/1050598.htm",
+      "summary": "京东自营 19 元：欧倍青 C1 洗发水 9.9 元官方半价冲量闭眼囤",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1bykdl8",
+      "title": "美国总统特朗普签署航空安全法案。",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2026-12-31 20:01",
+      "datetime": "2026-12-31 20:01",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzuqy4645047.d.html",
+      "summary": "美国总统特朗普签署航空安全法案。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -571,55 +390,16 @@
       "_auto": true
     },
     {
-      "id": "ap73ank7",
-      "title": "预测2027：谷歌或将收购Instinct",
-      "tag": "人物/谷歌",
+      "id": "aprnsa5r",
+      "title": "Meta人工智能负责人称人类 “愚蠢”，并预言AI时代人类将不再工作 - 新浪网",
+      "tag": "人物/Meta",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-31 14:42",
-      "datetime": "2026-12-31 14:42",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzctn0980437.shtml",
-      "summary": "歌凭借最新的 Gemini 4 模型，或许稍稍找回了 AI 领域的节奏，但在其 AI 产品矩阵中仍存在一个明显短板：缺少一款独立的 AI 智能体应用...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 46,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap1ghhsmh",
-      "title": "OpenAI遭诉讼，美多州推动AI监管立法 - 新浪网",
-      "tag": "人物/OpenAI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-31 09:42",
-      "datetime": "2026-12-31 09:42",
+      "time": "2026-12-31 17:01",
+      "datetime": "2026-12-31 17:01",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PS0Z2bWdfbzZJX3hTZ2xFR291VEY4ZDI5NldiWlkzLWZ4Vi1wbEpUZ0oybVhxU3YydDRPRWdqZi1UVGlNMENpV1QyRXdtSnZlQmg3ZTh3MUJQSXc0b1dINHR4dGUyLWFsd2ZpZXkxZ0JYbGM?oc=5",
-      "summary": "OpenAI遭诉讼，美多州推动AI监管立法 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcFFXYXhJd21vZFB6dGMwbmV3Unp3aHVTSWlfZ0tQeHY1cU42eHFrRnU0XzlVTi1qUEV2ZzZtcFFCR2EtRDZrU2d4N0IycEhzZm9wTmxEdmV2NVpDVVZPRkh1TlRlbmd1TnBuOEVYZGd4Y0FuUDZYVGZqZ3dDSDFMc2NiQUJYR3FKSWUyNWtrZw?oc=5",
+      "summary": "Meta人工智能负责人称人类 “愚蠢”，并预言AI时代人类将不再工作 - 新浪网",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -644,13 +424,239 @@
         "传统IT服务"
       ],
       "heat": 87,
-      "momentum": 23,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap14zc2zg",
-      "title": "泄露录音称人类“愚蠢”并使用侮辱性言辞 Meta AI主管致歉 - BBC",
+      "id": "ap6a8rx3",
+      "title": "Anthropic CEO达里奥・阿莫代伊：安全是“最高优先级”",
+      "tag": "人物/Anthropic",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-31 18:17",
+      "datetime": "2026-12-31 18:17",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqhy8854702.shtml",
+      "summary": "他在针对谷歌 Gemini 模型的黑客攻击事件后表示，如果模型可以被窃取，“领先毫无意义”。 正文 Anthropic 首席执行官达里奥・阿莫代伊周三在社交平台 X...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 56,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap13c830",
+      "title": "英特尔CEO谈及可能收购一家初创公司，以扭转CPU业务颓势",
+      "tag": "人物/英特尔",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-31 17:49",
+      "datetime": "2026-12-31 17:49",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0304090.shtml",
+      "summary": "RosaicLabs 近期融资 1.5 亿美元，由陈立武的长期合作伙伴执掌。该公司已向求职者表示，英特尔可能收购它。 英特尔 CEO 陈立武在接受投资者加文・贝克采访时谈到...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 42,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1rmz13e",
+      "title": "家用人形机器人落地“+1”：OpenAI投资的1X交付首批产品 可靠自身算力完成任务 - 东方财富",
+      "tag": "人物/OpenAI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2026-12-31 16:29",
+      "datetime": "2026-12-31 16:29",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nbjdIZUdCcF9JTHJ3cVY4ZTZKOGV4dGFQRDU3M0xYSWpLUEZzeWkxeXdNZGI5OEhHMV9QZlVJSmVKY3VWMDB4amNvVHFjNmw0LUNTemFpbEk5bXhqOXhvWThCRmNxQQ?oc=5",
+      "summary": "家用人形机器人落地“+1”：OpenAI投资的1X交付首批产品 可靠自身算力完成任务 - 东方财富",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人形机器人",
+        "机器人",
+        "人工智能",
+        "算力",
+        "AI算力",
+        "半导体"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "机械设备",
+        "计算机",
+        "通信",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 38,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1w90e8t",
+      "title": "特斯拉申请扩建德国柏林超级工厂，拟投 30 亿欧元建百万辆级 Cybercab 车间",
+      "tag": "人物/特斯拉",
+      "region": "欧洲",
+      "concept": "green",
+      "time": "2026-12-31 18:54",
+      "datetime": "2026-12-31 18:54",
+      "source": "IT之家",
+      "url": "/1/050/595.htm",
+      "summary": "特斯拉已向德国勃兰登堡州环境局提交柏林超级工厂扩建的分项许可申请，新车间将专门生产无方向盘、无踏板的两座自动驾驶出租车 Cybercab，规划年产能最高 100 万辆。新车间接近主厂房 2.5 倍，计划 2029 年 1 月投运，并最早 2029 年启动 Cybercab 生产。#特斯拉# #Cybercab#",
+      "relatedStocks": [
+        "特斯拉",
+        "比亚迪"
+      ],
+      "bullConcepts": [
+        "智能驾驶",
+        "动力电池"
+      ],
+      "bearConcepts": [
+        "传统车企"
+      ],
+      "bullIndustries": [
+        "智能驾驶",
+        "锂电池"
+      ],
+      "bearIndustries": [
+        "传统汽车制造"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1n4201i",
+      "title": "谷歌披露双子座两模型代码被盗 - 新浪网",
+      "tag": "人物/谷歌",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2026-12-31 18:53",
+      "datetime": "2026-12-31 18:53",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iX1ZFbWVkTVZTUVVkNTRkUmZhSFVWZFRkc002NDd0ZFRvZTIyQldOS2NXd08yamp2TWVPWURZOEF0c1FqU1cxX2M2OEY5SjhpeDdiRG1QX0U5bGdxaWo1WVNhWl9feWVpSjdkMW4xZi1CU0RRVXRfUmJtVWtwR1k?oc=5",
+      "summary": "谷歌披露双子座两模型代码被盗 - 新浪网",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 87,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1qyz2m0",
+      "title": "SpaceX Colossus 2算力登顶，马斯克称百万级Blackwell集群投入运行",
+      "tag": "人物/SpaceX",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2026-12-31 17:10",
+      "datetime": "2026-12-31 17:10",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzizh0400011.shtml",
+      "summary": "研究机构 Epoch AI 最新统计显示，截至 2026 年 12 月 30 日，SpaceX 位于美国田纳西州孟菲斯的 Colossus 2 数据中心，在全球 102 个 AI 数据中心中算力排名第一。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "算力",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "通信",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1mmsmpr",
+      "title": "Meta AI 主管汪滔为“人类愚蠢”言论致歉 - BBC",
       "tag": "人物/Meta",
       "region": "全球",
       "concept": "ai",
@@ -658,7 +664,7 @@
       "datetime": "2026-12-31 12:48",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GMDMxLUc5Y2VqT29adW1fM2VhNEhqZXlGS3lBRnhVRGl2eDhCZl9yT0hGeGJzdFYwR2NiWkhtNEpPWjdoa21LbXhJNmhuYm90TTVUYzdJNFV4RHc4SmItZ2tteFkyQjDSAWxBVV95cUxQcmtyVGloYkVGcG1fenJ0aVFTTzdCcDJoNHdyTWYwS01URHVYVmhpUkYzOF9MVjFPd2VWVGJWZ3hRS3pjR0tmRE5FV1RrZzlTX0lVTnpGSERjQ1VSNVhNWF9VaDFnMlVLdlZ3QUo?oc=5",
-      "summary": "泄露录音称人类“愚蠢”并使用侮辱性言辞 Meta AI主管致歉 - BBC",
+      "summary": "Meta AI 主管汪滔为“人类愚蠢”言论致歉 - BBC",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -688,31 +694,32 @@
       "_auto": true
     },
     {
-      "id": "ap1ixn0pq",
-      "title": "比人类更厉害的“外星智能”明年来袭？微软AI主管发布15大预测！ - 东方财富",
-      "tag": "人物/微软",
+      "id": "apdip2ob",
+      "title": "OpenAI的Jalapeño芯片正在成为现实",
+      "tag": "人物/OpenAI",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-31 12:14",
-      "datetime": "2026-12-31 12:14",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01Ti1FdjZ5aDYzMUJEYWhxeE5qVU1aNnFLR1RoMFFCNlpjakF0cVFIcEpkdWdLbG9rN01objkzZVNNOTRyVlNJeTZmZ0FnNUk1MXFSSDQ5TDVpVVU0YjVDU3BQdnhrdw?oc=5",
-      "summary": "比人类更厉害的“外星智能”明年来袭？微软AI主管发布15大预测！ - 东方财富",
+      "time": "2026-12-31 18:26",
+      "datetime": "2026-12-31 18:26",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0336424.shtml",
+      "summary": "OpenAI 迎来了一个好消息：备受瞩目的自研 AI 芯片 Jalapeño 看起来正变得更加真实。 昨晚，菲比・刘和达金・坎贝尔报道称，OpenAI...",
       "relatedStocks": [
         "英伟达",
         "微软",
         "台积电"
       ],
       "bullConcepts": [
+        "半导体",
         "人工智能",
         "AI算力",
-        "半导体",
         "国产替代"
       ],
       "bearConcepts": [
         "传统软件"
       ],
       "bullIndustries": [
+        "电子",
         "计算机",
         "半导体",
         "AI应用",
@@ -721,8 +728,8 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 29,
-      "momentum": 18,
+      "heat": 33,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
@@ -756,7 +763,7 @@
         "航空运输",
         "化工"
       ],
-      "heat": 24,
+      "heat": 46,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -788,6 +795,43 @@
         "顺周期"
       ],
       "heat": 29,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1cm6p1k",
+      "title": "油价因特朗普据称考虑对伊朗发动新一轮大规模打击而跳涨，有望创下五年来最大年度涨幅",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "shale",
+      "time": "2026-12-31 17:27",
+      "datetime": "2026-12-31 17:27",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqia4657703.shtml",
+      "summary": "核心要点周四，《纽约时报》报道称，美国总统特朗普正在考虑对伊朗发动新一轮大规模打击，布伦特原油和 WTI 原油期货应声上涨。据报道...",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "石油",
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油石化",
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 24,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -827,39 +871,6 @@
         "传统IT服务"
       ],
       "heat": 29,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apepeesl",
-      "title": "三星生物制剂将收购瑞士多肽CDMO企业PolyPeptide的交割时间推迟至明年1月31日",
-      "tag": "人物/三星",
-      "region": "全球",
-      "concept": "pharma",
-      "time": "2026-12-31 13:01",
-      "datetime": "2026-12-31 13:01",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzcte8859636.shtml",
-      "summary": "韩国生物制药企业三星生物制剂（Samsung Biologics Co．， Ltd．）宣布，将其收购瑞士多肽合同研发生产组织（CDMO）PolyPeptide Group AG...",
-      "relatedStocks": [
-        "创新药",
-        "医药"
-      ],
-      "bullConcepts": [
-        "创新药"
-      ],
-      "bearConcepts": [
-        "仿制药"
-      ],
-      "bullIndustries": [
-        "创新药",
-        "医疗器械"
-      ],
-      "bearIndustries": [
-        "仿制药"
-      ],
-      "heat": 24,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
