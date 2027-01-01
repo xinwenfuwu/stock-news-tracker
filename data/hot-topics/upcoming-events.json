@@ -1,76 +1,11 @@
 {
-  "generatedAt": "2027-01-01 23:30",
+  "generatedAt": "2027-01-02 05:15",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
-  "sourceCount": 7,
-  "calendarCount": 18,
+  "sourceCount": 5,
+  "calendarCount": 6,
   "seedCount": 5,
-  "autoCount": 6,
+  "autoCount": 1,
   "events": [
-    {
-      "id": "au1a5ry25",
-      "title": "秘鲁通胀超出所有市场预期 12月首都利马物价涨幅加快",
-      "tag": "金融/宏观/日程",
-      "date": "2027-01-01",
-      "region": "中国",
-      "scope": "cn",
-      "concept": "bank",
-      "source": "财联社",
-      "summary": "【秘鲁通胀超出所有市场预期 12月首都利马物价涨幅加快】财联社1月1日电，秘鲁首都利马通胀加速幅度超出预期，达到2023年以来最高水平。2026年利马消费者价格累计上涨7.46%，高于调查中全部8位经济学家的预期。此前，秘鲁央行货币政策委员会于12月意外决定将基准利率维持在4.50%不变。秘鲁央行下一次货币政策会议定于1月14日举行。",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "importance": 72,
-      "_auto": true
-    },
-    {
-      "id": "au19of4cg",
-      "title": "巴斯夫印度农业业务分拆方案于今日正式生效",
-      "tag": "宏观/综合/日程",
-      "date": "2027-01-01",
-      "region": "全球",
-      "scope": "world",
-      "concept": "macro",
-      "source": "环球市场播报",
-      "summary": "巴斯夫印度公司（BASF India Limited）拆分其农业解决方案业务的计划于今日（2027年1月1日）正式生效。根据安排方案，该农业业务已剥离并入独立实体巴斯夫农业解决方案印度...",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 59,
-      "_auto": true
-    },
-    {
-      "id": "au2f9ut2",
-      "title": "国家药监局《化妆品产品标准通则》1月1日起实施",
-      "tag": "宏观/综合/日程",
-      "date": "2027-01-01",
-      "region": "全球",
-      "scope": "world",
-      "concept": "macro",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2027-01-01 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 49,
-      "_auto": true
-    },
-    {
-      "id": "au79f7fh",
-      "title": "国家医疗保障局办公室印发《创新药等新上市药品首发价格挂网操作指引（试行）》",
-      "tag": "宏观/综合/日程",
-      "date": "2027-01-01",
-      "region": "全球",
-      "scope": "world",
-      "concept": "macro",
-      "source": "每日经济新闻·财经日历",
-      "summary": "计划于 2027-01-01 举行或公布，来源：每日经济新闻·财经日历。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 49,
-      "_auto": true
-    },
     {
       "id": "auyoa3zx",
       "title": "AMD CES 2027新闻发布会",
@@ -178,22 +113,6 @@
         "科技",
         "创投"
       ]
-    },
-    {
-      "id": "au1nde2qo",
-      "title": "英特尔任命新任首席会计官",
-      "tag": "宏观/综合/日程",
-      "date": "2027-02-01",
-      "region": "全球",
-      "scope": "world",
-      "concept": "macro",
-      "source": "环球市场播报",
-      "summary": "英特尔于12月31日披露，已任命维什努·文卡特什（Vishnu Gangaswamy Venkatesh）为公司副总裁兼首席会计官，任命将于2027年2月1日正式生效。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "importance": 51,
-      "_auto": true
     }
   ]
 }

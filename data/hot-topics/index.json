@@ -1,12 +1,13 @@
 {
-  "updatedAt": "2027-01-01T15:30:24.675Z",
-  "latest": "2027-01-01",
-  "latestBriefs": "2027-01-01",
+  "updatedAt": "2027-01-01T21:15:05.412Z",
+  "latest": "2027-01-02",
+  "latestBriefs": "2027-01-02",
   "keepDays": 60,
   "briefKeepTradingDays": 5,
-  "briefKeepDays": 5,
+  "briefKeepDays": 6,
   "briefCutoffISO": "2026-12-28",
   "dates": [
+    "2027-01-02",
     "2027-01-01",
     "2026-12-31",
     "2026-12-30",
@@ -59,6 +60,7 @@
     "2026-09-16"
   ],
   "briefsDates": [
+    "2027-01-02",
     "2027-01-01",
     "2026-12-31",
     "2026-12-30",
