@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2027-01-01 10:35",
+  "generatedAt": "2027-01-01 15:51",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 5,
-  "autoCount": 13,
+  "sourceCount": 7,
+  "autoCount": 23,
   "events": [
     {
-      "id": "ap17bxanm",
-      "title": "OpenAI公布55篇AI生成论文：有论文称爱因斯坦方程难定唯一未来 - 凤凰网科技",
+      "id": "ap1cjet43",
+      "title": "OpenAI总裁格雷格：新年快乐！确保通用人工智能（AGI）造福全人类的使命比以往任何时候都更加重要。我相信，我们携手能够创造更加光明的未来，并期待在2027年继续为此努力。",
       "tag": "人物/OpenAI",
       "region": "全球",
       "concept": "ai",
-      "time": "2027-01-01 10:11",
-      "datetime": "2027-01-01 10:11",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Wak45WkNxQ2ZsQ2d1MDhydkExd3kwZlRfWlhFY2tHUk9WMV9QeVBtc21wY0NPTlZNUXo2MmQ1N2QtRFZaM2dOcUl5VGc?oc=5",
-      "summary": "OpenAI公布55篇AI生成论文：有论文称爱因斯坦方程难定唯一未来 - 凤凰网科技",
+      "time": "2027-01-01 15:01",
+      "datetime": "2027-01-01 15:01",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnye4220129.d.html",
+      "summary": "OpenAI总裁格雷格：新年快乐！确保通用人工智能（AGI）造福全人类的使命比以往任何时候都更加重要。我相信，我们携手能够创造更加光明的未来，并期待在2027年继续为此努力。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -38,22 +38,300 @@
       "bearIndustries": [
         "传统IT服务"
       ],
+      "heat": 100,
+      "momentum": 36,
+      "shockHint": 38,
+      "_auto": true
+    },
+    {
+      "id": "apnddza2",
+      "title": "SpaceX发布Grok 5，马斯克称其“未受削弱”，暗讽Anthropic",
+      "tag": "人物/Anthropic",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2027-01-01 14:57",
+      "datetime": "2027-01-01 14:57",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5480229.shtml",
+      "summary": "SpaceX 旗下人工智能部门 SpaceXSI 周四推出了 Grok 5 测试版，进一步拓展其在前沿人工智能领域的布局；该模型旨在应用于编程、工程以及企业知识型工作。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 87,
+      "momentum": 41,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1vc6exo",
+      "title": "OpenAI与Anthropic被曝隐私数据外传，前者停用Codex相关功能，后者移除Claude追踪模块 - 虎嗅网",
+      "tag": "人物/OpenAI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2027-01-01 14:57",
+      "datetime": "2027-01-01 14:57",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qWTlhSm5nR1Z5bXdtM21IQk1MNENHbEtlMDQteG9PempNSTd2dEJaNHFUY0NlMXNsSVM0SW96QWdNR0k1bkpyZ1ZrY1dNaWZtZ3V4LQ?oc=5",
+      "summary": "OpenAI与Anthropic被曝隐私数据外传，前者停用Codex相关功能，后者移除Claude追踪模块 - 虎嗅网",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 87,
+      "momentum": 41,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apqpwqz4",
+      "title": "SemiAnalysis专家预测：2027年Anthropic的估值有望轻松达到4.75万亿美元",
+      "tag": "人物/Anthropic",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2027-01-01 15:49",
+      "datetime": "2027-01-01 15:49",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnye4249487.shtml",
+      "summary": "半导体研究机构SemiAnalysis的专家预测，随着企业对人工智能的应用、在网络安全方面的投入以及对前沿模型的需求不断加速，2027年Anthropic的估值有望增加一倍以上，达到4...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "半导体",
+        "人工智能",
+        "AI算力",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 100,
+      "momentum": 46,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apnelwme",
+      "title": "苹果 iPhone 18 标准版曝光：后摄药丸改独立凸起，取消双色背板",
+      "tag": "人物/苹果",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2027-01-01 15:41",
+      "datetime": "2027-01-01 15:41",
+      "source": "IT之家",
+      "url": "/1/050/774.htm",
+      "summary": "陷入苹果“iOS 26 泄密”纠纷的主播 Jon Prosser 今天（1 月 1 日）发布最新视频，渲染展示了苹果 iPhone 18 标准版。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 33,
+      "momentum": 41,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1p4ryaa",
+      "title": "1月1日，渐冻症患者、京东集团原副总裁蔡磊通过社交平台发布致渐冻症病友的新年公开信。在信中，谈及自己的情况，蔡磊表示，“我已经近两年没有尝过饭菜的味道，快三年几乎没有离开过卧室。…",
+      "tag": "人物/京东",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2027-01-01 15:38",
+      "datetime": "2027-01-01 15:38",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyk0448487.d.html",
+      "summary": "1月1日，渐冻症患者、京东集团原副总裁蔡磊通过社交平台发布致渐冻症病友的新年公开信。在信中，谈及自己的情况，蔡磊表示，“我已经近两年没有尝过饭菜的味道，快三年几乎没有离开过卧室。躺下时必须佩戴呼吸机，全身瘫软，完全丧失语言能力，甚至连自己的一口唾液都无法吞咽。没有肌肉的支撑，坐下臀部和腿部压痛麻木难忍，躺下全身如同磁铁一样被重力牢牢捆绑在床榻动弹不得，全身关节韧带拉扯酸痛，每…",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 46,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1feihqw",
+      "title": "特朗普：美国正努力将滞留在古巴的美国公民撤离",
+      "tag": "人物/特朗普",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2027-01-01 15:38",
+      "datetime": "2027-01-01 15:38",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyf9868254.d.html",
+      "summary": "【特朗普：美国正努力将滞留在古巴的美国公民撤离】据埃菲社2026年12月31日报道，美国总统特朗普12月31日表示，美国正努力将滞留在古巴的美国公民撤离，而目前大多数航空公司仍暂停两国间的直飞航班。“我们正努力将他们接回。”特朗普在接受美国全国广播公司新闻台电话采访时表示，但未透露更多细节。（参考消息）",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 60,
+      "momentum": 41,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap1s70vay",
+      "title": "内塔尼亚胡：已准备好与美国共同行动，必要时先单独行动",
+      "tag": "人物/内塔尼亚胡",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2027-01-01 15:28",
+      "datetime": "2027-01-01 15:28",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyk0441863.d.html",
+      "summary": "【内塔尼亚胡：已准备好与美国共同行动，必要时先单独行动】以色列前总理内塔尼亚胡周四在耶路撒冷表示，以色列已经做好了与华盛顿并肩作战或单独升级冲突的准备。内塔尼亚胡说：“几个月来，我一直告诉特朗普总统，我们必须对伊朗给予决定性打击，并为推翻伊朗最高领袖政权奠定基础。”内塔尼亚胡补充说，他“已经让以色列国防军做好了两种准备——与美国共同行动，以及在必要时首先单独行动”。（中新社）",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 29,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apr7ozr1",
+      "title": "马斯克：2027年快乐。今年将会非常精彩！",
+      "tag": "人物/马斯克",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2027-01-01 15:25",
+      "datetime": "2027-01-01 15:25",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnym5494990.d.html",
+      "summary": "马斯克：2027年快乐。今年将会非常精彩！",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
       "heat": 51,
       "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap1hg26e9",
-      "title": "中华老字号：荣宝斋加厚强吸磁吸对联 21.8 → 8.8 元京东发车",
+      "id": "apnm284u",
+      "title": "京东自营 93 元：伊利富硒高钙奶粉礼盒 79 元 2 罐限时秒杀（2.8 斤）",
       "tag": "人物/京东",
       "region": "全球",
       "concept": "macro",
-      "time": "2027-01-01 10:13",
-      "datetime": "2027-01-01 10:13",
+      "time": "2027-01-01 14:59",
+      "datetime": "2027-01-01 14:59",
       "source": "IT之家",
-      "url": "https://lapin.ithome.com/html/digi/1050704.htm",
-      "summary": "中华老字号：荣宝斋加厚强吸磁吸对联 21.8 → 8.8 元京东发车",
+      "url": "https://lapin.ithome.com/html/digi/1050770.htm",
+      "summary": "京东自营 93 元：伊利富硒高钙奶粉礼盒 79 元 2 罐限时秒杀（2.8 斤）",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -70,21 +348,21 @@
         "顺周期"
       ],
       "heat": 24,
-      "momentum": 36,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "apzdqh06",
-      "title": "特朗普称对伊朗没有迫在眉睫的行动",
+      "id": "ap1b0guvx",
+      "title": "特朗普称没听说伊朗多地爆炸",
       "tag": "人物/特朗普",
       "region": "美国",
       "concept": "defense",
-      "time": "2027-01-01 10:06",
-      "datetime": "2027-01-01 10:06",
+      "time": "2027-01-01 15:48",
+      "datetime": "2027-01-01 15:48",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579139",
-      "summary": "当地时间2026年12月31日晚，美国总统特朗普在被媒体问及“#伊朗南部多地据报发生爆炸#”一事时表示，自己“尚未听说此事”，并称“没有迫在眉睫的行动”。被问及是否在筹划恢复对伊朗的打击时，特朗普称“无可奉告”。",
+      "url": "https://www.cls.cn/detail/2579221",
+      "summary": "当地时间12月31日晚至次日凌晨，有报道称伊朗南部包括阿巴斯港在内的多地传出爆炸声。但美国、伊朗均否认当晚美军实施空袭行动。美国总统特朗普当晚在佛罗里达州海湖庄园被记者问及此事，称自己“没听说此事”，还称目前“没有迫在眉睫的行动”，“但伊朗确实行为不端”。特朗普此前多次称可能恢复对伊朗的打击。据知情人士透露，美国国家安全团队12月30日在佛罗里达州海湖庄园讨论了各项方案。另据…",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -110,56 +388,83 @@
       "_auto": true
     },
     {
-      "id": "ap12wovra",
-      "title": "华为乾崑智驾云端智算规模占全国2%",
-      "tag": "人物/华为",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2027-01-01 09:38",
-      "datetime": "2027-01-01 09:38",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579131",
-      "summary": "财联社1月1日电，记者获悉，华为乾崑智驾2026年研发投入接近200亿元，其中云端训练算力投入80亿元，云端智算规模达60 EFLOPS，约占全国智算总规模的2%。",
+      "id": "ap1a7b4xd",
+      "title": "开特斯拉飞跃前车：Grok 5 造出旧金山赛道游戏、1609 公里任你飙，马斯克直呼“要成爆款”",
+      "tag": "人物/特斯拉",
+      "region": "美国",
+      "concept": "evTax",
+      "time": "2027-01-01 14:32",
+      "datetime": "2027-01-01 14:32",
+      "source": "IT之家",
+      "url": "/1/050/764.htm",
+      "summary": "全球首富埃隆 · 马斯克旗下 SpaceXSI 公司昨日（2026 年 12 月 31 日）以测试版，发布 Grok 5 模型。在官方演示中，团队制作了一款浏览器竞速游戏，把整座旧金山做成了赛道，马斯克随后评论称：“这是一款很有潜力成为爆款游戏的作品”。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "特斯拉",
+        "比亚迪"
       ],
       "bullConcepts": [
-        "算力",
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "智能驾驶",
+        "动力电池"
       ],
       "bearConcepts": [
-        "传统软件"
+        "传统车企"
       ],
       "bullIndustries": [
-        "计算机",
-        "通信",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "智能驾驶",
+        "锂电池"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "传统汽车制造"
       ],
-      "heat": 24,
+      "heat": 38,
       "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap1j822ss",
-      "title": "OpenAI编程负责人发“道歉”帖文谈功能与额度重置，美媒称其模仿Anthropic声明 - 凤凰网科技",
-      "tag": "人物/OpenAI",
+      "id": "apm5r3jh",
+      "title": "马斯克 SpaceX 晒 2026 成绩：人类首次“双回收”、火箭复用 37 次创纪录、平均约 2.7 天发射一次",
+      "tag": "人物/SpaceX",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2027-01-01 13:42",
+      "datetime": "2027-01-01 13:42",
+      "source": "IT之家",
+      "url": "/1/050/757.htm",
+      "summary": "全球首富埃隆 · 马斯克（Elon Musk）旗下航天公司 SpaceX 今天（2027 年 1 月 1 日）在 X 平台发布推文，宣布团队在 2026 年完成 136 次猎鹰火箭发射任务和 5 次星舰飞行任务。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "商业航天",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 60,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apkcql8l",
+      "title": "Meta首席人工智能官汪滔道歉，曾说“跟AI相比人类简直是弱智”、科技巨企“敲骨吸髓”掏空社会 - ThePaper.cn",
+      "tag": "人物/Meta",
       "region": "全球",
       "concept": "ai",
-      "time": "2027-01-01 08:29",
-      "datetime": "2027-01-01 08:29",
+      "time": "2027-01-01 11:15",
+      "datetime": "2027-01-01 11:15",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB0RjhadHI0Vzg0NkJqMUo4LXJxVzRSaHFadVprbGRJTEt3WWlMTlMzdVJvS3ZiR0dBTHRFZG5xTTBjWkFqOG5hbXZZSWs?oc=5",
-      "summary": "OpenAI编程负责人发“道歉”帖文谈功能与额度重置，美媒称其模仿Anthropic声明 - 凤凰网科技",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hUGJmX08wQnAzOHZKU1hONlhhX19KTWt1Q0FxTWdWQ0NBdTlvbjAzQjNiYzRaazNrVXdRZkVTNnJzeUROclJIai1sSzlrRk9KazZaOUlQdTVEOWJLSVhtcQ?oc=5",
+      "summary": "Meta首席人工智能官汪滔道歉，曾说“跟AI相比人类简直是弱智”、科技巨企“敲骨吸髓”掏空社会 - ThePaper.cn",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -183,22 +488,22 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 60,
+      "heat": 38,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "apk1p48j",
-      "title": "惨烈！英伟达 2026 股价大跌近 28%、市值蒸发 43.75%，三个月跌去 2.52 万亿美元近半个自己",
-      "tag": "人物/英伟达",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2027-01-01 08:42",
-      "datetime": "2027-01-01 08:42",
-      "source": "IT之家",
-      "url": "/1/050/686.htm",
-      "summary": "截至 2026 年最后一个交易日，英伟达公司 2026 年股价下跌 27.69 %，市值蒸发 1.3 万亿美元，创 2022 年以来最差年度表现。",
+      "id": "ap1u4p5ho",
+      "title": "Meta人工智能负责人向员工致歉：“我不认为人类愚蠢，也不认为人类可以被取代”",
+      "tag": "人物/Meta",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2027-01-01 07:23",
+      "datetime": "2027-01-01 07:23",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawap9973290.shtml",
+      "summary": "当地时间周四，Meta首席人工智能官亚历山大·王（中文名汪滔）就其此前贬低人类智能的私下言论，向同事们表达了歉意。 在一份发给Meta员工的备忘录中，王表示...",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -220,90 +525,93 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 51,
+      "heat": 38,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ap153ogtb",
+      "title": "美团黑珍珠十周年发榜在即，元旦假期黑珍珠餐厅预订量同比增长11%",
+      "tag": "人物/美团",
+      "region": "全球",
+      "concept": "luxury",
+      "time": "2027-01-01 14:36",
+      "datetime": "2027-01-01 14:36",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnym5467757.d.html",
+      "summary": "【美团黑珍珠十周年发榜在即，元旦假期黑珍珠餐厅预订量同比增长11%】临近元旦假期，“转场式跨年”成假日消费新趋势，带动品质餐饮预订升温。家庭团聚、好友聚会等需求集中释放，除了菜品口味，消费者也更加注重用餐环境、服务品质和节日仪式感。美团数据显示，2027年元旦假期三天，黑珍珠餐厅预订量同比增长11.01%，预订量排名前十的城市中，有9座城市实现同比增长。",
+      "relatedStocks": [
+        "消费龙头"
+      ],
+      "bullConcepts": [
+        "内需消费"
+      ],
+      "bearConcepts": [
+        "高端可选消费"
+      ],
+      "bullIndustries": [
+        "零售",
+        "文旅"
+      ],
+      "bearIndustries": [
+        "奢侈品"
+      ],
+      "heat": 56,
       "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap1mq88hg",
-      "title": "Win11 将迎史诗级视觉统一：微软改造约 30 年 MMC 老古董界面，全力优化 WinUI 显示密度",
-      "tag": "人物/微软",
+      "id": "ap1xnvtob",
+      "title": "特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品",
+      "tag": "人物/特斯拉",
       "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-01 08:19",
-      "datetime": "2027-01-01 08:19",
-      "source": "IT之家",
-      "url": "/1/050/684.htm",
-      "summary": "科技媒体 Windows Latest 今天（1 月 1 日）发布博文，通过审查 GitHub 仓库代码变动，发现微软正在推进 Windows 11 界面原生 WinUI 改造，覆盖设备管理器、磁盘管理等。",
+      "concept": "green",
+      "time": "2027-01-01 08:45",
+      "datetime": "2027-01-01 08:45",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4401908.shtml",
+      "summary": "特斯拉周四在X上发布了一段时长2分39秒的视频，展示了第三代“擎天柱”机器人踢足球、双机协同搬运沙发、分拣商品、拧螺栓等能力。",
       "relatedStocks": [
-        "宽基指数"
+        "特斯拉",
+        "比亚迪"
       ],
       "bullConcepts": [
-        "防御板块"
+        "智能驾驶",
+        "动力电池"
       ],
       "bearConcepts": [
-        "周期股"
+        "传统车企"
       ],
       "bullIndustries": [
-        "公用事业"
+        "智能驾驶",
+        "锂电池"
       ],
       "bearIndustries": [
-        "顺周期"
+        "传统汽车制造"
       ],
-      "heat": 24,
+      "heat": 46,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ap9fo0pq",
-      "title": "雷军率先“交卷”：2026 年，小米汽车全年交付超 43 万台",
-      "tag": "人物/小米",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-01 08:13",
-      "datetime": "2027-01-01 08:13",
-      "source": "IT之家",
-      "url": "/1/050/683.htm",
-      "summary": "小米创办人、董事长兼 CEO@雷军 在新年第一天汇报了小米汽车的新进展：2026 年，小米汽车全年交付量超过 43 万台。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 60,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ap17ia04x",
-      "title": "周五你需要知道的隔夜全球要闻：特朗普称尚未决定是否再袭伊朗；美股连续第四年上涨；2026年布伦特原油大涨超48% 白银期货下跌40%",
-      "tag": "人物/特朗普",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2027-01-01 06:48",
-      "datetime": "2027-01-01 06:48",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579093",
-      "summary": "【周五你需要知道的隔夜全球要闻：特朗普称尚未决定是否再袭伊朗；美股连续第四年上涨；2026年布伦特原油大涨超48% 白银期货下跌40%】 1、美国总统特朗普接受电话采访时表示，他尚未决定是否要对伊朗再次发动大规模打击。 2、据美国投资公司协会（ICI），美国货币市场基金资产升至8.088万亿美元。 3、据美国联邦住宅贷款抵押公司房地美，美国上周30年期固定利率抵押贷款平均利率…",
+      "id": "ap2ndcq8",
+      "title": "拉加德祝贺欧元流通25周年：欧元区已扩至21国、惠及3.58亿民众",
+      "tag": "人物/拉加德",
+      "region": "中国",
+      "concept": "bank",
+      "time": "2027-01-01 07:17",
+      "datetime": "2027-01-01 07:17",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4343565.shtml",
+      "summary": "欧洲央行行长克里斯蒂娜·拉加德（Christine Lagarde）在新年贺词中表示，2002年1月1日欧元纸币和硬币首次正式进入流通；25年后的今天...",
       "relatedStocks": [
         "美股科技",
         "黄金"
       ],
       "bullConcepts": [
-        "石油",
         "黄金",
         "防御板块"
       ],
@@ -311,7 +619,6 @@
         "高估值成长股"
       ],
       "bullIndustries": [
-        "石油石化",
         "银行",
         "黄金"
       ],
@@ -324,61 +631,33 @@
       "_auto": true
     },
     {
-      "id": "ap85y1yw",
-      "title": "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿",
-      "tag": "人物/SpaceX",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-01 08:01",
-      "datetime": "2027-01-01 08:01",
-      "source": "IT之家",
-      "url": "/1/050/682.htm",
-      "summary": "SpaceXSI 正式推出 Grok 5 测试版，首批面向 Ultra 订阅用户和受邀测试者开放。根据介绍，换用新模型后，Grok Bot 首次回复用户消息的速度提升约 60%。",
+      "id": "apx8a4uy",
+      "title": "英特尔任命新任首席会计官，提供价值600万美元的入职激励",
+      "tag": "人物/英特尔",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2027-01-01 14:41",
+      "datetime": "2027-01-01 14:41",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnyf9836548.shtml",
+      "summary": "英特尔于12月31日披露，已任命维什努·文卡特什（Vishnu Gangaswamy Venkatesh）为公司副总裁兼首席会计官，任命将于2027年2月1日正式生效。",
       "relatedStocks": [
-        "宽基指数"
+        "美股科技",
+        "黄金"
       ],
       "bullConcepts": [
+        "黄金",
         "防御板块"
       ],
       "bearConcepts": [
-        "周期股"
+        "高估值成长股"
       ],
       "bullIndustries": [
-        "公用事业"
+        "银行",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "apmr66fb",
-      "title": "自然成熟富含 VC：京东四川春见耙耙柑 3.5 元 / 斤源头直发，颗粒饱满清甜无渣",
-      "tag": "人物/京东",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-01 09:06",
-      "datetime": "2027-01-01 09:06",
-      "source": "IT之家",
-      "url": "https://lapin.ithome.com/html/digi/1050689.htm",
-      "summary": "自然成熟富含 VC：京东四川春见耙耙柑 3.5 元 / 斤源头直发，颗粒饱满清甜无渣",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
+        "高杠杆地产"
       ],
       "heat": 24,
       "momentum": 26,
@@ -386,16 +665,16 @@
       "_auto": true
     },
     {
-      "id": "ap1mmsmpr",
-      "title": "Meta AI 主管汪滔为“人类愚蠢”言论致歉 - BBC",
-      "tag": "人物/Meta",
+      "id": "ap10k5pwl",
+      "title": "微软：2027 年将是 Windows Server 2028 大有看头的一年",
+      "tag": "人物/微软",
       "region": "全球",
       "concept": "ai",
-      "time": "2026-12-31 12:48",
-      "datetime": "2026-12-31 12:48",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GMDMxLUc5Y2VqT29adW1fM2VhNEhqZXlGS3lBRnhVRGl2eDhCZl9yT0hGeGJzdFYwR2NiWkhtNEpPWjdoa21LbXhJNmhuYm90TTVUYzdJNFV4RHc4SmItZ2tteFkyQjDSAWxBVV95cUxQcmtyVGloYkVGcG1fenJ0aVFTTzdCcDJoNHdyTWYwS01URHVYVmhpUkYzOF9MVjFPd2VWVGJWZ3hRS3pjR0tmRE5FV1RrZzlTX0lVTnpGSERjQ1VSNVhNWF9VaDFnMlVLdlZ3QUo?oc=5",
-      "summary": "Meta AI 主管汪滔为“人类愚蠢”言论致歉 - BBC",
+      "time": "2027-01-01 14:36",
+      "datetime": "2027-01-01 14:36",
+      "source": "IT之家",
+      "url": "/1/050/765.htm",
+      "summary": "继 2026 年 11 月公布 Windows Server 2028 预览版后，微软趁着岁末年初再度为新系统预热，宣称 2027 年将是 Windows Server 2028 的“重头年”，AI、安全、存储和虚拟化等方面均有重大升级。",
       "relatedStocks": [
         "英伟达",
         "微软",
@@ -419,51 +698,104 @@
       "bearIndustries": [
         "传统IT服务"
       ],
+      "heat": 46,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "apjxqvu2",
+      "title": "马斯克牵手前女友，与鲁比奥一同现身特朗普新年派对",
+      "tag": "人物/马斯克",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2027-01-01 11:52",
+      "datetime": "2027-01-01 11:52",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/world/gjcj/2027-01-01/doc-inkhcnyf9808989.shtml",
+      "summary": "来源：今日俄罗斯 当地时间2026年12月31日晚间，美国国务卿鲁比奥与美国企业家马斯克一同现身美国总统特朗普在海湖庄园举办的新年前夜派对。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
       "heat": 24,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "apxzw15x",
-      "title": "特斯拉首次公开展示第三代人形机器人Optimus实际运行画面",
-      "tag": "人物/特斯拉",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2027-01-01 09:19",
-      "datetime": "2027-01-01 09:19",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579125",
-      "summary": "【特斯拉首次公开展示第三代人形机器人Optimus实际运行画面】财联社1月1日电，美国当地时间12月31日（周四），特斯拉正式发布第三代人形机器人 Optimus Gen 3（V3）的首支官方演示视频，此次亮相较公司原计划的2026年第一季度推迟了约九个月。特斯拉强调，演示中所有动作均由机器人依靠机载摄像头与本地AI算力自主完成，全程无人工远程操控。视频展示了两台机器人户外1…",
+      "id": "ap1bvb3z2",
+      "title": "公司与红果短剧、字节跳动是否存在业务合作？银座股份回应",
+      "tag": "人物/字节跳动",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2027-01-01 14:20",
+      "datetime": "2027-01-01 14:20",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnye4193846.d.html",
+      "summary": "【公司与红果短剧、字节跳动是否存在业务合作？银座股份回应】近日，公司回答表示，公司现阶段未开展短剧相关业务。关于抖音平台，公司系借助抖音等第三方平台开展线上营销、短视频与直播引流、本地生活团券等日常经营业务。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "人形机器人",
-        "机器人",
-        "人工智能",
-        "算力",
-        "AI算力",
-        "半导体"
+        "防御板块"
       ],
       "bearConcepts": [
-        "传统软件"
+        "周期股"
       ],
       "bullIndustries": [
-        "机械设备",
-        "计算机",
-        "通信",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "公用事业"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "顺周期"
       ],
-      "heat": 46,
+      "heat": 24,
       "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "aprfyuhw",
+      "title": "比亚迪电子：执行董事江向荣被刑拘",
+      "tag": "人物/比亚迪",
+      "region": "中国",
+      "concept": "nev",
+      "time": "2027-01-01 07:26",
+      "datetime": "2027-01-01 07:26",
+      "source": "红星新闻",
+      "url": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2027-01-01/doc-inkhawan4351313.shtml",
+      "summary": "12月31日，港股上市公司比亚迪电子发布公告称，公司董事会于12月30日获悉，执行董事江向荣已被公安机关刑事拘留，有关部门正在进行调查。",
+      "relatedStocks": [
+        "特斯拉",
+        "比亚迪"
+      ],
+      "bullConcepts": [
+        "智能驾驶",
+        "动力电池"
+      ],
+      "bearConcepts": [
+        "传统车企"
+      ],
+      "bullIndustries": [
+        "智能驾驶",
+        "锂电池"
+      ],
+      "bearIndustries": [
+        "传统汽车制造"
+      ],
+      "heat": 24,
+      "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },

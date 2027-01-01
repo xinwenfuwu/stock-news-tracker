@@ -1,9 +1,86 @@
 {
-  "generatedAt": "2027-01-01 10:35",
+  "generatedAt": "2027-01-01 15:51",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 5,
-  "autoCount": 8,
+  "sourceCount": 7,
+  "autoCount": 18,
   "events": [
+    {
+      "id": "ab1cjet43",
+      "title": "OpenAI总裁格雷格：新年快乐！确保通用人工智能（AGI）造福全人类的使命比以往任何时候都更加重要。我相信，我们携手能够创造更加光明的未来，并期待在2027年继续为此努力。",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2027-01-01 15:01",
+      "datetime": "2027-01-01 15:01",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnye4220129.d.html",
+      "summary": "OpenAI总裁格雷格：新年快乐！确保通用人工智能（AGI）造福全人类的使命比以往任何时候都更加重要。我相信，我们携手能够创造更加光明的未来，并期待在2027年继续为此努力。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 100,
+      "momentum": 36,
+      "shockHint": 38,
+      "_auto": true
+    },
+    {
+      "id": "abbwl47j",
+      "title": "抗量子安全方案初现共识，比特币2026年收官日短暂重返5万美元关口",
+      "tag": "科技/量子",
+      "region": "美国",
+      "concept": "quantum",
+      "time": "2027-01-01 01:08",
+      "datetime": "2027-01-01 01:08",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafew0196312.shtml",
+      "summary": "在2026年最后一个交易日，受底层安全升级方案有望达成共识的消息提振，比特币一度收复50，000美元重要心理关口。但受宏观避险情绪升温及地缘政治风险影响...",
+      "relatedStocks": [
+        "国盾量子",
+        "光迅科技",
+        "科大国创"
+      ],
+      "bullConcepts": [
+        "量子科技",
+        "网络安全",
+        "数字货币",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统加密体系"
+      ],
+      "bullIndustries": [
+        "电子",
+        "计算机",
+        "通信"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 38,
+      "_auto": true
+    },
     {
       "id": "abxowdo1",
       "title": "对话｜数学史家曲安京：AI证明黎曼猜想意味着什么 - 财新",
@@ -37,16 +114,152 @@
       "_auto": true
     },
     {
-      "id": "abzdqh06",
-      "title": "特朗普称对伊朗没有迫在眉睫的行动",
+      "id": "ab1jlfnuc",
+      "title": "据加沙地带医院消息，自1日黎明以来，以军连续对加沙地带北部加沙城和加沙地带中部的代尔拜拉赫发动空袭，目前已造成包括2名儿童和2名妇女在内的10人死亡。",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2027-01-01 15:08",
+      "datetime": "2027-01-01 15:08",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2579213",
+      "summary": "据加沙地带医院消息，自1日黎明以来，以军连续对加沙地带北部加沙城和加沙地带中部的代尔拜拉赫发动空袭，目前已造成包括2名儿童和2名妇女在内的10人死亡。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 38,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1aq9uyf",
+      "title": "战火、AI黑客以及大国科技博弈！2027年三大风险压顶美股，“美联储兜底”信仰恐遭颠覆",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2027-01-01 15:09",
+      "datetime": "2027-01-01 15:09",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2027-01-01/doc-inkhcnyk0437090.shtml",
+      "summary": "2026年，尽管战火不断、市场担忧AI泡沫破裂、美联储重启加息周期，美股仍连续第四年收涨。华尔街多位顶级策略师押注，2027年美股有望连续第五年上涨。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 46,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abk1cyxa",
+      "title": "印尼中苏拉威西省洪灾已致5人死亡 约12人失踪",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2027-01-01 15:38",
+      "datetime": "2027-01-01 15:38",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2579220",
+      "summary": "【印尼中苏拉威西省洪灾已致5人死亡 约12人失踪】财联社1月1日电，据印尼灾害管理机构2027年1月1日消息，印尼中苏拉威西省帕里吉莫乌通县前一日发生洪灾，目前死亡人数已升至5人，另有约12人失踪。据了解，持续强降雨导致当地河流水位迅速上涨，引发洪水，两个村庄受灾。目前，当地灾害管理机构正在受灾地区开展救援工作，并搜寻失踪人员。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 29,
+      "momentum": 41,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab19rs68l",
+      "title": "阿曼苏哈尔港外一艘油轮遭不明抛射物击中发生爆炸，海湾航运警报再响",
+      "tag": "贸易/供应链",
+      "region": "欧洲",
+      "concept": "trade",
+      "time": "2027-01-01 15:13",
+      "datetime": "2027-01-01 15:13",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5488677.shtml",
+      "summary": "据英国海上贸易行动办公室（UKMTO）发布的最新海上安全通报报道，当地时间周五（1月1日），一艘油轮在阿曼北部港口城市苏哈尔（Sohar）近海报告遭到一枚不明抛射物击中并发...",
+      "relatedStocks": [
+        "跨境电商",
+        "航运"
+      ],
+      "bullConcepts": [
+        "内需",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "出口链"
+      ],
+      "bullIndustries": [
+        "跨境电商",
+        "内需消费"
+      ],
+      "bearIndustries": [
+        "出口制造",
+        "航运"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1b0guvx",
+      "title": "特朗普称没听说伊朗多地爆炸",
       "tag": "地缘/政治",
       "region": "美国",
       "concept": "defense",
-      "time": "2027-01-01 10:06",
-      "datetime": "2027-01-01 10:06",
+      "time": "2027-01-01 15:48",
+      "datetime": "2027-01-01 15:48",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579139",
-      "summary": "当地时间2026年12月31日晚，美国总统特朗普在被媒体问及“#伊朗南部多地据报发生爆炸#”一事时表示，自己“尚未听说此事”，并称“没有迫在眉睫的行动”。被问及是否在筹划恢复对伊朗的打击时，特朗普称“无可奉告”。",
+      "url": "https://www.cls.cn/detail/2579221",
+      "summary": "当地时间12月31日晚至次日凌晨，有报道称伊朗南部包括阿巴斯港在内的多地传出爆炸声。但美国、伊朗均否认当晚美军实施空袭行动。美国总统特朗普当晚在佛罗里达州海湖庄园被记者问及此事，称自己“没听说此事”，还称目前“没有迫在眉睫的行动”，“但伊朗确实行为不端”。特朗普此前多次称可能恢复对伊朗的打击。据知情人士透露，美国国家安全团队12月30日在佛罗里达州海湖庄园讨论了各项方案。另据…",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -72,16 +285,90 @@
       "_auto": true
     },
     {
-      "id": "ab1biqr3o",
-      "title": "英国海上贸易行动办公室（UKMTO）表示，一艘油轮报告称，在阿曼附近遭炮弹击中并发生爆炸。",
+      "id": "ab1ymg1ql",
+      "title": "谷歌、Anthropic接连遭遇网络攻击，网络安全股成为美股年末焦点",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2027-01-01 14:02",
+      "datetime": "2027-01-01 14:02",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5445624.shtml",
+      "summary": "随着人工智能行业的网络安全问题日益突出，网络安全概念股在2026年最后几个交易日受到资金追捧。谷歌和Anthropic相继披露遭遇针对人工智能模型的网络攻击...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 74,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abymryh",
+      "title": "伊朗局势再生变数：10年期美债收益率收破5%，创2001年以来年末新高",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2027-01-01 11:25",
+      "datetime": "2027-01-01 11:25",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakq0570433.shtml",
+      "summary": "由于对美伊外交缺乏进展以及伊朗在霍尔木兹海峡持续袭击船只感到日益受挫，美国总统特朗普及其高级顾问正在权衡对伊朗发动新一轮军事打击...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab8mzxtt",
+      "title": "精炼铜突遭15%关税、2028年翻倍至30%！期铜盘中创历史最大涨幅",
       "tag": "贸易/供应链",
-      "region": "欧洲",
-      "concept": "trade",
-      "time": "2027-01-01 08:28",
-      "datetime": "2027-01-01 08:28",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579115",
-      "summary": "英国海上贸易行动办公室（UKMTO）表示，一艘油轮报告称，在阿曼附近遭炮弹击中并发生爆炸。",
+      "region": "美国",
+      "concept": "antitrust",
+      "time": "2027-01-01 11:23",
+      "datetime": "2027-01-01 11:23",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakm9988905.shtml",
+      "summary": "美国政府意外宣布对进口精炼铜征收15%的关税，直接点燃了市场对全球铜供应进一步紧缩的担忧，推动国际铜价在2026年最后一个交易日出现历史性飙升。",
       "relatedStocks": [
         "跨境电商",
         "航运"
@@ -101,88 +388,22 @@
         "出口制造",
         "航运"
       ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "aboy9b6m",
-      "title": "伊朗多地跨年夜传出爆炸声 美军否认对伊朗发动袭击",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2027-01-01 08:32",
-      "datetime": "2027-01-01 08:32",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579116",
-      "summary": "【伊朗多地跨年夜传出爆炸声 美军否认对伊朗发动袭击】财联社1月1日电，据媒体援引美国中央司令部（CENTCOM）消息人士报道，针对伊朗南部多地于跨年夜（当地时间2026年12月31日晚至2027年1月1日凌晨）传出爆炸声的消息，美军方面已明确否认对伊朗发动了任何军事袭击。此前，伊朗南部阿巴斯港、格什姆岛及中部伊斯法罕等地接连传出爆炸声，伊朗国家电视台随后亦否认阿巴斯港机场遭到…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab10kjz8",
-      "title": "法院裁定：恒大地产集团破产",
-      "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2027-01-01 08:18",
-      "datetime": "2027-01-01 08:18",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579107",
-      "summary": "据广州中级人民法院公告，法院于2026年8月21日裁定受理恒大地产集团有限公司破产清算一案，并指定清算组担任管理人。经专项审计及实际清查，恒大地产不能清偿到期债务，且资产不足以清偿全部债务，无人提出重整或和解申请。依照《中华人民共和国企业破产法》相关规定，广州中院于2026年12月31日裁定，宣告恒大地产集团有限公司破产。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
       "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1pf6yrx",
-      "title": "胡塞武装媒体：沙特空袭也门塞利夫港致4人死亡",
+      "id": "abduhto5",
+      "title": "美伊双方均否认“美军空袭伊朗南部”传闻，地区五国外长本周日将访德黑兰斡旋",
       "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2027-01-01 07:44",
-      "datetime": "2027-01-01 07:44",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579102",
-      "summary": "【胡塞武装媒体：沙特空袭也门塞利夫港致4人死亡】财联社1月1日电，也门胡塞武装控制的马西拉电视台12月31日报道称，沙特阿拉伯当天两次空袭也门西部荷台达省塞利夫港，造成至少4人死亡、11人受伤。报道称，沙特当天还空袭拉赫季省南部一处临时住所，造成包括妇女和儿童在内8人死亡。胡塞武装军事发言人叶海亚·萨雷亚同日称，沙特在过去24小时内对包括也门首都萨那在内的多个目标发动206次…",
+      "time": "2027-01-01 08:51",
+      "datetime": "2027-01-01 08:51",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4405496.shtml",
+      "summary": "当地时间1月1日凌晨，伊朗南部沿海城市阿巴斯港（Bandar Abbas）及格什姆岛（Qeshm Island）传出数声爆炸声，部分以色列媒体一度援引非官方消息猜测美军对伊朗境内发动了新...",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -208,51 +429,16 @@
       "_auto": true
     },
     {
-      "id": "ab1m5qzxw",
-      "title": "刚果（金）政府与反政府联盟同意人道主义停火",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-01 07:30",
-      "datetime": "2027-01-01 07:30",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579100",
-      "summary": "【刚果（金）政府与反政府联盟同意人道主义停火】财联社1月1日电，刚果（金）政府12月31日发布声明说，刚政府与反政府政治军事联盟“国家重建阵线”同意实施为期一个月的人道主义停火。声明说，停火将于刚果（金）东部时间31日22时生效，为期一个月，经双方同意可延长。停火期间，双方将为受冲突影响地区的人道主义援助提供便利，保障人员及物资自由通行。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1y73amv",
-      "title": "伊朗称捣毁一涉摩萨德武器走私网络",
+      "id": "ab1pj2rt5",
+      "title": "美国国务院称刚果（金）与卢旺达支持的叛军将停火一个月",
       "tag": "地缘/政治",
       "region": "美国",
       "concept": "defense",
-      "time": "2027-01-01 07:27",
-      "datetime": "2027-01-01 07:27",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579099",
-      "summary": "财联社1月1日电，据伊朗伊斯兰共和国广播电视台12月31日报道，伊朗情报部门捣毁一个与以色列情报和特勤局（摩萨德）有关联的武器走私网络，逮捕该网络全部18名成员。报道说，该网络成员受摩萨德和美国中央情报局指使，企图从伊拉克向伊朗境内运送大量武器并分发给伊朗境内的“暴徒和恐怖分子”，以配合美国和以色列可能对伊朗发动的军事打击。报道说，伊朗伊斯兰革命卫队情报组织在对该网络成员实施…",
+      "time": "2027-01-01 07:23",
+      "datetime": "2027-01-01 07:23",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4347789.shtml",
+      "summary": "根据美国国务院发布的一份双方联合声明，刚果民主共和国与“国家重建阵线”（Front for the Refoundation of the Nation）同意在所有活跃战线上实行长达一个月的人道主义停火...",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -271,6 +457,189 @@
       "bearIndustries": [
         "航空",
         "旅游"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "aba577fz",
+      "title": "加拿大政府建议民众储备应急现金，随后银行迎来创纪录的取现潮",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2027-01-01 06:24",
+      "datetime": "2027-01-01 06:24",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkharuq4442385.shtml",
+      "summary": "加拿大政府建议民众储备现金，以应对金融机构可能遭遇的人工智能辅助网络攻击，此后流通中的加元现金规模激增。 两周前，加拿大政府发布了一份应急准备清单...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1aokkgj",
+      "title": "委内瑞拉原油追踪：2026年出口量达94.3万桶/日，创八年新高",
+      "tag": "能源/资源",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2027-01-01 02:50",
+      "datetime": "2027-01-01 02:50",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamnu0113351.shtml",
+      "summary": "根据汇编的港口文件和船舶动态数据，在尼古拉斯·马杜罗下台后的第一年，委内瑞拉原油出口量创下了自2018年以来的最高水平。",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "石油",
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油石化",
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 46,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1mm5mmd",
+      "title": "韩国首尔大学电子邮件系统遭网络攻击，导致数据泄露",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2027-01-01 13:09",
+      "datetime": "2027-01-01 13:09",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhchsn0497764.shtml",
+      "summary": "韩国首尔大学 （SNU）周五表示， 一次网络攻击导致使用该校邮箱账号的学生、教职员工及工作人员的个人信息遭到泄露。这一事件距该校图书馆网站遭黑客入侵仅过去一个月。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abdpvts4",
+      "title": "防AI网攻先囤现钞？加拿大现钞流通量创1980年以来最大单周跳增",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2027-01-01 11:40",
+      "datetime": "2027-01-01 11:40",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhchsn0447688.shtml",
+      "summary": "两周前，加拿大政府发布了一份应急准备清单，旨在帮助加拿大民众应对可能针对银行、移动通信网络和零售商铺发起的人工智能辅助网络攻击。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abvd115j",
+      "title": "全球央行集体“叛变”：2026，降息梦碎的加息年！",
+      "tag": "金融/宏观",
+      "region": "中国",
+      "concept": "bank",
+      "time": "2027-01-01 10:31",
+      "datetime": "2027-01-01 10:31",
+      "source": "滚动播报",
+      "url": "https://finance.sina.com.cn/world/2027-01-01/doc-inkhcakr5599813.shtml",
+      "summary": "来源：格隆汇 2026年，全球央行货币政策以“急转弯”收官。 年初，市场还在讨论“降息终点”；年底，全球央行上演加息僵局。 2月底，美以空袭伊朗成为全年资产价格与政策路径的...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
       ],
       "heat": 24,
       "momentum": 18,
