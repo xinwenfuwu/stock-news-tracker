@@ -1,41 +1,9 @@
 {
-  "generatedAt": "2027-01-01 20:30",
+  "generatedAt": "2027-01-01 23:30",
   "generatedBy": "GitHub Actions · 多源实时聚合",
   "sourceCount": 7,
   "autoCount": 18,
   "events": [
-    {
-      "id": "ab1qxa139",
-      "title": "OpenAI 发布 29 篇系列论文，声称证明了大黎曼猜想 - Unite.AI",
-      "tag": "科技/科学突破",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2027-01-01 15:55",
-      "datetime": "2027-01-01 15:55",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaEFmTzFKOEp1U2F5N09kbGxpbFk2a3VidUs1X0gyWjM2c0tEdnBpS084OUdLOGVMSjFZWU9NdVJzb0ZYQk10Nl9rU0J3UkdnYXZIaE54Qy1qcHppaExuSFZwX2hYRXg1ZF9kSDk4MHBGUTJvbEJkajNVcTA5T192eUF4MFlOMTNjbmZrczJwZWM5bWFxNEE?oc=5",
-      "summary": "OpenAI 发布 29 篇系列论文，声称证明了大黎曼猜想 - Unite.AI",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 74,
-      "momentum": 18,
-      "shockHint": 50,
-      "_auto": true
-    },
     {
       "id": "abbwl47j",
       "title": "抗量子安全方案初现共识，比特币2026年收官日短暂重返5万美元关口",
@@ -69,7 +37,7 @@
       "bearIndustries": [
         "传统IT服务"
       ],
-      "heat": 24,
+      "heat": 46,
       "momentum": 18,
       "shockHint": 38,
       "_auto": true
@@ -107,34 +75,36 @@
       "_auto": true
     },
     {
-      "id": "ab537dl4",
-      "title": "黎巴嫩军方：抗议活动中还发生针对军方人员和安全部队的袭击，袭击者使用了军用武器，包括在哈姆拉布利斯街向他们投掷手榴弹，造成24人受伤，其中两名士兵伤势危重。",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-01 19:31",
-      "datetime": "2027-01-01 19:31",
+      "id": "ab1hf747l",
+      "title": "科技行业记者阿布拉姆·布朗（ Abram Brown ）在2027年展望中预测，随着民主党掌控国会并进一步调查英伟达相关丑闻，美国总统特朗普可能面临其任内第三次弹劾。去年11月，…",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2027-01-01 22:38",
+      "datetime": "2027-01-01 22:38",
       "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4104319.d.html",
-      "summary": "黎巴嫩军方：抗议活动中还发生针对军方人员和安全部队的袭击，袭击者使用了军用武器，包括在哈姆拉布利斯街向他们投掷手榴弹，造成24人受伤，其中两名士兵伤势危重。",
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhecwa0272783.d.html",
+      "summary": "科技行业记者阿布拉姆·布朗（ Abram Brown ）在2027年展望中预测，随着民主党掌控国会并进一步调查英伟达相关丑闻，美国总统特朗普可能面临其任内第三次弹劾。去年11月，黄仁勋短暂失去英伟达首席执行官职位期间，特朗普曾指派副总统万斯向英伟达董事会施压，并亲自通过电话参加董事会会议，推动黄仁勋复职。布朗认为，若国会调查发现特朗普政府曾阻挠相关调查或在其他议题上存在不当行…",
       "relatedStocks": [
-        "军工",
-        "黄金"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "军工",
-        "避险资产"
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "风险资产"
+        "传统软件"
       ],
       "bullIndustries": [
-        "军工",
-        "黄金"
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "航空",
-        "旅游"
+        "传统IT服务"
       ],
       "heat": 24,
       "momentum": 26,
@@ -142,51 +112,47 @@
       "_auto": true
     },
     {
-      "id": "ablwb8cr",
-      "title": "报道：内塔尼亚胡谋划推翻刚将他赶下台的以色列新政府",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-01 19:52",
-      "datetime": "2027-01-01 19:52",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9741357.d.html",
-      "summary": "【报道：内塔尼亚胡谋划推翻刚将他赶下台的以色列新政府】反对党领袖本雅明・内塔尼亚胡出于安全理由，从不出现在抗议人群当中。但每逢周六晚间，数万名支持者聚集在特拉维夫卡普兰路口，大屏幕上就会出现他的面孔，号召大家合力推翻取代他的现任政府。来自利库德集团的消息人士表示，内塔尼亚胡的核心目标是阻止另一大极端正统派政党沙斯党跟进倒向政府。“如果沙斯党保持在联盟之外，就更容易把联合托拉犹…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abozu2nd",
-      "title": "沃尔沃汽车韩国公司称客户个人信息可能在黑客攻击中泄露",
+      "id": "ab1r8m945",
+      "title": "抢先全球 99.99% 的人：距发售还有半个月，世嘉《异于天堂》实体版已流入玩家手中",
       "tag": "宏观/综合",
-      "region": "全球",
+      "region": "欧洲",
       "concept": "macro",
-      "time": "2027-01-01 20:21",
-      "datetime": "2027-01-01 20:21",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579272",
-      "summary": "【沃尔沃汽车韩国公司称客户个人信息可能在黑客攻击中泄露】财联社1月1日电，沃尔沃汽车韩国公司1月1日表示，在其中一个计算机系统遭到黑客攻击后，公司正在调查客户个人信息可能泄露一事。该公司在发给客户的通知中称，此次泄露事件疑似发生于周三，当时一个经销商管理系统遭到了未经授权方入侵。据悉，受影响的个人信息包括姓名、电子邮箱地址、电话号码和出生日期。目前正在调查确认是否发生泄露以及…",
+      "time": "2027-01-01 22:46",
+      "datetime": "2027-01-01 22:46",
+      "source": "IT之家",
+      "url": "/1/050/837.htm",
+      "summary": "该作由如龙工作室开发、世嘉发行，原定 1 月 15 日正式发售，目前德国、法国多地已出现实体版流出情况，不排除后续有大量游戏内容提前泄露，介意剧透的玩家需注意屏蔽相关关键词。#世嘉# #异于天堂#",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abpcfuci",
+      "title": "米其林承认遭遇网络安全事件：已着手隔离受影响系统，争取尽快恢复正常运营",
+      "tag": "宏观/综合",
+      "region": "欧洲",
+      "concept": "macro",
+      "time": "2027-01-01 22:52",
+      "datetime": "2027-01-01 22:52",
+      "source": "IT之家",
+      "url": "/1/050/839.htm",
+      "summary": "法国轮胎制造商米其林集团 1 月 1 日公告称，部分信息系统遭网络攻击，已隔离受影响系统。防护措施或致部分服务中断，暂未披露事件原因及数据泄露情况。#米其林#",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -205,21 +171,98 @@
         "顺周期"
       ],
       "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1t2h1mh",
+      "title": "AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人",
+      "tag": "科技/AI",
+      "region": "全球",
+      "concept": "ai",
+      "time": "2027-01-01 23:15",
+      "datetime": "2027-01-01 23:15",
+      "source": "IT之家",
+      "url": "/1/050/840.htm",
+      "summary": "AI 辅助网络攻击 4 个月激增 91 倍，入侵速度大幅提升；ISC2 调查显示 63% 网安团队人手不足，专家每周工作 80 小时、倦怠严重，多家公司已拒接新委托。#网络安全#",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
       "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1o0s1be",
-      "title": "伊朗称两艘超级油轮在霍尔木兹海峡附近发生爆炸",
+      "id": "ab1uwsbvd",
+      "title": "分析：黄仁勋风波或引发对特朗普的第三次弹劾",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2027-01-01 22:49",
+      "datetime": "2027-01-01 22:49",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhecvw4072012.shtml",
+      "summary": "黄仁勋能够重回英伟达掌舵，很大程度上得益于特朗普总统的出手干预。去年11月，黄仁勋一度被短暂罢黜，特朗普亲自介入。他派副总统JD·万斯去劝说英伟达董事会...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abgry4tj",
+      "title": "疑似伊朗无人机袭击驻沙特美军预警机的画面首次曝光",
       "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2027-01-01 19:43",
-      "datetime": "2027-01-01 19:43",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579266",
-      "summary": "【伊朗称两艘超级油轮在霍尔木兹海峡附近发生爆炸】财联社1月1日电，伊朗伊斯兰革命卫队海军表示，有两艘超级油轮在触雷后发生剧烈爆炸，并引发火灾，一艘位于霍尔木兹海峡以东海域，另一艘位于盖奈姆岛以北海域。这两艘超级油轮当时正在进行“船对船”转运作业。",
+      "time": "2027-01-01 22:52",
+      "datetime": "2027-01-01 22:52",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhecwc5335786.d.html",
+      "summary": "【疑似伊朗无人机袭击驻沙特美军预警机的画面首次曝光】据伊朗方面消息，部分非官方消息源首次公布了疑似伊朗无人机袭击位于沙特境内的美军E-3G空中预警机的图像。相关图像的真实性尚未得到证实。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -245,16 +288,16 @@
       "_auto": true
     },
     {
-      "id": "abs2nyo7",
-      "title": "泽连斯基：2026年乌方接回3738名被扣押人员",
+      "id": "ab153tiqs",
+      "title": "美国总统特朗普在接受采访时被问及伊朗昨晚发生爆炸的相关报道，以及他是否支持或已批准以色列对伊朗发动进一步打击时回应称：“你们会听到相关消息的。”",
       "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-01 19:34",
-      "datetime": "2027-01-01 19:34",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579264",
-      "summary": "【泽连斯基：2026年乌方接回3738名被扣押人员】财联社1月1日电，乌克兰总统泽连斯基在其官方社交平台发布消息称，2026年，通过被扣押人员交换行动，乌克兰方面共接回了3738名乌克兰人。谈及停火安排，泽连斯基表示，乌克兰希望能够首次实现三次为期48小时的停火，如实现，这将是冲突开始以来第一次迎来总计六天的停火。",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2027-01-01 21:42",
+      "datetime": "2027-01-01 21:42",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhecvw4038288.d.html",
+      "summary": "美国总统特朗普在接受采访时被问及伊朗昨晚发生爆炸的相关报道，以及他是否支持或已批准以色列对伊朗发动进一步打击时回应称：“你们会听到相关消息的。”",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -274,7 +317,7 @@
         "航空",
         "旅游"
       ],
-      "heat": 24,
+      "heat": 38,
       "momentum": 26,
       "shockHint": 6,
       "_auto": true
@@ -309,7 +352,7 @@
         "航空",
         "旅游"
       ],
-      "heat": 42,
+      "heat": 38,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -386,32 +429,77 @@
       "_auto": true
     },
     {
-      "id": "abk1cyxa",
-      "title": "印尼中苏拉威西省洪灾已致5人死亡 约12人失踪",
-      "tag": "宏观/综合",
+      "id": "ab1px7x77",
+      "title": "华硕 ROG 幻 Air 2027 轻薄游戏本规格泄露：16\" 款支持 185W 最大性能释放",
+      "tag": "科技/AI",
       "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-01 15:38",
-      "datetime": "2027-01-01 15:38",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579220",
-      "summary": "【印尼中苏拉威西省洪灾已致5人死亡 约12人失踪】财联社1月1日电，据印尼灾害管理机构2027年1月1日消息，印尼中苏拉威西省帕里吉莫乌通县前一日发生洪灾，目前死亡人数已升至5人，另有约12人失踪。据了解，持续强降雨导致当地河流水位迅速上涨，引发洪水，两个村庄受灾。目前，当地灾害管理机构正在受灾地区开展救援工作，并搜寻失踪人员。",
+      "concept": "ai",
+      "time": "2027-01-01 22:17",
+      "datetime": "2027-01-01 22:17",
+      "source": "IT之家",
+      "url": "/1/050/831.htm",
+      "summary": "2027 款幻 Air 的机身参数并未发生变化，显示屏幕也延续了 2026 款的规格，新版的升级主要体现在处理器更新上。",
       "relatedStocks": [
-        "宽基指数"
+        "英伟达",
+        "微软",
+        "台积电"
       ],
       "bullConcepts": [
-        "防御板块"
+        "AI算力",
+        "半导体",
+        "国产替代"
       ],
       "bearConcepts": [
-        "周期股"
+        "传统软件"
       ],
       "bullIndustries": [
-        "公用事业"
+        "半导体",
+        "AI应用",
+        "算力基础设施"
       ],
       "bearIndustries": [
-        "顺周期"
+        "传统IT服务"
       ],
-      "heat": 38,
+      "heat": 24,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abl2f2ib",
+      "title": "加拿大财富管理机构策略师：美联储应停止加息 5%收益率的美债迎来十年一遇的投资机会",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2027-01-01 21:11",
+      "datetime": "2027-01-01 21:11",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhecwc5285111.d.html",
+      "summary": "【加拿大财富管理机构策略师：美联储应停止加息 5%收益率的美债迎来十年一遇的投资机会】加拿大财富管理机构Wellington-Altus首席市场策略师詹姆斯·索恩（James Thorne）表示，随着油价上涨、关税及人工智能硬件价格对通胀的推升作用逐渐消退，预计2027年美国整体通胀率将降至1.3%。此外，美国生产率增长4.9%，单位劳动力成本持续下降，均为通胀回落提供支撑。…",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "石油",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "石油石化",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 24,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -492,6 +580,37 @@
       "_auto": true
     },
     {
+      "id": "abk1cyxa",
+      "title": "印尼中苏拉威西省洪灾已致5人死亡 约12人失踪",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2027-01-01 15:38",
+      "datetime": "2027-01-01 15:38",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2579220",
+      "summary": "【印尼中苏拉威西省洪灾已致5人死亡 约12人失踪】财联社1月1日电，据印尼灾害管理机构2027年1月1日消息，印尼中苏拉威西省帕里吉莫乌通县前一日发生洪灾，目前死亡人数已升至5人，另有约12人失踪。据了解，持续强降雨导致当地河流水位迅速上涨，引发洪水，两个村庄受灾。目前，当地灾害管理机构正在受灾地区开展救援工作，并搜寻失踪人员。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 33,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
       "id": "abymryh",
       "title": "伊朗局势再生变数：10年期美债收益率收破5%，创2001年以来年末新高",
       "tag": "金融/宏观",
@@ -521,111 +640,6 @@
         "高杠杆地产"
       ],
       "heat": 29,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab8mzxtt",
-      "title": "精炼铜突遭15%关税、2028年翻倍至30%！期铜盘中创历史最大涨幅",
-      "tag": "贸易/供应链",
-      "region": "美国",
-      "concept": "antitrust",
-      "time": "2027-01-01 11:23",
-      "datetime": "2027-01-01 11:23",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakm9988905.shtml",
-      "summary": "美国政府意外宣布对进口精炼铜征收15%的关税，直接点燃了市场对全球铜供应进一步紧缩的担忧，推动国际铜价在2026年最后一个交易日出现历史性飙升。",
-      "relatedStocks": [
-        "跨境电商",
-        "航运"
-      ],
-      "bullConcepts": [
-        "内需",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "出口链"
-      ],
-      "bullIndustries": [
-        "跨境电商",
-        "内需消费"
-      ],
-      "bearIndustries": [
-        "出口制造",
-        "航运"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abduhto5",
-      "title": "美伊双方均否认“美军空袭伊朗南部”传闻，地区五国外长本周日将访德黑兰斡旋",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-01 08:51",
-      "datetime": "2027-01-01 08:51",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4405496.shtml",
-      "summary": "当地时间1月1日凌晨，伊朗南部沿海城市阿巴斯港（Bandar Abbas）及格什姆岛（Qeshm Island）传出数声爆炸声，部分以色列媒体一度援引非官方消息猜测美军对伊朗境内发动了新...",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab19rs68l",
-      "title": "阿曼苏哈尔港外一艘油轮遭不明抛射物击中发生爆炸，海湾航运警报再响",
-      "tag": "贸易/供应链",
-      "region": "欧洲",
-      "concept": "trade",
-      "time": "2027-01-01 15:13",
-      "datetime": "2027-01-01 15:13",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5488677.shtml",
-      "summary": "据英国海上贸易行动办公室（UKMTO）发布的最新海上安全通报报道，当地时间周五（1月1日），一艘油轮在阿曼北部港口城市苏哈尔（Sohar）近海报告遭到一枚不明抛射物击中并发...",
-      "relatedStocks": [
-        "跨境电商",
-        "航运"
-      ],
-      "bullConcepts": [
-        "内需",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "出口链"
-      ],
-      "bullIndustries": [
-        "跨境电商",
-        "内需消费"
-      ],
-      "bearIndustries": [
-        "出口制造",
-        "航运"
-      ],
-      "heat": 24,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
@@ -867,6 +881,44 @@
       ],
       "heat": 95,
       "momentum": 92
+    },
+    {
+      "id": "b8",
+      "title": "霍尔木兹海峡三艘油轮爆炸起火，伊朗多地遭袭",
+      "tag": "地缘/能源",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2026-11-08",
+      "datetime": "2026-11-08 11:20",
+      "source": "央视/塔斯尼姆通讯社",
+      "summary": "伊朗革命卫队称11月8日当天已有三艘违规油轮在霍尔木兹海峡东部禁航区触雷爆炸起火；同日格什姆岛等地传出爆炸声，伊朗称遭美军袭击。特朗普宣布针对伊朗的\"铁门\"特遣行动全面展开。海峡通航风险推升原油与航运溢价。",
+      "relatedStocks": [
+        "中国海油",
+        "山东黄金",
+        "航运"
+      ],
+      "bullConcepts": [
+        "石油",
+        "黄金",
+        "油运",
+        "军工"
+      ],
+      "bearConcepts": [
+        "航空",
+        "化工(成本端)"
+      ],
+      "bullIndustries": [
+        "石油开采",
+        "航运",
+        "黄金",
+        "军工"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 90,
+      "momentum": 88
     },
     {
       "id": "b9",
