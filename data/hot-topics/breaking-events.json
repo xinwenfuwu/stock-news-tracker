@@ -1,84 +1,9 @@
 {
-  "generatedAt": "2027-01-01 04:52",
+  "generatedAt": "2027-01-01 10:35",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 7,
-  "autoCount": 18,
+  "sourceCount": 5,
+  "autoCount": 8,
   "events": [
-    {
-      "id": "ab7rixai",
-      "title": "美国白宫经济顾问哈塞特谈网络安全问题时表示，正尽可能密切地关注事态发展；建议转向后量子加密技术。",
-      "tag": "科技/量子",
-      "region": "美国",
-      "concept": "quantum",
-      "time": "2026-12-31 23:17",
-      "datetime": "2026-12-31 23:17",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2578996",
-      "summary": "美国白宫经济顾问哈塞特谈网络安全问题时表示，正尽可能密切地关注事态发展；建议转向后量子加密技术。",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 38,
-      "_auto": true
-    },
-    {
-      "id": "abbwl47j",
-      "title": "抗量子安全方案初现共识，比特币2026年收官日短暂重返5万美元关口",
-      "tag": "科技/量子",
-      "region": "美国",
-      "concept": "quantum",
-      "time": "2027-01-01 01:08",
-      "datetime": "2027-01-01 01:08",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafew0196312.shtml",
-      "summary": "在2026年最后一个交易日，受底层安全升级方案有望达成共识的消息提振，比特币一度收复50，000美元重要心理关口。但受宏观避险情绪升温及地缘政治风险影响...",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "数字货币",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 46,
-      "momentum": 18,
-      "shockHint": 38,
-      "_auto": true
-    },
     {
       "id": "abxowdo1",
       "title": "对话｜数学史家曲安京：AI证明黎曼猜想意味着什么 - 财新",
@@ -112,395 +37,86 @@
       "_auto": true
     },
     {
-      "id": "ab1ls9mgl",
-      "title": "比特币受量子安全共识预期推动，年末反弹",
-      "tag": "科技/量子",
+      "id": "abzdqh06",
+      "title": "特朗普称对伊朗没有迫在眉睫的行动",
+      "tag": "地缘/政治",
       "region": "美国",
-      "concept": "quantum",
-      "time": "2026-12-31 16:19",
-      "datetime": "2026-12-31 16:19",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfziza8885722.shtml",
-      "summary": "周四，比特币上演年末反弹，在开发者就该技术的抗量子改造形成更多共识的信号出现后，价格突破 5.1 万美元。 这一加密货币风向标上涨 6%，报 51153 美元...",
+      "concept": "defense",
+      "time": "2027-01-01 10:06",
+      "datetime": "2027-01-01 10:06",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2579139",
+      "summary": "当地时间2026年12月31日晚，美国总统特朗普在被媒体问及“#伊朗南部多地据报发生爆炸#”一事时表示，自己“尚未听说此事”，并称“没有迫在眉睫的行动”。被问及是否在筹划恢复对伊朗的打击时，特朗普称“无可奉告”。",
       "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "数字货币",
-        "国产替代"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "传统加密体系"
+        "风险资产"
       ],
       "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "航空",
+        "旅游"
       ],
       "heat": 24,
-      "momentum": 18,
-      "shockHint": 38,
-      "_auto": true
-    },
-    {
-      "id": "abq9qz6w",
-      "title": "哈塞特：AI网络安全风险已较此前下降 美国政府正大规模加固网络防线",
-      "tag": "科技/量子",
-      "region": "美国",
-      "concept": "quantum",
-      "time": "2027-01-01 04:01",
-      "datetime": "2027-01-01 04:01",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579071",
-      "summary": "【哈塞特：AI网络安全风险已较此前下降 美国政府正大规模加固网络防线】财联社1月1日电，面对人工智能(AI)技术突破引发的网络安全担忧，美国白宫国家经济委员会主任凯文·哈塞特表示，过去几周美国政府已经采取大规模行动应对潜在威胁，目前网络安全风险较最初发现问题时有所下降。与此同时，美国国家安全局(NSA)最新发布的警告却显示，传统加密体系仍面临严峻挑战，企业需要加快升级安全基础…",
-      "relatedStocks": [
-        "国盾量子",
-        "光迅科技",
-        "科大国创"
-      ],
-      "bullConcepts": [
-        "量子科技",
-        "网络安全",
-        "人工智能",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统加密体系"
-      ],
-      "bullIndustries": [
-        "电子",
-        "计算机",
-        "通信"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 29,
-      "momentum": 26,
-      "shockHint": 16,
-      "_auto": true
-    },
-    {
-      "id": "ab1pyz54h",
-      "title": "Meta AI 负责人因外泄言论向员工致歉",
-      "tag": "科技/科学突破",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2027-01-01 02:35",
-      "datetime": "2027-01-01 02:35",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhamnu0106417.d.html",
-      "summary": "【Meta AI 负责人因外泄言论向员工致歉】在一份内部备忘录中，亚历山大·王会向员工表示，他并不认为人类 “愚笨、可以被取代”。据报道，Meta 平台首席人工智能官亚历山大·王在一场私人人工智能聚会上发表争议言论。随后，他在内部向员工表示，自己并不认为人类 “愚笨、可以被取代”。根据亚历山大周三发给员工的内容。他写道：“如果我不相信个人超级智能会给世界带来积极影响，我就不会…",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 51,
-      "momentum": 18,
-      "shockHint": 16,
-      "_auto": true
-    },
-    {
-      "id": "aba9w2of",
-      "title": "中国地震台网自动测定：01月01日04时37分在四川甘孜州康定市附近（北纬29.92度，东经101.97度）发生4.0级左右地震，最终结果以正式速报为准。",
-      "tag": "宏观/综合",
-      "region": "中国",
-      "concept": "broker",
-      "time": "2027-01-01 04:40",
-      "datetime": "2027-01-01 04:40",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579074",
-      "summary": "中国地震台网自动测定：01月01日04时37分在四川甘孜州康定市附近（北纬29.92度，东经101.97度）发生4.0级左右地震，最终结果以正式速报为准。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 51,
       "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab19iplb1",
-      "title": "Datadog发言人表示，由于一名员工的凭证泄露，公司已通知少数合作伙伴，涉及Datadog合作伙伴网络的部分账户受到影响。",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-01 04:32",
-      "datetime": "2027-01-01 04:32",
+      "id": "ab1biqr3o",
+      "title": "英国海上贸易行动办公室（UKMTO）表示，一艘油轮报告称，在阿曼附近遭炮弹击中并发生爆炸。",
+      "tag": "贸易/供应链",
+      "region": "欧洲",
+      "concept": "trade",
+      "time": "2027-01-01 08:28",
+      "datetime": "2027-01-01 08:28",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579073",
-      "summary": "Datadog发言人表示，由于一名员工的凭证泄露，公司已通知少数合作伙伴，涉及Datadog合作伙伴网络的部分账户受到影响。",
+      "url": "https://www.cls.cn/detail/2579115",
+      "summary": "英国海上贸易行动办公室（UKMTO）表示，一艘油轮报告称，在阿曼附近遭炮弹击中并发生爆炸。",
       "relatedStocks": [
-        "宽基指数"
+        "跨境电商",
+        "航运"
       ],
       "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 33,
-      "momentum": 41,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abxmwp0k",
-      "title": "乌克兰总统网站12月31日发布消息说，乌总统泽连斯基当天签署命令，解除扎卢日内的乌克兰驻大不列颠及北爱尔兰联合王国特命全权大使职务和乌克兰驻国际海事组织常驻代表职务。据乌媒此前报…",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-01 04:41",
-      "datetime": "2027-01-01 04:41",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhamnw0733517.d.html",
-      "summary": "乌克兰总统网站12月31日发布消息说，乌总统泽连斯基当天签署命令，解除扎卢日内的乌克兰驻大不列颠及北爱尔兰联合王国特命全权大使职务和乌克兰驻国际海事组织常驻代表职务。据乌媒此前报道，扎卢日内已提交辞职申请。他的发言人奥克萨娜·托罗普称，扎卢日内在拒绝泽连斯基提出的一项“联合政治计划”后请辞。（新华社）",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab6a8rx3",
-      "title": "Anthropic CEO达里奥・阿莫代伊：安全是“最高优先级”",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-31 18:17",
-      "datetime": "2026-12-31 18:17",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqhy8854702.shtml",
-      "summary": "他在针对谷歌 Gemini 模型的黑客攻击事件后表示，如果模型可以被窃取，“领先毫无意义”。 正文 Anthropic 首席执行官达里奥・阿莫代伊周三在社交平台 X...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "人工智能",
-        "AI算力",
-        "半导体",
+        "内需",
         "国产替代"
       ],
       "bearConcepts": [
-        "传统软件"
+        "出口链"
       ],
       "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 60,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1nyio3n",
-      "title": "开云CEO称高奢消费者是“疯子”后道歉 分析师：古驰和开云将遭反噬",
-      "tag": "消费/零售",
-      "region": "全球",
-      "concept": "luxury",
-      "time": "2026-12-31 17:24",
-      "datetime": "2026-12-31 17:24",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfziza8938748.shtml",
-      "summary": "开云集团首席执行官卢卡·德·梅奥周三公开致歉。他此前在古驰员工会上称，高消费奢侈品顾客被“像奶牛一样榨取”，承认企业一直把最忠实的客户视作理所当然。",
-      "relatedStocks": [
-        "消费龙头"
-      ],
-      "bullConcepts": [
+        "跨境电商",
         "内需消费"
       ],
-      "bearConcepts": [
-        "高端可选消费"
-      ],
-      "bullIndustries": [
-        "零售",
-        "文旅"
-      ],
       "bearIndustries": [
-        "奢侈品"
+        "出口制造",
+        "航运"
       ],
-      "heat": 64,
+      "heat": 24,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1w1tlx3",
-      "title": "激进投资者伊坎（Carl Icahn）旗下公司伊坎企业（Icahn Enterprises，IEP）的股价今年已暴跌69.5%，包括盘中走势据LSEG数据显示，这是IEP有史以来…",
-      "tag": "金融/宏观",
+      "id": "aboy9b6m",
+      "title": "伊朗多地跨年夜传出爆炸声 美军否认对伊朗发动袭击",
+      "tag": "地缘/政治",
       "region": "美国",
-      "concept": "usFinance",
-      "time": "2027-01-01 03:13",
-      "datetime": "2027-01-01 03:13",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhamnw0701006.d.html",
-      "summary": "激进投资者伊坎（Carl Icahn）旗下公司伊坎企业（Icahn Enterprises，IEP）的股价今年已暴跌69.5%，包括盘中走势据LSEG数据显示，这是IEP有史以来表现第二差的一年，仅次于2008年——当年股价暴跌79.6%。此次抛售发生在IEP债务不断累积之际。该公司今年早些时候曾警告称，无法保证能够以可接受的条款——甚至根本无法——对约14亿美元、2027年…",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "高估值成长股"
-      ],
-      "bullIndustries": [
-        "银行",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "高杠杆地产"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab42pr8p",
-      "title": "乌克兰军方总参谋部表示，新年停火期间有3人死亡，并指出俄罗斯方面有3940次违反停火行为。",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-01 03:15",
-      "datetime": "2027-01-01 03:15",
-      "source": "新浪7×24",
-      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhamns4494916.d.html",
-      "summary": "乌克兰军方总参谋部表示，新年停火期间有3人死亡，并指出俄罗斯方面有3940次违反停火行为。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1aokkgj",
-      "title": "委内瑞拉原油追踪：2026年出口量达94.3万桶/日，创八年新高",
-      "tag": "能源/资源",
-      "region": "全球",
-      "concept": "energy",
-      "time": "2027-01-01 02:50",
-      "datetime": "2027-01-01 02:50",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamnu0113351.shtml",
-      "summary": "根据汇编的港口文件和船舶动态数据，在尼古拉斯·马杜罗下台后的第一年，委内瑞拉原油出口量创下了自2018年以来的最高水平。",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "石油",
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "石油石化",
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 51,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ablrf62g",
-      "title": "中国驻刚果（金）使馆紧急提醒：在南基伍省瓦伦古等地采金的中国公民立即撤离矿区",
-      "tag": "地缘/政治",
-      "region": "中国",
-      "concept": "core",
-      "time": "2026-12-31 22:52",
-      "datetime": "2026-12-31 22:52",
+      "concept": "defense",
+      "time": "2027-01-01 08:32",
+      "datetime": "2027-01-01 08:32",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2578987",
-      "summary": "【中国驻刚果（金）使馆紧急提醒：在南基伍省瓦伦古等地采金的中国公民立即撤离矿区】财联社12月31日电，中国驻刚果（金）使馆发布紧急提醒称，近期，刚果（金）东部安全形势持续恶化，政府军与反政府武装在多地激烈交火，无人机袭击、炮击等事件频发，部分矿区随时可能受到战火波及，在当地从事采金及相关活动的中国公民生命安全面临严重的威胁。2025年11月21日，南基伍省图宾比地区（Tubi…",
+      "url": "https://www.cls.cn/detail/2579116",
+      "summary": "【伊朗多地跨年夜传出爆炸声 美军否认对伊朗发动袭击】财联社1月1日电，据媒体援引美国中央司令部（CENTCOM）消息人士报道，针对伊朗南部多地于跨年夜（当地时间2026年12月31日晚至2027年1月1日凌晨）传出爆炸声的消息，美军方面已明确否认对伊朗发动了任何军事袭击。此前，伊朗南部阿巴斯港、格什姆岛及中部伊斯法罕等地接连传出爆炸声，伊朗国家电视台随后亦否认阿巴斯港机场遭到…",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -526,16 +142,16 @@
       "_auto": true
     },
     {
-      "id": "ab1envyvm",
-      "title": "股价只剩5毛钱，退市！603359，2027年1月8日告别A股",
+      "id": "ab10kjz8",
+      "title": "法院裁定：恒大地产集团破产",
       "tag": "宏观/综合",
       "region": "中国",
       "concept": "broker",
-      "time": "2026-12-31 22:07",
-      "datetime": "2026-12-31 22:07",
-      "source": "每日经济新闻",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzyxa0806939.shtml",
-      "summary": "记者|黄胜 编辑|何小桃陈俊杰向江林校对|金冥羽 12月31日晚，*ST东珠（603359.SH，股价0.50元）收到上海证券交易所出具的股票终止上市决定。",
+      "time": "2027-01-01 08:18",
+      "datetime": "2027-01-01 08:18",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2579107",
+      "summary": "据广州中级人民法院公告，法院于2026年8月21日裁定受理恒大地产集团有限公司破产清算一案，并指定清算组担任管理人。经专项审计及实际清查，恒大地产不能清偿到期债务，且资产不足以清偿全部债务，无人提出重整或和解申请。依照《中华人民共和国企业破产法》相关规定，广州中院于2026年12月31日裁定，宣告恒大地产集团有限公司破产。",
       "relatedStocks": [
         "宽基指数"
       ],
@@ -551,38 +167,40 @@
       "bearIndustries": [
         "顺周期"
       ],
-      "heat": 51,
+      "heat": 29,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab19tmp4i",
-      "title": "新加坡总理黄循财警告网络威胁日益严峻 明年经济增长恐放缓",
-      "tag": "宏观/综合",
+      "id": "ab1pf6yrx",
+      "title": "胡塞武装媒体：沙特空袭也门塞利夫港致4人死亡",
+      "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-31 21:59",
-      "datetime": "2026-12-31 21:59",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/world/2026-12-31/doc-inkfzure0928206.shtml",
-      "summary": "新加坡总理黄循财警告称，网络攻击日益复杂、就业市场趋软，以及全球不确定性不断加剧，该国正为2027年经济增长放缓做准备。",
+      "time": "2027-01-01 07:44",
+      "datetime": "2027-01-01 07:44",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2579102",
+      "summary": "【胡塞武装媒体：沙特空袭也门塞利夫港致4人死亡】财联社1月1日电，也门胡塞武装控制的马西拉电视台12月31日报道称，沙特阿拉伯当天两次空袭也门西部荷台达省塞利夫港，造成至少4人死亡、11人受伤。报道称，沙特当天还空袭拉赫季省南部一处临时住所，造成包括妇女和儿童在内8人死亡。胡塞武装军事发言人叶海亚·萨雷亚同日称，沙特在过去24小时内对包括也门首都萨那在内的多个目标发动206次…",
       "relatedStocks": [
-        "宽基指数"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "网络安全",
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "周期股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "计算机",
-        "公用事业"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
+        "航空",
+        "旅游"
       ],
       "heat": 24,
       "momentum": 18,
@@ -590,30 +208,69 @@
       "_auto": true
     },
     {
-      "id": "abu3iljh",
-      "title": "*ST禾信：财务总监孙建德辞职 总经理周振暂代职责",
-      "tag": "宏观/综合",
+      "id": "ab1m5qzxw",
+      "title": "刚果（金）政府与反政府联盟同意人道主义停火",
+      "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2026-12-31 17:10",
-      "datetime": "2026-12-31 17:10",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/china/2026-12-31/doc-inkfziza8927043.shtml",
-      "summary": "12月31日，*ST禾信（688622）发布公告，公司财务总监孙建德因个人原因辞职，之后将不再担任公司任何职务。为确保财务管理工作的平稳运行...",
+      "time": "2027-01-01 07:30",
+      "datetime": "2027-01-01 07:30",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2579100",
+      "summary": "【刚果（金）政府与反政府联盟同意人道主义停火】财联社1月1日电，刚果（金）政府12月31日发布声明说，刚政府与反政府政治军事联盟“国家重建阵线”同意实施为期一个月的人道主义停火。声明说，停火将于刚果（金）东部时间31日22时生效，为期一个月，经双方同意可延长。停火期间，双方将为受冲突影响地区的人道主义援助提供便利，保障人员及物资自由通行。",
       "relatedStocks": [
-        "宽基指数"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "防御板块"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "周期股"
+        "风险资产"
       ],
       "bullIndustries": [
-        "公用事业"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "顺周期"
+        "航空",
+        "旅游"
+      ],
+      "heat": 24,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1y73amv",
+      "title": "伊朗称捣毁一涉摩萨德武器走私网络",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2027-01-01 07:27",
+      "datetime": "2027-01-01 07:27",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2579099",
+      "summary": "财联社1月1日电，据伊朗伊斯兰共和国广播电视台12月31日报道，伊朗情报部门捣毁一个与以色列情报和特勤局（摩萨德）有关联的武器走私网络，逮捕该网络全部18名成员。报道说，该网络成员受摩萨德和美国中央情报局指使，企图从伊拉克向伊朗境内运送大量武器并分发给伊朗境内的“暴徒和恐怖分子”，以配合美国和以色列可能对伊朗发动的军事打击。报道说，伊朗伊斯兰革命卫队情报组织在对该网络成员实施…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
       ],
       "heat": 24,
       "momentum": 18,
