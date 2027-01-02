@@ -1,52 +1,20 @@
 {
-  "generatedAt": "2027-01-02 05:15",
+  "generatedAt": "2027-01-02 10:34",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 5,
+  "sourceCount": 6,
   "autoCount": 18,
   "events": [
     {
-      "id": "abxowdo1",
-      "title": "对话｜数学史家曲安京：AI证明黎曼猜想意味着什么 - 财新",
-      "tag": "科技/科学突破",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2026-12-31 16:21",
-      "datetime": "2026-12-31 16:21",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05LTZ3RDRqUlFyYVpkNU53cmw4RGpIS2hvQ3BCc2xsWF9YUTZ5aHc4d2lpcVcxZlAzR2d4d19IbW1xbnE4UDZqZlQxam5Velg2YVJYRFgtT2s1eF9fSWp2S0hB?oc=5",
-      "summary": "对话｜数学史家曲安京：AI证明黎曼猜想意味着什么 - 财新",
-      "relatedStocks": [
-        "AI应用",
-        "算力"
-      ],
-      "bullConcepts": [
-        "人工智能",
-        "AI算力",
-        "国产替代"
-      ],
-      "bearConcepts": [],
-      "bullIndustries": [
-        "计算机",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [],
-      "heat": 46,
-      "momentum": 18,
-      "shockHint": 38,
-      "_auto": true
-    },
-    {
-      "id": "ab1tfynu",
-      "title": "自1日黎明以来，以军对巴勒斯坦加沙地带多地发动袭击，截至目前已造成15人死亡，其中包括多名妇女和儿童。",
+      "id": "abtcxiy8",
+      "title": "特朗普称尚无法确认伊朗最高领袖及革命卫队负责人是否死亡",
       "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-01 18:10",
-      "datetime": "2027-01-01 18:10",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2027-01-02 10:32",
+      "datetime": "2027-01-02 10:32",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579247",
-      "summary": "自1日黎明以来，以军对巴勒斯坦加沙地带多地发动袭击，截至目前已造成15人死亡，其中包括多名妇女和儿童。",
+      "url": "https://www.cls.cn/detail/2579395",
+      "summary": "【特朗普称尚无法确认伊朗最高领袖及革命卫队负责人是否死亡】财联社1月2日电，美国总统特朗普当地时间1月1日晚称，美军袭击了一场据信有伊朗最高领袖和伊朗伊斯兰革命卫队负责人参加的会议。特朗普声称，两人均已死亡的可能性为50%，甚至可能达到70%。特朗普称，预计将在24至48小时内获知结果。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -66,53 +34,22 @@
         "航空",
         "旅游"
       ],
-      "heat": 42,
-      "momentum": 18,
+      "heat": 46,
+      "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1l25232",
-      "title": "据也门胡塞武装方面消息，沙特对也门首都萨那以北一处水泥厂的员工宿舍发动空袭，造成11人死亡、17人受伤。",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-01 16:50",
-      "datetime": "2027-01-01 16:50",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579232",
-      "summary": "据也门胡塞武装方面消息，沙特对也门首都萨那以北一处水泥厂的员工宿舍发动空袭，造成11人死亡、17人受伤。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 42,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1ij8wjj",
-      "title": "以军空袭加沙已致20人死亡 巴勒斯坦副总统发声谴责",
+      "id": "abjcrplj",
+      "title": "伊朗红新月会称该国27个省份遭袭",
       "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2027-01-02 02:33",
-      "datetime": "2027-01-02 02:33",
+      "time": "2027-01-02 10:24",
+      "datetime": "2027-01-02 10:24",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579292",
-      "summary": "【以军空袭加沙已致20人死亡 巴勒斯坦副总统发声谴责】财联社1月2日电，据巴勒斯坦方面1月1日消息，以军无人机当天晚些时候再度空袭加沙地带中部代尔拜拉赫，造成1人死亡、多人受伤。自当天黎明以来，加沙地带累计已有20人死亡。巴勒斯坦副总统侯赛因·谢赫当天发表声明，谴责以色列方面持续袭击加沙地带，并要求埃森科特领导的以色列政府遵守停火协议。谢赫在声明中表示，持续杀戮会破坏地区和平…",
+      "url": "https://www.cls.cn/detail/2579392",
+      "summary": "财联社1月2日电，伊朗红新月会负责人科利万德当地时间2日清晨表示，伊朗27个省份的多个地点遭到了袭击。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -132,154 +69,57 @@
         "航空",
         "旅游"
       ],
-      "heat": 42,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1r8m945",
-      "title": "抢先全球 99.99% 的人：距发售还有半个月，世嘉《异于天堂》实体版已流入玩家手中",
-      "tag": "宏观/综合",
-      "region": "欧洲",
-      "concept": "macro",
-      "time": "2027-01-01 22:46",
-      "datetime": "2027-01-01 22:46",
-      "source": "IT之家",
-      "url": "/1/050/837.htm",
-      "summary": "该作由如龙工作室开发、世嘉发行，原定 1 月 15 日正式发售，目前德国、法国多地已出现实体版流出情况，不排除后续有大量游戏内容提前泄露，介意剧透的玩家需注意屏蔽相关关键词。#世嘉# #异于天堂#",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
       "heat": 24,
-      "momentum": 18,
+      "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1px7x77",
-      "title": "华硕 ROG 幻 Air 2027 轻薄游戏本规格泄露：16\" 款支持 185W 最大性能释放",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2027-01-01 22:17",
-      "datetime": "2027-01-01 22:17",
-      "source": "IT之家",
-      "url": "/1/050/831.htm",
-      "summary": "2027 款幻 Air 的机身参数并未发生变化，显示屏幕也延续了 2026 款的规格，新版的升级主要体现在处理器更新上。",
+      "id": "ab1xgnzcq",
+      "title": "美官员称美以对伊朗军事行动预计至少持续两至三天",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2027-01-02 10:18",
+      "datetime": "2027-01-02 10:18",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2579388",
+      "summary": "【美官员称美以对伊朗军事行动预计至少持续两至三天】财联社1月2日电，据两名美国官员当地时间1月1日透露，美国与以色列1日对伊朗展开的联合军事行动预计至少持续两至三天。",
       "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "AI算力",
-        "半导体",
-        "国产替代"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "传统软件"
+        "风险资产"
       ],
       "bullIndustries": [
-        "半导体",
-        "AI应用",
-        "算力基础设施"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "传统IT服务"
+        "航空",
+        "旅游"
       ],
       "heat": 46,
-      "momentum": 18,
+      "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "abk1cyxa",
-      "title": "印尼中苏拉威西省洪灾已致5人死亡 约12人失踪",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-01 15:38",
-      "datetime": "2027-01-01 15:38",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579220",
-      "summary": "【印尼中苏拉威西省洪灾已致5人死亡 约12人失踪】财联社1月1日电，据印尼灾害管理机构2027年1月1日消息，印尼中苏拉威西省帕里吉莫乌通县前一日发生洪灾，目前死亡人数已升至5人，另有约12人失踪。据了解，持续强降雨导致当地河流水位迅速上涨，引发洪水，两个村庄受灾。目前，当地灾害管理机构正在受灾地区开展救援工作，并搜寻失踪人员。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 38,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abpcfuci",
-      "title": "米其林承认遭遇网络安全事件：已着手隔离受影响系统，争取尽快恢复正常运营",
-      "tag": "宏观/综合",
-      "region": "欧洲",
-      "concept": "macro",
-      "time": "2027-01-01 22:52",
-      "datetime": "2027-01-01 22:52",
-      "source": "IT之家",
-      "url": "/1/050/839.htm",
-      "summary": "法国轮胎制造商米其林集团 1 月 1 日公告称，部分信息系统遭网络攻击，已隔离受影响系统。防护措施或致部分服务中断，暂未披露事件原因及数据泄露情况。#米其林#",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab4eiro8",
-      "title": "俄罗斯国防部称，俄罗斯军队严格遵守了在乌克兰实施的停火协议，乌克兰方面已违反停火协议4007次。",
+      "id": "ab1wbm8at",
+      "title": "美媒称以色列正在评估伊朗最高领袖是否在袭击中死亡",
       "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-01 17:23",
-      "datetime": "2027-01-01 17:23",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2027-01-02 10:13",
+      "datetime": "2027-01-02 10:13",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579235",
-      "summary": "俄罗斯国防部称，俄罗斯军队严格遵守了在乌克兰实施的停火协议，乌克兰方面已违反停火协议4007次。",
+      "url": "https://www.cls.cn/detail/2579387",
+      "summary": "【美媒称以色列正在评估伊朗最高领袖是否在袭击死亡】财联社1月2日电，美国《纽约时报》援引两名国防官员的话报道说，以色列正在评估伊朗最高领袖穆杰塔巴·哈梅内伊是否在美以首轮打击中死亡。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -300,102 +140,22 @@
         "航空",
         "旅游"
       ],
-      "heat": 24,
-      "momentum": 18,
+      "heat": 46,
+      "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab13s8fe4",
-      "title": "AI网络攻击席卷美国政府系统 已有五州宣布进入紧急状态",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2027-01-02 00:34",
-      "datetime": "2027-01-02 00:34",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579286",
-      "summary": "【AI网络攻击席卷美国政府系统 已有五州宣布进入紧急状态】财联社1月2日电，人工智能(AI)正在成为网络安全领域的一把“双刃剑”。随着黑客利用AI工具提高攻击效率，美国多个州的政府系统接连遭到网络攻击，失业救济、社会福利及公共服务平台受到波及。当地时间周四，美国弗吉尼亚州州长阿比盖尔·斯潘伯格宣布进入紧急状态，并动员州国民警卫队协助应对网络安全威胁。至此，弗吉尼亚州成为当月第…",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1t2h1mh",
-      "title": "AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人",
-      "tag": "科技/AI",
-      "region": "全球",
-      "concept": "ai",
-      "time": "2027-01-01 23:15",
-      "datetime": "2027-01-01 23:15",
-      "source": "IT之家",
-      "url": "/1/050/840.htm",
-      "summary": "AI 辅助网络攻击 4 个月激增 91 倍，入侵速度大幅提升；ISC2 调查显示 63% 网安团队人手不足，专家每周工作 80 小时、倦怠严重，多家公司已拒接新委托。#网络安全#",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
-        "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab4p1jvd",
-      "title": "纽约市曼哈顿一货车爆炸致8人受伤",
+      "id": "abug83ts",
+      "title": "伊朗前最高国家安全委员会秘书赛义德·贾利利在美以空袭中死亡",
       "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2027-01-02 03:37",
-      "datetime": "2027-01-02 03:37",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2027-01-02 10:01",
+      "datetime": "2027-01-02 10:01",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579295",
-      "summary": "财联社1月2日电，据当地消防部门消息，美国纽约市曼哈顿1月1日上午发生一起厢式货车爆炸事件，造成至少8人受伤。伤者已被送医救治。纽约市消防局在社交媒体上表示，消防人员正在开展救援行动。",
+      "url": "https://www.cls.cn/detail/2579384",
+      "summary": "据伊朗新闻电视台消息，伊朗前首席核谈判代表赛义德·贾利利（Saeed Jalili）在美以袭击中身亡。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -415,22 +175,22 @@
         "航空",
         "旅游"
       ],
-      "heat": 29,
+      "heat": 46,
       "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1jpe7as",
-      "title": "古巴军方官员：遭美军空袭企业所产装备仅用于防御",
+      "id": "abu4ml94",
+      "title": "科威特称正在应对伊朗导弹袭击。",
       "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2027-01-02 02:55",
-      "datetime": "2027-01-02 02:55",
+      "time": "2027-01-02 09:36",
+      "datetime": "2027-01-02 09:36",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579293",
-      "summary": "【古巴军方官员：遭美军空袭企业所产装备仅用于防御】财联社1月2日电，古巴军方官员1月1日说，遭美军轰炸的格拉玛军工企业生产的军用装备仅用于防御性目的。古巴军方官员、格拉玛军工企业总经理拉萨罗·埃尔南德斯·戈麦斯当天在位于古巴首都哈瓦那的企业受袭现场说，据统计，在2026年12月28日凌晨美军对古巴发动的军事打击中，有16枚炸弹落在该企业厂区内，造成两座厂房完全被毁，另有两座严…",
+      "url": "https://www.cls.cn/detail/2579376",
+      "summary": "科威特称正在应对伊朗导弹袭击。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -452,85 +212,21 @@
         "旅游"
       ],
       "heat": 24,
-      "momentum": 18,
+      "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab17bdhzz",
-      "title": "以军空袭加沙地带北部和中部 致多人死亡",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-01 14:58",
-      "datetime": "2027-01-01 14:58",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579209",
-      "summary": "财联社1月1日电，记者自巴勒斯坦方面获悉，据加沙地带医院消息，自当天黎明以来，以军先后对加沙地带北部加沙城和加沙地带中部的代尔拜拉赫发动空袭，目前已造成包括1名儿童和1名妇女在内的多人死亡。以色列方面尚未对此作出回应。",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 29,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abozu2nd",
-      "title": "沃尔沃汽车韩国公司称客户个人信息可能在黑客攻击中泄露",
-      "tag": "宏观/综合",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-01 20:21",
-      "datetime": "2027-01-01 20:21",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579272",
-      "summary": "【沃尔沃汽车韩国公司称客户个人信息可能在黑客攻击中泄露】财联社1月1日电，沃尔沃汽车韩国公司1月1日表示，在其中一个计算机系统遭到黑客攻击后，公司正在调查客户个人信息可能泄露一事。该公司在发给客户的通知中称，此次泄露事件疑似发生于周三，当时一个经销商管理系统遭到了未经授权方入侵。据悉，受影响的个人信息包括姓名、电子邮箱地址、电话号码和出生日期。目前正在调查确认是否发生泄露以及…",
-      "relatedStocks": [
-        "宽基指数"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "防御板块"
-      ],
-      "bearConcepts": [
-        "周期股"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "公用事业"
-      ],
-      "bearIndustries": [
-        "顺周期"
-      ],
-      "heat": 24,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1o0s1be",
-      "title": "伊朗称两艘超级油轮在霍尔木兹海峡附近发生爆炸",
+      "id": "ab73k95h",
+      "title": "伊朗无人机袭击美军基地",
       "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-01 19:43",
-      "datetime": "2027-01-01 19:43",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2027-01-02 09:49",
+      "datetime": "2027-01-02 09:49",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579266",
-      "summary": "【伊朗称两艘超级油轮在霍尔木兹海峡附近发生爆炸】财联社1月1日电，伊朗伊斯兰革命卫队海军表示，有两艘超级油轮在触雷后发生剧烈爆炸，并引发火灾，一艘位于霍尔木兹海峡以东海域，另一艘位于盖奈姆岛以北海域。这两艘超级油轮当时正在进行“船对船”转运作业。",
+      "url": "https://www.cls.cn/detail/2579379",
+      "summary": "财联社1月2日电，伊朗军队当地时间1月2日凌晨发表公告称，针对该地区美军基地的无人机行动已于稍早前展开。公告称，鉴于美以对伊朗领土的公然侵略，伊朗军队已于此前发起了无人机行动。此次行动动用了自杀式攻击无人机，目标直指美国在该地区的军事基地。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -550,22 +246,275 @@
         "航空",
         "旅游"
       ],
-      "heat": 24,
+      "heat": 46,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1ymg1ql",
+      "title": "谷歌、Anthropic接连遭遇网络攻击，网络安全股成为美股年末焦点",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2027-01-01 14:02",
+      "datetime": "2027-01-01 14:02",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5445624.shtml",
+      "summary": "随着人工智能行业的网络安全问题日益突出，网络安全概念股在2026年最后几个交易日受到资金追捧。谷歌和Anthropic相继披露遭遇针对人工智能模型的网络攻击...",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "网络安全",
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 60,
       "momentum": 18,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "abs2nyo7",
-      "title": "泽连斯基：2026年乌方接回3738名被扣押人员",
+      "id": "abs9atlc",
+      "title": "伊朗最高国家安全委员会：将对美以侵略作出有力回击 并将对敌人展开跨境作战",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2027-01-02 08:49",
+      "datetime": "2027-01-02 08:49",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2579357",
+      "summary": "【伊朗最高国家安全委员会：将对美以侵略作出有力回击 并将在抵抗力量的支持下对敌人展开跨境作战】财联社1月2日电，据伊朗伊斯兰共和国广播电视台2日报道，伊朗最高国家安全委员会秘书处当天发表声明说，伊朗无意寻求战争，一直努力通过和平途径维护伊朗人民的权利，但同时已为应对美以再次发动袭击做好准备。声明说，伊朗武装力量将给美国、以色列及其支持者一个“历史性的、难以忘记的教训”，并将在…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 51,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1aq9uyf",
+      "title": "战火、AI黑客以及大国科技博弈！2027年三大风险压顶美股，“美联储兜底”信仰恐遭颠覆",
+      "tag": "科技/AI",
+      "region": "美国",
+      "concept": "aiCapex",
+      "time": "2027-01-01 15:09",
+      "datetime": "2027-01-01 15:09",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2027-01-01/doc-inkhcnyk0437090.shtml",
+      "summary": "2026年，尽管战火不断、市场担忧AI泡沫破裂、美联储重启加息周期，美股仍连续第四年收涨。华尔街多位顶级策略师押注，2027年美股有望连续第五年上涨。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "bullConcepts": [
+        "人工智能",
+        "AI算力",
+        "半导体",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "传统软件"
+      ],
+      "bullIndustries": [
+        "计算机",
+        "半导体",
+        "AI应用",
+        "算力基础设施"
+      ],
+      "bearIndustries": [
+        "传统IT服务"
+      ],
+      "heat": 46,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abduv0kv",
+      "title": "伊朗媒体：美以袭击造成伊朗多处重要桥梁被毁",
       "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2027-01-01 19:34",
-      "datetime": "2027-01-01 19:34",
+      "time": "2027-01-02 09:29",
+      "datetime": "2027-01-02 09:29",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579264",
-      "summary": "【泽连斯基：2026年乌方接回3738名被扣押人员】财联社1月1日电，乌克兰总统泽连斯基在其官方社交平台发布消息称，2026年，通过被扣押人员交换行动，乌克兰方面共接回了3738名乌克兰人。谈及停火安排，泽连斯基表示，乌克兰希望能够首次实现三次为期48小时的停火，如实现，这将是冲突开始以来第一次迎来总计六天的停火。",
+      "url": "https://www.cls.cn/detail/2579374",
+      "summary": "【伊朗媒体：美以袭击造成伊朗多处重要桥梁被毁】财联社1月2日电，据伊朗媒体2日凌晨报道，该国多处重要桥梁在美以袭击中被毁，西北部主要高速公路被切断。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 55,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1tekccd",
+      "title": "青海海南州兴海县4.2级地震 暂未接到人员伤亡报告",
+      "tag": "能源/资源",
+      "region": "中国",
+      "concept": "elec",
+      "time": "2027-01-02 09:10",
+      "datetime": "2027-01-02 09:10",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2579367",
+      "summary": "【青海海南州兴海县4.2级地震 暂未接到人员伤亡报告】财联社1月2日电，据中国地震台网正式测定，1月2日5时47分，青海省海南藏族自治州兴海县发生4.2级地震，震源深度10公里，震中位于北纬35.35度、东经99.51度。 据兴海县减灾委员会消息，地震发生后，当地应急、交通、通信、电力、住建、教育等部门对学校、住房、道路、工贸、矿山等开展排查。目前，兴海县供水、供电、道路交通…",
+      "relatedStocks": [
+        "中国石油",
+        "紫金矿业"
+      ],
+      "bullConcepts": [
+        "油气",
+        "贵金属"
+      ],
+      "bearConcepts": [
+        "高耗能制造"
+      ],
+      "bullIndustries": [
+        "石油开采",
+        "贵金属"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 51,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abymryh",
+      "title": "伊朗局势再生变数：10年期美债收益率收破5%，创2001年以来年末新高",
+      "tag": "金融/宏观",
+      "region": "美国",
+      "concept": "usFinance",
+      "time": "2027-01-01 11:25",
+      "datetime": "2027-01-01 11:25",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakq0570433.shtml",
+      "summary": "由于对美伊外交缺乏进展以及伊朗在霍尔木兹海峡持续袭击船只感到日益受挫，美国总统特朗普及其高级顾问正在权衡对伊朗发动新一轮军事打击...",
+      "relatedStocks": [
+        "美股科技",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "黄金",
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "高估值成长股"
+      ],
+      "bullIndustries": [
+        "银行",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "高杠杆地产"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab8mzxtt",
+      "title": "精炼铜突遭15%关税、2028年翻倍至30%！期铜盘中创历史最大涨幅",
+      "tag": "贸易/供应链",
+      "region": "美国",
+      "concept": "antitrust",
+      "time": "2027-01-01 11:23",
+      "datetime": "2027-01-01 11:23",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakm9988905.shtml",
+      "summary": "美国政府意外宣布对进口精炼铜征收15%的关税，直接点燃了市场对全球铜供应进一步紧缩的担忧，推动国际铜价在2026年最后一个交易日出现历史性飙升。",
+      "relatedStocks": [
+        "跨境电商",
+        "航运"
+      ],
+      "bullConcepts": [
+        "内需",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "出口链"
+      ],
+      "bullIndustries": [
+        "跨境电商",
+        "内需消费"
+      ],
+      "bearIndustries": [
+        "出口制造",
+        "航运"
+      ],
+      "heat": 29,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abduhto5",
+      "title": "美伊双方均否认“美军空袭伊朗南部”传闻，地区五国外长本周日将访德黑兰斡旋",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2027-01-01 08:51",
+      "datetime": "2027-01-01 08:51",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4405496.shtml",
+      "summary": "当地时间1月1日凌晨，伊朗南部沿海城市阿巴斯港（Bandar Abbas）及格什姆岛（Qeshm Island）传出数声爆炸声，部分以色列媒体一度援引非官方消息猜测美军对伊朗境内发动了新...",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -591,16 +540,87 @@
       "_auto": true
     },
     {
-      "id": "ab1vqoa8f",
-      "title": "伊朗否认向古巴提供无人机和进攻性武器",
+      "id": "ab1d4lqqj",
+      "title": "以军总参谋长下令大规模增兵应对潜在多战线局势",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2027-01-02 08:44",
+      "datetime": "2027-01-02 08:44",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2579353",
+      "summary": "【以军总参谋长下令大规模增兵应对潜在多战线局势】财联社1月2日电，以色列国防军当地时间2日凌晨发表声明说，作为对伊朗“真正同盟”联合军事行动的一部分，以军总参谋长扎米尔已下令大规模增派兵力，为防御和进攻两方面的多种潜在多战线局势做好准备。声明说，以军已备有多项多战线作战方案，应对针对以色列的任何威胁，并将根据局势继续增兵。以色列空军和以色列海军也将获得大规模增援，全部火力能力…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 55,
+      "momentum": 26,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab19rs68l",
+      "title": "阿曼苏哈尔港外一艘油轮遭不明抛射物击中发生爆炸，海湾航运警报再响",
+      "tag": "贸易/供应链",
+      "region": "欧洲",
+      "concept": "trade",
+      "time": "2027-01-01 15:13",
+      "datetime": "2027-01-01 15:13",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5488677.shtml",
+      "summary": "据英国海上贸易行动办公室（UKMTO）发布的最新海上安全通报报道，当地时间周五（1月1日），一艘油轮在阿曼北部港口城市苏哈尔（Sohar）近海报告遭到一枚不明抛射物击中并发...",
+      "relatedStocks": [
+        "跨境电商",
+        "航运"
+      ],
+      "bullConcepts": [
+        "内需",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "出口链"
+      ],
+      "bullIndustries": [
+        "跨境电商",
+        "内需消费"
+      ],
+      "bearIndustries": [
+        "出口制造",
+        "航运"
+      ],
+      "heat": 46,
+      "momentum": 18,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1pj2rt5",
+      "title": "美国国务院称刚果（金）与卢旺达支持的叛军将停火一个月",
       "tag": "地缘/政治",
       "region": "美国",
       "concept": "defense",
-      "time": "2027-01-01 19:10",
-      "datetime": "2027-01-01 19:10",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579260",
-      "summary": "财联社1月1日电，伊朗外交部发言人巴加埃接受采访时，否认有关伊朗向古巴提供无人机和进攻性武器的说法，称相关指控“完全是谎言”。巴加埃表示，以色列向美国散布虚假信息，美方重复这些谎言，并以此作为袭击古巴的借口。这一借口毫无国际法依据，实质上是在为侵略行径和罪行辩护。巴加埃说，古巴长期遭受严厉制裁，古巴人民所追求的是自主决定本国政治和经济制度的权利。他还批评部分欧洲国家对美国袭击…",
+      "time": "2027-01-01 07:23",
+      "datetime": "2027-01-01 07:23",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4347789.shtml",
+      "summary": "根据美国国务院发布的一份双方联合声明，刚果民主共和国与“国家重建阵线”（Front for the Refoundation of the Nation）同意在所有活跃战线上实行长达一个月的人道主义停火...",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -862,6 +882,44 @@
       ],
       "heat": 95,
       "momentum": 92
+    },
+    {
+      "id": "b8",
+      "title": "霍尔木兹海峡三艘油轮爆炸起火，伊朗多地遭袭",
+      "tag": "地缘/能源",
+      "region": "全球",
+      "concept": "energy",
+      "time": "2026-11-08",
+      "datetime": "2026-11-08 11:20",
+      "source": "央视/塔斯尼姆通讯社",
+      "summary": "伊朗革命卫队称11月8日当天已有三艘违规油轮在霍尔木兹海峡东部禁航区触雷爆炸起火；同日格什姆岛等地传出爆炸声，伊朗称遭美军袭击。特朗普宣布针对伊朗的\"铁门\"特遣行动全面展开。海峡通航风险推升原油与航运溢价。",
+      "relatedStocks": [
+        "中国海油",
+        "山东黄金",
+        "航运"
+      ],
+      "bullConcepts": [
+        "石油",
+        "黄金",
+        "油运",
+        "军工"
+      ],
+      "bearConcepts": [
+        "航空",
+        "化工(成本端)"
+      ],
+      "bullIndustries": [
+        "石油开采",
+        "航运",
+        "黄金",
+        "军工"
+      ],
+      "bearIndustries": [
+        "航空运输",
+        "化工"
+      ],
+      "heat": 90,
+      "momentum": 88
     },
     {
       "id": "b9",
