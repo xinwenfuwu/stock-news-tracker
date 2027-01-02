@@ -1,485 +1,220 @@
 {
-  "generatedAt": "2027-01-02 10:34",
+  "generatedAt": "2027-01-02 19:16",
   "generatedBy": "GitHub Actions · 多源实时聚合",
-  "sourceCount": 6,
+  "sourceCount": 7,
   "autoCount": 18,
   "events": [
     {
-      "id": "abtcxiy8",
-      "title": "特朗普称尚无法确认伊朗最高领袖及革命卫队负责人是否死亡",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2027-01-02 10:32",
-      "datetime": "2027-01-02 10:32",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579395",
-      "summary": "【特朗普称尚无法确认伊朗最高领袖及革命卫队负责人是否死亡】财联社1月2日电，美国总统特朗普当地时间1月1日晚称，美军袭击了一场据信有伊朗最高领袖和伊朗伊斯兰革命卫队负责人参加的会议。特朗普声称，两人均已死亡的可能性为50%，甚至可能达到70%。特朗普称，预计将在24至48小时内获知结果。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 46,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abjcrplj",
-      "title": "伊朗红新月会称该国27个省份遭袭",
-      "tag": "地缘/政治",
+      "id": "ab1upfo3c",
+      "title": "OpenAI用AI挑战广义相对论两大经典猜想 - 创业邦",
+      "tag": "科技/科学突破",
       "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-02 10:24",
-      "datetime": "2027-01-02 10:24",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579392",
-      "summary": "财联社1月2日电，伊朗红新月会负责人科利万德当地时间2日清晨表示，伊朗27个省份的多个地点遭到了袭击。",
+      "concept": "ai",
+      "time": "2027-01-02 10:40",
+      "datetime": "2027-01-02 10:40",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqcnpuSWZlcHlWUXp3U2hscEE5aWdmcWVhbzVKVlkwQWRUb1ROTmdtRFk4NFJZVzVPNW5xZ2xUd205LVFxRjNUS29tbS1ocG11?oc=5",
+      "summary": "OpenAI用AI挑战广义相对论两大经典猜想 - 创业邦",
       "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1xgnzcq",
-      "title": "美官员称美以对伊朗军事行动预计至少持续两至三天",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2027-01-02 10:18",
-      "datetime": "2027-01-02 10:18",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579388",
-      "summary": "【美官员称美以对伊朗军事行动预计至少持续两至三天】财联社1月2日电，据两名美国官员当地时间1月1日透露，美国与以色列1日对伊朗展开的联合军事行动预计至少持续两至三天。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 46,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1wbm8at",
-      "title": "美媒称以色列正在评估伊朗最高领袖是否在袭击中死亡",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2027-01-02 10:13",
-      "datetime": "2027-01-02 10:13",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579387",
-      "summary": "【美媒称以色列正在评估伊朗最高领袖是否在袭击死亡】财联社1月2日电，美国《纽约时报》援引两名国防官员的话报道说，以色列正在评估伊朗最高领袖穆杰塔巴·哈梅内伊是否在美以首轮打击中死亡。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 46,
-      "momentum": 36,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abug83ts",
-      "title": "伊朗前最高国家安全委员会秘书赛义德·贾利利在美以空袭中死亡",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-02 10:01",
-      "datetime": "2027-01-02 10:01",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579384",
-      "summary": "据伊朗新闻电视台消息，伊朗前首席核谈判代表赛义德·贾利利（Saeed Jalili）在美以袭击中身亡。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 46,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abu4ml94",
-      "title": "科威特称正在应对伊朗导弹袭击。",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-02 09:36",
-      "datetime": "2027-01-02 09:36",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579376",
-      "summary": "科威特称正在应对伊朗导弹袭击。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "国防军工",
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 24,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab73k95h",
-      "title": "伊朗无人机袭击美军基地",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2027-01-02 09:49",
-      "datetime": "2027-01-02 09:49",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579379",
-      "summary": "财联社1月2日电，伊朗军队当地时间1月2日凌晨发表公告称，针对该地区美军基地的无人机行动已于稍早前展开。公告称，鉴于美以对伊朗领土的公然侵略，伊朗军队已于此前发起了无人机行动。此次行动动用了自杀式攻击无人机，目标直指美国在该地区的军事基地。",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 46,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1ymg1ql",
-      "title": "谷歌、Anthropic接连遭遇网络攻击，网络安全股成为美股年末焦点",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2027-01-01 14:02",
-      "datetime": "2027-01-01 14:02",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5445624.shtml",
-      "summary": "随着人工智能行业的网络安全问题日益突出，网络安全概念股在2026年最后几个交易日受到资金追捧。谷歌和Anthropic相继披露遭遇针对人工智能模型的网络攻击...",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "bullConcepts": [
-        "网络安全",
-        "人工智能",
-        "AI算力",
-        "半导体",
-        "国产替代"
-      ],
-      "bearConcepts": [
-        "传统软件"
-      ],
-      "bullIndustries": [
-        "计算机",
-        "半导体",
         "AI应用",
-        "算力基础设施"
-      ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 60,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abs9atlc",
-      "title": "伊朗最高国家安全委员会：将对美以侵略作出有力回击 并将对敌人展开跨境作战",
-      "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2027-01-02 08:49",
-      "datetime": "2027-01-02 08:49",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579357",
-      "summary": "【伊朗最高国家安全委员会：将对美以侵略作出有力回击 并将在抵抗力量的支持下对敌人展开跨境作战】财联社1月2日电，据伊朗伊斯兰共和国广播电视台2日报道，伊朗最高国家安全委员会秘书处当天发表声明说，伊朗无意寻求战争，一直努力通过和平途径维护伊朗人民的权利，但同时已为应对美以再次发动袭击做好准备。声明说，伊朗武装力量将给美国、以色列及其支持者一个“历史性的、难以忘记的教训”，并将在…",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 51,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1aq9uyf",
-      "title": "战火、AI黑客以及大国科技博弈！2027年三大风险压顶美股，“美联储兜底”信仰恐遭颠覆",
-      "tag": "科技/AI",
-      "region": "美国",
-      "concept": "aiCapex",
-      "time": "2027-01-01 15:09",
-      "datetime": "2027-01-01 15:09",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2027-01-01/doc-inkhcnyk0437090.shtml",
-      "summary": "2026年，尽管战火不断、市场担忧AI泡沫破裂、美联储重启加息周期，美股仍连续第四年收涨。华尔街多位顶级策略师押注，2027年美股有望连续第五年上涨。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
+        "算力"
       ],
       "bullConcepts": [
         "人工智能",
         "AI算力",
-        "半导体",
         "国产替代"
       ],
-      "bearConcepts": [
-        "传统软件"
-      ],
+      "bearConcepts": [],
       "bullIndustries": [
         "计算机",
-        "半导体",
         "AI应用",
         "算力基础设施"
       ],
-      "bearIndustries": [
-        "传统IT服务"
-      ],
-      "heat": 46,
+      "bearIndustries": [],
+      "heat": 69,
       "momentum": 18,
-      "shockHint": 6,
+      "shockHint": 38,
       "_auto": true
     },
     {
-      "id": "abduv0kv",
-      "title": "伊朗媒体：美以袭击造成伊朗多处重要桥梁被毁",
-      "tag": "地缘/政治",
+      "id": "abzl3mnh",
+      "title": "以色列第12频道电视台援引消息人士的话报道称，伊朗最高领袖穆杰塔巴·哈梅内伊已遇袭身亡。（CCTV国际时讯）",
+      "tag": "宏观/综合",
       "region": "全球",
       "concept": "macro",
-      "time": "2027-01-02 09:29",
-      "datetime": "2027-01-02 09:29",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579374",
-      "summary": "【伊朗媒体：美以袭击造成伊朗多处重要桥梁被毁】财联社1月2日电，据伊朗媒体2日凌晨报道，该国多处重要桥梁在美以袭击中被毁，西北部主要高速公路被切断。",
+      "time": "2027-01-02 18:51",
+      "datetime": "2027-01-02 18:51",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9093869.d.html",
+      "summary": "以色列第12频道电视台援引消息人士的话报道称，伊朗最高领袖穆杰塔巴·哈梅内伊已遇袭身亡。（CCTV国际时讯）",
       "relatedStocks": [
-        "军工",
-        "黄金"
+        "宽基指数"
       ],
       "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 55,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1tekccd",
-      "title": "青海海南州兴海县4.2级地震 暂未接到人员伤亡报告",
-      "tag": "能源/资源",
-      "region": "中国",
-      "concept": "elec",
-      "time": "2027-01-02 09:10",
-      "datetime": "2027-01-02 09:10",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579367",
-      "summary": "【青海海南州兴海县4.2级地震 暂未接到人员伤亡报告】财联社1月2日电，据中国地震台网正式测定，1月2日5时47分，青海省海南藏族自治州兴海县发生4.2级地震，震源深度10公里，震中位于北纬35.35度、东经99.51度。 据兴海县减灾委员会消息，地震发生后，当地应急、交通、通信、电力、住建、教育等部门对学校、住房、道路、工贸、矿山等开展排查。目前，兴海县供水、供电、道路交通…",
-      "relatedStocks": [
-        "中国石油",
-        "紫金矿业"
-      ],
-      "bullConcepts": [
-        "油气",
-        "贵金属"
-      ],
-      "bearConcepts": [
-        "高耗能制造"
-      ],
-      "bullIndustries": [
-        "石油开采",
-        "贵金属"
-      ],
-      "bearIndustries": [
-        "航空运输",
-        "化工"
-      ],
-      "heat": 51,
-      "momentum": 26,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "abymryh",
-      "title": "伊朗局势再生变数：10年期美债收益率收破5%，创2001年以来年末新高",
-      "tag": "金融/宏观",
-      "region": "美国",
-      "concept": "usFinance",
-      "time": "2027-01-01 11:25",
-      "datetime": "2027-01-01 11:25",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakq0570433.shtml",
-      "summary": "由于对美伊外交缺乏进展以及伊朗在霍尔木兹海峡持续袭击船只感到日益受挫，美国总统特朗普及其高级顾问正在权衡对伊朗发动新一轮军事打击...",
-      "relatedStocks": [
-        "美股科技",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "黄金",
         "防御板块"
       ],
       "bearConcepts": [
-        "高估值成长股"
+        "周期股"
       ],
       "bullIndustries": [
-        "银行",
-        "黄金"
+        "公用事业"
       ],
       "bearIndustries": [
-        "高杠杆地产"
+        "顺周期"
       ],
-      "heat": 29,
-      "momentum": 18,
+      "heat": 73,
+      "momentum": 61,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab8mzxtt",
-      "title": "精炼铜突遭15%关税、2028年翻倍至30%！期铜盘中创历史最大涨幅",
+      "id": "ab1ufybib",
+      "title": "巴基斯坦外交部：强烈谴责伊朗对巴林、沙特阿拉伯、科威特、约旦、卡塔尔和阿拉伯联合酋长国的袭击。",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2027-01-02 18:52",
+      "datetime": "2027-01-02 18:52",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapf4729816.d.html",
+      "summary": "巴基斯坦外交部：强烈谴责伊朗对巴林、沙特阿拉伯、科威特、约旦、卡塔尔和阿拉伯联合酋长国的袭击。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 60,
+      "momentum": 46,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab13iwgnh",
+      "title": "据英国《卫报》报道称，伊朗已告知地区领导人，伊朗最高领袖穆杰塔巴·哈梅内伊未在美以空袭中身亡。报道未提供更多细节。（新华社）",
+      "tag": "宏观/综合",
+      "region": "欧洲",
+      "concept": "macro",
+      "time": "2027-01-02 18:42",
+      "datetime": "2027-01-02 18:42",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9090098.d.html",
+      "summary": "据英国《卫报》报道称，伊朗已告知地区领导人，伊朗最高领袖穆杰塔巴·哈梅内伊未在美以空袭中身亡。报道未提供更多细节。（新华社）",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 60,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab92hppe",
+      "title": "伊朗伊斯兰革命卫队当天再次击落一架以色列“赫尔墨斯-450”无人机。此外，伊朗胡齐斯坦省港口城市阿巴丹的一座炼油厂遭到袭击。（新华社）",
       "tag": "贸易/供应链",
-      "region": "美国",
-      "concept": "antitrust",
-      "time": "2027-01-01 11:23",
-      "datetime": "2027-01-01 11:23",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakm9988905.shtml",
-      "summary": "美国政府意外宣布对进口精炼铜征收15%的关税，直接点燃了市场对全球铜供应进一步紧缩的担忧，推动国际铜价在2026年最后一个交易日出现历史性飙升。",
+      "region": "全球",
+      "concept": "trade",
+      "time": "2027-01-02 19:12",
+      "datetime": "2027-01-02 19:12",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapi0584134.d.html",
+      "summary": "伊朗伊斯兰革命卫队当天再次击落一架以色列“赫尔墨斯-450”无人机。此外，伊朗胡齐斯坦省港口城市阿巴丹的一座炼油厂遭到袭击。（新华社）",
+      "relatedStocks": [
+        "跨境电商",
+        "航运"
+      ],
+      "bullConcepts": [
+        "内需",
+        "国产替代"
+      ],
+      "bearConcepts": [
+        "出口链"
+      ],
+      "bullIndustries": [
+        "跨境电商",
+        "内需消费"
+      ],
+      "bearIndustries": [
+        "出口制造",
+        "航运"
+      ],
+      "heat": 55,
+      "momentum": 46,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab63pkwe",
+      "title": "科威特国防部2日说，伊朗对科威特境内重要设施、民用设施及居民区发动的袭击，造成3名埃及人死亡、另有3人受伤。 （新华社）",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2027-01-02 19:03",
+      "datetime": "2027-01-02 19:03",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9678152.d.html",
+      "summary": "科威特国防部2日说，伊朗对科威特境内重要设施、民用设施及居民区发动的袭击，造成3名埃及人死亡、另有3人受伤。 （新华社）",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 29,
+      "momentum": 41,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abji7e95",
+      "title": "伊朗高级官员：如果对伊朗的袭击继续下去，伊朗已决定扩大袭击范围。如果对伊朗的袭击继续，伊朗已决定将目标对准港口基础设施、石油码头、海底互联网基础设施和其他地区设施，并加强对船只的…",
+      "tag": "贸易/供应链",
+      "region": "全球",
+      "concept": "trade",
+      "time": "2027-01-02 18:21",
+      "datetime": "2027-01-02 18:21",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9077426.d.html",
+      "summary": "伊朗高级官员：如果对伊朗的袭击继续下去，伊朗已决定扩大袭击范围。如果对伊朗的袭击继续，伊朗已决定将目标对准港口基础设施、石油码头、海底互联网基础设施和其他地区设施，并加强对船只的袭击。伊朗已就其决定警告一些邻国。",
       "relatedStocks": [
         "跨境电商",
         "航运"
@@ -500,56 +235,21 @@
         "航运"
       ],
       "heat": 29,
-      "momentum": 18,
+      "momentum": 31,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "abduhto5",
-      "title": "美伊双方均否认“美军空袭伊朗南部”传闻，地区五国外长本周日将访德黑兰斡旋",
+      "id": "abgnowc",
+      "title": "国际原子能机构：已另行收到伊朗通知，称伊斯法罕核设施在当地时间今日凌晨也“遭到了空袭和导弹袭击”。",
       "tag": "地缘/政治",
       "region": "全球",
       "concept": "macro",
-      "time": "2027-01-01 08:51",
-      "datetime": "2027-01-01 08:51",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4405496.shtml",
-      "summary": "当地时间1月1日凌晨，伊朗南部沿海城市阿巴斯港（Bandar Abbas）及格什姆岛（Qeshm Island）传出数声爆炸声，部分以色列媒体一度援引非官方消息猜测美军对伊朗境内发动了新...",
-      "relatedStocks": [
-        "军工",
-        "黄金"
-      ],
-      "bullConcepts": [
-        "军工",
-        "避险资产"
-      ],
-      "bearConcepts": [
-        "风险资产"
-      ],
-      "bullIndustries": [
-        "军工",
-        "黄金"
-      ],
-      "bearIndustries": [
-        "航空",
-        "旅游"
-      ],
-      "heat": 46,
-      "momentum": 18,
-      "shockHint": 6,
-      "_auto": true
-    },
-    {
-      "id": "ab1d4lqqj",
-      "title": "以军总参谋长下令大规模增兵应对潜在多战线局势",
-      "tag": "地缘/政治",
-      "region": "全球",
-      "concept": "macro",
-      "time": "2027-01-02 08:44",
-      "datetime": "2027-01-02 08:44",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2579353",
-      "summary": "【以军总参谋长下令大规模增兵应对潜在多战线局势】财联社1月2日电，以色列国防军当地时间2日凌晨发表声明说，作为对伊朗“真正同盟”联合军事行动的一部分，以军总参谋长扎米尔已下令大规模增派兵力，为防御和进攻两方面的多种潜在多战线局势做好准备。声明说，以军已备有多项多战线作战方案，应对针对以色列的任何威胁，并将根据局势继续增兵。以色列空军和以色列海军也将获得大规模增援，全部火力能力…",
+      "time": "2027-01-02 19:09",
+      "datetime": "2027-01-02 19:09",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapk6208459.d.html",
+      "summary": "国际原子能机构：已另行收到伊朗通知，称伊斯法罕核设施在当地时间今日凌晨也“遭到了空袭和导弹袭击”。",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -571,56 +271,122 @@
         "旅游"
       ],
       "heat": 55,
+      "momentum": 41,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1dsd2cv",
+      "title": "伊朗卫生部：空袭造成的最新伤亡数据（截至当地时间12:45）：受伤：389人； 死亡：97人；手术：12例；目前住院：215人 ；已出院：163人，现场接受治疗：11人。伤者构成…",
+      "tag": "宏观/综合",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2027-01-02 19:06",
+      "datetime": "2027-01-02 19:06",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.com.cn/7x24/",
+      "summary": "伊朗卫生部：空袭造成的最新伤亡数据（截至当地时间12:45）：受伤：389人； 死亡：97人；手术：12例；目前住院：215人 ；已出院：163人，现场接受治疗：11人。伤者构成：•女性：91人；18岁以下：25人；遇难者中年龄最小者：1.5岁，来自霍尔木兹甘省。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 24,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1avsbyb",
+      "title": "伊朗外长阿拉格齐在与阿曼外长的通话中警告称，伊朗将打击美国的基地、设施和利益，以回应美国和以色列对该国的袭击。",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2027-01-02 18:29",
+      "datetime": "2027-01-02 18:29",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9664420.d.html",
+      "summary": "伊朗外长阿拉格齐在与阿曼外长的通话中警告称，伊朗将打击美国的基地、设施和利益，以回应美国和以色列对该国的袭击。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 46,
       "momentum": 26,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab19rs68l",
-      "title": "阿曼苏哈尔港外一艘油轮遭不明抛射物击中发生爆炸，海湾航运警报再响",
-      "tag": "贸易/供应链",
-      "region": "欧洲",
-      "concept": "trade",
-      "time": "2027-01-01 15:13",
-      "datetime": "2027-01-01 15:13",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5488677.shtml",
-      "summary": "据英国海上贸易行动办公室（UKMTO）发布的最新海上安全通报报道，当地时间周五（1月1日），一艘油轮在阿曼北部港口城市苏哈尔（Sohar）近海报告遭到一枚不明抛射物击中并发...",
+      "id": "abhs62p8",
+      "title": "伊拉克方面称，全国多地袭击造成28人死亡、120人受伤。",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2027-01-02 18:58",
+      "datetime": "2027-01-02 18:58",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapf4731671.d.html",
+      "summary": "伊拉克方面称，全国多地袭击造成28人死亡、120人受伤。",
       "relatedStocks": [
-        "跨境电商",
-        "航运"
+        "军工",
+        "黄金"
       ],
       "bullConcepts": [
-        "内需",
-        "国产替代"
+        "军工",
+        "避险资产"
       ],
       "bearConcepts": [
-        "出口链"
+        "风险资产"
       ],
       "bullIndustries": [
-        "跨境电商",
-        "内需消费"
+        "军工",
+        "黄金"
       ],
       "bearIndustries": [
-        "出口制造",
-        "航运"
+        "航空",
+        "旅游"
       ],
-      "heat": 46,
-      "momentum": 18,
+      "heat": 33,
+      "momentum": 41,
       "shockHint": 6,
       "_auto": true
     },
     {
-      "id": "ab1pj2rt5",
-      "title": "美国国务院称刚果（金）与卢旺达支持的叛军将停火一个月",
+      "id": "abwmt2kk",
+      "title": "伊朗方面当地时间2日消息称，纳坦兹再次遭到袭击。（央视）",
       "tag": "地缘/政治",
-      "region": "美国",
-      "concept": "defense",
-      "time": "2027-01-01 07:23",
-      "datetime": "2027-01-01 07:23",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4347789.shtml",
-      "summary": "根据美国国务院发布的一份双方联合声明，刚果民主共和国与“国家重建阵线”（Front for the Refoundation of the Nation）同意在所有活跃战线上实行长达一个月的人道主义停火...",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2027-01-02 19:08",
+      "datetime": "2027-01-02 19:08",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapk6208202.d.html",
+      "summary": "伊朗方面当地时间2日消息称，纳坦兹再次遭到袭击。（央视）",
       "relatedStocks": [
         "军工",
         "黄金"
@@ -641,7 +407,214 @@
         "旅游"
       ],
       "heat": 24,
-      "momentum": 18,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab6b7xoc",
+      "title": "卡塔尔方面称，美国驻多哈大使馆遇袭事件中无人伤亡。",
+      "tag": "宏观/综合",
+      "region": "美国",
+      "concept": "usMacro",
+      "time": "2027-01-02 19:02",
+      "datetime": "2027-01-02 19:02",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapi0579955.d.html",
+      "summary": "卡塔尔方面称，美国驻多哈大使馆遇袭事件中无人伤亡。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "bullConcepts": [
+        "防御板块"
+      ],
+      "bearConcepts": [
+        "周期股"
+      ],
+      "bullIndustries": [
+        "公用事业"
+      ],
+      "bearIndustries": [
+        "顺周期"
+      ],
+      "heat": 51,
+      "momentum": 41,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1dfqsiz",
+      "title": "伊外长：地区国家应避免在对伊朗的侵略中提供协助",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2027-01-02 18:56",
+      "datetime": "2027-01-02 18:56",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapf4731210.d.html",
+      "summary": "【伊外长：地区国家应避免在对伊朗的侵略中提供协助】当地时间2日，伊朗外交部长阿拉格齐与阿曼外交大臣巴德尔通电话，就美国和以色列再次对伊朗进行军事行动后的地区局势变化进行了讨论。阿拉格齐表示，美国和以色列对伊朗的军事行动是对整个地区和平与稳定的公然侵犯，他强调所有国家都有责任强烈谴责这一公然违反和平与国际安全的罪行。阿拉格齐指出，美国和以色列对伊朗的基础设施、住宅区和非军事目标…",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 29,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab1hncuab",
+      "title": "伊朗原子能机构：美以袭击纳坦兹设施违反了其承诺。",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2027-01-02 19:14",
+      "datetime": "2027-01-02 19:14",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9682782.d.html",
+      "summary": "伊朗原子能机构：美以袭击纳坦兹设施违反了其承诺。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 46,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "ab12v7e15",
+      "title": "以色列国防军：对伊朗纳坦兹铀浓缩设施发动大规模袭击。",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2027-01-02 19:07",
+      "datetime": "2027-01-02 19:07",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapf4734484.d.html",
+      "summary": "以色列国防军：对伊朗纳坦兹铀浓缩设施发动大规模袭击。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "国防军工",
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 46,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abil6j9s",
+      "title": "消息人士称伊朗伊斯兰革命卫队总司令瓦希迪很可能已身亡",
+      "tag": "地缘/政治",
+      "region": "全球",
+      "concept": "macro",
+      "time": "2027-01-02 18:58",
+      "datetime": "2027-01-02 18:58",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2579543",
+      "summary": "【消息人士称伊朗伊斯兰革命卫队总司令瓦希迪很可能已身亡】财联社1月2日电，以色列第12频道电视台当地时间1月2日援引消息人士的话报道称，伊朗伊斯兰革命卫队总司令瓦希迪也很可能已在袭击中身亡。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 46,
+      "momentum": 36,
+      "shockHint": 6,
+      "_auto": true
+    },
+    {
+      "id": "abglu2e3",
+      "title": "伊朗阿巴丹炼油厂成为美国和以色列袭击的目标。",
+      "tag": "地缘/政治",
+      "region": "美国",
+      "concept": "defense",
+      "time": "2027-01-02 18:56",
+      "datetime": "2027-01-02 18:56",
+      "source": "新浪7×24",
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9095616.d.html",
+      "summary": "伊朗阿巴丹炼油厂成为美国和以色列袭击的目标。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "bullConcepts": [
+        "军工",
+        "避险资产"
+      ],
+      "bearConcepts": [
+        "风险资产"
+      ],
+      "bullIndustries": [
+        "军工",
+        "黄金"
+      ],
+      "bearIndustries": [
+        "航空",
+        "旅游"
+      ],
+      "heat": 46,
+      "momentum": 36,
       "shockHint": 6,
       "_auto": true
     },

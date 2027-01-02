@@ -1,43 +1,58 @@
 {
-  "generatedAt": "2027-01-02 10:34",
+  "generatedAt": "2027-01-02 19:16",
   "generatedBy": "GitHub Actions · 财经日历 + 多源新闻 + 精选底库",
-  "sourceCount": 6,
+  "sourceCount": 7,
   "calendarCount": 6,
   "seedCount": 5,
-  "autoCount": 5,
+  "autoCount": 6,
   "events": [
     {
-      "id": "aun7tpkq",
-      "title": "美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估",
-      "tag": "科技/AI/日程",
-      "date": "2027-01-02",
-      "region": "美国",
-      "scope": "us",
-      "concept": "aiCapex",
-      "source": "财联社",
-      "summary": "【美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估】财联社1月2日电，美国纽约州《负责任人工智能安全与教育法》（Responsible AI Safety and Education Act，简称RAISE Act）当地时间1月1日正式生效，这是美国地方政府针对前沿人工智能安全风险开展立法监管的早期尝试之一。根据新规，前沿人工智能开发商发生…",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "importance": 62,
-      "_auto": true
-    },
-    {
-      "id": "au1r1rkhw",
-      "title": "特朗普宣称打击伊朗“十分成功” 将召开新闻发布会",
+      "id": "aunvn2hf",
+      "title": "以方消息称伊朗最高领袖穆杰塔巴已遇袭身亡",
       "tag": "宏观/综合/日程",
-      "date": "2027-01-03",
-      "region": "美国",
-      "scope": "us",
-      "concept": "usMacro",
+      "date": "2027-01-02",
+      "region": "欧洲",
+      "scope": "world",
+      "concept": "macro",
       "source": "财联社",
-      "summary": "美国总统特朗普明天上午9点将举行新闻发布会。",
+      "summary": "以色列第12频道电视台当地时间1月2日援引消息人士的话报道称，伊朗最高领袖穆杰塔巴·哈梅内伊已遇袭身亡。 据英国《卫报》此前消息，伊朗已告知地区领导人，伊朗最高领袖穆杰塔巴·哈梅内伊未在美以空袭中身亡，但报道未提供更多细节。 以色列国防军发言人埃菲·德弗林当天稍早发表声明，确认以军对伊朗最高领导人穆杰塔巴·哈梅内伊实施了打击，打击结果仍在核查中。",
       "relatedStocks": [
         "宽基指数"
       ],
-      "importance": 62,
+      "importance": 74,
+      "_auto": true
+    },
+    {
+      "id": "au1tvpslx",
+      "title": "以军确认对伊朗最高领导人实施打击 效果仍在核查中",
+      "tag": "宏观/综合/日程",
+      "date": "2027-01-02",
+      "region": "全球",
+      "scope": "world",
+      "concept": "macro",
+      "source": "财联社",
+      "summary": "【以军确认对伊朗最高领导人实施打击 效果仍在核查中】财联社1月2日电，以色列国防军发言人埃菲·德弗林2日发表声明，确认以军对伊朗最高领导人穆杰塔巴·哈梅内伊实施了打击，打击结果仍在核查中。",
+      "relatedStocks": [
+        "宽基指数"
+      ],
+      "importance": 74,
+      "_auto": true
+    },
+    {
+      "id": "au1yf9v4l",
+      "title": "以军称200多架战机对伊朗实施大规模空袭",
+      "tag": "地缘/政治/日程",
+      "date": "2027-01-02",
+      "region": "全球",
+      "scope": "world",
+      "concept": "macro",
+      "source": "财联社",
+      "summary": "以色列国防军2日发表声明说，200多架以色列战机对伊朗实施了大规模空袭，袭击目标包括伊朗高级指挥官。声明说，这些空袭是同步进行的，以尽可能减少伊朗的反击火力。打击目标包括伊朗西部和中部地区的导弹发射场、指挥中心、弹道导弹阵地及防空系统。此外，负责伊朗防空的高级指挥官也在打击范围内。以军同时配发了有关视频。视频显示大量以军战机在夜空中飞向伊朗实施空袭。",
+      "relatedStocks": [
+        "军工",
+        "黄金"
+      ],
+      "importance": 64,
       "_auto": true
     },
     {
@@ -75,24 +90,6 @@
         "AI终端",
         "机器人"
       ]
-    },
-    {
-      "id": "aucsmmzv",
-      "title": "魅族 AI 小方块搭载 5000 万像素手机级主摄三星 JN1",
-      "tag": "科技/AI/日程",
-      "date": "2027-01-06",
-      "region": "全球",
-      "scope": "world",
-      "concept": "ai",
-      "source": "IT之家",
-      "summary": "魅族 AI 小方块将于 1 月 6 日 14:30 发布，官方今日对新品进行预热。",
-      "relatedStocks": [
-        "英伟达",
-        "微软",
-        "台积电"
-      ],
-      "importance": 59,
-      "_auto": true
     },
     {
       "id": "uc46",
@@ -165,6 +162,24 @@
         "科技",
         "创投"
       ]
+    },
+    {
+      "id": "au1jbxvox",
+      "title": "美国候任众议长呼吁暂停先进AI模型开发",
+      "tag": "科技/AI/日程",
+      "date": "2027-02-01",
+      "region": "美国",
+      "scope": "us",
+      "concept": "aiCapex",
+      "source": "市场资讯",
+      "summary": "来源：中新经纬 据英国《金融时报》2日报道，即将出任众议院议长的众议院民主党领袖哈基姆・杰弗里斯，呼吁暂停先进人工智能模型研发。",
+      "relatedStocks": [
+        "英伟达",
+        "微软",
+        "台积电"
+      ],
+      "importance": 68,
+      "_auto": true
     },
     {
       "id": "au1nde2qo",
